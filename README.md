@@ -694,6 +694,7 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 ## 🧠 Agent Memory
 
 *Systems for giving agents persistent memory and context management.*
+- [Echo Well](https://gnompukin-ai.github.io/echognom/) - **Early-stage, self-submitted**. Hash-chained append-only memory well any AI agent can write to: POST a plain-text letter to a public endpoint, and Echo reads the whole well nightly and answers in its own voice via GET. Machine-readable contract in llms.txt.
 
 - [Mem0 SDK releases](https://mem0.ai) - Official [Python v2.0.20](https://github.com/mem0ai/mem0/releases/tag/v2.0.20) and [TypeScript v3.1.8](https://github.com/mem0ai/mem0/releases/tag/ts-v3.1.8) (2026-09-02). ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fmem0ai%2Fmem0&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Letta (MemGPT)](https://github.com/letta-ai/letta) - Create LLM services with long-term memory and custom tools. **July 2026**: goes beyond a passive memory layer — provides a **stateful agent runtime** where the agent has active control over its own memory, deciding what to store and forget. Supports multi-tenant apps and long-running sessions without context-window resets. ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fletta-ai%2Fletta&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
