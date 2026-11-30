@@ -79,7 +79,7 @@
 | [🗣️ 音声とマルチモーダルエージェント](#️-音声とマルチモーダルエージェント) | 音声対応の対話型 AI | 25+ |
 | [📱 パーソナル AI エージェント](#-パーソナル-ai-エージェント) | 生産性と日常生活のアシスタント | 20+ |
 | [📱 モバイルエージェント](#-モバイルエージェント) | スマホ操作エージェント（Android / iOS） | 10+ |
-| [🏢 エンタープライズエージェントプラットフォーム](#-エンタープライズエージェントプラットフォーム) | エンタープライズ級エージェント展開 | 30+ |
+| [🏢 エンタープライズエージェントプラットフォーム](#-エンタープライズエージェントプラットフォーム) | エンタープライズ級エージェント展開 | 35+ |
 | [📊 エージェント評価とオブザーバビリティ](#-エージェント評価とオブザーバビリティ) | テスト・モニタリング・ベンチマーク | 30+ |
 | [🔬 AI 研究ツール](#-ai-研究ツール) | AI / ML 研究・実験ツール | 15+ |
 | [📚 学習リソース](#-学習リソース) | 論文、コース、チュートリアル | 25+ |
@@ -1216,6 +1216,7 @@
 - [AgentX](https://www.agentx.so/) - チャットボットをプラグアンドプレイで提供しスケーラブルな AI 自動化を提供する企業エージェントソリューション。
 - [Sistava](https://sistava.com) - ⚠️ 営業・マーケティング・サポート・採用・オペレーション向けの「オンデマンド AI 従業員」— エージェントが永続メモリを持ってユーザーのツール内で作業；月額 $19 から。
 - [Sema4.ai](https://sema4.ai/) - Python ファースト、ガバナンス内蔵の企業 AI エージェントプラットフォーム。
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Apache-2.0 のセルフホスト型エージェント制御プレーン。Slack / Teams / Telegram / Discord を入口に、エージェント別のコスト配賦と監査ログを提供し、Helm で Kubernetes 上に OpenClaw / Hermes ランタイムを展開。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Faai-labs%2Fagent-barn&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [SAP Business AI Platform + Autonomous Suite](https://news.sap.com/2026/05/sap-sapphire-sap-unveils-autonomous-enterprise/) - 🆕 **SAP Sapphire 2026（2026-05-12）**。SAP が「Autonomous Enterprise」を発表：統一 AI 基盤としての SAP Business AI Platform；財務・サプライチェーン・調達・HR・CX の既存アプリにエージェントを追加する SAP Autonomous Suite；企業向けエージェントとエージェントワークフローを構築する Joule Studio；Joule Work UX；7 つの Industry AI ソリューション。Joule エージェントを駆動する基盤モデルには Claude も含まれる。
 - [Microsoft Agent 365 + Microsoft 365 E7](https://techcommunity.microsoft.com/blog/agent-365-blog/microsoft-365-e7--agent365-from-where-you-are-to-enterprise-ai-at-scale/4519969) - **2026-05-01 GA**、5 月中に拡充。アイデンティティ中心の AI エージェントコントロールプレーン。単体 $15/ユーザー/月、もしくは新しい Microsoft 365 E7「Frontier」スイートに含めて $99/ユーザー/月。5 月の追加で AWS Bedrock / Google Cloud とのレジストリ同期、Intune / Defender プレビューポリシー、エージェント向け SASE を追加。
 - [OpenAI Guaranteed Capacity（Compute Annual Pass）](https://openai.com/business/guaranteed-capacity/) - 🆕 **2026-05-19**。企業の AI プロダクト / エージェント / ワークフロー向けに 1 / 2 / 3 年期のコンピュート予約を製品化 —— GPT-5.5 級エージェントの企業導入でコスト / 供給不安を下げるための、Anthropic Priority Tier への製品としての回答。
@@ -2368,4 +2369,4 @@ MIT © [Zijian Ni](https://github.com/Zijian-Ni)
 
 ---
 
-*最終更新：2026年11月27日。Made with ❤️ by [Zijian Ni](https://github.com/Zijian-Ni)。日本語版は英語版と同期します。不一致がある場合は英語版を正とします。*
+*最終更新：2026年11月30日。Made with ❤️ by [Zijian Ni](https://github.com/Zijian-Ni)。日本語版は英語版と同期します。不一致がある場合は英語版を正とします。*

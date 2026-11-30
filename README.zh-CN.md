@@ -79,7 +79,7 @@
 | [🗣️ 语音与多模态 Agent](#️-语音与多模态-agent) | 支持语音的对话式 AI | 25+ |
 | [📱 个人 AI Agent](#-个人-ai-agent) | 生产力与日常生活助手 | 20+ |
 | [📱 手机 Agent](#-手机-agent) | 手机操控 Agent（Android / iOS） | 10+ |
-| [🏢 企业级 Agent 平台](#-企业级-agent-平台) | 企业级 Agent 部署 | 30+ |
+| [🏢 企业级 Agent 平台](#-企业级-agent-平台) | 企业级 Agent 部署 | 35+ |
 | [📊 Agent 评估与可观测性](#-agent-评估与可观测性) | 测试、监控与基准评测 | 30+ |
 | [🔬 AI 研究工具](#-ai-研究工具) | AI / ML 研究与实验工具 | 15+ |
 | [📚 学习资源](#-学习资源) | 论文、课程与教程 | 25+ |
@@ -1213,6 +1213,7 @@
 - [AgentX](https://www.agentx.so/) - 即插即用的企业 Agent 自动化。
 - [Sistava](https://sistava.com) - ⚠️ 面向销售、营销、客服、招聘与运营的「按需 AI 员工」—— Agent 带持久记忆、直接在你的工具内工作；$19/月起。
 - [Sema4.ai](https://sema4.ai/) - Python 优先 + 内置治理的企业 Agent 平台。
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Apache-2.0 自托管 Agent 控制平面：Slack / Teams / Telegram / Discord 入口，按 Agent 统计成本与审计日志，并通过 Helm 在 Kubernetes 上运行 OpenClaw / Hermes 运行时。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Faai-labs%2Fagent-barn&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [SAP Business AI Platform + Autonomous Suite](https://news.sap.com/2026/05/sap-sapphire-sap-unveils-autonomous-enterprise/) - 🆕 **SAP Sapphire 2026（2026-05-12）**。SAP 发布「自主企业」：以 SAP Business AI Platform 为统一 AI 底座；SAP Autonomous Suite 为财务、供应链、采购、HR 与 CX 的既有应用加入 Agent；Joule Studio 用于构建企业 Agent 与 Agentic 工作流；Joule Work UX；以及七个行业 AI 解决方案。Claude 是驱动 Joule Agent 的基础模型之一。
 - [Microsoft Agent 365 + Microsoft 365 E7](https://techcommunity.microsoft.com/blog/agent-365-blog/microsoft-365-e7--agent365-from-where-you-are-to-enterprise-ai-at-scale/4519969) - **2026-05-01 GA**，5 月持续补充。以身份为中心的 AI Agent 控制面：独立 $15/用户/月，或 $99/用户/月随新推的 Microsoft 365 E7 "Frontier" 套套；5 月补丁加上了 AWS Bedrock + Google Cloud 注册表同步、Intune / Defender 预览策略，以及 Agent 专用 SASE。
 - [OpenAI Guaranteed Capacity（算力年发）](https://openai.com/business/guaranteed-capacity/) - 🆕 **2026-05-19**。面向企业 AI 产品 / Agent / Workflow 的长期算力预订产品（可选 1/2/3 年期，期限越长折扣越高）—— 面向 GPT-5.5 级 Agent 的企业部署降低成本 / 产能不确定性，OpenAI 对 Anthropic Priority Tier 的产品化回应。
@@ -2365,4 +2366,4 @@ MIT © [Zijian Ni](https://github.com/Zijian-Ni)
 
 ---
 
-*最后更新：2026年11月27日。Made with ❤️ by [Zijian Ni](https://github.com/Zijian-Ni)。中文版本与英文版保持同步，发现不一致以英文为准。*
+*最后更新：2026年11月30日。Made with ❤️ by [Zijian Ni](https://github.com/Zijian-Ni)。中文版本与英文版保持同步，发现不一致以英文为准。*

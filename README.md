@@ -80,7 +80,7 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 | [🗣️ Voice & Multimodal Agents](#️-voice--multimodal-agents) | Voice-enabled conversational AI | 25+ |
 | [📱 Personal AI Agents](#-personal-ai-agents) | Productivity and daily life assistants | 20+ |
 | [📱 Mobile Agents](#-mobile-agents) | Phone-control agents (Android / iOS) | 10+ |
-| [🏢 Enterprise Platforms](#-enterprise-agent-platforms) | Enterprise-grade agent deployment | 30+ |
+| [🏢 Enterprise Platforms](#-enterprise-agent-platforms) | Enterprise-grade agent deployment | 35+ |
 | [📊 Evaluation & Observability](#-agent-evaluation--observability) | Testing, monitoring, and benchmarking | 30+ |
 | [🔬 AI Research Tools](#-ai-research-tools) | Tools for AI/ML research and experimentation | 15+ |
 | [📚 Learning Resources](#-learning-resources) | Papers, courses, and tutorials | 25+ |
@@ -1210,6 +1210,7 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 - [AgentX](https://www.agentx.so/) - Agentic enterprise solution for scalable AI automation with plug-and-play chatbots.
 - [Sistava](https://sistava.com) - ⚠️ "AI employees on demand" for sales, marketing, support, recruiting, and operations — agents work inside your tools with persistent memory; from $19/month.
 - [Sema4.ai](https://sema4.ai/) - Enterprise AI agent platform with Python-first approach and built-in governance.
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Apache-2.0 self-hosted control plane for AI agents: Slack / Teams / Telegram / Discord front ends, per-agent cost attribution and audit logs, and OpenClaw or Hermes runtimes on Kubernetes via Helm. ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Faai-labs%2Fagent-barn&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [SAP Business AI Platform + Autonomous Suite](https://news.sap.com/2026/05/sap-sapphire-sap-unveils-autonomous-enterprise/) - 🆕 **SAP Sapphire 2026 (May 12, 2026)**. SAP unveils the "Autonomous Enterprise": SAP Business AI Platform as the unified AI foundation; SAP Autonomous Suite adding agents to existing apps across finance, supply chain, procurement, HR, and CX; Joule Studio for building enterprise agents and agentic workflows; Joule Work UX; and seven Industry AI solutions. Claude is among the foundation models powering Joule agents.
 - [Microsoft Agent 365 + Microsoft 365 E7](https://techcommunity.microsoft.com/blog/agent-365-blog/microsoft-365-e7--agent365-from-where-you-are-to-enterprise-ai-at-scale/4519969) - **May 1, 2026 GA** with extended May rollouts. Identity-first control plane for governing and securing AI agents across enterprise environments; $15/user/month standalone, $99/user/month inside the new Microsoft 365 E7 "Frontier" suite. May 2026 update adds AWS Bedrock + Google Cloud registry sync, Intune/Defender preview policies, and SASE for agents.
 - [OpenAI Guaranteed Capacity (Compute Annual Pass)](https://openai.com/business/guaranteed-capacity/) - 🆕 **May 19, 2026**. Long-term enterprise compute reservations (1 / 2 / 3-year terms, larger discounts at longer terms) sold as a structured product. Designed to derisk enterprise rollout of GPT-5.5-class agents — OpenAI's reply to the Anthropic Priority Tier model.
@@ -2373,6 +2374,6 @@ This list is released under [MIT License](LICENSE).
 
 Made with ❤️ by [Zijian Ni](https://github.com/Zijian-Ni)
 
-*Last updated: November 27, 2026*
+*Last updated: November 30, 2026*
 
 </div>

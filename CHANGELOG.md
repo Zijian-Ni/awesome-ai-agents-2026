@@ -3,6 +3,20 @@
 All notable changes to **Awesome AI Agents 2026** are recorded here.
 Format: `YYYY-MM-DD  +Added  -Removed  ~Changed`.
 
+### 2026-11-30 — Agent Barn added; inbound PR review (en/zh/ja)
+
+One catalogue entry added under Enterprise Agent Platforms, with the advertised section count recomputed from the files. This is a PR-review pass, not a full category refresh.
+
+**PR review decisions:**
+
+| PR | Contributor | Disposition and reason |
+|---|---|---|
+| [#144](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/144) | @gaurav-aai | Agent Barn verified against the repository README: Apache-2.0, 114 stars at review, pushed the same day, Helm/Kubernetes deployment, Slack/Teams/Telegram/Discord front ends, and OpenClaw plus Hermes runtimes. It passes the 100-star gate independently, so it was incorporated manually across en/zh/ja with credit. Spam Guard did report 12 awesome-* PRs in 14 days; the entry is included on its own merit, and the project should avoid further bulk submissions. |
+| [#143](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/143) | @sibi-narendran | Dooza Crew is a hosted product at dooza.ai; no public repository and no independent adoption evidence was supplied, and Spam Guard reported 20 awesome-* PRs in 14 days with the same title on 12 repositories. Declined under the parallel-submission rule and the adoption gate. |
+
+**+Added:**
+- **Agent Barn** (Enterprise Agent Platforms) — Apache-2.0 self-hosted control plane with per-agent cost attribution, audit logs and OpenClaw/Hermes runtimes on Kubernetes.
+
 ### 2026-11-27 — weekly timeline refresh and inbound PR review (en/zh/ja)
 
 Timeline rows added for 2026-11-23 through 2026-11-26, each traced to a vendor changelog or GitHub release. No category counts changed; catalogue entries remain 975 in all three languages. This is a timeline and PR-review pass, not a full 25-category refresh.
