@@ -587,6 +587,7 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 - [CorpusIQ](https://www.corpusiq.io/) - ⚠️ **Unverified adoption**: hosted business-data connector for AI assistants; the official site documents its MCP integration.
 - [Agentage Memory](https://agentage.io/blog/mcp-endpoint-is-live) - ⚠️ **Unverified adoption**: shared memory service accessed by MCP clients, with browser sign-in; link points to human-readable connection documentation.
 - [mcp-gateway](https://github.com/Zijian-Ni/mcp-gateway) - ⚠️ **Unverified** (early-stage). Gateway server for routing and managing MCP connections. ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FZijian-Ni%2Fmcp-gateway&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Present of AI MCP](https://presentofai.com/mcp) - Read-only remote MCP server providing AI agents structured queries across a 5,200+ event CC BY 4.0 AI timeline, 16,700+ open AI roles, and daily AI industry news.
 
 ### Agent-to-Agent Protocol (A2A)
 
