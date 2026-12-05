@@ -3,6 +3,28 @@
 All notable changes to **Awesome AI Agents 2026** are recorded here.
 Format: `YYYY-MM-DD  +Added  -Removed  ~Changed`.
 
+### 2026-12-05 — December model refresh, DSH Quickfind, inbound PR review (en/zh/ja)
+
+Maintained by **Zijian Ni**. Model additions are limited to items whose primary page was fetched on 2026-12-05. This is not a full 25-category refresh. OpenAI, Anthropic, xAI and DeepSeek had no newer flagship model on the pages checked for 2026-11-27 through 2026-12-05.
+
+**+Added:**
+- **Gemini 4 Live / Live Translate** (2026-12-02, [Google blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)). The post does not state an API price.
+- **Qwen4-35B-A3B** (Hugging Face weights `createdAt` 2026-12-03, Apache-2.0, 35B / 3B active). No separate announcement date was on the model card.
+- **GLM-5.4** (`glm-5.4` on the Z.ai docs page checked 2026-12-05; pricing $1.40 / $0.26 cached / $4.40). The fetched page does not state a launch date, and no public weights repository was found.
+- **DSH Quickfind** v0.5.2 under Agent Frameworks, next to DeepSeek Harness. Maintainer-requested. Tagged ⚠️ Unverified: 1 star, repository created 2026-12-05, single maintainer, MIT.
+
+**~Changed:**
+- DeepSeek Harness pin moved from dsh-v0.1.3-alpha.2 to prerelease dsh-v0.2.3-alpha.3 (2026-11-28).
+- FastMCP pin moved to v4.2.7 (2026-12-04). OpenAI Agents SDK stable pin moved to v0.26.2 (2026-12-01); the 1.0 prerelease pin moved to v1.0.0-alpha.4 (2026-12-04).
+- Timeline extended through 2026-12-05.
+
+**PR review decisions:**
+
+| PR | Contributor | Disposition and reason |
+|---|---|---|
+| [#147](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/147) | @techa-sunny | Present of AI MCP is a hosted page, English-only. Declined under the parallel-submission rule: the same author opened more than 30 awesome-list PRs on 2026-12-04 alone. |
+| [#145](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/145) | @gnompukin-ai | Echo Well is a real repository with 0 stars, self-submitted by its maintainer, English-only, and the account was new at submission. It does not meet the 100-star, adoption or official-artefact gate. The Unverified route does not add a first-party pitch that fails that gate. |
+
 ### 2026-11-30 — Agent Barn added; inbound PR review (en/zh/ja)
 
 One catalogue entry added under Enterprise Agent Platforms, with the advertised section count recomputed from the files. This is a PR-review pass, not a full category refresh.
