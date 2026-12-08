@@ -103,8 +103,8 @@ class Smoke:
                 self.check(f"phone {path}: no JS errors", not errors, "; ".join(errors))
 
         # mobile menu: opens above content, closes on outside tap and Escape
-        for dark in (False, True):
-            with self.scenario("zh/", PHONE, dark) as (page, _):
+        for home, dark in (("zh/", False), ("en/", True), ("ja/", False)):
+            with self.scenario(home, PHONE, dark) as (page, _):
                 page.click("[data-menu]")
                 box = page.locator("#mast-nav").bounding_box()
                 self.check(f"menu ({'dark' if dark else 'light'}): visible", bool(box and box["height"] > 100), str(box))
@@ -113,13 +113,29 @@ class Smoke:
                                self.topmost_inside(page, "#mast-nav", 150, int(box["y"] + box["height"] / 2)))
                 bg = page.evaluate("getComputedStyle(document.querySelector('#mast-nav')).backgroundColor")
                 self.check("menu: opaque background", "rgba" not in bg or bg.endswith(", 1)"), bg)
-                page.mouse.click(150, 740)
+                # tap a page link below the menu: it must only dismiss the menu, not navigate
+                below = int(box["y"] + box["height"]) + 8 if box else 400
+                link = page.evaluate("""y => { const a = [...document.querySelectorAll('main a')].find(a => {
+                    const r = a.getBoundingClientRect(); return r.top > y && r.bottom < innerHeight && r.width > 20; });
+                    if (!a) return null; const r = a.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; }""", below)
+                before = page.url
+                if link:
+                    page.mouse.click(link[0], link[1])
+                else:
+                    page.mouse.click(150, PHONE["height"] - 10)
+                page.wait_for_timeout(300)
+                self.check("menu: outside tap does not follow the link underneath", page.url == before and link is not None,
+                           f"{before} -> {page.url}, link={link}")
                 self.check("menu: outside tap closes", not page.evaluate(
                     "document.querySelector('#mast-nav').classList.contains('open')"))
                 page.click("[data-menu]")
                 page.keyboard.press("Escape")
                 self.check("menu: Escape closes", not page.evaluate(
                     "document.querySelector('#mast-nav').classList.contains('open')"))
+                page.click("[data-menu]")
+                page.locator("#mast-nav a").last.click()
+                page.wait_for_load_state("load")
+                self.check("menu: a menu link navigates", page.url != self.root + home, page.url)
 
         # sticky masthead and sub-navigation stay on top while scrolling
         for vp, label in ((PHONE, "phone"), (DESKTOP, "desktop")):
