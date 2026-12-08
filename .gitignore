@@ -8,3 +8,6 @@ __pycache__/
 
 # Generated maintenance reports are uploaded as CI artifacts.
 artifacts/
+
+# Generated GitHub Pages site (built by .github/workflows/pages.yml)
+_site/

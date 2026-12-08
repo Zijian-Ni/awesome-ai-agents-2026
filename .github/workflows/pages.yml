@@ -1,0 +1,60 @@
+name: Deploy Agent Almanac (GitHub Pages)
+
+# Rebuilds the site from README.md / README.zh-CN.md / README.ja.md / CHANGELOG.md
+# on every push to main (the deployed edition always matches main's head), once a day (fresh GitHub stars, archived flags),
+# and on demand. The page itself shows the content revision date separately from
+# the build date, so a scheduled rebuild never claims a content review.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: pages
+        uses: actions/configure-pages@v5
+      - name: Install CJK fonts and Pillow for share images
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q --no-install-recommends fonts-noto-cjk fonts-dejavu-core
+          python -m pip install --quiet "pillow==11.0.0"
+      - name: Test the site generator
+        run: python -m unittest discover -s site -p "test_*.py"
+      - name: Build site
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ALMANAC_BASE: ${{ steps.pages.outputs.base_path }}
+          ALMANAC_ORIGIN: ${{ steps.pages.outputs.origin }}
+        run: |
+          python site/build.py --out _site
+          python site/og.py _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

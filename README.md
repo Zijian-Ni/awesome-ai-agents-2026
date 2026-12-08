@@ -12,6 +12,7 @@
 [![Audited](https://img.shields.io/badge/Spam_Audited-2026--11--22-success.svg)](#️-status-legend)
 [![Chinese](https://img.shields.io/badge/Lang-中文-red.svg)](README.zh-CN.md)
 [![Japanese](https://img.shields.io/badge/Lang-日本語-purple.svg)](README.ja.md)
+[![Website](https://img.shields.io/badge/Website-Agent_Almanac-C8432B.svg)](https://zijian-ni.github.io/awesome-ai-agents-2026/en/)
 
 **A curated list of AI models, agent frameworks, tools, protocols, and resources for 2026 — the year agents went mainstream and AI became infrastructure.**
 
