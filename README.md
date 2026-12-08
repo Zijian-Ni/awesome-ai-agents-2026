@@ -1700,6 +1700,7 @@ Budget additional space for quantization scales, unquantized tensors, runtime bu
 | [Filesystem MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) | Local filesystem access | Reference implementation; restrict allowed directories |
 | [Brave Search MCP](https://github.com/brave/brave-search-mcp-server) | Web, image, video, news search | Official Brave server; API key |
 | [Notion MCP](https://developers.notion.com/guides/mcp/overview) | Notion workspace access | Official remote server; OAuth; preferred over legacy local repo |
+| [Mint MCP](https://mcp.mint.gg/) | 3D GLB model generation, revision, and ~5,470 free CC0 3D asset search (58 tools) | Official remote Streamable HTTP server (`gg.mint.mcp/mcp`); public discovery, Mint OAuth for account/generation actions |
 | [Slack reference](https://github.com/modelcontextprotocol/servers-archived) | Historical Slack example | 📦 Archived; no maintenance |
 | [PostgreSQL reference](https://github.com/modelcontextprotocol/servers-archived) | Historical PostgreSQL example | 📦 Archived; not a production recommendation |
 | [Google Maps reference](https://github.com/modelcontextprotocol/servers-archived) | Historical Maps example | 📦 Archived; no maintenance |
