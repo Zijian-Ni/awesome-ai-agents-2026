@@ -25,7 +25,14 @@ python site/build.py --base / --out _preview        # standard library only
 python site/og.py _preview                          # optional: share images (needs Pillow + a CJK font)
 python -m http.server -d _preview 8000              # http://localhost:8000/
 python -m unittest discover -s site -p "test_*.py"
+python site/smoke_test.py _preview                  # real browser: pip install playwright && python -m playwright install chromium
 ```
+
+`smoke_test.py` drives the built site in Chromium at 380 px and 1440 px: the mobile menu must draw
+above the page and close on an outside tap or Escape, the masthead and chapter sub-navigation must
+stay pinned while scrolling, search, the entry drawer, filters and the compare sheet must work, and no
+page may scroll sideways or throw a JavaScript error. It runs on every pull request that touches the
+site and again before every deploy; a failure blocks the deploy.
 
 On Windows set `PYTHONUTF8=1`. With `GITHUB_TOKEN` set, the build fetches stars, last push,
 licence and archived state for every GitHub repository in one batched GraphQL query per 60 repos.
