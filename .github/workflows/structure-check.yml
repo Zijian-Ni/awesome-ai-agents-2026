@@ -53,3 +53,21 @@ jobs:
 
       - name: GitHub Pages site builds from these READMEs
         run: python3 -m unittest discover -s site -p 'test_*.py'
+
+  site-browser:
+    # Builds the site under the real project path and drives it in Chromium at
+    # phone and desktop sizes, so layout/interaction regressions fail the PR.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Playwright Chromium
+        run: |
+          python -m pip install --quiet "playwright==1.58.0"
+          python -m playwright install --with-deps chromium
+      - name: Build site
+        run: python site/build.py --out _site --base "/${{ github.event.repository.name }}/"
+      - name: Browser smoke test
+        run: python site/smoke_test.py _site

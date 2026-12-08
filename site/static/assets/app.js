@@ -42,15 +42,18 @@
   });
   var menuBtn = $("[data-menu]"), nav = $("#mast-nav");
   if (menuBtn && nav) {
-    menuBtn.addEventListener("click", function () {
-      var open = nav.classList.toggle("open");
+    var setMenu = function (open) {
+      nav.classList.toggle("open", open);
       menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
-    });
+    };
+    menuBtn.addEventListener("click", function (ev) { ev.stopPropagation(); setMenu(!nav.classList.contains("open")); });
     document.addEventListener("keydown", function (ev) {
-      if (ev.key === "Escape" && nav.classList.contains("open")) {
-        nav.classList.remove("open"); menuBtn.setAttribute("aria-expanded", "false"); menuBtn.focus();
-      }
+      if (ev.key === "Escape" && nav.classList.contains("open")) { setMenu(false); menuBtn.focus(); }
     });
+    document.addEventListener("click", function (ev) {  // tap outside or on a link closes it
+      if (nav.classList.contains("open") && (!nav.contains(ev.target) || ev.target.closest("a"))) setMenu(false);
+    });
+    window.addEventListener("resize", function () { if (window.innerWidth > 1060) setMenu(false); });
   }
   $$("[data-lang-link]").forEach(function (a) {
     a.addEventListener("click", function () {
