@@ -11,6 +11,7 @@
 [![Audited](https://img.shields.io/badge/Spam_Audited-2026--11--22-success.svg)](#️-状态图例)
 [![English](https://img.shields.io/badge/Lang-English-informational.svg)](README.md)
 [![日本語](https://img.shields.io/badge/Lang-日本語-red.svg)](README.ja.md)
+[![网站](https://img.shields.io/badge/网站-AI_Agent_年鉴-C8432B.svg)](https://zijian-ni.github.io/awesome-ai-agents-2026/zh/)
 
 **2026 年 AI 模型、Agent 框架、工具、协议与资源精选清单 —— 这是 Agent 真正成为基础设施的一年。**
 

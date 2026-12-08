@@ -11,6 +11,7 @@ on:
       - "README.zh-CN.md"
       - "README.ja.md"
       - "scripts/**"
+      - "site/**"
       - ".github/workflows/structure-check.yml"
   push:
     branches: [main]
@@ -19,6 +20,7 @@ on:
       - "README.zh-CN.md"
       - "README.ja.md"
       - "scripts/**"
+      - "site/**"
       - ".github/workflows/structure-check.yml"
   workflow_dispatch:
 
@@ -48,3 +50,6 @@ jobs:
 
       - name: Maintenance regression checks
         run: python3 -m unittest discover -s scripts -p 'test_*.py'
+
+      - name: GitHub Pages site builds from these READMEs
+        run: python3 -m unittest discover -s site -p 'test_*.py'

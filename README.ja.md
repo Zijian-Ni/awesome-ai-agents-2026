@@ -11,6 +11,7 @@
 [![Audited](https://img.shields.io/badge/Spam_Audited-2026--11--22-success.svg)](#️-ステータス凡例)
 [![English](https://img.shields.io/badge/Lang-English-informational.svg)](README.md)
 [![中文](https://img.shields.io/badge/Lang-中文-red.svg)](README.zh-CN.md)
+[![ウェブサイト](https://img.shields.io/badge/Website-AIエージェント年鑑-C8432B.svg)](https://zijian-ni.github.io/awesome-ai-agents-2026/ja/)
 
 **2026 年の AI モデル・エージェントフレームワーク・ツール・プロトコル・リソースを厳選したリスト —— エージェントが本格的にインフラ化した一年。**
 
