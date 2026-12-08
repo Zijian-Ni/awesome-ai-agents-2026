@@ -33,12 +33,20 @@ jobs:
       - id: pages
         uses: actions/configure-pages@v5
       - name: Install CJK fonts and Pillow for share images
-        # A stalled mirror once hung this step for 20+ minutes; fail fast and retry instead.
         timeout-minutes: 8
         run: |
-          APT="-o Acquire::Retries=3 -o Acquire::http::Timeout=30"
-          sudo apt-get $APT update -q
-          sudo apt-get $APT install -y -q --no-install-recommends fonts-noto-cjk fonts-dejavu-core
+          # Use the signed Ubuntu archive for fonts. The runner's regional mirror can stall on the CJK package.
+          font_sources="$RUNNER_TEMP/ubuntu-fonts.list"
+          echo 'deb [signed-by=/usr/share/keyrings/ubuntu-archive-keyring.gpg] https://archive.ubuntu.com/ubuntu noble main' > "$font_sources"
+          apt_options=(
+            -o "Dir::Etc::sourcelist=$font_sources"
+            -o Dir::Etc::sourceparts=-
+            -o APT::Get::List-Cleanup=0
+            -o Acquire::Retries=2
+            -o Acquire::https::Timeout=30
+          )
+          sudo apt-get "${apt_options[@]}" update -q
+          sudo apt-get "${apt_options[@]}" install -y -q --no-install-recommends fonts-noto-cjk fonts-dejavu-core
           python -m pip install --quiet "pillow==11.0.0"
       - name: Test the site generator
         run: python -m unittest discover -s site -p "test_*.py"
