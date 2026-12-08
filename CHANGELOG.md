@@ -3,6 +3,30 @@
 All notable changes to **Awesome AI Agents 2026** are recorded here.
 Format: `YYYY-MM-DD  +Added  -Removed  ~Changed`.
 
+### 2026-12-08 (PM) — Evening refresh: Amazon Ergo, Nano Banana 3, AWS re:Invent wave, Japanese/Chinese models, protocols & PR #156 (en/zh/ja)
+
+The catalogue grew from 1,018 to 1,061 entries in each language (+43 entries across foundation models, multimodal, protocols, frameworks, sandboxing, security, RAG, coding agents, physical AI, benchmarks, browser, personal agents, enterprise, observability, papers and Chinese ecosystem), with matching updates to comparison tables, scenario guide, anti-picks, notable projects and the 2026 timeline. Fixed mixed-script typography and Chinese full-width commas in `README.ja.md`.
+
+**+Added**
+
+- **Foundation models & regional labs** — Amazon Ergo (1.1T / 55B active open-weight MoE + Bedrock `$1/$0.03/$3`; section renamed to `Amazon (Nova & Ergo)`), Google Gemini Robotics 2.5 (2026-11-10), NVIDIA Nemotron-Cascade (NeurIPS 2026 Main Track Best Paper Award, 2026-12-08), Sakana AI Applied Research Lab (with *Sawara Small* roadmap caveat), Preferred Networks `PLaMo 3 Translate` (8B API 2026-12-08 + open weights) & `PLaMo 3.0 Fin`, SB Intuitions `Sarashina3.2v nano thinking` & `Sarashina3.2 mini thinking`, China Telecom `Xing4.1-Preview` (285B/17B, Apache-2.0) and OpenBMB `MiniCPM5-15B-A2.5B` (15B/2.5B, Apache-2.0).
+- **Multimodal & image generation** — Google Nano Banana 3 (`gemini-nano-banana-3`, GA 2026-12-08; `$1.50/1M` input, `$7.50/1M` text/thinking output, `$30/1M` image output ≈ `$0.0336`/1K, `$0.0504`/2K, `$0.113`/4K, `$0.3402`/8K) and Baidu Unlimited SVG (~0.5B active, MIT).
+- **Protocols & standards** — Anthropic Skills over MCP (public beta; Tasks & Elicitation GA), Official MCP C# SDK (`v2.4.1`, MIT → Apache-2.0 transition), Chrome DevTools MCP (`Apache-2.0`), A2A Python SDK (`v1.4.1`, Apache-2.0), Interoperable Context Initiative (OpenAI, Microsoft, NVIDIA, Notion; 2026-12-07) and Agent Client Protocol (ACP, Apache-2.0).
+- **Frameworks, sandboxing, security, RAG & enterprise** — MSRA Freehand (MIT one-bash-tool harness; author-reported benchmarks & no-sandbox caveat), AWS Strands Box (Apache-2.0 developer preview), AWS Greenlight (preview), AWS Continuum, AWS Context (GA), Amazon Bedrock Gateway & Smart Routing, AWS AI Factories (on-premises Claude & OpenAI), Alibaba Cloud AgentCore, Devin Red Teaming (GA, distinct from codebase Security Swarm) and Claude Cryptanalysis Safeguards / Anthropic–OpenAI Joint Cryptography Disclosure (2026-12-05 & 2026-12-08).
+- **Coding, browser, physical AI, benchmarks, personal agents, observability & papers** — Tencent LoopForge (MIT with third-party exceptions), Tencent WeKnora (MIT with third-party exceptions), OpenCLI (`Apache-2.0`), Niantic Spatial Vega, Terminal-Bench 4.1 (verifier-only maintenance revision), DejaVuBench (preprint; code/tasks not yet released), Linger (source-available modified Apache-2.0), Nova Personal Agent (`v1.1.0` + NearSide mobile app, GPL-3.0), GuaDa AI (Gitee-hosted, MIT), Amazon CloudWatch Omni (GA), Datadog Online Experiments (GA) and OpenAI Pando architecture note.
+
+**Community contributions**
+
+| Submission | Contributor | What the catalogue now documents |
+| --- | --- | --- |
+| [#156 · Mint MCP](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/156) | @carrabre | Incorporated manually across en/zh/ja inside the main `Model Context Protocol (MCP)` catalogue with ⚠️ Unverified badge (proprietary hosted Streamable HTTP server `gg.mint.mcp/mcp`, v0.1.0, 58 verified tools, OAuth; paid Mint Credits for generation; CC0 1.0 asset library browsable without an account, dropping the stale static count). Note: the submitter opened 30 parallel Mint-family PRs across awesome lists on 2026-12-08; accepted under the owner's lenient realness/relevance policy with transparent disclosure. |
+
+**~Changed**
+
+- **Microsoft Agent Framework** — Removed the stale "repository is no longer public" note across all repeated entries (`github.com/microsoft/agent-framework` is public, MIT), updated Python pin `1.26.0` → `1.27.0` (2026-12-08, MCP information-flow labels + breaking migration notes), updated .NET pin `1.28.0` → `1.29.0`, and added the `.NET A2A Agent` client Release Candidate (`Microsoft.Agents.AI.A2A` `1.29.0-rc1`).
+- **GitHub Copilot, Claude Tag, ChatGPT dots, MCP Reference Servers & FLUX 3** — Added Copilot Fusion GA (2026-12-07, dated 2026-12-04 benchmark snapshot) and the scheduled 2026-12-14 six-model Copilot deprecation; marked Claude Tag in Slack GA (2026-12-08, plus read-only GitHub access); added ChatGPT dots email support (2026-12-08); pinned MCP Reference Servers `v2.7.0` (32 security advisories fixed, 5 critical); replaced the stale FLUX 3 Image "early access still pending" clause.
+- **Advisory context, timeline & JA typography** — Added attributed OpenRouter State of AI 2026 context (data through 2026-11-30) to Model Selection and Anti-Picks; added Anthropic Nasdaq IPO (2026-11-20) and Nov–Dec milestones to the timeline; fixed simplified Chinese `过` and full-width Chinese commas `，` in `README.ja.md`.
+
 ### 2026-12-08 — December catalogue refresh, model migrations and three community submissions (en/zh/ja)
 
 The catalogue grew from 982 to 1,018 entries in each language. The total includes 37 new list entries across the catalogue and its cross-references, less one duplicate Mistral Large 4 entry. The timeline now runs through December 8.
