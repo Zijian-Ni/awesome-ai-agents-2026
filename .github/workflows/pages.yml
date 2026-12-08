@@ -24,6 +24,7 @@ jobs:
   build:
     # Pinned: the browser smoke test needs an Ubuntu release Playwright supports.
     runs-on: ubuntu-24.04
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -32,9 +33,12 @@ jobs:
       - id: pages
         uses: actions/configure-pages@v5
       - name: Install CJK fonts and Pillow for share images
+        # A stalled mirror once hung this step for 20+ minutes; fail fast and retry instead.
+        timeout-minutes: 8
         run: |
-          sudo apt-get update -q
-          sudo apt-get install -y -q --no-install-recommends fonts-noto-cjk fonts-dejavu-core
+          APT="-o Acquire::Retries=3 -o Acquire::http::Timeout=30"
+          sudo apt-get $APT update -q
+          sudo apt-get $APT install -y -q --no-install-recommends fonts-noto-cjk fonts-dejavu-core
           python -m pip install --quiet "pillow==11.0.0"
       - name: Test the site generator
         run: python -m unittest discover -s site -p "test_*.py"
@@ -49,6 +53,7 @@ jobs:
       # Real-browser checks at phone and desktop sizes (menu, sticky header,
       # search, drawer, compare, overflow, JS errors). A failure blocks the deploy.
       - name: Browser smoke test
+        timeout-minutes: 10
         run: |
           python -m pip install --quiet "playwright==1.58.0"
           python -m playwright install --with-deps chromium
@@ -60,6 +65,7 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
