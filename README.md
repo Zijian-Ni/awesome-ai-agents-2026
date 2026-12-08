@@ -771,6 +771,7 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 - [LangChain × AgentCore Payments](https://www.langchain.com/blog/langchain-agentcore-payments) - 🆕 **August 17, 2026**. Middleware so LangChain agents pay for APIs via Amazon Bedrock AgentCore (x402) with session budgets enforced outside the prompt; LangSmith traces every spend.
 - [Alchemy & Visa AgentCard](https://www.coindesk.com/business/2026/06/18/alchemy-s-ai-driven-identity-and-payment-service-gains-access-to-visa-network) - *See also 🔌 Tool & API Integration — listed there for its identity/payment stack; relevant here for the agent economy angle.*
 - [Amazon Bedrock AgentCore Payments](https://aws.amazon.com/about-aws/whats-new/2026/04/amazon-bedrock-agentcore-payments-preview/) - *See also 🏢 Enterprise Agent Platforms — managed payment layer for AgentCore agents (Coinbase/Stripe integrations, spending limits).*
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed Streamable HTTP Docs and Ed25519 Spend MCP servers plus OpenAPI 3.0.3 API enabling AI agents to issue virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards from a prepaid balance with zero crypto-withdrawal endpoints. ![GitHub stars](https://img.shields.io/github/stars/IMBAwallet/agent-mcp?style=flat-square)
 
 ---
 
