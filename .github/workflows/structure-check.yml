@@ -57,7 +57,8 @@ jobs:
   site-browser:
     # Builds the site under the real project path and drives it in Chromium at
     # phone and desktop sizes, so layout/interaction regressions fail the PR.
-    runs-on: ubuntu-latest
+    # Pinned: Playwright's Chromium needs an Ubuntu release it supports.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
