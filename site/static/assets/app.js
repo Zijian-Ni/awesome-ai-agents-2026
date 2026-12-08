@@ -50,9 +50,14 @@
     document.addEventListener("keydown", function (ev) {
       if (ev.key === "Escape" && nav.classList.contains("open")) { setMenu(false); menuBtn.focus(); }
     });
-    document.addEventListener("click", function (ev) {  // tap outside or on a link closes it
-      if (nav.classList.contains("open") && (!nav.contains(ev.target) || ev.target.closest("a"))) setMenu(false);
-    });
+    // While open: a menu link navigates and closes; header controls still work;
+    // a tap on the page only dismisses the menu, it never activates what lies underneath.
+    document.addEventListener("click", function (ev) {
+      if (!nav.classList.contains("open") || menuBtn.contains(ev.target)) return;
+      if (nav.contains(ev.target)) { if (ev.target.closest("a")) setMenu(false); return; }
+      setMenu(false);
+      if (!ev.target.closest(".mast")) { ev.preventDefault(); ev.stopPropagation(); }
+    }, true);
     window.addEventListener("resize", function () { if (window.innerWidth > 1060) setMenu(false); });
   }
   $$("[data-lang-link]").forEach(function (a) {
