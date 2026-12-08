@@ -3,6 +3,35 @@
 All notable changes to **Awesome AI Agents 2026** are recorded here.
 Format: `YYYY-MM-DD  +Added  -Removed  ~Changed`.
 
+### 2026-12-08 — December catalogue refresh, model migrations and three community submissions (en/zh/ja)
+
+The catalogue grew from 982 to 1,018 entries in each language. The total includes 37 new list entries across the catalogue and its cross-references, less one duplicate Mistral Large 4 entry. The timeline now runs through December 8.
+
+**+Added**
+
+- **Foundation models and APIs** — MiniMax M4 and M3.1 Flash, Inkling 2 Small and Mini, ERNIE 5.5 Flash Preview, Mistral Multimodal Embed (Clipstral), Mistral Crash Dynamics (Crashtral), MedGemma 2, Gemini Decision 1 and Amazon Chronos-3. New platform entries cover tool retrieval, mid-conversation instructions and SSD caching in the Gemini API, plus the Claude Managed Agents beta on Amazon Bedrock and Anthropic's Terraform provider.
+- **Image and audio** — FLUX 3.1 Image, Ideogram 4.6, MiniMax H3-Image and Seedream 5.5 for images, Seed Audio 1.5 for audio creation, Cohere Transcribe 2.0 for transcription and ZONOS3-Mini for speech synthesis.
+- **Agent tools and protocols** — the MCP release cycle, GitHub Copilot's December wave of 17 verified MCP connectors, OpenHands Teams, Microsoft's Sico / Sico-GUI and Ai2's MolmoWeb2.
+- **Robotics, simulation and research** — Runway Praxis-1, FLUX 3 Action, Molmo3-8B, NVIDIA Alpamayo 2 Edge for Robotics and ASENA-VLN-4B, Genie 4, FLUNG 8B and CellGemma. The CellGemma entry records what DeepMind disclosed on the review date.
+
+**Community contributions**
+
+| Submission | Contributor | What the catalogue now documents |
+| --- | --- | --- |
+| [#150 · Tivrin MCP Server](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/150) | @seenmttai | Seven job-search and pay-benchmark tools. Independent adoption remains unverified. |
+| [#149 · IMBA Wallet Agent MCP](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/149) | @clnt2021 | MIT-licensed wrappers for a hosted prepaid-spend API. The vendor documents the withdrawal policy. The review covered the public wrapper. |
+| [#148 · YPipe](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/148) | @schmichri | Local-first workflow platform and MCP client. The free Community Edition preview is proprietary. Its separate GLiNER extractor uses Apache-2.0. |
+
+All three contributions carry the translated ⚠️ Unverified label.
+
+**~Changed**
+
+- **Google** — Gemini 4 Carbon's standard price is $4 input, $0.20 cached input and $20 output per million tokens from December 1. Argon is scheduled to route to Carbon on December 15. Updated Gemini 4 Neon's 1M maximum output, Gemini 2.5 Pro and Flash routing, and the December 3 switch from Omni 1.1 Flash to 1.2 Flash. [Gemini API changelog](https://aistudio.google.com/docs/changelog)
+- **OpenAI and Anthropic** — added replacement models for the December 11 GPT-5 and o3 family API shutdowns, the October 23 o4-mini shutdown and the June 1, 2027 shutdown date for `gpt-live-1`. Claude Sonnet 4.6 left the consumer selector on December 8, with a December 17 change for Claude Code on Pro, Max and Ultra. Team, Enterprise and API access continue. [OpenAI deprecations](https://developers.openai.com/api/docs/deprecations) · [Claude support notice](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector)
+- **Weights, pricing and status** — linked the published Kimi K3.1 Pro weights, consolidated Mistral Large 4 at $0.70 input / $0.07 cached / $2.10 output per million tokens, marked Microsoft AutoGen archived on November 20, and refreshed the Grok release-notes URL and Cursor's multiplayer agent entry. The API, local deployment, voice, video, embedding and Chinese-model comparisons were updated alongside the catalogue.
+- **Framework and SDK pins** — Hermes Agent 1.0.0, OpenClaw 2026.12.5, OpenHands 1.51.0, MCP TypeScript SDK 2.5.0, OpenAI Agents SDK 1.0.0-alpha.5 (stable 0.26.2), DeepSeek Harness dsh-v0.2.3-alpha.4, LangGraph 1.2.25, CrewAI 1.15.50, AG2 1.4.1, Google ADK 2.16.0, Pydantic AI 2.79.0, Mastra Core 1.87.0, Agno 3.3.1, Koog 1.4.0 and Vercel Eve 1.10.0.
+- **Coding, browser and memory pins** — OpenCode 2.4.6, Claude Code 2.1.339, Claude Agent SDK for Python 0.2.190 and TypeScript 0.3.339, Gemini CLI 0.72.1, Browser Use 1.0.11, goose 1.62.0, Cline 4.1.28, OpenViking 0.5.8, Graphiti 0.32.1 and Mem0 2.2.1.
+
 ### 2026-12-05 — December model refresh, DSH Quickfind, inbound PR review (en/zh/ja)
 
 Maintained by **Zijian Ni**. Model additions are limited to items whose primary page was fetched on 2026-12-05. This is not a full 25-category refresh. OpenAI, Anthropic, xAI and DeepSeek had no newer flagship model on the pages checked for 2026-11-27 through 2026-12-05.
