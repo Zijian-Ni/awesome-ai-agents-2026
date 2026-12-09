@@ -1767,6 +1767,7 @@ Budget additional space for quantization scales, unquantized tensors, runtime bu
 | [Slack reference](https://github.com/modelcontextprotocol/servers-archived) | Historical Slack example | 📦 Archived; no maintenance |
 | [PostgreSQL reference](https://github.com/modelcontextprotocol/servers-archived) | Historical PostgreSQL example | 📦 Archived; not a production recommendation |
 | [Google Maps reference](https://github.com/modelcontextprotocol/servers-archived) | Historical Maps example | 📦 Archived; no maintenance |
+| [OLEG x402 Audit Tools](https://x402.fored.id/) | 173 security, Web3, DevSecOps & OpenAPI audit tools via x402 v2.18 | Remote Streamable HTTP MCP (`https://x402.fored.id/mcp`); pay-per-call Base USDC ($0.001–$0.10), no API key |
 
 Official ownership does not imply an independent security audit; review permissions, provenance, maintenance, and network access for each server.
 
