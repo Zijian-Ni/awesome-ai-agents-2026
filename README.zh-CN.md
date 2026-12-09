@@ -1597,7 +1597,7 @@
 - [Hex AI](https://learn.hex.tech/docs/getting-started/ai-overview) - Hex Agent（原 Hex Magic）可编写、修改并修复 SQL 与 Python 单元、图表与生成式应用，每次改动需人工批准；所有付费方案含每月每席位 AI credits，Community 方案有少量试用额度。
 - [Deepnote Agent](https://deepnote.com/changelog/2026-10-09) - 🆕 **2026 年 10 月 9 日**。单个 Agent 在同一上下文中从第一条指令一直做到完成笔记本，并实时显示工具调用；Auto AI 并入 Agent 侧栏，prompt caching 降低 AI credit 消耗。
 - [Defog SQLCoder](https://huggingface.co/defog/sqlcoder-7b-2) - 💤 开权重 Text-to-SQL 系列（7B/15B），针对 Postgres 风格 SQL 微调。旧模型卡现已标注其仓库"显著过时"并指向此版本，Defog 托管产品是仍在维护的路径（[旧模型卡](https://huggingface.co/defog/sqlcoder)）。适合作为自托管基线，而非前沿模型。
-- [ThoughtSpot Spotter 3](https://docs.thoughtspot.com/cloud/26.10.0.cl/coming-soon-26-2-0-cl) - **2026 年 2 月（26.2.0.cl）**。跨结构化与非结构化数据推理的 Agentic 分析，并通过 MCP server 把 ThoughtSpot 能力开放给自定义 Agent。
+- [ThoughtSpot Spotter 3](https://www.thoughtspot.com/blog/mcp-spotter-in-claude-chatgpt-custom-agents) - **Spotter 3 MCP 工具：2026 年 5 月 1 日**（[更新日志](https://developers.thoughtspot.com/docs/mcp-server-changelog)）。跨结构化与非结构化数据推理的 Agentic 分析，并通过 MCP server 把 ThoughtSpot 能力开放给自定义 Agent。
 - [Omni AI](https://docs.omni.co/demos/2026/20261009) - **2026 年 10 月 9 日** 的版本新增聊天内 Python、子 Agent 原型、表格 AI 与 CSV／Excel 聊天上传——一次发布 28 个 demo。云 BI，付费方案包含 AI 能力。
 - [Metabase 60](https://www.metabase.com/releases-ai/metabase-60) - **2026 年 4 月 16 日**。开源其 AI 功能，推出官方 MCP server、Slack 中的 Metabot，以及用于构建自定义分析 Agent 的 Agent API。AGPL 开源核心加付费 Pro／Enterprise。
 - [SuperSonic](https://github.com/tencentmusic/supersonic) - 🇨🇳 腾讯音乐的 Chat BI + Headless BI 平台：受治理的语义层约束 LLM 生成的 SQL，使对话答案与看板保持一致，语义解析器则减少幻觉式 join。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Ftencentmusic%2Fsupersonic&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
@@ -1618,7 +1618,7 @@
 - [Clay](https://www.clay.com/blog/sculpt-2026-recap) - 🆕 **Sculpt 2026（2026 年 10 月 8 日）**。GTM 数据平台围绕 Agentic 构建器重构：Clay Workflows 加 Inbound SDR Agent，基于记录 ICP 与 GTM 策略的 Knowledge Hub 推理。
 - [11x](https://www.11x.ai/) - 两个"数字员工"：外呼的 Alice 与呼入的 Julian。二者持续运行、以 CRM 为事实来源，把合格会议交给销售；效果数据由厂商发布，按企业合同销售。
 - [Regie.ai](https://regie.ai/blog/why-we-built-regiego) - 🆕 **2026 年 11 月 2 日**。推出 RegieGO：面向个人销售与团队的 AI 拓客产品，读取公司官网并提出目标公司与角色建议，与原有外呼写作工具并列。
-- [Qualified Piper](https://www.salesforce.com/salesforce-on-salesforce-stories/agentic-presales-qualified-piper/) - 来自 Qualified（2025 年底被 Salesforce 收购）的 AI SDR Agent，实时识别并筛选网站访客、无需表单即可把高意向线索转给销售；已在 Agentforce Sales 上线，约 30 天可完成配置。
+- [Qualified Piper](https://www.salesforce.com/salesforce-on-salesforce/agentic-presales-qualified-piper/) - 来自 Qualified（2025 年底被 Salesforce 收购）的 AI SDR Agent，实时识别并筛选网站访客、无需表单即可把高意向线索转给销售；已在 Agentforce Sales 上线，约 30 天可完成配置。
 - [Chatwoot Captain](https://www.chatwoot.com/) - MIT 许可的开源帮助台，内置 Captain：面向客户的 AI Agent 与面向人工坐席的 copilot，可阅读对话、查答案并执行确认账户、打标签、标记解决等动作。可自托管或用云版。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fchatwoot%2Fchatwoot&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Parloa](https://www.parloa.com/) - 面向语音与聊天的企业级 AI Agent 管理平台；**2026 年** 推出 Personal Agent Middleware，作为客户个人 Agent 与企业系统之间的治理层。按用量计费的 SaaS。
 - [Gorgias AI Agent](https://helpcenter.gorgias.com/en-US/intro-to-ai-agent-for-support-497772) - 电商客服 Agent，每个 Shopify 店铺一个，负责对话本身，既有规则继续处理打标签与路由（**2026 年 9 月 8 日** 更新）。按自动交互计费。
@@ -1630,8 +1630,8 @@
 
 - [k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) - Apache-2.0 命令行工具，扫描 Kubernetes 集群、用自然语言解释故障资源并给出修复建议；仍在持续发版（**v0.4.41，2026 年 10 月 21 日**），并提供供 CI 与 Operator 使用的 server 模式（[版本](https://pkg.go.dev/github.com/k8sgpt-ai/k8sgpt?tab=versions)）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fk8sgpt-ai%2Fk8sgpt&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [HolmesGPT](https://github.com/robusta-dev/holmesgpt) - CNCF sandbox 的 SRE Agent，起源自 Robusta 并有 Microsoft 贡献，可跨 Kubernetes、VM、云、数据库与 SaaS 调查告警；内置数十种集成，并有 Slack 与 Robusta 前端。Apache-2.0。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Frobusta-dev%2Fholmesgpt&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
-- [AWS DevOps Agent](https://aws.amazon.com/blogs/news/announcing-general-availability-of-aws-devops-agent/) - **2026 年 3 月 31 日 GA**。AWS 的常驻运维 Agent，面向 AWS、本地与多云资源的故障分级与根因分析，GA 时补齐企业级控制能力。
-- [AWS Security Agent](https://aws.amazon.com/blogs/news/aws-security-agent-on-demand-penetration-testing-now-generally-available/) - 按需渗透测试已正式可用；把 SAST、DAST 与渗透测试合并到一个具备上下文感知的 Agent 中，跨发现项统一推理，而非分别开工单。
+- [AWS DevOps Agent](https://aws.amazon.com/about-aws/whats-new/2026/03/aws-devops-agent-generally-available/) - **2026 年 3 月 31 日 GA**。AWS 的常驻运维 Agent，面向 AWS、本地与多云资源的故障分级与根因分析，GA 时补齐企业级控制能力。
+- [AWS Security Agent](https://aws.amazon.com/blogs/security/aws-security-agent-on-demand-penetration-testing-now-generally-available/) - 按需渗透测试已正式可用；把 SAST、DAST 与渗透测试合并到一个具备上下文感知的 Agent 中，跨发现项统一推理，而非分别开工单。
 - [Azure SRE Agent](https://developer.microsoft.com/blog/try-azure-sre-agent-with-no-always-on-charges/) - 🆕 **2026 年 8 月 25 日**。Azure 的故障调查 Agent；VNet 集成已 GA（出站流量经委派子网、NSG、私有 DNS 与防火墙），Live Reports 进入公开预览。Agent 空闲时不收取常驻费用。
 - [PagerDuty SRE Agent](https://www.pagerduty.com/blog/product/the-path-to-autonomous-operations-pagerduty-spring-26-release/) - **2026 春季版（2026 年 3 月 12 日）**。作为"虚拟响应者"：可配置权限、记忆历史故障与诊断过程，并可选择直接执行修复还是仅给出建议。
 - [Datadog Bits AI SRE](https://www.datadoghq.com/blog/ai/introducing-scout-sre-specialized-model-bits-ai/) - Bits Investigation 由 **Scout 1.0** 驱动——专为 SRE 训练的模型，通过降低推理成本让调查可以更早、并以高一个数量级的频率运行；本次更新还改进了模型路由，并可通过 Datadog MCP server 执行代码。
@@ -1658,7 +1658,7 @@
 - [ChatGPT for academic researchers（OpenAI for Science）](https://openai.com/index/chatgpt-for-academic-researchers/) - 🆕 **2026 年 11 月 16 日更新**。向指定机构的研究者免费提供前沿模型与工具，首批约 1 万人，目标到 2027 年底覆盖 10 万名科学家、数学家与工程师。
 - [Microsoft Discovery](https://azure.microsoft.com/en-us/blog/announcing-microsoft-discovery-general-availability-and-microsoft-discovery-app-preview/) - **Build 2026 上 GA**。Azure 上用于构建与治理科研 R&D Agentic 工作流（仿真、文献、实验数据）的平台，覆盖科学与工程学科，并提供 Discovery 应用预览。
 - [Isomorphic Labs](https://www.isomorphiclabs.com/) - 🆕 **2026 年 11 月 17 日**。完成 50 亿美元 C 轮融资，用于扩展其药物设计引擎 IsoDDE——把仿真模型与在生物系统中推理的 Agent 统一起来；公司称在肿瘤与免疫领域已获积极临床前结果（[公告](https://en.yna.co.kr/view/RPR20261117010000353)）。
-- [AlphaFold 3](https://deepmind.google/technologies/alphafold3/) - Google DeepMind 的蛋白质与复合物结构预测模型，引入扩散精修步骤；2026 年已被用于 T 细胞受体抗原特异性等问题（[Science Advances](https://www.science.org/doi/full/10.1126/sciadv.aef5674)）。
+- [AlphaFold 3](https://github.com/google-deepmind/alphafold3) - Google DeepMind 的蛋白质与复合物结构预测模型，引入扩散精修步骤；2026 年已被用于 T 细胞受体抗原特异性等问题（[Science Advances](https://www.science.org/doi/full/10.1126/sciadv.aef5674)）。
 - [Elicit](https://elicit.com/) - 面向学术文献的研究 Agent；**2026 年 6 月 30 日** 从按工作流次数限制改为每月用量池，**8 月 4 日** 发布生命科学决策基准，其 Research Agent 位居第一（[功能更新](https://elicit.com/blog/tag/features)）。
 - [Consensus](https://consensus.app/) - 基于同行评审论文、带论断级证据的 AI 搜索；**2026 年 10 月 21 日** 在 API 与 MCP server 中支持 Threads，连接的 Agent 可追问并调取既往研究（[更新日志](https://help.consensus.app/en/articles/11954907-consensus-product-changelog)）。
 - [Hippocratic AI Polaris 6.0 Ultra](https://hippocraticai.com/polaris-6-ultra/) - 医疗专用前沿模型与 Agent 技术栈（AI Front Door 6.0）；厂商称在 629 个药名上发音准确率 96%，领先 TTS 引擎为 75%，并在上线前对 Agent 做安全认证。
