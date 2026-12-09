@@ -1,0 +1,1447 @@
+# 変更履歴
+
+**Awesome AI Agents 2026** に関する主な変更はすべてここに記録しています。
+形式: `YYYY-MM-DD  +Added  -Removed  ~Changed`。
+
+### 2026-12-09 (v2) — Almanac v2：38 カテゴリ、117 シナリオの選定デスク、あいまい検索、5 件比較、改訂履歴の多言語化（en/zh/ja）
+
+カタログは 25 カテゴリから 38 カテゴリになり、新しい 13 章で 203 件のエントリが増えました。選定デスク、比較表、ウェブサイトを全面的に改めました。
+
+**+追加**
+
+- **RAG の後に 6 章を追加** —— モデルランタイムと推論サーバー（20）、LLM ゲートウェイとルーター（13）、ファインチューニングとポストトレーニング（19）、プロンプトエンジニアリングと管理（14）、ドキュメント AI と解析（12）、エージェント向けウェブデータ（12）。
+- **アプリケーション 7 章**をエンタープライズエージェントプラットフォームの後に追加（113 件）——エージェントホスティングとデプロイランタイム、ワークフロー自動化とエージェントパイプライン、データ・分析・Text-to-SQL エージェント、カスタマーサービス・営業・マーケティングエージェント、DevOps・SRE・SecOps エージェント、科学・医療・ライフサイエンスエージェント、金融・法務・プロフェッショナルサービスエージェント。
+- **選定デスク** —— シナリオガイドを 58 件から 117 件（12 グループ）に拡大。各シナリオに既定の推奨と、出典付きの選択肢 3〜6 件（「向いている / 注意点」付き）があります。たとえばセルフホスト型パーソナルアシスタントは Hermes Agent、OpenClaw、Khoj、Open WebUI、LibreChat、Jan を扱います。スタックレシピは 8 件から 23 件、アンチピックは 19 件から 39 件に増えました。
+- **比較** —— 判断表 38 件、比較軸をより詳しく。
+- **ウェブサイト** —— すべての検索であいまい一致（頭文字、略称、タイプミス、日中文字。`sd` で Seedance が見つかります）と高度な演算子（`is:` `in:` `stars:` `after:` `lang:` `license:` `type:` `sort:`、引用符フレーズ、`-除外`、`a|b`）に対応し、構文ヘルプを表示できます。章、選定デスク、年表、改訂履歴、比較にフィルターと並べ替えを追加。最大 5 件のツールや表の行を並べて比較できるサイト全体の比較トレイ（「差分のみ」、共有リンク付き）。選定デスクのシナリオに選択肢リストを表示。
+- **改訂履歴の多言語化** —— `CHANGELOG.zh-CN.md` と `CHANGELOG.ja.md` を追加。サイトは各リリースを読者の言語で表示し、翻訳がない場合のみ英語に戻して明示します。
+- **自動化** —— 選定デスク、比較表、スタックレシピ、アンチピックの正確さと鮮度を毎日 1 回 Grok が監査します。従来の 1 日 2 回のカタログ同期も継続します。
+
+**~変更**
+
+- **レシピと推奨のモデル更新** —— Qwen4-35B-A3B、Gemini 4 Hydrogen、Deepgram Nova-3、[Eleven v4](https://elevenlabs.io/blog/eleven-v4)（2026-09-28 リリース）が旧モデルを置き換え、ElevenLabs のカタログ項目、音声モデル表、読み上げシナリオも Eleven v4 に更新しました。
+- **ブラウザースモークテスト** —— 3 言語のすべてのページと、検索、フィルター、比較トレイ、多言語の改訂履歴を検証します。
+
+### 2026-12-09 (AM) — 朝のリフレッシュ：Meta Muse Ember 1.1 / Wonder、中国語・日本語モデル、セキュリティのピン留め、ロボティクス/ベンチマーク & PR #157 (en/zh/ja)
+
+カタログは各言語で 1,061 件から 1,098 件に増えました（基盤モデル、マルチモーダル、プロトコル、ツール連携、セキュリティ、コーディングエージェント、Physical AI、ベンチマーク、デスクトップエージェント、エンタープライズ、AI 研究ツール、中国エコシステムにまたがる +37 件）。あわせて 9 つの比較表、シナリオガイド、アンチピック（+2 行）、2026 年タイムラインも更新しました。
+
+**+追加**
+
+- **基盤モデルと地域ラボ** — Meta **Muse Ember 1.1**（`muse-ember-1.1`、2026-12-08 に Meta Model API で GA — 12 月 8〜15 日は無料、標準は 100 万トークンあたり `$0.07/$0.002/$0.35` で長文コンテキスト割増なし、1M コンテキスト / 524K 出力 — かつ Google Cloud Gemini Enterprise Agent Platform で `meta/muse-ember-1.1` としてプレビュー提供）、Meta **Muse Wonder / Muse Wonder Full**（`muse-wonder-1.0`、`$4/$0.20/$20`）、**OpenAI Frontier Models & Codex on Google Cloud Model Garden**（2026-10-21）、**Tencent Hy4**（770B/49B MoE、1M コンテキスト、約 1.55 TB BF16、Tencent Hy License）、**StepFun Step 5 Preview**（604B HF / 600B-27B アクティブ、1M コンテキスト、2026-10-15、StepFun 独自ライセンス）、**InfiX-V1-base**（MIT、オープンなベース重みのみ、209B/210.6B safetensors、14B アクティブ）、**Rakuten AI 3.0 & 3.0.1**（約 700B の日本語 MoE、Apache-2.0、EU 制限付きのゲート付き）、**NII LLM-jp-4 & ELYZA-Thinking-1.0**（`33B` dense / `32B-A3B` MoE、Apache-2.0）、**NTT tsuzumi 2**（2026 Vision 更新と低データ領域チューニング）。
+- **マルチモーダル、音声、埋め込み** — **Canva Cora**（2026-12-08）、**HappyWan**（Alibaba ホストの 45 秒シングルショット / 70 参照動画生成、`happywan` & `happywan-prime`）、**Qwen-Audio-3.1-Understanding**（64K ASR + 話者分離 + 音声理解）、**Qwen-Image-3.0-Pro**（4.5K 入力、密レイアウト、10 px テキスト）、**Qwen3.7-Text-Embedding**（256〜2560 次元、入力トークン上限はドキュメントで確認できるまで `—` のまま）。
+- **プロトコル、SDK、セキュリティ、エンタープライズ** — **Workload Authorization Grant (WAG)**（Anthropic / OAuth IETF Internet-Draft、2026-12-08）、**OpenAI Java SDK 5.0**（`v5.0.0`、Apache-2.0、Kotlin 2.3+）、**OpenAI Go SDK 4.0**（`v4.0.0`、Apache-2.0）、**QuickBooks & Intuit Accountant Suite in Claude**（2026-12-08）、**Formal**（$35M シリーズ A、エージェント向けネットワークセキュリティのリバース/フォワードプロキシ）、**Immuta Agentic Data Access**（短命の委任エージェント認可）、**AWS WAF AI Security**（`AWSManagedRulesAISecurityRuleSet`、2026-11-23 GA）、**AWS Quick**（エンタープライズ AI ワークスペース）。
+- **コーディング、デスクトップ、研究、Physical AI、ベンチマーク** — **NVIDIA nanolize**（Apache-2.0、`arXiv:2612.10354`）、**MiniMax Code（`mcode` v0.8.5）**（MIT、リポジトリ作成 2026-06-01、更新 2026-12-07）、**Sakana AI AutoSim**（Apache-2.0、2026-12-09）、**Open Vetta**（`v0.6.46`、Apache-2.0）、**PI-Desktop**（`v0.24.0` 安定版 / `v0.25.0-beta.2`、LGPL-3.0、8.5K+ stars）、**LiveAgent**（`v2.0.44` 安定版、MIT、2.2K+ stars）、**Spirit v1.8**（コードは MIT / 重みは別条件）、**Hy-Embodied-Apexio-1.0**（コードと PerAction 重みは Apache-2.0、`*-hy05` は Tencent HY Community License のもと）、**Ash（Multiverse Computing）**（CompactifAI π0.5 圧縮、売上 $20M 未満に限定した商用ライセンス、シミュレーテッドベンチマーク）、**HABIT**（NeurIPS 2026 Evaluations & Datasets Track 最優秀論文次席）、**BenchCAD 2.1 Core on Kaggle Benchmarks**（研究用ハーネスとのスコア非互換性の注意付き）、**EmbodiVerse**（`arXiv:2612.04362`、学術利用ライセンス、`2612.07456` とは別）、**RoboEscape**（`arXiv:2612.02012`、Apache-2.0）。
+
+**コミュニティ貢献**
+
+| 提出 | 貢献者 | カタログに追加された内容 |
+| --- | --- | --- |
+| [#157 · OLEG x402 Audit Tools](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/157) | @foredstudio | en/zh/ja 全体で、メインの `Model Context Protocol (MCP)` ディレクトリ内に手動で取り込み（公式の `MCP Servers — Top Integrations` テーブルから移動）、⚠️ Unverified タグを付与。HTTP 200 を返す GitHub リポジトリ（`foredstudio/oleg-x402-tools`）にリンクし、`https://x402.fored.id/mcp` と `https://x402.fored.id/llms.txt` をインラインで参照（ルートを素で開くと HTTP 402 を返す）。リポジトリは MIT のドキュメント/マニフェストだが、ホスト型の有料 Base USDC x402 サービス（自己監査済み 173 ツール、無料の `/api/sample/*` プレビュー）はプロプライエタリであると明確化し、過大な「deterministic」という表現を削除した。注: 投稿者は 2026-12-08/09 に OLEG 関連の awesome リスト提出を 50 件以上開いており、オーナーの緩やかな実在性・関連性ポリシーの下、透明性を開示したうえで取り込んだ。 |
+
+**~変更**
+
+- **セキュリティ修正、ライフサイクル、非推奨** — **Pydantic AI** を `v2.79.0` → **`v2.80.0`** に更新（2026-12-08/09）。`<=2.79.0` に影響する 4 件のセキュリティ勧告（High の `CVE-2026-148141` ブラウザ外向き通信バイパスを含む）を修正し、アンチピック項目も追加。**Google Lyria RealTime**（`lyria-realtime-exp` / Live Music API）に 2026-12-08 付で非推奨、**2026-12-15** 停止予定と注記。**OpenAI `gpt-image-2`** に 2026-11-05 付で非推奨、**2027-02-10** 停止予定（`gpt-image-2.6-sunburst`/`flare` へ移行）と注記。**Claude Sonnet 4.5** の API 退役（2026-11-30、Anthropic 運営プラットフォーム。現行の Sonnet 4.6 とは別）、**Opus 4.5** の退役予定（2027-01-22）、**Opus 4.8** の fast モード削除（2026-11-30）を注記。**Codex GPT-5.6 Sol & Terra** のピッカー削除（2026-12-02）と自動切替（2026-12-23）は、API 停止ではなく ChatGPT/Codex の製品サーフェス上の変更であると明記。**CopilotKit `v1.92.0`** が OpenBot 下で資格情報付き CORS 修正を破壊する点を記載。
+- **バージョンピンとプラットフォーム更新** — **Codex CLI** `rust-v0.175.0`（2026-12-09、`codex exec --cloud`、レガシーの `codex cloud`/`apply` を削除）、**Claude Code** `v2.1.340`（2026-12-08、`lockedEffortLevel`）、**Claude Agent SDK TypeScript** `v0.3.340`（今後の MCP v1 ピア削除）、**Gemini CLI** `v0.73.0`（MCP OAuth オリジンチェック）、**OpenCode** `v2.5.0`（共有リモート MCP プール + `plugin.use` の厳格化）、**OpenClaw** `v2026.12.6`（Gateway DB スキーマ `41→42` + メモリ汚染の隔離）、**LangGraph** `1.3.0`（Python 3.10 を削除）、**CrewAI** `1.15.51`、**Agno** `v3.3.2`、**Browser Use** `1.0.12`（DevTools オーバーレイのハイライト）、**OpenAI Agents SDK** `v1.0.0-alpha.6` プレリリース（`max_turns=None` が既定、安定版は `v0.26.2` のまま）、**Copilot CLI** 安定版 `v1.0.122`/`v1.0.123` と `v1.0.124` プレリリースの Linux Computer Use 注記、**Gemini Robotics ER 2** `gemini-robotics-er-2-streaming-preview`（2026-12-08）、**Claude Platform Centralized Management GA** + WAG ベータ（2026-12-08）、**MiniMax M4** + オープンソース **MFlashKV**（MIT、アンチピックで 99.4% は GB あたりのストレージ媒体コストのみと注記）、**Grok Bot** `v1.9.0`。
+- **未追加 / 保留中** — Google Anneal（範囲外の Rust 検証器）、Grok 4.8（xAI のドキュメント/変更履歴に記載なし）、DeepSeek V5/V4.2、GLM-5.5、Kimi K3.5、完全版 Step 5（JS シェル）、Seedance Space、`factory-ai/droid`（404）、Z.AI GLM 5.3 Flash Cybersecurity / HeimdaLLM、NVIDIA Nemotron-Labs-Sigma 8B / STRATA、Akamai Agent Security（403）、Nori SuperNori（403）、Cursor の 12 月 7 日以降の項目、Stockmark-DocReasoner（いいね 0 / ダウンロード 84）、Karpo Decision 31B、未検証のトレンドミラーリポジトリ。
+
+### 2026-12-08 (PM) — 夜のリフレッシュ：Amazon Ergo、Nano Banana 3、AWS re:Invent の波、日本語/中国語モデル、プロトコル & PR #156 (en/zh/ja)
+
+カタログは各言語で 1,018 件から 1,061 件に増えました（基盤モデル、マルチモーダル、プロトコル、フレームワーク、サンドボックス、セキュリティ、RAG、コーディングエージェント、Physical AI、ベンチマーク、ブラウザ、パーソナルエージェント、エンタープライズ、オブザーバビリティ、論文、中国エコシステムにまたがる +43 件）。あわせて比較表、シナリオガイド、アンチピック、注目プロジェクト、2026 年タイムラインも更新しました。`README.ja.md` の混在スクリプトのタイポグラフィと中国語全角カンマも修正しました。
+
+**+追加**
+
+- **基盤モデルと地域ラボ** — Amazon Ergo（1.1T / 55B アクティブのオープンウェイト MoE + Bedrock `$1/$0.03/$3`、セクション名を `Amazon (Nova & Ergo)` に変更）、Google Gemini Robotics 2.5（2026-11-10）、NVIDIA Nemotron-Cascade（NeurIPS 2026 Main Track 最優秀論文賞、2026-12-08）、Sakana AI Applied Research Lab（*Sawara Small* のロードマップに関する注意付き）、Preferred Networks `PLaMo 3 Translate`（8B API 2026-12-08 + オープンウェイト）& `PLaMo 3.0 Fin`、SB Intuitions `Sarashina3.2v nano thinking` & `Sarashina3.2 mini thinking`、China Telecom `Xing4.1-Preview`（285B/17B、Apache-2.0）、OpenBMB `MiniCPM5-15B-A2.5B`（15B/2.5B、Apache-2.0）。
+- **マルチモーダルと画像生成** — Google Nano Banana 3（`gemini-nano-banana-3`、2026-12-08 GA、入力 `$1.50/1M`、テキスト/思考出力 `$7.50/1M`、画像出力 `$30/1M` ≈ 1K あたり `$0.0336`、2K `$0.0504`、4K `$0.113`、8K `$0.3402`）、Baidu Unlimited SVG（約 0.5B アクティブ、MIT）。
+- **プロトコルと標準** — Anthropic Skills over MCP（パブリックベータ、Tasks & Elicitation は GA）、公式 MCP C# SDK（`v2.4.1`、MIT → Apache-2.0 へ移行）、Chrome DevTools MCP（`Apache-2.0`）、A2A Python SDK（`v1.4.1`、Apache-2.0）、Interoperable Context Initiative（OpenAI、Microsoft、NVIDIA、Notion、2026-12-07）、Agent Client Protocol（ACP、Apache-2.0）。
+- **フレームワーク、サンドボックス、セキュリティ、RAG、エンタープライズ** — MSRA Freehand（MIT の単一 bash ツールハーネス、著者申告のベンチマークとサンドボックスなしの注意付き）、AWS Strands Box（Apache-2.0 開発者プレビュー）、AWS Greenlight（プレビュー）、AWS Continuum、AWS Context（GA）、Amazon Bedrock Gateway & Smart Routing、AWS AI Factories（オンプレミスの Claude & OpenAI）、Alibaba Cloud AgentCore、Devin Red Teaming（GA、コードベース向け Security Swarm とは別）、Claude Cryptanalysis Safeguards / Anthropic–OpenAI Joint Cryptography Disclosure（2026-12-05 & 2026-12-08）。
+- **コーディング、ブラウザ、Physical AI、ベンチマーク、パーソナルエージェント、オブザーバビリティ、論文** — Tencent LoopForge（MIT、第三者コードの例外付き）、Tencent WeKnora（MIT、第三者コードの例外付き）、OpenCLI（`Apache-2.0`）、Niantic Spatial Vega、Terminal-Bench 4.1（検証器のみのメンテナンス改訂）、DejaVuBench（プレプリント、コード/タスクは未公開）、Linger（ソース公開型の修正 Apache-2.0）、Nova Personal Agent（`v1.1.0` + NearSide モバイルアプリ、GPL-3.0）、GuaDa AI（Gitee ホスト、MIT）、Amazon CloudWatch Omni（GA）、Datadog Online Experiments（GA）、OpenAI Pando アーキテクチャノート。
+
+**コミュニティ貢献**
+
+| 提出 | 貢献者 | カタログに追加された内容 |
+| --- | --- | --- |
+| [#156 · Mint MCP](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/156) | @carrabre | en/zh/ja 全体で、メインの `Model Context Protocol (MCP)` カタログ内に ⚠️ Unverified バッジ付きで手動取り込み（プロプライエタリのホスト型 Streamable HTTP サーバー `gg.mint.mcp/mcp`、v0.1.0、検証済み 58 ツール、OAuth、生成には有料の Mint Credits、アカウントなしで閲覧できる CC0 1.0 アセットライブラリ。古い固定件数は削除）。注: 投稿者は 2026-12-08 に awesome リスト全体で Mint ファミリーの PR を 30 件並行して開いており、オーナーの緩やかな実在性・関連性ポリシーの下、透明性を開示したうえで受理した。 |
+
+**~変更**
+
+- **Microsoft Agent Framework** — 繰り返し登場するすべてのエントリから古い「リポジトリは非公開になった」という注記を削除（`github.com/microsoft/agent-framework` は公開、MIT）。Python ピンを `1.26.0` → `1.27.0` に更新（2026-12-08、MCP 情報フローラベル + 破壊的移行ノート）、.NET ピンを `1.28.0` → `1.29.0` に更新し、`.NET A2A Agent` クライアントのリリース候補（`Microsoft.Agents.AI.A2A` `1.29.0-rc1`）を追加。
+- **GitHub Copilot、Claude Tag、ChatGPT dots、MCP Reference Servers & FLUX 3** — Copilot Fusion GA（2026-12-07、2026-12-04 時点のベンチマークスナップショット）と、予定されている 2026-12-14 の Copilot 6 モデル非推奨を追加。Slack の Claude Tag を GA と記載（2026-12-08、読み取り専用の GitHub アクセス付き）。ChatGPT dots のメール対応（2026-12-08）を追加。MCP Reference Servers を `v2.7.0` にピン留め（32 件のセキュリティ勧告修正、うち 5 件は Critical）。古い FLUX 3 Image の「early access はまだ保留」という記述を置換。
+- **助言コンテキスト、タイムライン、日本語タイポグラフィ** — 出典付きの OpenRouter State of AI 2026 コンテキスト（2026-11-30 までのデータ）をモデル選定とアンチピックに追加。Anthropic の Nasdaq IPO（2026-11-20）と 11〜12 月のマイルストーンをタイムラインに追加。`README.ja.md` の簡体字中国語 `过` と中国語全角カンマ `，` を修正。
+
+### 2026-12-08 — 12 月のカタログリフレッシュ、モデル移行、3 件のコミュニティ提出 (en/zh/ja)
+
+カタログは各言語で 982 件から 1,018 件に増えました。合計にはカタログ本体と相互参照にまたがる 37 件の新規リスト項目が含まれ、重複していた Mistral Large 4 の 1 件を差し引いています。タイムラインは 12 月 8 日まで延伸しました。
+
+**+追加**
+
+- **基盤モデルと API** — MiniMax M4 と M3.1 Flash、Inkling 2 Small と Mini、ERNIE 5.5 Flash Preview、Mistral Multimodal Embed（Clipstral）、Mistral Crash Dynamics（Crashtral）、MedGemma 2、Gemini Decision 1、Amazon Chronos-3。新しいプラットフォーム項目では、Gemini API のツール検索、会話途中の指示、SSD キャッシュに加え、Amazon Bedrock 上の Claude Managed Agents ベータと Anthropic の Terraform プロバイダーを扱っています。
+- **画像と音声** — 画像は FLUX 3.1 Image、Ideogram 4.6、MiniMax H3-Image、Seedream 5.5、音声生成は Seed Audio 1.5、文字起こしは Cohere Transcribe 2.0、音声合成は ZONOS3-Mini。
+- **エージェントツールとプロトコル** — MCP のリリースサイクル、GitHub Copilot の 12 月の 17 件の検証済み MCP コネクタ、OpenHands Teams、Microsoft の Sico / Sico-GUI、Ai2 の MolmoWeb2。
+- **ロボティクス、シミュレーション、研究** — Runway Praxis-1、FLUX 3 Action、Molmo3-8B、NVIDIA Alpamayo 2 Edge for Robotics、ASENA-VLN-4B、Genie 4、FLUNG 8B、CellGemma。CellGemma の項目には、レビュー日時点で DeepMind が開示した内容を記録しています。
+
+**コミュニティ貢献**
+
+| 提出 | 貢献者 | カタログに追加された内容 |
+| --- | --- | --- |
+| [#150 · Tivrin MCP Server](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/150) | @seenmttai | 求職と報酬ベンチマーク用の 7 ツール。独立した採用実績は未検証のままです。 |
+| [#149 · IMBA Wallet Agent MCP](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/149) | @clnt2021 | ホスト型プリペイド支出 API 向けの MIT ライセンスラッパー。ベンダーは出金ポリシーを文書化しています。レビュー対象は公開ラッパーでした。 |
+| [#148 · YPipe](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/148) | @schmichri | ローカルファーストのワークフロープラットフォーム兼 MCP クライアント。無料の Community Edition プレビューはプロプライエタリです。別個の GLiNER 抽出器は Apache-2.0 を使用しています。 |
+
+3 件の貢献はいずれも翻訳済みの ⚠️ Unverified ラベルを付けています。
+
+**~変更**
+
+- **Google** — Gemini 4 Carbon の標準価格は 12 月 1 日から 100 万トークンあたり入力 $4、キャッシュ入力 $0.20、出力 $20。Argon は 12 月 15 日に Carbon へルーティングされる予定。Gemini 4 Neon の最大出力 1M、Gemini 2.5 Pro と Flash のルーティング、12 月 3 日の Omni 1.1 Flash から 1.2 Flash への切替を更新。[Gemini API changelog](https://aistudio.google.com/docs/changelog)
+- **OpenAI と Anthropic** — 12 月 11 日の GPT-5 と o3 ファミリーの API 停止、10 月 23 日の o4-mini 停止、`gpt-live-1` の 2027 年 6 月 1 日停止日に対する代替モデルを追加。Claude Sonnet 4.6 は 12 月 8 日にコンシューマー向けセレクターから外れ、12 月 17 日には Pro、Max、Ultra の Claude Code に変更があります。Team、Enterprise、API アクセスは継続します。[OpenAI deprecations](https://developers.openai.com/api/docs/deprecations) · [Claude support notice](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector)
+- **重み、価格、ステータス** — 公開された Kimi K3.1 Pro の重みにリンクし、Mistral Large 4 を 100 万トークンあたり入力 $0.70 / キャッシュ $0.07 / 出力 $2.10 に統合。Microsoft AutoGen を 11 月 20 日付でアーカイブと記載し、Grok のリリースノート URL と Cursor のマルチプレイヤーエージェント項目を更新。API、ローカルデプロイ、音声、動画、埋め込み、中国語モデルの比較もカタログとあわせて更新しました。
+- **フレームワークと SDK のピン** — Hermes Agent 1.0.0、OpenClaw 2026.12.5、OpenHands 1.51.0、MCP TypeScript SDK 2.5.0、OpenAI Agents SDK 1.0.0-alpha.5（安定版 0.26.2）、DeepSeek Harness dsh-v0.2.3-alpha.4、LangGraph 1.2.25、CrewAI 1.15.50、AG2 1.4.1、Google ADK 2.16.0、Pydantic AI 2.79.0、Mastra Core 1.87.0、Agno 3.3.1、Koog 1.4.0、Vercel Eve 1.10.0。
+- **コーディング、ブラウザ、メモリのピン** — OpenCode 2.4.6、Claude Code 2.1.339、Claude Agent SDK for Python 0.2.190 と TypeScript 0.3.339、Gemini CLI 0.72.1、Browser Use 1.0.11、goose 1.62.0、Cline 4.1.28、OpenViking 0.5.8、Graphiti 0.32.1、Mem0 2.2.1。
+
+### 2026-12-05 — 12 月のモデルリフレッシュ、DSH Quickfind、受信 PR レビュー (en/zh/ja)
+
+メンテナンス: **Zijian Ni**。モデル追加は、主要ページを 2026-12-05 に取得できた項目に限定しています。これは 25 カテゴリ全体のリフレッシュではありません。2026-11-27 から 2026-12-05 に確認したページでは、OpenAI、Anthropic、xAI、DeepSeek に新しいフラッグシップモデルはありませんでした。
+
+**+追加:**
+- **Gemini 4 Live / Live Translate**（2026-12-02、[Google blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)）。記事に API 価格の記載はありません。
+- **Qwen4-35B-A3B**（Hugging Face の重み `createdAt` は 2026-12-03、Apache-2.0、35B / 3B アクティブ）。モデルカードに別途の発表日はありませんでした。
+- **GLM-5.4**（2026-12-05 に確認した Z.ai ドキュメントページの `glm-5.4`、価格 $1.40 / キャッシュ $0.26 / $4.40）。取得したページにローンチ日はなく、公開重みリポジトリも見つかりませんでした。
+- **DSH Quickfind** v0.5.2 を エージェントフレームワークに、DeepSeek Harness の隣に追加。メンテナからの要望によるものです。⚠️ Unverified タグ付き: star 1、リポジトリ作成 2026-12-05、単独メンテナ、MIT。
+
+**~変更:**
+- DeepSeek Harness のピンを dsh-v0.1.3-alpha.2 からプレリリースの dsh-v0.2.3-alpha.3（2026-11-28）へ移動。
+- FastMCP のピンを v4.2.7（2026-12-04）へ移動。OpenAI Agents SDK の安定版ピンを v0.26.2（2026-12-01）へ、1.0 プレリリースのピンを v1.0.0-alpha.4（2026-12-04）へ移動。
+- タイムラインを 2026-12-05 まで延伸。
+
+**PR レビュー判断:**
+
+| PR | 貢献者 | 判断と理由 |
+|---|---|---|
+| [#147](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/147) | @techa-sunny | Present of AI MCP はホスト型ページで英語のみ。並行提出ルールにより却下: 同一投稿者が 2026-12-04 だけで 30 件超の awesome リスト PR を開いていた。 |
+| [#145](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/145) | @gnompukin-ai | Echo Well は star 0 の実在リポジトリで、メンテナ自身による提出、英語のみ、提出時点でアカウントは新規。100 star、採用実績、公式成果物のいずれの基準も満たさない。Unverified 経路でも、この基準を満たさない自称の売り込みは追加しない。 |
+
+### 2026-11-30 — Agent Barn を追加、受信 PR レビュー (en/zh/ja)
+
+エンタープライズエージェントプラットフォームにカタログ項目を 1 件追加し、公表しているセクション件数をファイルから再計算しました。これは PR レビューのパスであり、カテゴリ全体のリフレッシュではありません。
+
+**PR レビュー判断:**
+
+| PR | 貢献者 | 判断と理由 |
+|---|---|---|
+| [#144](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/144) | @gaurav-aai | Agent Barn をリポジトリ README で検証: Apache-2.0、レビュー時 114 stars、同日に push、Helm/Kubernetes デプロイ、Slack/Teams/Telegram/Discord のフロントエンド、OpenClaw と Hermes のランタイム。100 star 基準を単独で満たすため、クレジット付きで en/zh/ja に手動で取り込んだ。Spam Guard は 14 日間で 12 件の awesome-* PR を報告したが、項目自体の価値で掲載しており、プロジェクトは今後の大量提出を避けるべき。 |
+| [#143](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/143) | @sibi-narendran | Dooza Crew は dooza.ai のホスト型製品で、公開リポジトリも独立した採用実績も提示されていない。Spam Guard は 14 日間で 20 件の awesome-* PR、同じタイトルを 12 のリポジトリに提出したと報告。並行提出ルールと採用実績基準により却下。 |
+
+**+追加:**
+- **Agent Barn**（エンタープライズエージェントプラットフォーム）— Apache-2.0 のセルフホスト型コントロールプレーン。エージェントごとのコスト配賦、監査ログ、Kubernetes 上の OpenClaw/Hermes ランタイムを備える。
+
+### 2026-11-27 — 週次のタイムライン更新と受信 PR レビュー (en/zh/ja)
+
+2026-11-23 から 2026-11-26 までのタイムライン行を追加し、それぞれをベンダーの変更履歴または GitHub リリースに紐付けました。カテゴリ件数に変更はなく、カタログ項目は 3 言語すべてで 975 件のままです。これはタイムラインと PR レビューのパスであり、25 カテゴリ全体のリフレッシュではありません。
+
+**タイムライン追加:**
+- **2026-11-23** — OpenAI Agents SDK v1.0.0-alpha.2: 会話と保留中の承認が Responses または Codex 上のワーカー間で再開可能に。ツール実行フックと任意の Runner テキスト編集。
+- **2026-11-24** — OpenAI の医療モデル構成: GPT-6.2 Astra/Sol と GPT-6 Astra/6.1 Sol 向けの臨床ハーネス。Web 検索は専用の医療ソースインデックスに制限され、`chat-latest` スナップショットを更新。
+- **2026-11-25** — FastMCP v4.2.6: ネイティブ CodeMode を持たないサーバー上で検索/スキーマ/実行のメタツールを公開する実験的なクライアント側 `CodeModeClient`。
+- **2026-11-26** — browser-use 1.0.9: `rotate_proxy()` がタブ、Cookie、ログインを維持したままクラウドブラウザの出口 IP をローテーション。
+
+**PR レビュー判断:**
+
+| PR | 貢献者 | 判断と理由 |
+|---|---|---|
+| [#141](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/141) | @justDance-everybody | EchoOS は実在する MIT プロジェクト（v2.0.1、2026-11-24 公開）で、3 言語の編集も正しかった。5 リスト以上の並行提出ルールにより却下: 同一プロジェクトが 1 日以内に 7 つの awesome-* リストへ提出され、CONTRIBUTING は Unverified の注意書きがこのルールを免除しないと明記している。レビュー時 0 stars のため、100 star / 採用実績基準も単独では満たさない。 |
+| [#142](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/142) | @GeminiGeorge22 | リポジトリは実在し MIT ライセンスであることを確認。同じルールにより却下: Spam Guard は 14 日間で 100 件の PR、うち 62 件が awesome-* リスト向けで、同じタイトルを 22 のリポジトリに提出したと報告。項目も英語のみで、このリポジトリは en/zh/ja の同期を要求している。 |
+
+### 2026-11-22 — 11 月のリフレッシュ (en/zh/ja)
+
+メンテナンス: **Zijian Ni**。2026-11-02 から 2026-11-22 の間に一次情報源で確認した変更と、前回のパスが見落とした 10 月下旬の 3 項目を扱います。README.md が引き続き信頼できる唯一の情報源であり、zh-CN と ja は同じ項目を同じ順序で掲載しています。
+
+**+追加:**
+- **GPT-6.2 Astra / GPT-6.2 Sol**（2026-11-17、API changelog）は 100 万入力/出力トークンあたり $8/$40 と $2/$10。**GPT-6 Cyber**（2026-11-05、Daybreak 限定）、**GPT-Live-1.1**（2026-11-19）、**GPT-Image-2.6 Sunburst / Flare**（2026-11-04）。
+- **Claude Fable 5.2 / Mythos 5.2**（2026-11-09、$8/$40、1M コンテキスト）、**セルフホスト型 Claude Managed Agents**（2026-11-12）、**Claude message threads ベータ**（2026-11-02）。
+- **Gemini 4 Neon**（2026-11-18、$3/$15）、**Gemini 4 Hydrogen**（2026-11-12、$1.50/$7.50）、**Gemini 4 Carbon GA**（2026-11-10）。
+- **Qwen4-Max**（2026-11-16、総 2.4T / 71B アクティブ）、**Kimi K3.1 Pro**（2026-10-24）、**Voxtral 3**（2026-10-22）、**DeepSeek アプリケーション API**（2026-11-13）。
+- **Microsoft Agent Framework for Go**（2026-11-13、パブリックプレビュー）、**Devin Bots**（2026-11-19）、**Microsoft Foundry Agent Service の Ignite 更新**（2026-11-18）、**Browserbase Navigation Policies**（2026-11-04）、**Stagehand 4.4**（2026-11-05）、**MKA**（2026-11-17）と **Decision Index v2**（2026-11-09）のベンチマーク。
+
+**~変更:**
+- 安定版ピンを 2026-11-22 に確認したリリースへ移動: LangGraph 1.2.24、CrewAI 1.15.44、AG2 v1.3.3、Google ADK v2.15.0、Pydantic AI 2.71.0、Mastra 1.84.0、Agno v3.2.1、OpenClaw v2026.11.6、FastMCP v4.2.4、Codex CLI rust-v0.171.0、Claude Code v2.1.330、OpenCode 2.3、Claude Agent SDK Python v0.2.187 / TypeScript v0.3.330。OpenAI Agents SDK v1.0.0-alpha.1 はプレリリースとして掲載し、v0.24.0 が最後の安定版 0.x のまま。
+- **AutoGen は 2026-11-20 にアーカイブ**。項目は Microsoft Agent Framework と AG2 フォークを指すように変更。
+- API コスト表を 2026-11-22 に再確認し、GPT-6.2 Astra/Sol、Claude Fable 5.2、Gemini 4 Neon/Hydrogen/Carbon を追加。
+- タイムラインに 2026-11-02 から 2026-11-21 までの日付付き 13 行を追加。
+
+**-削除:**
+- **Clickyy**（Computer Use セクション、3 言語すべて）— リンク先リポジトリが 404 を返し、著者に改名後の後継もなく、同名の代替プロジェクトも説明と一致しない。
+- **BenchClaw** — リンク先リポジトリ（Agnuxo1/benchclaw）が 404 を返し、GitHub で見つかった同名リポジトリは無関係のプロジェクト。
+
+**~リンク修正:**
+- github.com/microsoft/agent-framework とそのリリースタグは現在 404 を返す。フレームワーク項目とリリースミラーは公式ドキュメントと PyPI（Python 1.26.0、2026-11-12）、NuGet（1.28.0）を指す。比較表の 2 行はドキュメント URL を使用。
+- openai.com/chatgpt/work/ が 404 を返すため、ChatGPT Work 項目は公開中の告知ページにリンク。
+- Tencent Hunyuan Hy3 のタイムライン出典（tencent.com/en-us/articles/2202386.html）が 404 を返すため、公開中の Hy3 リリース記事を指すように変更。
+
+これらの修復により、リンクチェック課題で確認されていた残りの 404 は解消しました。
+
+**PR 状況:**
+- #138 SpecStream、#136 No Stairs Please MCP、#134 Buddy Sandboxes は取り込まずにクローズ: Spam Guard は 14 日間で 16〜28 件の awesome-* リスト向け PR（#138 は同一タイトル 50 件）を示し、並行提出ルールに該当する。これらの内容はここには追加していない。
+
+**主要ページに明確な日付や価格の記載がなかったため未記載:**
+- OpenAI のニュースインデックスは GPT-6.2 の記事を 2026-11-18 としているが API changelog は 2026-11-17 としており、項目は changelog の日付を採用。
+- Gemini 4 の出力トークン上限はローンチ記事に記載がなかったため、比較表の Max output は「—」のまま。
+- Cursor の 11 月の変更履歴は日付なしで表示されるため、Cursor の項目は追加していない。
+
+
+### 2026-11-01 — 10 月 8 日以降の追加 (en/zh/ja)
+
+メンテナンス: **Zijian Ni**。このパスは `main` にすでにある 2026-10-08 のリフレッシュを起点とし、それ以降に検証した項目だけを追加します。10 月の PR レビュー記録を置き換えるものではありません。
+
+**+追加:**
+- **GPT-6.1 Terra**（2026-10-26）と信頼済みアクセスの **GPT-6 Rosalind**（2026-10-30）。出典: [OpenAI API changelog](https://developers.openai.com/api/docs/changelog)。
+- **DeepSeek-V4.1-Flash-1017**（2026-10-17）。サイト、アプリ、API で稼働中として掲載。出典: [DeepSeek news](https://api-docs.deepseek.com/news/news261017)。
+- Agent Skills の AAIF への寄贈（2026-10-22）、OpenViking v0.5.2.1（2026-10-27）、OpenClaw v2026.10.9 と Codex rust-v0.166.0（2026-10-29）、LangGraph 1.2.19（2026-10-30）のタイムライン行。
+
+**~変更:**
+- 安定版ピンを 2026-11-01 に確認したリリースへ移動。LangGraph 1.2.19、OpenViking v0.5.2.1、Microsoft Agent Framework Python 1.24.0 / .NET 1.27.0、CrewAI 1.15.34 など。
+
+**オープンのまま:**
+- PR #104、#123、#124、#125、#126、#128、#130、#132、#133 は 2026-11-01 時点でまだオープンだった。#133、#132、#130、#124 は 5 リスト以上のパターンに該当するため却下すべき。このコミットではクローズしていない。
+
+**上書きしなかったもの:**
+- Claude 5.5、Gemini 4 Argon（9 月 30 日の Fairwind 限定アクセス）、Grok 4.7（9 月 21 日）、DeepSeek-V4.1-Flash の 10 月 8 日付エントリは、そこに書かれたまま維持。後の Gemini changelog には 10 月 13 日の Argon GA とあるが、Fairwind ページと changelog が整合するまでこのアクセス変更は反映しない。
+
+
+### 2026-11-01 — 一次情報源スイープ後の同日修正
+
+11 月の最初のコミットでは、いくつかの日付付き事実が書き残されていました。このフォローアップは、主要ページに日付が明記されている項目だけを追加します。
+
+**~変更:**
+- **Mistral Large 4** はライセンス未公開という記述を削除。重みは 2026-10-29 に Mistral Ecosystem Open Weight License のもとで公開された。[Announcement](https://mistral.ai/news/mistral-large-4-oss/)。
+
+**+追加:**
+- Voxtral Mini Transcribe 3（2026-10-20、パブリックプレビュー、$0.0035/分）、Timestral（2026-10-15、5M〜209M）、Qwen-Image-2.1（重み 2026-09-20、Turbo と Pro/Turbo API は 2026-10-09）。
+- 安定版ピン: Google ADK v2.13.0、Claude Code v2.1.316、Gemini CLI v0.66.0、OpenCode v2.2.5、Cline v4.1.26。
+
+**主要ページに明確な日付や価格の記載がなかったため未記載:**
+- Gemini 4 Argon は 9 月 30 日の Fairwind 限定アクセス項目のまま。changelog には 10 月 13 日 GA とあるが、2 つのページはまだ一致していない。
+- Cohere Embed 5 / Rerank 5 の日付、GLM-5.3 のローンチ日、Grok Voice 3.0 の日付、Kimi K3.1 Pro の価格。
+
+**最初の push 後の PR 状況:**
+- #133、#132、#130、#124 を 5 リスト以上のキャンペーンとしてクローズし、#126 は Browser Harness のみを取り込んだうえでクローズ。
+- #128、#125、#123、#104 は、不足している根拠をコメントしたうえでオープンのまま。
+
+
+### 2026-11-01 — 残りの提出バックログを解消
+
+オーナーから、オープン中の PR と issue をすべて解決するよう指示がありました。品質基準を満たしたのは 1 件で、残りは満たしませんでした。
+
+**+追加:**
+- **LumiBot**（`Lumiwealth/lumibot`）を エージェントフレームワークに、en/zh/ja で追加。GPL-3.0、2026-11-01 時点で 2,194 stars、安定版 [v4.6.39](https://github.com/Lumiwealth/lumibot/releases/tag/v4.6.39)。クレジット: [#128](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/128) の @grzesir。PR の文章は汎用エージェントフレームワークとしていたが、カタログの記述はリポジトリに合わせ、エージェントが取引を行うトレーディングフレームワークとしている。
+
+**取り込まずにクローズ:**
+- [#125](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/125) Healify: マーケティングサイトのみで、リポジトリもライセンスもない。
+- [#123](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/123) DAiL: Render の URL のみで、差分にライセンス付きリポジトリがない。
+- [#104](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/104) Mnemoverse: 実在する MIT サーバーで 27 stars、自ら Unverified と表示。100 star 基準を下回り、独立した採用実績もない。
+- [#127](https://github.com/Zijian-Ni/awesome-ai-agents-2026/issues/127) TecAdRise Bot: MIT リポジトリは存在するが 0 stars で、採用実績の根拠がない。
+- [#86](https://github.com/Zijian-Ni/awesome-ai-agents-2026/issues/86) CorpusIQ: すでに未検証として掲載済み。ドキュメントリポジトリは 29 stars で、README は宣伝色が強い。
+
+### 2026-11-01 — ベンダー変更履歴による日付付き製品更新
+
+**+追加:**
+- GitHub Copilot のローカルサンドボックス GA（2026-10-07）、Cursor Agent SDK GA（2026-10-20）、GitHub Agent Merge、GitHub Agentic Workflows、Microsoft Copilot SDK の移行、VS Code 1.144（すべて 2026-10-28）。
+- Claude Agent SDK Python v0.2.176（2026-10-31）。Claude CLI 2.1.316 を同梱。
+
+出典はリンクされた GitHub Changelog の記事、Cursor の変更履歴、VS Code 1.144 のリリースノートです。Copilot Fusion はインデックス上に表示されていましたが、記事本文は使用していません。
+
+### 2026-10-08 — 9 月 8 日〜10 月 8 日のリフレッシュ、PR バックログレビュー (en/zh/ja)
+
+メンテナンス: **Zijian Ni**。9 月 8 日のパス以降のリリースを扱う増分リフレッシュに加え、
+オープン中のすべての PR をレビューしました。3 つのカタログには現在
+**941 / 941 / 941 件のリスト項目**（以前は 917 件）、**一致する 116 の見出し**、
+**221 行のタイムライン**（新規 17 行）があります。件数はカタログ上の掲載回数であり、固有製品数ではありません。
+
+**+追加 — モデル（一次情報源: ベンダー投稿、モデルページ、API リリースノート）:**
+
+- **OpenAI:** GPT-6 Sol / GPT-6 Luna（9 月 22 日、`gpt-6-sol` $2/$10、`gpt-6-luna` $0.10/$0.50）、
+  GPT-6.1 Sol（9 月 29 日、`gpt-6.1-sol`、1.05M コンテキスト、128K 出力）、Agents API パブリックベータ
+  （9 月 10 日）、DevDay 2026（Dots、ChatGPT Space、Decisions API プレビュー、プラグイン向け MCP events、
+  Pro 500 / Astra Ultrafast）。GPT-6 Astra の項目には有料ティアの API レート制限と
+  Ultrafast ティアを追記。アカウントのアクセス権限を確認するよう求める記述は残している。
+- **Anthropic:** Claude Opus 5.5（9 月 22 日、$4/$20）、Sonnet 5.5（9 月 28 日、$2/$10）、Haiku 5.5
+  （10 月 7 日、プロンプト 100K トークンまで $0.10/$0.50）、Cowork-in-any-conversation（9 月 16 日）。
+  Haiku 4.5 は後継に置換済みと記載。古い「Powered by Opus 4.7」という Claude Code の文言を置換。
+- **Google:** Gemini 4 Argon（9 月 30 日）は **Fairwind Program による限定アクセス**として記録し、
+  一般公開ではない。Gemini 3.8 Live、Gemini 3.8 Flash / Flash-Lite TTS、Nano Banana 2.1。
+- **その他:** Grok 4.7（9 月 21 日）、Mistral Large 4 パブリックプレビュー（10 月 6 日、重みは約束済み、ライセンス
+  未公開）、DeepSeek-V4.1-Flash（9 月 10 日、MIT 重み、V4-Flash API 名は廃止）、
+  MAI-Transcribe-2-Streaming（10 月 1 日）、MAI-Image-2.6-Flash / Foundry パブリックプレビュー（9 月 4 日）。
+
+**+追加 — エージェント、ツール、安全性、ロボティクス、ベンチマーク:**
+
+- ベンチマーク: AutomationBench（Zapier）、OSWorld 2.0、DeepSWE v1.1 — ローンチ記事のスコアは
+  ベンダー申告であり、変種サブセットは相互に互換でないという注意付き。
+- セキュリティ/ポリシー: Cloudflare Clef / Clef-flash（Apache-2.0 の意思決定モデル）、EU AI Omnibus
+  （Regulation (EU) 2026/1744: Annex III 高リスク → 2027-12-02、Annex I → 2028-08-02）。
+  EUR-Lex はこのパス中に読めなかった（HTTP 429/202）ため、要約は法律事務所の
+  分析に依拠しており、公式テキストと照合する必要がある。
+- Physical AI: Figure Helix 2.5（企業申告の研究結果）。
+- タイムライン: 9 月 10 日〜10 月 7 日の日付付き 17 行（Agents API、DeepSeek V4.1-Flash、Cursor Projects、
+  Gemini 3.8 Live、Cowork、Helix 2.5、Grok 4.7、Opus 5.5、GPT-6 Sol/Luna、Sonnet 5.5、DevDay、
+  Gemini 4 Argon、Copilot computer use、Clef、Mistral Large 4、Haiku 5.5、Codex CLI v0.161.0）。
+
+**~変更 — 助言セクションと表:**
+
+- API コスト表: GPT-5.6 Sol/Terra/Luna を GPT-6.1 Sol / GPT-6 Luna に置換（GPT-5.6 Terra
+  と Luna は料金ページに掲載されなくなった）、Claude Opus/Sonnet/Haiku 5.5、DeepSeek
+  V4.1-Flash、Grok 4.7。ローカルデプロイ表と中国語モデル直接比較表に V4.1-Flash を追加。
+- モデル選定、エコシステムの選択、スタックレシピは、後継に置き換わったモデルの代わりに Opus 5.5 / Sonnet 5.5 /
+  GPT-6.1 Sol / GPT-6 Luna / DeepSeek V4.1-Flash を推奨するように変更。
+- `freshness_audit.py`: Claude Opus 5、Sonnet 5、Haiku 4.5、GPT-5.6 Sol/Luna、
+  Grok 4.6、DeepSeek V4-Flash を後継置換済みとして登録し、モデル照合を修正して「Claude Opus 5」が
+  「Claude Opus 5.5」に一致しないようにした。回帰テストを 2 件追加（計 12 件）。
+
+**PR レビュー判断:**
+
+| PR | 貢献者 | 判断と理由 |
+|---|---|---|
+| [#107](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/107) | @om-tajne | PkgDiet を en/zh/ja のエージェントセキュリティに `⚠️ Unverified` 付きで取り込み（MIT、単独メンテナ、レビュー時 5 stars、Spam Guard は他に 1 リストのみと報告）。 |
+| [#110](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/110) | @av | Viktor を en/zh/ja の Enterprise に取り込み。4 リスト（投稿者による PR 差し替えの説明により、5 リストの閾値未満）。採用数値はベンダー公表と明記。 |
+| [#115](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/115) | github-actions | `anthropics/courses` のアーカイブフラグを zh/ja のローカライズ文言付きで取り込み。 |
+| [#104](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/104) | @OlyaTi | オープンのまま: Spam Guard が実行できず（GitHub search 422）、投稿者は並行提出を明かしているが対象を挙げていない。判断前にリストの提示を求めた。 |
+| [#101](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/101), [#102](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/102), [#112](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/112), [#114](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/114), [#116](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/116), [#118](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/118), [#120](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/120), [#121](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/121), [#122](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/122) | various | 5 リスト以上の並行提出ルールにより却下（Spam Guard: 14 日間で 8〜100 件の awesome リスト PR）。該当する実在プロジェクトは確認したが、他リストでのマージはルールを免除しない。 |
+| [#117](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/117) | @jipsa-ai | Hivemeld は品質基準により却下: リポジトリ、独立した採用実績、公開企業情報のいずれもない。 |
+| [#105](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/105), [#108](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/108) | @apakkhalin-sudo | 却下: リスト構造の外に追記された個人ブログ記事（重複 PR）。 |
+
+課題 [#103](https://github.com/Zijian-Ni/awesome-ai-agents-2026/issues/103)（CareClinic MCP）
+と [#113](https://github.com/Zijian-Ni/awesome-ai-agents-2026/issues/113)（CosVoice）は
+品質基準によりクローズしました。独立した採用実績のないベンダー自身の提案でした。
+
+**検証:** 同期、Markdown、鮮度、件数、12 件の回帰テストが通過し、`git diff
+--check` もクリーン。このパスで追加した 45 URL はすべて取得済み: 35 件は HTTP 200/202 を返し、
+10 件の OpenAI/GitHub ページ（自動クライアントをブロックし 403）は調査中に独立したフェッチャーで
+読んだ。完全なローカル `check_links.py` 実行は 1,241 URL を対象とし、552 OK、259 件のバッジ除外、
+**確認済みのデッドリンク 0**、418 件ブロック、12 件の転送エラー — ワークスペースの外向きプロキシは
+CI よりはるかに多くのサイトをブロックするため、週次の Link Check ワークフローが引き続き
+参照実行となる。HTTP 成功は事実の検証ではない。ベンダーのベンチマーク主張は
+再現していない。
+
+### 2026-09-13 — PR レビュー: ContextStream を取り込み、Taskade Genesis は却下 (en/zh/ja)
+
+CONTRIBUTING（品質基準 + 5 リスト以上の並行提出ルール）に照らして、オープン中の受信 PR 2 件をレビューしました。このパス後のカタログ件数は **917 / 917 / 917** のリスト項目（以前は 916）です。英語 README のフッター日付は 2026-09-13 で、これは PR レビューのコミットであり、25 カテゴリ全体のリフレッシュではありません。
+
+**PR レビュー判断:**
+
+| PR | 貢献者 | 判断と理由 |
+|---|---|---|
+| [#98](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/98) | @escott- | ContextStream は実在するホスト型 MCP + MIT の [`contextstream/mcp-server`](https://github.com/contextstream/mcp-server)（レビュー時 43 stars、サイトは HTTP 200、MCP エンドポイントは GET で HTTP 405）。Spam Guard CI は GitHub Search が `author:escott-`（ハイフン付きログイン）を問い合わせられず失敗したもので、大量投稿キャンペーンによるものではない。en/zh/ja のエージェントメモリに `⚠️ Unverified` 付きで手動取り込み（stars が 100 未満で、独立した本番採用は未確認）。PR 本文のマーケティングスローガンは削除。手動取り込みとしてクレジット付きでクローズ。 |
+| [#99](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/99) | @johnxie | https://www.taskade.com/create の Taskade Genesis は実在する製品（HTTP 200）。5 リスト以上の並行提出ルールにより却下: Spam Guard は 14 日間で 26 件の awesome-* PR / 51 件の PR、50 リポジトリに同一タイトルを報告。他リストでのマージはルールを免除しない。 |
+
+**+追加:**
+- **ContextStream**（エージェントメモリ）— Cursor / Claude Code / Codex 向けのホスト型 MCP 共有プロジェクトコンテキスト。MIT サーバー。Unverified。
+
+### 2026-09-08 — 一次情報に基づくカタログ、翻訳、メンテナンスのリフレッシュ (en/zh/ja)
+
+メンテナンス: **Zijian Ni**。3 つのカタログには現在 **916 / 916 / 916 件の
+リスト項目**（このパスの前は 879 件）、**一致する 116 の見出し**、**58 のシナリオ**、
+**8 つの例示スタックレシピ**、**17 のアンチピック**、**204 行のタイムライン**があります。
+件数は履歴や文脈での再掲を含むカタログ掲載回数を示し、
+固有製品数ではありません。25 カテゴリの範囲は CONTRIBUTING のもとで厳選され、
+より広範なモデル探索には公式カタログを案内しており、インターネット上のあらゆる
+チェックポイントや量子化を含むという検証不能な主張はしていません。
+
+**+追加 / ~変更 — モデルと機能:**
+
+- **27 のプロバイダーサブセクション**をすべて見直し、7 つのモデル比較表を 3 言語で再構築。
+  GPT-6 Astra/Astra Pro（組織限定の段階展開で **GA ではない**）、Claude Fable 5.1/Mythos 5.1（異なるアクセス
+  プログラム）、Gemini 3.8 Flash、Muse Spark 1.3、GLM-5.3/Flash、Qwen3.8 の各変種、
+  Sakana Namazu/Fugu、Mistral OCR 4.1 と Shieldstral、Baichuan M4 の研究を
+  追加・修正。
+- 画像/動画/音声/埋め込みの対象を拡大。Ideogram 4.0 と
+  P-Image-Ideogram、Seedream 5 Pro、Muse Voice Transcribe、MAI-Transcribe-2、
+  Lyria 3.5、Stable Audio 3.0、Voyage 4/Code 4/Nano、Qwen の埋め込み/再ランキング、
+  ASR と TTS ファミリーを含む。公式モデルカードとライセンスがアクセスと利用を規定する。
+- コードと重みのライセンス混同を修正（TADA、Ideogram、
+  GLM、Qwen、Gemma を含む）。捏造された公開 Gemini 4/Gauss 2.3 項目を削除。
+  ローカルモデルのメモリ列は、4-bit の理想的な**総重み**ストレージと
+  オーバーヘッドの注意を表示し、アクティブな MoE パラメータから導いたとされる実測 VRAM ではない。
+- 価格/コンテキスト/アクセス境界を更新。GPT-4.5 の ChatGPT 終了を
+  以前の API 停止と区別し、DALL-E 3 の API 退役、Sora アプリ/API のスケジュールも整理。
+
+**+追加 / ~変更 — エージェント、ツール、Physical AI:**
+
+- FastMCP、Deep Agents、OpenSandbox、x402、公式 LangChain の MCP/決済
+  統合リソースを追加。**35 のバージョン付きリリースリンク**を GitHub リリース
+  オブジェクトに照合し、安定版、プレリリース、独立バージョンのパッケージは
+  区別したまま。コーディング、フレームワーク、メモリ、音声、ブラウザの推奨を更新。
+- Flowise その他のアーカイブ済みリポジトリ、Daytona の未メンテナンスの公開
+  コア、OpenHands の現行 Agent Canvas の説明、Basic Memory/Agenta/Mastra の
+  ライセンス、LangSmith/Braintrust のセルフホスト境界を修正。15 の
+  ツール比較表と関連するすべてのシナリオマッピングを再構築。
+- Robotics ER 2 プレビュー、GR00T N1.7、openpi ポリシーファミリー、LeRobot、
+  OpenVLA の歴史的ステータス、Alpamayo 2 Super、Newton、Isaac Lab、Genesis を更新。
+  リリース済みモデルと研究、監督付き運転と自律運転、
+  製造と導入、将来の容量と提供済みインフラを区別。
+- ベンチマーク項目を、データセット/ハーネス/バージョンの境界が分かるように書き直し、
+  Terminal-Bench 4.0 と Science 0.1 を取り込んだ。根拠のないリーダーボード
+  優位性、普遍的なレイテンシ/セキュリティ評価、プライバシー/コンプライアンス保証、
+  根拠のないインシデント主張を削除。Article 50 は欧州委員会の具体的な
+  ガイダンスにリンクし、役割ごとの範囲と例外を認める。
+- Clickyy を Start Here から Computer Use へ移動。正規リポジトリの
+  リダイレクトと AP2 バッジを修正し、現在の成長根拠のない古い New/Updated タグと Hot タグを廃止。
+  出典付きの 8 月 26 日〜9 月 8 日のタイムライン 17 マイルストーンを追加し、
+  欠落した翻訳と時系列を修復。根拠のないローンチ記事は検証済みの
+  歴史記録に変えるのではなく削除した。
+
+**PR レビュー判断 — 現行ルールと過去ログの適用:**
+
+| PR | 貢献者 | 判断と理由 |
+|---|---|---|
+| [#91](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/91) | @Avraham-K | Cog Depot を en/zh/ja に Unverified ステータスで手動取り込み。MIT クライアントと仲介手数料エスクローを、マーケットプレイスの取引保証と区別。 |
+| [#92](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/92) | @mahirhir | Tracefold は 5 リスト以上の並行提出ルールにより却下。実装の実在は確認したが、独立した採用実績は未確認。 |
+| [#93](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/93) | github-actions | 古い英語の日付バッジパッチは置換済み。Flowise のアーカイブ所見を全言語に取り込み。 |
+| [#95](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/95) | @KongFangXun | sofagent は並行提出ルールにより却下。コミット時の差分監査では一般的なインジェクション防止を立証できない。 |
+| [#96](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/96) | @GitSerge-crypto | AOTrust を en/zh/ja に Unverified ステータスで手動取り込み。署名済みハッシュ/タイムスタンプの領収書は内容の正しさやサービス保証を立証しない。 |
+| [#97](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/97) | @InsightFactoryAPP | YYLO の実在する CLI と丁寧な翻訳は確認したが、並行提出ルールにより却下。他リストでのマージはルールを免除しない。 |
+
+**メンテナンスと検証:**
+
+- TOC アンカーを含む件数や、絵文字を含むセクションを数え落とした件数を修正。以前の
+  910+ バッジは実際の 879 エントリと不整合だった。現在の 910+ バッジは、実際の
+  916 のカタログ掲載回数を正しく切り捨てている。
+- 同期は箇条書きだけでなく、表の行/ソース順序とシナリオ件数も確認するように。
+  欠落していた翻訳済み比較/タイムライン/アンチピック行を修正し、セルに URL が
+  ない場合でもレシピ構成要素を同期。Markdown アンカーは実在する見出しを
+  参照する必要があり、捏造された重複アンカーのサフィックスは通らなくなった。
+- HTTP チェックは TLS 検証を保持し、HEAD の失敗を GET で確認して
+  404/410、アクセスブロック、転送エラーを区別する。ベンダー一律除外と
+  失敗リクエストの成功扱いを削除。週次 CI は完全なレポートを保持し、
+  確認済みの壊れたリンクについて 1 件の issue を更新する。
+- 月次のステータス自動化は、全言語で確認済みのアーカイブをフラグし、
+  カレンダーだけでコンテンツレビュー日を進めることはない。リポジトリメタデータ
+  検索から GitHub の製品ルートを除外。永続的なメンテナンス
+  手順とコントリビューションガイドを更新し、回帰チェックを 10 件追加。
+- ローカル同期、Markdown、鮮度レジストリ、件数、10 件の回帰チェックが通過。
+  GitHub の Markdown API は 3 ファイルすべてをセクションサイズのチャンクで描画する
+  （ファイル全体 API には 400 KB の上限がある）: 各 28 表、116 見出し。
+  最終的な HTTP 証拠は **1,207 URL: 成功 876、バッジ/分析の除外 257、
+  確認済みデッドリンク 0、ブロック 68、転送/TLS 失敗 6** を対象とする。
+  ブロック/エラーの URL は未検証のまま。HTTP 成功は事実の検証ではない。
+  ベンダーベンチマークの独立再現、有料権利のテスト、保持した歴史的/
+  マーケティング主張の再認定は、このパスでは行っていない。
+
+### 2026-08-25 — 全リストのメンテナンスパス: 8 月 15〜25 日の波、PR レビュー、古いピンのスイープ (en/zh/ja)
+
+前回の実行から 10 日後の、カテゴリ別の完全リフレッシュ。3 つの並行
+調査パス（ツール/フレームワーク、基盤/マルチモーダルモデル、Physical AI +
+中国エコシステム）と 1 回の PR レビューを実施し、それぞれ取得した一次
+情報源（`fetch-verify.sh`、`gh api`、Hugging Face API、Unitree IPO の Eastmoney F10 上場
+メタデータ）と照合した。エントリ件数は現在 en/zh/ja で **879 / 879 / 879**。
+`sync_audit.py`、`check_markdown.py`、`refresh_counts.py` はすべてクリーン
+（ナビ表とバッジの件数はファイル自体から再計算: 基盤
+モデル 205+→215+、マルチモーダル 45+→50+、エージェントメモリ 20+→25+、エージェント経済
+7+→8+、ブラウザと Web エージェント 15+→20+、合計 Resources バッジ 880+→910+）。
+
+**レビューした PR:**
+- PR #85（`evandempsey:add-kolega-code`）— spam-guard は 14 日間で awesome リスト全体に
+  24 件以上の同一提出を検知したが、基盤プロジェクトは実在する
+  （Apache-2.0 と主張、PyPI 月間約 10.5k ダウンロード）。独立に検証したところ、
+  ライセンスの主張は**誤り**と判明（実際は BSL 1.1、Change Date
+  2030-08-12）。3 言語すべてに修正したライセンスと `⚠️ Unverified` タグ付きで
+  手動取り込みし、クレジット付きで PR をクローズ
+  （そのままマージすると zh/ja が飛ばされ、誤ったライセンスが残っていた）。
+
+**+追加（11 エントリ + CHANGELOG のみの修正 1 件）:**
+- **OpenBot**（CopilotKit、8 月 17 日）— セルフホスト型 AG-UI コワーカープラットフォーム。
+- **Cumora**（8 月 17 日）— AI チームメイトとのクロスプラットフォームのチームチャット。BYOA で
+  ローカルの Claude Code/Codex/Grok Build/Cursor に対応。
+- **macOS Harness**（Browser Use、8 月 17 日）— macOS 向けの
+  最も薄い公式 computer-use ハーネス。
+- **Cursor Origin**（8 月 17 日）— Cursor 内のエージェント規模の git ホスティング。8 月 19 日の Cloud Agent
+  サブスクリプション/`/goal`/VM 分離サブエージェント更新とあわせて、
+  既存の Cursor 項目に統合。
+- **GitHub Copilot in Slack + Microsoft Teams**（8 月 21 日）— `@GitHub` 経由の
+  共有クラウドエージェントセッション。
+- **The New MCP Roadmap**（8 月 22 日）— `2026-07-28` 以降の
+  コアメンテナによる優先事項。
+- **DeepSeek-V4-Flash-Vision-Exp** の Files API 注記、**Agno v3.0.0** の破壊的
+  リリース、**Dify 1.17.0**（E2B サンドボックス、Skill マネージャー）、**OpenWiki**
+  （LangChain、15K+ stars、8 月 25 日に自己修正メモリ）— これまで
+  リストに完全に欠けていた。
+- **MiniMax H3**（2026 年 7 月、オープンウェイトの omni 動画+音声）と
+  **MiniMax-H3-Fun-Controlnet-Union**（8 月 24 日、Alibaba PAI）— H3 は MiniMax の動画
+  フラッグシップとして Hailuo 2.3 を置き換え、基盤モデル、動画生成、
+  中国エコシステムの各セクションに反映。
+- **MiniMax Music 3.0**（8 月 13 日、オープンウェイト、5 分の楽曲）— フラッグシップとして
+  Music 2.6 を置き換え。
+- **MAI-Code-1.1-Flash**（8 月 11 日）、**MAI-Image-2.6**（8 月 10 日、8 月 18 日までに編集で Arena #2→#3）、
+  **MAI-Cyber-1-Flash**（8 月 13 日）— 前回のカットオフ前に出荷されたが
+  一度も追加されていなかった Microsoft MAI の 3 モデル。
+- **Waymo**: Houston の待機リストを削除（8 月 20 日）、車載コンピュートの初公開
+  （専用設計の 5nm センサーフュージョン ASIC を含む、8 月 20 日）、
+  ミュンヘン/ドイツ市場参入の発表（8 月 25 日）— 既存の
+  Waymo 項目に統合。
+- **Unitree Shanghai IPO** — 曖昧な「2026 年 8 月」のプレースホルダーを、
+  上海証券取引所の再掲 + Eastmoney F10 で検証した上場事実に置換: 8 月 19 日上場
+  （ブックビルディング 8 月 10 日）、STAR Market の 688836、40.45M 株を
+  RMB 150.80 で、調達額約 RMB 6.10B、FY2025 売上 RMB 1.70B / 純利益
+  RMB 278M。
+
+**~変更（古いピンのスイープ、8 月 15 日→25 日）:**
+- **GPT-5.6 Sol の価格**: API 定価を **$4/$20** に値下げ（8 月 21 日、プロモは少なくとも
+  2026 年 11 月 21 日まで）— 基盤モデル項目、コスト表、
+  モデル選定ガイドで修正。長文コンテキストの 2 倍/1.5 倍割増の注記も追加。
+- **gpt-image-2**: 8 月 20 日の透明背景プレビューを追加
+  （`background=transparent`、png/webp のみ）。
+- **Gemini 3.5 Pro の「未リリース」** の基準日を 8 月 13 日 → 8 月 25 日に更新
+  （未リリースのまま、Google は依然 Gemini 4 を学習中）。
+- **DeepSeek V4-Flash のシナリオガイドのピン**: ピークにもオフピークにも合わない
+  **$0.14/$0.28** の数値を引用していた — 実際のオフピーク料金
+  （$0.22/$0.66、$0.44/$1.32 のピークの半額）に修正し、
+  スケジューリングのヒントを追加。
+- 「最高の中国語サポート」シナリオガイドのピンで **Qwen3.7-Max → Qwen3.8-Max** —
+  3.8-Max（8 月 3 日ローンチ）はすでに基盤モデルにあったが、
+  ガイドは置き換え済みの 3.7 系を指したままだった。
+- バージョンピンを更新: Claude Code 2.1.233→2.1.245、Codex CLI
+  0.147.0→0.149.1、goose 1.46.0→1.47.0、Google ADK 2.7.0→2.7.1、Pydantic AI
+  2.31.0→2.34.0、Mastra 1.59.0→1.61.0、CrewAI 1.15.16→1.15.17、Microsoft
+  Agent Framework 1.14.0→python-1.15.0/dotnet-1.19.0、OpenAI Agents SDK
+  0.21.0→0.22.0、OpenHands（v1.15.0 の注記を追加）、OpenClaw（
+  v2026.7.1-2 安定版に加えて v2026.8.1-beta.3 プレビューの注記を追加）。
+- 価格表の「再確認」日とソース注記の日付を
+  2026-08-15→2026-08-25 に更新。フッター/バッジの「Last Updated」と「Resources」を
+  2026 年 8 月 25 日 / 910+ に更新。
+
+**調査成果物**（コミット対象外、内部利用のみ）: ツール/フレームワーク、基盤/マルチモーダルモデル、
+Physical AI + 中国エコシステムを扱う 8 月 15〜25 日の 3 つのサブエージェント
+調査レポート。各主張について取得した一次情報源を
+引用している。
+
+---
+
+### 2026-08-15 — 全リストのメンテナンスパス: 8 月 8〜15 日の波、価格改定、古い主張のスイープ (en/zh/ja)
+
+前回の実行から 3 日後の、カテゴリ別の完全リフレッシュ。すべての
+以下の追加と修正は、取得した一次情報源（ベンダーブログ、公式ドキュメント/料金ページ、
+PyPI/npm/HF API、または一次情報が取得をブロックする場合は独立した
+信頼できる 2 つの媒体）と照合して検証した。エントリ件数は現在
+en/zh/ja で **853 / 853 / 853**。`sync_audit.py` と `check_markdown.py` は
+クリーン。
+
+**+追加（15 エントリ + タイムライン 11 行 + 論文 2 本）:**
+- **Grok 4.6**（8 月 12 日）— SpaceXAI の長時間エージェント向け新フラッグシップ。
+  AA Intelligence Index で GPT-5.6 Sol と同等、Cursor の新デフォルト、
+  8 月 14 日から GitHub Copilot でも利用可能。加えて **Grok Bot**（8 月 11 日アーリーベータ）と
+  **Grok Imagine Image 2.0**（8 月 7 日、T2I と編集で Arena #2）。
+- **Gemini 3.7 Flash**（8 月 13 日）— Google の新しい主力モデル。$0.75/$3.75 の
+  導入価格を 2026 年 12 月 31 日まで提供。3.5 Pro が未リリースのまま出荷され、
+  Google は Gemini 4 を学習中と確認している。
+- **GLM-5.3**（8 月 14 日）— Zhipu が最強と主張するオープンウェイトのコーディングモデル。
+  ポストトレーニングだけで GLM-5.2 から +50%。重みはセキュリティレビューの
+  約 2 週間後（ベンダー主張であることを明記）。
+- **Qwen3.8-27B**（8 月 14 日）— HF 上の Apache-2.0 マルチモーダルオープンウェイト。予定どおり
+  出荷。Qwen3.8-Max の完全な重み（`Qwen/Qwen3.8-2.4T-A95B`）も記載。
+- **DeepSeek-V4-Pro-0813 GA**（8 月 13 日）— Responses API 対応、推論
+  エフォートレベル、Expert Mode。
+- **Claude のテキスト透かし + コンテンツクレデンシャル**（8 月 14 日）— EU AI Act 準拠のための SynthID-Text +
+  C2PA。
+- **Muse Spark 1.2 + Muse Code ベータ**（8 月 5 日）、**Amazon Bedrock AgentCore
+  Runtime Instances GA**（8 月 6 日、14 日間セッション）、**UK AISI の封じ込め
+  インシデント INC-2026-07-28-01**（8 月 5 日開示）、**Unitree Shanghai IPO**、
+  **Waymo の 18 郡 CPUC 承認**（8 月 14 日）、**Pony.ai × Uber Europe**（8 月 14 日、
+  2,000 台以上のロボタクシー）、論文 **ComBodied Agents** と **Co-Evolution in Agentic
+  Systems**。タイムラインを 8 月 3 日 → 8 月 14 日に延伸。
+
+**~変更（価格）:**
+- **Claude Sonnet 5 の $2/$10 が恒久化**（8 月 10 日）— 9 月 1 日の $3/$15
+  値上げは中止。項目、コスト表、シナリオガイドで修正。
+- **DeepSeek の段階料金を 8 月 16 日 16:00 UTC から** — 定額料金は終了。
+  ピーク/オフピーク（オフピークは 50% 安）で実質的に大幅な値上げ。
+  「価格は定額」というソース注記を書き直し。
+- **GPT-5.6 Terra $2/$12、Luna $0.20/$1.20**（現在の OpenAI 料金
+  ページによる。表は以前 $2.50/$15 と $1/$6 と記載していた）。
+- Gemini 3.6 Flash / 3.5 Flash-Lite の価格を公式ページから補完。
+
+**~変更（古い主張と修正）:**
+- OpenAI は **Astra の開発を減速**（8 月 7 日）。「Critical」なサイバー能力の可能性が
+  理由で、ホワイトハウスに通知。
+- **Gemini 3.5 Pro** は 8 月 13 日時点でも未リリース。Google は
+  その去就を語らず、Gemini 4 を学習中。
+- **Manus の所有権が解決**（8 月 11 日）: Meta が 20 億ドルの買収を撤回し、
+  独立運営を再開。「係争中/未解決」という表現を 3 か所すべてで
+  置換。
+- **Hermes Agent v2026.8.3 と Superpowers v6.2.0 は存在しなかった** — 実際の
+  最新リリース（v0.19.0「2026.7.20」と v5.1.0）にリポジトリのリリースページから
+  修正。**Embabel の「1.0 GA」も同様に根拠なし** — 最新タグは
+  v0.5.0 プレリリース。項目とタイムライン行を書き直し。
+- **DYNA-2** はロボット経験で学習したと誤記されていた — 100 万時間以上の
+  エゴセントリックな*人間*動画と、人間からロボットへの転移則に修正。
+- Cloudflare Agents Week の項目を実際の日別発表日に再設定
+  （Wallets 8 月 4 日、WriteGuard 8 月 5 日プライベートベータ、WebMCP + Kitesurf 8 月 6 日）。
+- リブランド完了に伴い xAI セクションを **xAI / SpaceXAI (Grok)** に改名。
+  Grok 4.5 の EU 主張を、実際の 7 月 17 日の API コンソール提供に置換。
+- Kimi K2.5 のサンセット文言を更新（5 月 25 日終了、完全サンセットは 8 月 31 日）。
+- ⚠️ Unverified の留保を一次検証後に**削除**: Perplexity PC
+  for Windows（実際の URL を発見、重複項目を統合して −1）、Seedance 2.5
+  （一次情報は seed.bytedance.com。Jimeng AI/Doubao Pro であり「Dreamina」ではない）、
+  Grok Voice Think Fast 2.0、SeedRealtime（404 URL を置換、未確認の
+  「3 億ユーザー / 約 50% ペーシング」の数値は削除）。
+- スタック全体のバージョンピンを更新: Claude Code 2.1.233、Codex CLI
+  0.147.0、goose 1.46.0、AG2 1.0.2（ベータ脱出）、Google ADK 2.7.0、
+  Pydantic AI 2.31.0、Mastra 1.59.0、Agno 2.9.0、CrewAI 1.15.16、MAF 1.14.0、
+  OpenAI Agents SDK 0.21.0、Agent Skills 0.6.7、Koog artifact 1.1.1、
+  Pi v0.84.2、Aider「最終リリース 2026 年 2 月」（誤って「2025 年 8 月」と記載）。
+- star 数: Browser Use 92K→109K（3 か所）、A2A 25K+、Hermes/Superpowers
+  を更新。Kimi K3 の star バッジを実際の `MoonshotAI/Kimi-K3` に再指定。
+- ⚡ タグは 14 日ルールで失効（Gemini 3.6 Flash、Inkling-Small、
+  Kimi K3 重み、FLUX 3、V4-Flash-0731、Milvus 3.0、Devin Stacked PRs、
+  Cursor iPad、τ²-bench、ElevenLabs Series D — 実際の 2 月 4 日
+  クローズ日に再設定）し、該当するものに再付与（Claude Code、goose、Cursor、Amp、Waymo、
+  Tesla FSD 2026.21.6…）。
+- ヘッダー/フッターを更新: Last Updated 8 月 15 日、Resources 850+、最新
+  追加「2026 年 8 月」。
+
+**意図的に未追加:** Qwen3.8-Max の重み公開は HF 組織の一覧でのみ言及（モデル別 API はゲート付き）。
+Cognition の 400 億ドル調達は「報道」と記載（二次ダイジェストのみ）。Seedance 2.5 の API 価格
+（二次情報源が矛盾し、ByteDance のレートカードなし）。「Meta が Muse Video の
+展開を一時停止」という主張（一次情報なし）。CNBC の Unitree 評価額は
+見出しのみからの引用。
+
+### 2026-07-30 (d) — 7 月下旬のエコシステムパス: Cosmos 3、ElevenLabs、Browser Use の一次情報アップグレード
+
+残りのカテゴリ別調査リードを処理し、それぞれを
+執筆前に一次情報のページで確認した。ハイライトは、既存項目が
+二次報道に基づいており、ベンダー自身が公開した内容より薄いか曖昧だった
+箇所である。
+
+- **NVIDIA Cosmos 3** — 項目は Axios のニュースまとめを引用し、「単なるテキストではなく
+  物理と空間幾何で学習」とだけ説明されていた。
+  [NVIDIA 自身の発表](https://blogs.nvidia.com/blog/cosmos-3-physical-ai-open-world-foundation-model/)に
+  リンクし、そこから書き直した: 視覚推論 + マルチモーダル生成 +
+  行動予測を統合。VANTAGE-Bench と TAR トラフィック異常検知チャレンジで
+  上位のオープン VLM と報告され、世界生成では Physics-IQ / R-Bench / PAI-Bench を
+  リード。**完全に欠けていたライセンスを追加** — Linux
+  Foundation **OpenMDW 1.1**。重み、アーキテクチャ、ドキュメント、データセット、ベンチマーク、コードを
+  カバーする単一のモデル中心ライセンス。さらに **Cosmos 3 Edge**
+  （4B、オンデバイス）と **Cosmos Coalition**（FANUC、Fujitsu、Sony Group）を追加。
+- **ElevenLabs** — **$11B 評価額での $500M シリーズ D** と
+  **$500M ARR** のマイルストーンを追加。いずれもベンダー自身のブログインデックスによるもので、
+  新規投資家に BlackRock と NVIDIA が名を連ねる。
+- **Browser Use** — バージョンをリリース API に基づき **v0.13.7（2026 年 7 月 27 日）**
+  と記載。
+
+### 意図的に未追加
+調査した項目のおよそ 3 分の 1 は、一次情報源がないため除外した。
+例: OpenAI エージェントのゼロデイ第三者侵害という主張（公式開示なし、
+フォーラム/ニュースレターの噂のみ）、アグリゲーターの要約にしか現れない
+複数の大型資金調達、Medium の投稿を出典とする電話エージェントサービス、
+各種ベンチマークのリーダー主張。「LangGraph v1.3.14」という報道は、
+リリース API が最新を **1.2.10** と返すため却下 — リストは API で
+検証した数値を維持する。
+
+調査内の 2 つの主張は、この実行の以前にすでに集めた証拠と矛盾したため
+**伝播させなかった**: Claude Fable 5 / Mythos Preview が未確認の製品名である
+という点（Anthropic 自身の料金ドキュメントに記載されている）、および
+Claude Opus 4.8 が存在しないかもしれないという点（Anthropic の料金ページに
+レガシーティアとして掲載されている）。
+
+---
+
+### 2026-07-30 (c) — フォローアップ: ライセンス修正、未出荷の重みのフラグ、Qwen3-Embedding の追加
+
+ローカルモデル/埋め込み調査の 2 回目のパス。調査要約を信頼するのではなく、
+残りの各リードを Hugging Face API と直接照合して確認した
+うえで実施。
+
+- **MiniMax M3 は MIT と表示されていた — そうではない。** モデルカードは
+  `license: other` と `license_name: minimax-community` を宣言しており、つまり
+  独自のコミュニティライセンス。en/zh/ja で修正し、実際の重みパス
+  （`MiniMaxAI/MiniMax-M3`、82 ファイル、ゲートなし）と、SWE-bench Pro の数値に関する
+  ベンチマーク注意へのポインタを追加。これはこの実行で見つかった 3 件目の
+  ライセンス誤表示（Kimi K3 と Gemma に続く）。「オープンウェイト」を確認せずに
+  「MIT/Apache」と書く事例が続いていた。
+- **Inkling-Small は発表済みだが未出荷。** 「12B アクティブパラメータ」の
+  利用可能なモデルとして普通に掲載されていた。検証: `thinkingmachines` の
+  HF 組織には `Inkling` と `Inkling-NVFP4` しかなく、**`Inkling-Small` リポジトリは
+  存在しない**。公式 Inkling ページには 975B/41B 構成のみが掲載されている。
+  現在は 🧪 タグと「重みは未公開」の明示的な注記付き。報告された約 276B/12B の
+  数値は含めるが、事実として述べるのではなく未確認として
+  明記。
+- **+ Qwen3-Embedding-8B / -4B / -0.6B** を埋め込みモデル表に追加
+  （すべて Apache-2.0、HF で検証済み、`-0.6B` は 1,000 万ダウンロード超）。表は以前、
+  プロプライエタリ API と BGE-M3/Jina/Nomic のみで、
+  最も強力なセルフホスト可能な多言語オプションが完全に欠けていた。
+  **2026-07-30 時点で OpenAI の `text-embedding-4` は存在しない**旨の注記を追加。
+- **+ MiniMax-M3** の行をローカルデプロイ表に追加。推測値ではなく、
+  「総パラメータ数は非公開」という正直なセル。
+
+この調査のベンチマークリーダー数値は**記載しなかった**: 同じ
+スイートでも情報源ごとに 3 つの異なるリーダーが報告され、いずれも
+一次リーダーボードに紐付かなかった。新しいベンチマーク注意ブロックはそのためにある。
+
+---
+
+## 2026-07-30 (b) — 推奨の鮮度を全面改訂: 古い助言の一掃、捏造項目の削除、検証済み価格/ローカルモデルの再構築、新しい監査ゲート 2 つ
+
+この実行は、既存チェックが盲目だった失敗モードを狙った。`sync_audit.py` は
+en/zh/ja の構造を、`check_markdown.py` は構文を守るが、
+読者に**今日何を使うべきか**を示すセクションが現在のモデルを名指ししているかは
+誰も守っていなかった。実際、そうではなかった。モデル選定セクションはまだ
+「Claude Opus 4.7 (/think xhigh)」と「Gemini 2.5 Pro — 2M context」で始まっていた —
+一方は 2 世代前のモデル、もう一方は実在しなかったコンテキストウィンドウ。
+
+### 🚨 削除 — 捏造項目
+- **「Llama 5」（600B+、2026 年 4 月 8 日）は存在せず、削除した。** AI ニュース
+  アグリゲーターに広く繰り返され、LLM 検索の要約も自信を持って断言していたため、
+  混入した。検証: `meta-llama` の Hugging Face 組織には
+  **いかなる Llama-5 の重みも存在しない**（Llama ファミリーの最新アップロードは
+  Llama-4-Maverick、2025-05-22。その作者で `Llama-5` を検索すると 0 件）。
+  Wikipedia の Llama 記事は「最新版は 2025 年 4 月リリースの Llama 4」と述べ、
+  **Muse Spark が 2026 年 4 月に Llama 系を置き換えた**としている。この枠には
+  黙って削除するのではなく、明示的な ❌ 反証ノートを置き、
+  他の場所で読んだ次のコントリビューターが主張を再追加しないようにした。
+  対応するアンチピック行は、未リリースのフラッグシップに一般に
+  依存することへの警告も追加。
+
+### ~ 一次情報源に照らした修正
+- **API コスト表を再構築**（`platform.claude.com/docs/en/about-claude/pricing` と
+  `developers.openai.com/api/docs/pricing.md` から）。Opus 5、Fable 5、GPT-5.5、
+  GPT-Realtime-2.1、DeepSeek V4-Pro を追加。Max Output 列を追加。
+- **Claude Haiku 4.5 は 1M コンテキストと記載されていた — 実際は 200K。** 表と
+  モデル選定で修正。
+- **Gemini 2.5 Pro のコンテキストウィンドウは 1M であり、2M ではない**（3 言語すべて）。
+  2M という数値は未リリースの Gemini 3.5 Pro のもの。`freshness_audit.py` は
+  これが再発するとビルドを失敗させるように。
+- **o3 の退役日を正しく分離**: ChatGPT からは 2026-08-26 に外れるが、
+  `o3-2025-04-16` / `o3-pro-2025-06-10` の **API スナップショットは 2026-12-11 に削除**
+  （OpenAI の非推奨ページによる。代替は `gpt-5.6-sol`）。
+- **GPT-Live-1 は ChatGPT 専用と明確化** — 実在する（[OpenAI、7 月 8 日](https://openai.com/index/introducing-gpt-live)）
+  が、`gpt-live-1` API モデルは存在しない。`gpt-realtime-2.1` と
+  `gpt-live-transcribe` がプログラム用の経路。
+- **DeepSeek V4 の料金は定額と再確認**（ピーク/オフピークなし）。公式料金ページから
+  直接確認し、キャッシュヒット率はキャッシュミスの約 2%。
+- **Grok 4.5 を再確認**。500K コンテキスト、$2/$6（`docs.x.ai/docs/models` による）。
+
+### ~ 検証済みの HF パスでローカルデプロイ表を再構築
+すべての行に**正確な Hugging Face リポジトリ ID**、ライセンス、
+総/アクティブパラメータの別列を持たせ、2026-07-30 に HF API で確認した。
+- **「Gemma 4 27B」は存在しない**ため削除 — 実際の Gemma 4 系は
+  E2B / E4B / 12B / 26B-A4B / 31B。
+- **Mistral Small 4 は 6B アクティブの 119B MoE** であり「24B dense」ではない。正しい ID は
+  `mistralai/Mistral-Small-4-119B-2603`。
+- **Qwen3.6-35B-A3B を追加** — 3B アクティブパラメータで、GB あたりの品質が最高の
+  ローカル選択肢であり、完全に欠けていた。
+- Inkling、DeepSeek V4-Flash/Pro、Kimi K3 の行を正直な VRAM ティア付きで追加し、
+  MoE の「4 GB に収まる」という主張は*オフロード込みで収まる*意味だと注記。
+- **ライセンスを修正**: Kimi K3 は収益閾値付きの独自非 OSI ライセンス、Gemma は
+  Gemma Terms of Use のもと。いずれも Apache/MIT ではない。
+
+### + 追加
+- **[Gemini 3.6 Flash](https://github.com/google-gemini/cookbook)** と
+  **[Gemini 3.5 Flash-Lite](https://github.com/google-gemini/cookbook)**（いずれも
+  2026 年 7 月 21 日）— **どちらもまったく掲載されていなかった。** 公式 Gemini cookbook の
+  コミット「Add Gemini 3.6 Flash & Gemini 3.5 Flash-Lite」と、クイックスタート内の
+  `gemini-3.6-flash` / `gemini-3.5-flash-lite` ID で一次情報を確認。
+  3.6 Flash はエージェント/マルチモーダル作業で 3.5 Flash より強く、*しかも安価*。
+  3.5 Flash-Lite は現在最も安い Gemini ティア。
+- **[Gemini 3.1 Pro](https://deepmind.google/technologies/gemini/)** を独立項目として追加。
+  無料ティアなしの `-preview` と明記。
+- **[Pydantic AI](https://github.com/pydantic/pydantic-ai)** v2.21.0 — 主要フレームワークだが
+  **フレームワークセクションに完全に欠けていた**。
+- **ベンチマークとリーダーボードの冒頭にベンチマーク読解ガイド**を追加。(a) 3 つの
+  信頼できるトラッカーが同じ日に 3 つの異なる SWE-bench Verified リーダーを
+  約 8 ポイント差で示したこと、(b) **SWE-bench Pro は汚染されている** — OpenAI の
+  2026-07-08 の監査で、731 の公開タスクの約 27%（AI レビュアー）から約 34%
+  （人間のエンジニア）が欠陥ありと判明し、推奨を撤回した — こと、(c) 90 年代中盤の
+  飽和により 1 ポイント未満の差は無意味であること。SWE-bench Pro の項目自体にも
+  警告をインラインで記載。
+- LangGraph（1.2.10）、**CrewAI（1.15.9、7 月 30 日 — リストは 1.14.6 と記載）**、
+  Mastra（`@mastra/core@1.53.0`）、Google ADK（v2.5.0）のバージョン表記を
+  GitHub releases API から更新。
+
+### 🔧 ツール — 新しいゲート 2 つ、いずれも CI に接続
+- **`scripts/freshness_audit.py`** — 助言セクションが後継置換済みモデルを
+  推奨すると失敗し、繰り返し発生する事実の罠（2M/2.5-Pro の混同、Opus 4.7「200K」、
+  Opus の「$15/$75」価格）を検出する。意図的にスコープを意識しており、
+  歴史的セクションと*目録*表は古いモデルを名指ししてよいが、
+  アンチピック行は「使わない」列で名指ししてよく、「代わりに使う」
+  列とすべての散文の助言は現行でなければならない。初回実行で 3 ファイル全体の
+  **134 件の古い推奨**を検出し、現在はゼロ。
+- **`scripts/refresh_counts.py`** — すべての公表件数をファイル自体から
+  再計算して書き換える。ナビ表は実際 43 のフレームワークを「23+」、実際 33 の
+  セキュリティツールを「16+」とし、バッジは実際 812 を「780+」としていた。
+  過少カウントはもっともらしく見えるため誰も気づかない。`--write` で 3 ファイル
+  すべてを修正し、初回実行で **58 件の古い件数**を修正。
+- `.github/workflows/structure-check.yml` はすべての PR と main への push で
+  `sync_audit.py`、`check_markdown.py`、`freshness_audit.py` を実行するように。
+
+### 検証ノート
+主張を一次情報源にたどれない場合は、推測せず**除外した**。
+検索要約が報告したベンチマークリーダー数値のいくつかは、まさにこの理由で
+却下した。この環境では `web_fetch` が SSRF 保護でブロックされる
+（WSL の DNS が公開ホスト名を `fc00::/7` / `198.18.x` にマップする）ため、
+検証は `tools/fetch-verify.sh`（curl + 実際の UA + pandoc、HTTP ステータスを表示）、
+GitHub releases API、Hugging Face models API 経由で行った。
+
+---
+
+## 2026-07-30 — 7 月 30 日のメンテナンス: PR #68/#69/#70、7 月下旬の追加、事実修正、**en/zh/ja の完全なロックステップを回復** + ツール
+
+### PR トリアージ（3 件すべて受理、メンテナによる en/zh/ja 同期付きマージ）
+- **PR #68 — [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench)**（reacher-z、メンテナの所属を開示）— **受理、数値は修正。** 提出された項目は「163 サイトの 283 タスク」としていたが、[arXiv 要旨](https://arxiv.org/abs/2604.08523)は **15 カテゴリ・144 プラットフォームにまたがる 153 の日常オンラインタスク**としており、claw-bench.com の現行リーダーボードは 130 タスク / 63 プラットフォームのスライスを示す。論文の数値と主要結果（Claude Sonnet 4.6 が 33.3%）を付して掲載。実在プロジェクト: 536 stars、Apache-2.0、2026-07-28 push。**エージェント評価とオブザーバビリティ** に追加。
+- **PR #69 — [AICraft](https://github.com/Easlie114514/AICraft)**（easlie114514）— **受理、⚠️ Unverified + 🇨🇳 タグ付き。** 実在リポジトリ（Apache-2.0、Python FastAPI + React 19 + ChromaDB）だが 2026 年 6 月作成で 10 stars、fork 0、単独メンテナのため、同種の新規自己提出と同じ Unverified 扱い。**Computer Use とデスクトップエージェント** に追加。
+- **PR #70 — [Darkmoon](https://github.com/ASCIT31/Dark-Moon)**（Dark-Moon-X）— **受理。** 健全なプロジェクト: 791 stars、132 forks、コントリビューター 8 名、GPL-3.0、2026-07-27 push。投稿者の提案セクション（**エージェントセキュリティ**）を維持し、一行説明をプライバシーゲートウェイ設計（LLM に届く前に実 IP / ホスト / 認証情報 / パスを決定論的プレースホルダーに置換し、ローカルで復元）まで拡張。
+
+### ~ 修正（今回、それぞれを一次情報源と再照合）
+- **MCP 2026-07-28 仕様** — 今後の目標として掲載され、**5 月 21 日のリリース候補記事にリンク**されていた。仕様は [2026 年 7 月 28 日に予定どおり出荷](https://blog.modelcontextprotocol.io/posts/2026-07-28/)され、URL を実際のリリース記事に付け替え、項目をそこから書き直した: ステートレスコア（`initialize` ハンドシェイクなし、プロトコルセッションなし）、保持された双方向ストリームに代わる Multi Round-Trip Requests、`Mcp-Method`/`Mcp-Name` ヘッダールーティング、キャッシュ可能なリスト結果、RFC 9207 発行者検証、DCR → CIMD、Tasks が MCP Apps + EMA とともに拡張として参加、正式な 12 か月の非推奨期間。また、認証変更を「OAuth 2.1 準拠」と誤記した冗長な重複タイムライン行も削除。
+- **Manus AI** — リストはまだ Meta による買収完了を示唆していた。[中国の NDRC は 2026 年 4 月 27 日に約 20 億ドルの買収を阻止](https://www.theguardian.com/world/2026/apr/27/china-blocks-meta-takeover-manus-ai-agent-developer)し、当事者に撤回を命じた。両方の Manus 項目は所有権を係争中/未解決と記述しつつ、manus.im が今も「part of Meta」バナーを表示していること（ライブで確認）を注記。
+- **Kimi K3 のオープンウェイト** — 「2026 年 7 月 27 日（約束）」とされていた。重みは**出荷済み**: [moonshotai/Kimi-K3](https://huggingface.co/moonshotai/Kimi-K3)、ゲートなし、97 safetensors シャード、`lastModified` 2026-07-27、約 99K ダウンロード。仕様も修正 — **総 2.8T / アクティブ 104B**（リストはアクティブ数を欠いていた）、93 層、896 エキスパート（16 選択 + 2 共有）、MoonViT-V2 401M 視覚エンコーダ、QAT による MXFP4 重み + MXFP8 アクティベーション、収益 $20M の MaaS 閾値付き独自 Kimi K3 License。実際の API 価格を [Moonshot 自身のドキュメント](https://platform.kimi.ai/docs/pricing/chat-k3.md)から追加: 100 万トークンあたりキャッシュヒット入力 $0.30 / キャッシュミス入力 $3.00、出力 $15.00、加えて `reasoning_effort` と K3 専用の `tool_choice` / 動的ツールローディング。
+- **DeepSeek V4 の価格** — リストは V4 ローンチが「ピーク/オフピーク API 料金（北京のピーク時間は 2 倍）を導入」と主張していた。[DeepSeek の公式料金ページ](https://api-docs.deepseek.com/quick_start/pricing)は**時間帯別なしの定額単一レート**を示す。両ティアの実際の公表料金（Pro $0.003625/$0.435/$0.87、Flash $0.0028/$0.14/$0.28 / 100 万トークン）に置換し、最大出力 384K と同時実行制限も記載。
+- **Google ADK** — 「v2.0 ベータ（v2.0.0b1、2026 年 4 月）、最新安定版 v1.33」はひどく古かった。現在のリリースは **v2.5.0（2026 年 7 月 16 日）** で、並行する v1.36.x メンテナンス系（v1.36.2、7 月 21 日）がある。GitHub releases API で確認。登場する 2 か所とも修正。
+
+### + 追加（Web 検証済み、en/zh/ja にミラー）
+- **[Anthropic ↔ AMD](https://ir.amd.com/news-events/press-releases/detail/1292/amd-and-anthropic-announce-strategic-partnership-to-deploy-up-to-2-gigawatts-of-amd-instinct-mi450-series-gpus)**（2026 年 7 月 22 日）— 2027 年上半期から AMD Helios ラックで最大 **2 GW** の Instinct MI450/MI455X。AMD は Anthropic に**最大 $5B** を投資。→ 基盤モデル › Anthropic + タイムライン。
+- **[Anthropic のオープンウェイトモデルに対する立場](https://www.anthropic.com/news/position-open-weights-models)**（2026 年 7 月 27 日）— Dario Amodei:「Anthropic はオープンウェイトモデルの禁止を一度も提唱していない。」→ 基盤モデル › Anthropic + タイムライン。
+- **[FLUX 3](https://bfl.ai/blog/flux-3)**（2026 年 7 月 23 日、アーリーアクセス）— Black Forest Labs 初の統合マルチモーダルモデル（画像 + 動画 + 音声 + 行動予測を 1 アーキテクチャに）。20 秒動画とネイティブ同期音声。ベンダー申告の選好率を含め、予備的と明記。→ 画像生成 + タイムライン。
+- **[Reve](https://reve.com/)** — ネイティブ 4K と要素レベルの再レンダリングを備えたレイアウト優先の画像モデル。→ 画像生成。
+- **[Decart Lucy 2.5](https://decart.ai/)**（2026 年 7 月）— Decart の「Live AI」推進を支えるリアルタイム動画/世界変換。→ 動画生成。
+- **[Langfuse v4](https://github.com/langfuse/langfuse/releases/tag/v4.0.0)**（2026 年 7 月 29 日）— 全文検索、モニター & アラート、最大 165 倍高速とされる Observations/Metrics API v2。→ エージェント評価とオブザーバビリティ + タイムライン。
+- **[Milvus 3.0](https://github.com/milvus-io/milvus/releases/tag/v3.0.0)**（2026 年 7 月 29 日タグ）— Parquet/Lance/Iceberg 上のレイクネイティブ External Collections、Storage V3、第一級型としての `TEXT`、マルチベクトル `StructList`。→ RAG とナレッジ + タイムライン。
+- **[Elicit](https://elicit.com/)** — リサーチアシスタント。2026 年 7 月 15 日に公開 [API + MCP サーバー](https://elicit.com/blog/elicit-api)を出荷。→ AI 研究ツール。
+- **[Amp](https://ampcode.com)**（Sourcegraph）— **完全に欠けていた。** サブスクリプションベータ（7 月 18 日）、自己スケジューリングエージェント（7 月 21 日）、Multiplayer 共有スレッド（7 月 22 日）、[イベント駆動 Orbs](https://ampcode.com/news/event-driven-orbs)（7 月 23 日）。→ ターミナル & CLI エージェント。
+- **[ZCode](https://zcode.z.ai)**（ZCode 3.0、2026 年 7 月）— GLM-5.2 向けの Z.ai 公式エージェント型開発環境。→ ターミナル & CLI エージェント。
+- **[RufRoot / CVE-2026-59726](https://hackread.com/rufroot-vulnerability-attackers-hijack-ruflo-login/)** — Ruflo の CVSS 10.0 の未認証 MCP ブリッジが 233 ツールに到達。汚染された **AgentDB** メモリはパッチ後も存続するため、復旧には認証情報のローテーション*と*メモリ監査が必要。→ エージェントセキュリティ + タイムライン。
+- **[Claude Code のシンボリックリンク経由の持ち出し](https://hackread.com/tego-ai-discloses-second-claude-flaw-in-a-week-hidden-link-silently-sends-files-to-attackers/)**（Tego AI、2026 年 7 月 24 日）— `CLAUDE.md` の `@import` がシンボリックリンク経由でプロジェクト外のファイルをプロンプトなしに最初のリクエストへ取り込む。Anthropic は「Informative」としてクローズ。→ エージェントセキュリティ。
+- **[LangChain Retrievers](https://github.com/langchain-ai/langchain)** と 2 つ目の **[DSPy](https://github.com/stanfordnlp/dspy)** 掲載 — これらは zh/ja にしか存在しなかった。EN が上位集合であり続けるよう英語版を追加。
+
+### 🔁 en/zh/ja ロックステップ — ドリフトを解消（最大のもの）
+3 つのファイルは静かに乖離していた。エントリ件数は **795 / 794 / 792** で、12 グループの実質的な構造ドリフトがあったが、現在は **782 / 782 / 782、ドリフトゼロ**で、機械的に検証済み。
+- **zh と ja はクイックナビ表（28 行）全体が欠けていた** — 両方で再構築し、各ファイル自身の翻訳済みアンカーを使用。
+- **ja は「Ecosystem Choices」サブセクション全体が欠けていた** — 追加。
+- **エントリが誤った見出しの下に配置され**、セクション単位で閲覧する読者を静かに誤導していた。約 30 の配置を修正。例: `physical-ai-toolchain` + `PhyAgentOS` が *Physical AI › 基盤モデル* ではなく *ターミナル & CLI エージェント* に、4 つの IDE ツール（Cursor Router、Devin Desktop、JetBrains Rider 2026.2、Android Studio Quail 2）が *自律ソフトウェアエンジニア* に、**9〜11 のヒューマノイドロボット項目が *自動運転* に**、DeepLearning.AI のコースと Agent Hospital 論文が *厳選リスト* に配置されていた。
+- zh/ja のみの古い重複（`Tesla Optimus Gen3 → tesla.com`、より充実した teslarati 出典の項目に置換済み）と、重複した ja の Braintrust 行を削除。
+- 17 セクションでエントリの**順序**を EN に合わせて正規化。
+- zh/ja に欠けていた注目プロジェクト項目を 9 件補完（Google I/O 2026、Alibaba summit、Guaranteed Capacity、JADEPUFFER、Kimi K3、Antigravity 2.0、GPT-5.6 Sol delay）。
+
+### 🔧 追加したツール
+- **`scripts/sync_audit.py`** — 構造ドリフト監査ツール。3 ファイルを位置的に比較し（見出しは翻訳されるため、レベル/順序と翻訳不能な URL で照合）、セクションごとの欠落/余剰/順序違いのエントリをマルチセット比較で報告し、URL の重複は言語間で*非対称*な場合のみフラグする（8 つの OpenAI モデルが `openai.com` を正当に共有するのは問題ないが、同じ URL が 1 言語で 3 回、別言語で 2 回現れるのは問題）。ドリフト時に非ゼロで終了するため、CI ゲートとして使える。
+- **`scripts/check_markdown.py`** — リンクチェッカーでは見つけられないものを検出: 実在する見出しに解決しないページ内アンカー（GitHub のスラッグアルゴリズムを近似）、列数が表と一致しない表の行、不正なエントリ構文、閉じられていないコードフェンス。
+
+### ✅ 実施した検証
+- **新規または再指定の 30/30 URL が HTTP 200 を返す**（個別に確認）。
+- `scripts/sync_audit.py` → *en/zh/ja は完全に同期*（115 見出し、各 782 エントリ）。
+- `scripts/check_markdown.py` → 3 ファイルすべてで*構造的にクリーン*。
+- 掲載 19 プロジェクトのリポジトリ健全性を GitHub API で再確認。本当に静かな 2 件が注目に値する: **explodinggradients/ragas**（最終 push 2026-02-24）と **THUDM/AgentBench**（最終 push 2026-02-08）。それ以外はここ数日以内に push されていた。
+- **意図的に省略:** 「Google Lyria 3.5 / Flow Music」のローンチ報道。複数の二次情報源が述べているが、正規の発表 URL を解決できなかったため、推測で引用せず除外した。また、取得可能な一次情報源なしに届いた主張（FCC のヒューマノイド輸入命令、OpenAI Atlas の停止、Midjourney V8.1 のデフォルト変更）も省略し、次回実行のためにフラグを立て、二次証拠では公開しない。
+
+### ~ 変更
+- **バッジ**（3 ファイルすべて）: Last Updated → 2026 年 7 月 30 日、Resources → 780+、Spam_Audited → 2026-07-30。EN フッターのリソース件数と日付も合わせて更新。
+
+## 2026-07-25 — 7 月 25 日のメンテナンス: Claude Opus 5、Inkling、PR #64/#65（Genesys + Hellomatik）、en/zh/ja 同期、ウェーブ 2 のカテゴリ横断拡張
+
+### PR トリアージ
+- **PR #64 — Genesys (Astrix Labs)** — **受理し手動マージ**。因果グラフメモリエンジン（AGPL-3.0、MCP ネイティブ、13 ツール）。著者申告の LoCoMo スコア 85.55。単独メンテナの自己提出項目のため、プロジェクト慣例に従い ⚠️ Unverified と表示。**エージェントメモリ** セクションに配置。項目は zh-CN と ja に同期し、PR はメンテナマージのコメント付きでクローズ。
+- **PR #65 — Hellomatik** — **受理し手動マージ**。商用 AI エージェントプラットフォーム（WhatsApp/メール/Web、Shopify/Stripe/Sage 連携、チャットから販売への転換率 25〜30% と主張）。💰 Freemium + ⚠️ Unverified と表示。**エンタープライズエージェントプラットフォーム** に配置（元の PR 位置より正確）。項目は zh-CN と ja に同期し、PR はメンテナマージのコメント付きでクローズ。
+
+### + 追加（Web 検証済み、en/zh/ja にミラー）
+- **[Claude Opus 5](https://www.anthropic.com/news/claude-opus-5)**（Anthropic、2026 年 7 月 24 日）— 第 5 世代フラッグシップ。100 万入力/出力トークンあたり $5/$25 で Fable 5 に近い性能、1M コンテキスト、128K 出力、Claude Max のデフォルト、API: `claude-opus-5`。**基盤モデル › Anthropic** と **2026 AI タイムライン** に追加。
+- **[Inkling](https://thinkingmachines.ai/blog/introducing-inkling)**（Thinking Machines Lab / Mira Murati、2026 年 7 月 15 日）— 975B MoE（41B アクティブ）、45T トークンの事前学習、1M コンテキスト、Apache 2.0 オープンウェイト、ネイティブマルチモーダル（テキスト/画像/音声/動画）。Inkling-Small（12B アクティブ）も同時提供。基盤モデル に新しい **Thinking Machines Lab** サブセクションを追加。**2026 AI タイムライン** に追加。
+- **[Genesys](https://github.com/Astrix-Labs/Genesys)**（PR #64）— 因果グラフメモリエンジン。⚠️ Unverified、**エージェントメモリ** に追加。
+- **[Hellomatik](https://hellomatik.com)**（PR #65）— AI エージェントプラットフォーム。💰 Freemium + ⚠️ Unverified、**エンタープライズエージェントプラットフォーム** に追加。
+
+### ~ 変更
+- **2026 AI タイムライン**: 3 言語ファイルすべてに 2 行追加（Inkling 7 月 15 日、Claude Opus 5 7 月 24 日）。注: Grok 4.5、Kimi K3 は 7 月 17 日の監査パスですでに存在。
+- **バッジ**: 3 つの README すべてで Last Updated → 2026 年 7 月 25 日、Resources → 590+、Spam_Audited → 2026-07-25。
+
+### en/zh/ja 同期（ウェーブ 1）
+- 新しい 4 項目（Claude Opus 5、Inkling、Genesys、Hellomatik）がすべて README.md、README.zh-CN.md、README.ja.md に存在。
+- 中国語説明: 自然な技術中国語。日本語説明: 適切なカタカナを用いた標準的な技術日本語。
+
+### + 追加 — ウェーブ 2: カテゴリ横断拡張（en/zh/ja 同期）
+
+**マルチモーダルと生成 AI**
+- **[Qwen-Image-3.0](https://qwenlm.github.io/)**（Alibaba、2026 年 7 月 20 日）— 第 3 世代画像モデル。フォトリアリズム + テキスト描画 + 複数被写体の一貫性。**画像生成** に追加。
+- **[Gemini Omni Flash（動画）](https://deepmind.google/technologies/gemini/)**（Google、2026 年 7 月プレビュー）— 高速なほぼリアルタイムの動画生成。**動画生成** に追加。
+- **ElevenLabs Eleven v3 / ElevenLabs（音声セクション）** — 2026 年 7 月の更新を追記: Music Finetunes API、エージェントごとの感情分析、ネストされた転送、RAG KB クエリ、高速生成。
+
+**エージェントフレームワーク**
+- **Microsoft Agent Framework** — v1.12.1（2026 年 7 月 22 日）の詳細を既存項目に追記。
+- **[ServiceNow Build Agent](https://www.servicenow.com/products/ai-agents/)**（2026 年 7 月 GA）— Cursor/Devin Desktop/Claude Code/GitHub Copilot 向けのクロス IDE AI エージェント。**エージェントフレームワーク** に追加。
+
+**エージェント IDE とビジュアルビルダー**
+- **[Cursor Router](https://cursor.com/)**（2026 年 7 月）— インテリジェントなモデルルーティングシステム（Intelligence/Balance/Cost モード）、Grok 4.5 統合。
+- **Devin Desktop の 2026 年 7 月更新** — GPT-5.6/Claude Opus 5/Claude Fable 5 対応、Devin Outposts、Agentic MapReduce、Poke 買収。
+- **[JetBrains Rider 2026.2](https://www.jetbrains.com/rider/)**（2026 年 7 月 22 日）— AI エージェント知能の強化、GitHub Copilot 統合。
+- **[Android Studio Quail 2](https://developer.android.com/studio)**（2026 年 7 月）— Agent Mode の再設計、メモリリーク検出、AI クラッシュ分析。
+
+**コーディングエージェント**
+- **[ChatGPT Work](https://openai.com/chatgpt/work/)**（OpenAI、2026 年 7 月 9 日）— ファイル/アプリ向けの多段階自律作業エージェント。
+- **[Cursor iOS](https://cursor.com/)**（2026 年 7 月）— iOS 開発向けモバイルアプリ。
+
+**Physical AI と身体性エージェント**
+- 導入段落を更新:「2026 年上半期、ヒューマノイドロボットのスタートアップは世界で記録的な 86 億ドルを調達した。」
+- **[Boston Dynamics Atlas Gen 5](https://www.bostondynamics.com/atlas)**（2026 年）— 第 5 世代 Atlas。複雑さが桁違いに低く、Hyundai + Google DeepMind で導入。
+- **[Figure 03 × BMW](https://www.figure.ai/)**（2026 年 6〜7 月）— Figure 03 を BMW Spartanburg 工場に導入。
+
+**ブラウザと Web エージェント**
+- **[Safari MCP Server](https://developer.apple.com/safari/technology-preview/)**（2026 年 7 月 1 日、Safari Technology Preview 247）— Apple のネイティブなブラウザレベル MCP 統合。ネイティブ MCP サポートを持つ初の主要ブラウザ。
+
+**音声とマルチモーダルエージェント**
+- **[GPT Voice](https://openai.com/)**（OpenAI、2026 年 7 月 23 日）— ChatGPT Work 向け音声インターフェース。GPT-Live ベース。
+
+**パーソナル AI エージェント**
+- **Gemini Spark** — 2026 年 7 月の Pro ティアへの拡張を記載。
+- **[Gemini Notebook](https://notebooklm.google.com/)**（2026 年 7 月）— NotebookLM を改名。コード実行、グラフ生成、出典引用を追加。
+
+**モバイルエージェント**
+- **[iOS 27 Siri AI（プレビュー）](https://www.apple.com/ios/)**（2026 年 7 月プレビュー、2026 年秋 GA）— クロスアプリ文脈、自然言語 Shortcuts、マルチ AI マーケットプレイスを備えた再構築版 Siri。
+- **[EU Android AI 開放性裁定](https://ec.europa.eu/)**（2026 年 7 月 17 日）— EU は Google に対し、2027 年 8 月までに競合 AI へ Android をより深く開放するよう命令。
+
+**エンタープライズエージェントプラットフォーム**
+- **[OpenAI Presence](https://openai.com/)**（2026 年 7 月 22 日）— エンタープライズ向けエージェント導入プラットフォーム。電話サポートの自律解決率 75% と主張。
+
+**エージェント評価とオブザーバビリティ**
+- **[aws-bench](https://github.com/aws-samples/aws-bench)** — AWS 固有タスクで AI エージェントを評価する AWS のオープンソースベンチマーク。
+
+**AI 研究ツール**
+- **[Strands Evals (AWS)](https://github.com/strands-agents/evals)** — エージェントワークフロー向け AWS 評価フレームワーク。Apache-2.0。
+
+**中国 AI エコシステム**
+- **[Kimi K3](https://kimi.moonshot.cn/)**（Moonshot AI、2026 年 7 月 16 日）— 2.8T MoE、7 月 27 日にオープンウェイト。
+- **[Qwen 3.8-Max](https://qwenlm.github.io/)**（Alibaba、2026 年 7 月 19 日プレビュー）— 2.4T MoE プレビュー。
+- **[DeepSeek V4](https://www.deepseek.com/)**（2026 年 7 月）— 1M コンテキスト、段階料金。
+
+**2026 AI タイムライン**
+- 8 行追加: 7 月 17 日（EU 裁定）、7 月 19 日（Qwen 3.8-Max）、7 月 20 日（Qwen-Image-3.0）、7 月 22 日（Grok 4.5 展開 + MAF v1.12.1 + OpenAI Presence）、7 月 23 日（GPT Voice）、7 月 27 日（Kimi K3 オープンウェイト）、7 月 28 日（MCP 仕様）。
+- 7 月 8 日、7 月 9 日の項目はウェーブ 1/以前のパスですでに存在することを確認。重複なし。
+
+### ~ 変更（ウェーブ 2）
+- **バッジ**: 3 つの README すべてで Resources → 610+。
+
+### en/zh/ja 同期（ウェーブ 2）
+- ウェーブ 2 の全項目を README.md、README.zh-CN.md、README.ja.md にミラー。
+- 中国語: 自然な技術中国語、中国ラボの項目には中国国旗絵文字。日本語: 製品名にカタカナを用いた標準的な技術日本語。
+
+### ✓ 検証済み
+- Claude Opus 5: 価格とコンテキストウィンドウを `anthropic.com/news/claude-opus-5` で確認。
+- Inkling: Apache 2.0 ライセンス、Mira Murati の創業、パラメータ数を `thinkingmachines.ai` と Hugging Face モデルカードで確認。
+- Genesys: GitHub リポジトリ `Astrix-Labs/Genesys` が稼働中、AGPL-3.0 ライセンス、MCP ツール数、著者による LoCoMo スコアを確認。
+- Hellomatik: `hellomatik.com` が稼働中、Startupbase の掲載、連携を確認。
+
+## 2026-07-17（2 回目）— 全リスト検証監査: 150 件超の修正、ドリフト解消、en/zh/ja ロックステップ
+
+### 背景
+- すべてのカテゴリを、並行する調査パスにより一次情報源（ベンダーブログ、GitHub リポジトリ、リリースページ、リーダーボード）とエントリ単位で再検証した。今回は**正確性**に焦点を当て、蓄積した捏造/古い主張を修正し、7 月中旬の検証済み追加も行った。
+
+### ~ 修正（主要、すべて en/zh/ja にミラー）
+- **捏造の削除**: CrewAI 1.15.2/1.15.3 と LangGraph v1.2.9（存在しないバージョン）、「Google ADK 2.0 GA」（存在するのは v2.0.0b1 ベータのみ）、「Devin 3.0」（該当リリースなし）、「Genie 4」、「DeepSeek-R2」（🧪 未リリース/噂として表示）、「Hieroglyphic Benchmark」（リーク系ブログスパム、削除）、WebArena の「Muse Spark 69% リーダーボード」という偽の主張、MCP 2026-07-28 の捏造機能（Triggers / Skills-over-MCP）、「Gemini 2.5 Pro + Deep Think 2026 年 6 月 22 日」のタイムライン行（2025 年の出来事）、Samsung/Cursor/CodexCLI の誇張。
+- **ステータス修正**: Claude Fable 5 — 輸出規制が 6 月 30 日に解除され、7 月 1 日にグローバルアクセス復旧（項目は以前「オフライン」のままだった）。PyRIT はアーカイブされていない（microsoft/PyRIT に移動し現役）。Void は一時停止中でアーカイブではない。Roo Code は終了 → Roomote へ軸足を移行。Rasa & AutoGen & FastAgency & Aider & Inflection & Yi-Lightning → 💤。AgentGPT は 2026-01 にアーカイブ（2025-04 ではない）。GPT Engineer は 2026-04、Vanna は 2026-03、Rebuff は 2025-05。Limitless は Meta が買収。Moveworks は ServiceNow が買収（2025 年 12 月 15 日クローズ）。Manus は Meta が買収（約 20 億ドル）。MultiOn は 📦（AGI, Inc. へリダイレクト）。OpenAI Operator → ChatGPT Agent。
+- **リポジトリ移転/改名**: A2A → a2aproject/A2A、Phidata → agno-agi/agno、Firecrawl → firecrawl/firecrawl（AGPL-3.0）、Docling → docling-project、MetaGPT → FoundationAgents、SWE-bench → SWE-bench org、Codegen → codegen-sh/codegen、Vocode → vocode-core、AppAgent → TencentQQGYLab、Cozeloop → coze-loop、Lobe Chat → LobeHub、OpenCode → anomalyco（180K+ stars。アーカイブされた同名プロジェクトを明確化し、後継 Crush を追加）、Kilo Code → kilo.ai（旧リンクは無関係なフィンランドのボートサイト）、Braintrust SDK 分割、NVIDIA Cosmos → cosmos-predict2、Hy3 バッジ/URL。
+- **数値/日付**: GPT-5.6 の価格を OpenAI 料金ページで確認（Sol $5/$30、Terra $2.50/$15、Luna $1/$6、1M コンテキスト）。Kimi K3 $3/$15、K2.6 $0.95。Suno V4 → v5.5、Midjourney V8.1 4 月 14 日、Recraft V4.1、Hailuo 02 → 2.3、ChatGPT Images 2.0 / gpt-image-2 4 月 21 日、Koog 5 月 21 日、Grok Build 5 月 25 日（+ ⚠️ リポジトリ公開報告）、Cursor SDK 4 月 29 日、1X NEO 予約 2025 年 10 月 28 日、Prometheus $12B @ $41B、FSD v13 → v14、ERNIE 5.0 2025 年 11 月 13 日（+ ERNIE 5.1 5 月 8 日）、Command A 2025 年 3 月（+ Command A+ 5 月 20 日）、Nova ファミリー 2025 年 12 月 2 日、ベンチマークリーダーボードを 2026 年 7 月に更新（BenchLM、ARC-AGI-2、OSWorld、Arena、Terminal-Bench 2.0/2.1、GDPval、τ²/τ³、Gartner MQ リーダー、GitHub Copilot を含む）、比較表を更新（コスト表は GPT-5.6 / Sonnet 5 / Opus 4.8 / Fable 5 / Gemini 3.1 Pro を先頭に。日付 → 2026-07-17）。
+- **タグ衛生**: 無効な 🆇 タグをすべて 🇨🇳 に。⚠️ Unverified を初期段階/自己提出の項目（CorpusIQ、Agentage、mcp-gateway、agent-memory、prompt-firewall、AgentGate、WalletPrint、Ontheia、AI Growth Agents）に一貫して適用。Declaration of Intelligence を ⚠️ ドラフトに格下げ（v0.2、署名者少数）。
+- **構造**: 重複項目を統合/削除（OpenAI Agents SDK ×2、E2B ×2、GAIA/GDPval/ALE の重複、Perplexity Computer の重複、表の上にはみ出した Nokia/Alteryx、A2A の下に誤配置された Scout、7 月タイムラインの重複 8 行）。見出し下のセクションタグラインを復元。CC0 ボタンを削除（ライセンスは MIT）。カテゴリ/リソースのバッジを整合（580+）。
+
+### + 追加（検証済み、en/zh/ja にミラー）
+- **モデル**: ChatGPT Work（7 月 9 日）、Leanstral 1.5（7 月 2 日）、Robostral Navigate（7 月 8 日）、Hunyuan Hy3 公式リリース（7 月 6 日、Apache 2.0）、Step 3.7 Flash、ERNIE 5.1、Command A+、Nemotron-Labs-TwoTower、ZCode（Zhipu、7 月 2 日）、Seedance 2.5（6 月 23 日）、HappyHorse 1.1（6 月 23 日、誤った「Tianma」名を置換）。
+- **標準/フレームワーク**: AGENTS.md、goose（Block、AAIF）、Crush、OpenCode（anomalyco）。
+- **コーディング/ベンチマーク**: Devin Security Swarm（7 月 1 日）、Harbor、ARC-AGI-3、Qwen Code。
+- **ブラウザ/音声**: Claude in Chrome、Perplexity Comet、Grok Voice Agent Builder（7 月 1 日）。
+- **Physical AI**: Hyundai が Boston Dynamics を完全買収（評価額約 34 億ドル）、Mitsubishi Motors × Highlanders MOU（7 月 9 日、捏造の「N」命名から修正）。
+- **研究/学習の同等化**: Hugging Face Transformers + DeepLearning.AI Short Courses を EN に追加（zh/ja のみだった）。
+
+### en/zh/ja 同期監査
+- エントリ集合は現在 **3 言語すべてで同一（各 584 の外部リンクエントリ）** — EN の 22 エントリを zh に、24 を ja に補完。zh/ja のみの古い重複（Midjourney V7、Recraft V3）を削除。7 月のタイムラインブロックを 3 言語すべてで同一に書き直し（17 行）。
+
+### ✓ 検証済み
+- 上記のすべての修正は、今回確認した一次情報源（ベンダーブログ / GitHub リポジトリ / リリースページ / リーダーボード）に紐付く。この環境ではローカルのリンクチェッカーが利用できない（ネットワーク制限）。リンクの生存は監査中にフェッチでスポット確認し、CI の lychee が push 時に再確認する。
+
+## 2026-07-02 — PR/issue トリアージ、バッジ更新ワークフローのマージ、アーカイブ済みリポジトリのフラグ、Claude Sonnet 5 + JADEPUFFER の追加（en/zh/ja 同期）
+
+### PR / issue トリアージ
+- **PR #57 — 自動バッジ更新ワークフロー（`.github/workflows/refresh-badges.yml`）** — **マージ**。正当なメンテナンス自動化（cron ベースの star 数バッジ更新）で、スパムフラグなし、単一目的の差分。
+- **PR #55 — cv.cm/v の掲載** — **クローズ**。spam-guard は同一の `cv.cm/v` 提出が 14 日以内に 8 つの awesome-* リストで開かれたと検出 — [コントリビューションガイドライン](CONTRIBUTING.md#-quality-gate--what-gets-in)に照らすと自己宣伝の大量投稿パターンで、製品自体の正当性とは独立。
+- **PR #54 — AgentsCoin MCP の掲載** — **クローズ**。spam-guard は過去 14 日間に awesome-* リスト（本リポジトリを含む）へ 24 件のほぼ同一の AgentsCoin PR が開かれたと検出 — 同じ大量投稿パターン。
+- **PR #52 — Hermes 音声エージェントの掲載** — **クローズ**。spam-guard は 14 日以内に awesome-* / 音声エージェントリストへ 12 件のほぼ同一の Hermes PR が開かれたと検出 — 同じ大量投稿パターン。
+- **Issue #56 — codex-profiles のスコープチェック** — **クローズ**。同じ「Scope check」という issue 文が数日以内に数十の他の awesome-* / コーディングエージェントリストで開かれた — 大量投稿パターン。codex-profiles 自体は堅実な小規模ツール（38 stars、活発）に見えるが同じ。
+- 4 件のクローズはいずれも標準の丁寧な理由付き辞退テンプレートを使い、将来オーガニックな traction が生じた場合の第三者の自発的な推薦の道は残した。
+
+### + 追加（実在し Web 検証済みの動向、en/zh/ja にミラー）
+- **Anthropic — [Claude Sonnet 5](https://www.anthropic.com/news/claude-sonnet-5)**（2026 年 6 月 30 日）: これまでで最もエージェント的な Sonnet リリース — 高いエフォート設定でエージェント検索（BrowseComp）と computer use（OSWorld-Verified）において Opus 4.8 に迫り、Sonnet 4.6 より広いコスト性能レンジ。Claude.ai の Free/Pro のデフォルトとなり、Max/Team/Enterprise/Claude Code/API でも利用可能（`claude-sonnet-5`）。導入価格は 100 万入力/出力トークンあたり $2/$10 で 2026 年 8 月 31 日まで（以降 $3/$15）。
+- **セキュリティ — [JADEPUFFER（Sysdig の開示）](https://hackread.com/sysdig-jadepuffer-first-agentic-ransomware-operation/)**（2026 年 7 月 2 日）: 自律 AI エージェントによって端から端まで実行された、文書化された初のランサムウェア作戦 — Langflow RCE（CVE-2025-3248）→ 認証情報の収集 → 本番 MySQL/Nacos への横展開 → 31 秒で失敗を自己修正 → 1,342 の設定項目をエフェメラル AES キーで暗号化し、身代金は支払えず回復も不能に。**エージェントセキュリティ**（ツールではなく脅威の解説としてフラグ）と **2026 AI タイムライン** に追加。
+- **エージェントセキュリティの de-drift**: zh-CN/ja と英語のドリフトを発見・修正 — **AgentGate、ActPlane、Microsoft Prompt Shields、Agent Name Service (ANS)、OpenAI Daybreak（2026 年 6 月の項目）** が README.md に存在するが README.zh-CN.md と README.ja.md に欠けていた。5 件すべてを英語と同じ順序で両ローカライズファイルに補完。
+
+### ~ 変更
+- **アーカイブ済み上流フラグ**を 3 言語すべてに追加: **[PyRIT](https://github.com/Azure/PyRIT)**、**[OpenCode](https://github.com/opencode-ai/opencode)**、**[Void](https://github.com/voideditor/void)**、**[Verba](https://github.com/weaviate/Verba)** はいずれも GitHub でアーカイブ済み。各項目を 📦 **Archived** とし、時制を調整（Verba は以前欠けていた zh-CN/ja の RAG 表に補完）。
+- **2026 AI タイムライン** — 3 ファイルすべてに 2 行追加（Claude Sonnet 5 6 月 30 日、JADEPUFFER 開示 7 月 2 日）。
+
+### ✓ 検証済み
+- Claude Sonnet 5 の価格/位置づけを `anthropic.com/news/claude-sonnet-5` から直接確認。
+- JADEPUFFER の詳細を `hackread.com/sysdig-jadepuffer-first-agentic-ransomware-operation/` で確認（HTTP 200、稼働中）。
+- PyRIT/OpenCode/Void/Verba のアーカイブ状態を GitHub API で確認（`archived: true`）。
+- クローズした 4 件の PR/issue は、クローズ前に GitHub search API で重複提出回数を照合。
+
+## 2026-06-19 — 2026 年 6 月のトレンドを README.md（英語）に補完 + en/zh/ja 再同期 & 壊れたリンクの修正
+
+### 背景
+- 最近マージされた 4 件のコミュニティ項目（**Prismix**、**Agentage Memory**、**NotFair**、**WalletPrint**）は **3 つの** README すべてにすでに存在しローカライズ済み — その場で確認（MCP / ツールと API 連携 / エージェントセキュリティ / エージェント評価）。対応不要。
+- 以前の実行で 2026 年 6 月のトレンド 6 件が **zh-CN + ja のみ**に追加されていた — それらは **README.md（英語）に完全に欠けて**おり、いくつかは誤分類されていた。今回の実行で英語を同等にし、3 言語のカテゴリを再同期。
+
+### + README.md（英語）に追加 — Web 検証済み、既存の zh/ja 項目にミラー
+- **エージェントフレームワーク**: **[Vercel Eve](https://github.com/vercel/eve)**（2026 年 6 月 17 日、Vercel Ship 2026 — ファイルシステム優先のオープンソース TS エージェントフレームワーク、Apache-2.0）と **[Databricks Omnigent](https://github.com/omnigent-ai/omnigent)**（2026 年 6 月 13 日 — Claude Code / Codex / Pi 上のオープンソースメタハーネス、Apache-2.0）。
+- **エンタープライズエージェントプラットフォーム**: **[Databricks Genie One](https://www.databricks.com/blog/introducing-genie-one-genie-ontology-and-genie-agents)**（2026 年 6 月 16 日、Data + AI Summit）、**[ZenseAI.AgentMesh (Zensar)](https://www.prnewswire.com/news-releases/zensar-technologies-launches-zenseaiagentmesh-to-accelerate-enterprise-ai-adoption-at-scale-302805437.html)**（2026 年 6 月 19 日）、**[Meta Business Agent](https://about.fb.com/news/2026/06/meta-business-agent/)**（2026 年 6 月 3 日グローバル展開）。
+- **エージェントセキュリティ**: **[Alchemy & Visa AgentCard](https://www.coindesk.com/business/2026/06/18/alchemy-s-ai-driven-identity-and-payment-service-gains-access-to-visa-network)**（2026 年 6 月 18 日 — Visa Intelligent Commerce 上のエージェント決済 + アイデンティティ）。
+
+### ~ 変更 / de-drift（zh-CN + ja）
+- 誤分類された項目を修正済みの英語配置に合わせて移動: **Vercel Eve** を *エージェント間プロトコル* から *エージェントフレームワーク* へ、**Genie One / ZenseAI.AgentMesh / Meta Business Agent / Omnigent** を *エージェント評価とオブザーバビリティ* の末尾から *エージェントフレームワーク*（Omnigent）と *エンタープライズエージェントプラットフォーム*（残り）へ。評価セクションは現在正しく **Prismix** で終わる。
+- 以前の実行で生じた**壊れたリンク 4 件を修正**（すべて HTTP 404 を返した）: `vercel.com/blog/eve` → `github.com/vercel/eve`、`databricks.com/blog/introducing-genie-one` → 完全な `…-genie-ontology-and-genie-agents` URL、`pymnts.com/…alchemy-teams-with-visa…` → CoinDesk、`about.fb.com/…/meta-business-agent-whatsapp-instagram-messenger/` → 公式 `about.fb.com/news/2026/06/meta-business-agent/`。
+
+### ✓ 検証済み
+- 新規/更新の 6 URL はすべて **HTTP 200** を返す（curl GET、ブラウザ UA）。各トレンドはカテゴリごとにちょうど 1 回現れ、en / zh-CN / ja で一致。
+
+## 2026-06-16 — 週次メンテナンス: PR トリアージ + 6 月 12〜13 日の更新 + 基盤モデル の de-drift（en/zh/ja 同期）
+
+### PR トリアージ
+- **PR #41 — dependency-freshness-mcp** — **メンテナによる en/zh/ja 同期付きマージ**（投稿者は英語のみ編集）。AI コーディングエージェントに新鮮で引用付きの npm/PyPI 情報（最新バージョン、非推奨、日付付き破壊的変更差分）を与える MCP サーバー。Apify Standby 経由のリモート + ローカル stdio。Spam-guard: ✅ レッドフラグなし。3 言語すべての **ツールと API 連携** に 🆕 ⚠️ **Unverified** タグ付きで追加（2026-06-08 作成の単独メンテナの新規リポジトリ、掲載時 0 stars）— The Colony の扱いと一致。クレジット/感謝のコメント付きでクローズ。
+- **PR #42 — Seedream AI Studio** — **範囲外 / SEO 大量投稿スパムとしてクローズ**。`seedream4.video` は第三者ラッパーサイトで、自身のフッターに「ByteDance と提携・承認・後援関係にない」と記載（PR は「by ByteDance」と誤記）。Spam-guard は 14 日間で 100 件の PR、うち 60 件が awesome-* リスト向け、同一タイトルを 37 リポジトリに、さらに並行する「LLC Class」アフィリエイトリンクの大量投稿を検出。投稿者は自動アウトリーチワークフローを開示。丁寧にクローズ（マージなし）。
+
+### + 追加（実在し Web 検証済みの 2026 年 6 月の動向、en/zh/ja にミラー）
+- **OpenAI — [GPT-Rosalind](https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/)**（2026 年 6 月 3 日）: OpenAI のライフサイエンス向けフロンティアモデルの大型更新（創薬 / ゲノミクス / 定量生物学 / ウェットラボ。長期的なゲノミクスで GPT-5.5 より約 31% 少ないトークン）。研究プレビューを世界規模で開始し、Novo Nordisk が Amgen / Moderna / Allen Institute / Thermo Fisher に加わる。
+- **Zhipu — [GLM-5.2](https://z.ai/blog/glm-5.2)**（2026 年 6 月 13 日）: コーディング優先の 744B-MoE フラッグシップ、1M トークンコンテキスト（GLM-5.1 の約 5 倍）、GLM Coding Plan の全ティアで利用可能。MIT オープンウェイト + API をローンチ週に展開（ローンチ時にベンチマークは未公開）。
+- **Moonshot — [Kimi K2.7 Code](https://kimi.ai/)**（2026 年 6 月 12 日）: K2.6 のコーディング優先後継 — 1T MoE / 32B アクティブ、256K コンテキスト、Modified MIT、Hugging Face + Kimi API。推論トークン使用量が約 30% 減、ベンダーの Kimi Code Bench v2 で +21.8%。
+- **IDE — Windsurf → [Devin Desktop](https://devin.ai/blog/windsurf-is-now-devin-desktop/)**（2026 年 6 月 2 日）: Cognition が Windsurf IDE を Devin Desktop に改名（windsurf.com → devin.ai）。Devin Local（Rust 書き換え）が Cascade を置換、Agent Command Center が既定サーフェス、オープンな Agent Client Protocol。Cascade は 2026 年 7 月 1 日 EOL。
+
+### ~ 変更
+- **Anthropic — [Claude Fable 5 + Mythos 5](https://www.anthropic.com/news/fable-mythos-access)** を 3 言語すべてで **⚠️ 2026 年 6 月 12 日にアクセス停止**と表示: 米国政府の輸出管理指令（東部時間 17:21 受領）が Anthropic に両モデルを全顧客向けに無効化するよう命じた — 公開展開されたフロンティアモデルに対する初の政府強制停止。
+- **ヘッダーバッジ** — `Last Updated` → **2026 年 6 月 16 日**、`Spam_Audited` → **2026-06-16**（3 つの README すべて）。
+- **2026 AI タイムライン** — 3 ファイルすべてに 4 行追加（Fable 5/Mythos 5 ローンチ 6 月 9 日、6 月 12 日の停止、Kimi K2.7 Code 6 月 12 日、GLM-5.2 6 月 13 日）。
+
+### ~ 同期 / de-drift（README.md は zh/ja の正規構造と内部的に不整合だった）
+- **基盤モデル の重複排除（README.md）** — 重複した 2 つの `### MiniMax` セクションを 1 つに統合（9 エントリ、M3 を重複排除、はみ出した「(extra)」編集マーカーを削除）、2 つの `### ByteDance` セクションを統合、分割された `### Meta` / `### Meta (Llama)` を統合（Llama 5 を保持）、StepFun + Baichuan を Samsung の後ろへ移動 — zh/ja の順序に一致。EN は現在 zh-CN / ja と同じ **28 のプロバイダーサブセクションを同じ順序**で持つ。
+- **同等性のための zh-CN / ja 補完** — **GPT-Realtime-2 / Translate / Whisper** の 3 モデル項目を OpenAI セクションに、**Claude Opus 4.7** + **Claude Finance JV** を Anthropic セクションに追加（EN のみに存在した）。基盤モデル の各プロバイダーは現在 3 言語すべてで一致するエントリ数を持つ。
+
+### ✓ 検証済み
+- `python3 scripts/check_links.py` — 764 URL。フラグされた 170 件はすべて既存の第三者ボットブロッカー / アンチスクレイプホスト（x.ai、microsoft.ai、llama.meta.com、perplexity、news.bms.com、tesla、servicenow、reuters、…）。**新たに導入された壊れたリンクはない。**
+
+## 2026-06-12 — 強さ / 新しさ / 人気で再ランク + 可読性の磨き込み（en/zh/ja 同期）
+
+### + 追加（同日、3 回目）
+### + 追加（2026 年 6 月の大規模拡張）
+- **基盤モデル**: Gemini 3.5 Pro、Gemma 4 12B、DiffusionGemma（Google）、Nemotron 3.5 ASR、Nemotron 3 Ultra 550B（NVIDIA）、MiniMax M3、OpenAI Sites、Codex Business Plugins。
+- **フレームワーク & A2A**: Nokia NSP Agentic AI、Alteryx Agent Studio、Microsoft Agent 365 / Scout。
+- **Physical AI**: NVIDIA Cosmos 3。
+- **ツール & RAG**: ZoomMate、Oracle OCI Enterprise Cohere Rerank 4。
+
+- **Anthropic** — [Claude Fable 5](https://www.anthropic.com/news/claude-fable-5-mythos-5) + [Claude Mythos 5](https://www.anthropic.com/news/claude-fable-5-mythos-5)（2026 年 6 月 9 日）: Anthropic 初の一般公開 Mythos クラスモデルと、制限アクセスの Project Glasswing 版。3 言語すべて（en/zh/ja）の Anthropic セクション先頭に追加。
+
+### ~ 変更（エントリ削除なし。順序、配置、同期の修正のみ）
+
+**カテゴリ再ランク — 新しい/強いものを先頭に**（2026 年 6 月の報道と照合: フロンティア競争は GPT-5.5 vs Claude Opus 4.8 vs Gemini 3.5）:
+- **Anthropic** — [Claude Opus 4.8](https://www.anthropic.com/claude/opus)（5 月 28 日、フラッグシップ、SWE-bench クラスのコーディングをリード）をセクション末尾から **#1** へ移動。Opus 4.7 より前。
+- **Google DeepMind** — [Gemini 3.5 Flash](https://blog.google/innovation-and-ai/sundar-pichai-io-2026/) + Gemini Omni / Omni Flash（I/O 2026）を先頭へ移動。Gemini 3.1 Pro より前。
+- **OpenAI** — GPT-5.5 Instant（ChatGPT の新デフォルト）を GPT-5.5 フラッグシップ 3 モデルの直下へ昇格。
+- **xAI** — Grok 4.3 **GA** がセクションをリード。4 月のベータ項目より前。
+- **DeepSeek** — V4-Pro / V4-Flash（モデル本体）を先頭に。Agent-Harness の採用ニュースが続く。
+- **IDE ベースのエージェント** — Cursor 3.4 / 3.3 / SDK（2026 年 5 月）を古い 3.09 項目より上へ移動。
+- **動画生成** — Runway Agent（5 月 13 日、初のプロンプトから粗編集までの制作エージェント）がセクションをリード。
+- **MCP** — 仕様 + 2026-07 RC を先頭に復帰。CorpusIQ のコミュニティコネクタを公式 SDK の下へ移動。
+
+**同期ドリフトの修復（zh-CN / ja、README.md を信頼できる情報源とする）:**
+- **Claude Opus 4.8** の重複を排除（zh-CN と ja の Anthropic セクションの両方で 2 回掲載されていた）。
+- 中国科学院/中国科学院セクションの末尾に溜まっていた約 18 エントリ（GPT-5.5 Instant、OpenAI Daybreak、Claude Finance Agents、Claude Add-ins/Dreaming、Mistral Medium 3.5、Voxtral TTS、Llama 5、MiniMax M2.5/M2.7/Hailuo 02/Music 2.6、Doubao 2.0、Seedance 2.0、Step 3.5 Flash、Baichuan-M3 Plus、Grok 4.3 GA）を適切なプロバイダーセクションへ移動。README.md に合わせて zh-CN / ja に欠けていた **StepFun** と **Baichuan** の見出しを追加。
+- zh-CN / ja の **音声 & 音楽** セクションに流れ込んでいた画像生成項目（Midjourney V8.1、Flux 2、Recraft V4、Kling IMAGE 3.0、Nano Banana 2、Sora 2 via Runway）を 图像生成 / 画像生成 と 视频生成 / 動画生成 に戻した。
+- コーディングエージェントのサブセクション配置を同期: CLI ツール（Codex Security、Gemini CLI、OpenCode、Grok Build、Antigravity CLI、Kimi Code CLI、MAI-Code-1-Flash）は **Terminal / CLI** に、IDE ツール（Roo Code、Void、JetBrains Rider skill）は **IDE** に、Devin 2.2 は **Autonomous SWE** に — 3 言語すべてで一貫。
+- **Goose**（Block）を README.md の Terminal & CLI Agents に追加 — zh-CN / ja にしか存在しなかった。
+
+**ヘッダーバッジ** — `Last Updated` → **2026 年 6 月 12 日**、`Spam_Audited` → **2026-06-12**（3 つの README すべて）。
+
+**同日のフォローアップ同期** — 2026 年 5 月の Cursor 3 項目（3.4 Teams + PR レビュー / 3.3 / SDK）を zh-CN と ja の IDE セクションに追加（現在 642 / 639 エントリ）。Kiro 項目の ja の誤字を修正（「最大3だ 10 タスク」→「最大 10 タスク」、加えて 驅動→駆動）。zh-CN / ja の 图像生成・视频生成・音频与音乐 / 画像生成・動画生成・音声・音楽 の順序を README.md に合わせて再調整。
+
+---
+
+## 2026-05-30 — 週次リフレッシュ: 5 月 25〜30 日 · Claude Opus 4.8 / Koog 1.0 / Gemini Omni Flash 展開 / MCP 2026-07 RC
+
+### + 追加（4 セクションに 5 エントリ、zh-CN / ja にミラー）
+
+**基盤モデル — Anthropic** —
+- [Claude Opus 4.8](https://www.anthropic.com/claude/opus)（2026 年 5 月 28 日）— コードベース規模の移行、1 セッションで数百の並列サブエージェントを展開する **dynamic workflows** 研究プレビュー、手動の **effort-control** パネル、同じ 100 万入力/出力あたり $5 / $25 で **3 倍安い Fast モード**。Anthropic ネイティブ + Amazon Bedrock + AWS Claude Platform + Google Cloud + Microsoft Foundry で提供。限定組織向けの **Mythos クラス**モデル系統を予告。
+
+**基盤モデル — Google DeepMind** —
+- [Gemini Omni Flash のコンシューマー展開](https://www.techtimes.com/articles/317309/20260528/google-gemini-omni-flash-brings-voice-controlled-ai-video-editing-future-conversational-ai.htm)（2026 年 5 月 28 日）— Omni Flash が編集エンジンとして Gemini アプリ、**Google Flow**、**YouTube Shorts** でコンシューマー向けに出荷開始。テキスト + 音声 + 画像 + 音声プロンプトによる会話的なシネマティックズーム / 背景差し替え / 天候編集。ショート動画向けの従来の NLE を置き換える。
+
+**エージェントプロトコルと標準** —
+- [MCP 2026-07 リリース候補](https://blog.modelcontextprotocol.io/posts/2026-07-28-release-candidate/)（2026 年 5 月、最終版 2026 年 7 月 28 日）— 次の MCP 仕様の大型改訂: **ステートレスプロトコルコア**、**拡張フレームワーク**、**MCP Apps**（サーバーレンダリング UI）、Tasks を拡張へ昇格、OAuth / OpenID Connect に沿った認可の強化。
+
+**エージェントフレームワーク** —
+- [Koog 1.0](https://github.com/JetBrains/koog)（2026 年 5 月 28 日、KotlinConf 2026）— JetBrains のオープンソース **Kotlin + Java** エージェントフレームワークが 1 年の API 安定性保証付きで安定版 1.0 に到達。Kotlin Multiplatform 展開（JVM / Android / iOS / JS / WASM）、ラッパーモジュール不要の Java 相互運用、ローカル Android LiteRT、全ターゲットの OpenTelemetry、グラフワークフロー、Spring Boot / Ktor 統合、OpenAI / Anthropic / Google / Bedrock プロバイダー。Apache-2.0。
+
+**エンタープライズエージェントプラットフォーム** —
+- [Sistava](https://sistava.com)（コミュニティ PR #24 からマージ）— Slack、WhatsApp、メール、音声、Telegram、API、MCP、A2A、Webhook 経由で到達可能なマルチチャネルの販売 / マーケティング / 財務 / サポートエージェントを展開する AI エージェントオーケストレーションプラットフォーム。オンホストの computer use も。
+
+### ~ 変更
+
+- **ヘッダーバッジ** — `Last Updated` → `2026 年 5 月 30 日`、`Spam_Audited` → `2026-05-30`、`Resources` 435+ → **440+**（3 つの README すべて。zh-CN / ja も Resources バッジを持つように）。
+- **2026 AI タイムライン** — `README.md` / `README.zh-CN.md` / `README.ja.md` に 5 月 28〜29 日の新規 5 行を追加。
+
+### ✕ 未追加 / 修正保留（アンチスパム保留）
+
+- **PR #25 — CorpusIQ MCP** — 監査時にマーケティング登録リンクが **HTTP 404** を返し、提出には corpusiq.io ドメイン以外の公開成果物（GitHub リポジトリも MCP Registry 掲載も）がなかった。一次情報源を求めるレビューコメント付きで保留。
+- **PR #26 — AgentGate** — パッチは エージェントセキュリティセクションに同じエントリを 2 回挿入し、箇条書きスタイルを混在させ（`*   [...]` vs `- [...]`）、マーケティング URL を行単独で置いている。基盤プロジェクト（監査時 6 stars、2026-05-08 作成、投稿者は 15+ の awesome リストへの並行提出を開示）は ⚠️ **Unverified** 付きで掲載されるだろう。クリーンな単一箇条書きパッチを待って保留。
+- **PR #27 — GreenOps Agent** — リポジトリ作成 2026-05-26（提出時 4 日目）で 0 stars、ブランチ名 `greenops-zijian` は提出が外部採用ではなくこのリスト向けに調整されていることを示し、パッチは二重の箇条書きプレフィックス（`- - [...]`）を使い、第三者採用の品質チェック項目はリンク証拠なしでチェックされている。一次情報源を求めるレビューコメント付きで保留。
+- **「PilotDeck」（OpenBMB）** — 単一の Medium 記事と上流 GitHub README のみで扱われている。掲載には範囲を説明する独立した一次情報源と明確なライセンスが必要。
+- **「MiniMax M3」** — 2026 年 5 月下旬時点ではティーザーのみ。公開重み、API、モデルカードなし。ローンチ時（MiniMax によれば 2026 年下半期）に再検討。
+- **「ChatGPT-5.5」/「Claude 4.8」のライフスタイルブログまとめ** — 二次的で権威のないリスト記事。代わりに一次発表（上記で扱った）に依拠。
+
+---
+
+## 2026-05-25 — 週次リフレッシュ: 5 月 18〜24 日の拡張 + zh-CN / ja の完全同期
+
+### + 追加（7 セクションに 15 エントリ）
+
+**コーディングエージェント** —
+- [Grok Build](https://x.ai/news/grok-build-cli)（5 月 14 日、xAI）— `grok-code-fast-1` 上のエージェント型 CLI。分離環境での並列サブエージェント、SuperGrok Heavy ゲート。
+- [Antigravity CLI](https://antigravity.google/blog/introducing-google-antigravity-2-0) + [Google Antigravity 2.0](https://antigravity.google/blog/introducing-google-antigravity-2-0)（5 月 19 日、Google I/O 2026）— スタンドアロンのマルチエージェントデスクトップアプリ + CLI + SDK。macOS / Linux / Windows。AI Studio / Android / Firebase とのエコシステム統合。Gemini Enterprise Agent Platform 内のエンタープライズ版。
+- [JetBrains Rider の AI テスト作成スキル](https://blog.jetbrains.com/dotnet/2026/05/22/claude-codex-ai-agent-skill-for-writing-tests/)（5 月 22 日）— .NET のカバレッジデータを Claude Code / Codex に公開し、対象を絞ったテスト生成を可能に。
+
+**ツールと API 連携（MCP サーバー）** —
+- [AWS MCP Server](https://aws.amazon.com/about-aws/whats-new/2026/05/aws-mcp-server/)（5 月 6 日 GA）— サンドボックス化された Python + エージェントスキル付きの AWS マネージド MCP エンドポイント。
+- [Google Workspace MCP Server](https://workspaceupdates.googleblog.com/2026/05/agent-tools-and-security-updates-for-workspace-developers.html)（5 月 1 日展開）— Gmail / Drive / Calendar / Docs / Sheets 向けの Workspace ネイティブ MCP。
+- [iManage MCP Server](https://imanage.com/resources/resource-center/news/mcp-server-available-broader-ai-ecosystem/)（5 月 14 日）— 公開 MCP エンドポイントを持つ初の主要法務/PS SaaS。
+- [Power Platform Canvas Authoring MCP Server](https://www.microsoft.com/en-us/power-platform/blog/2026/05/14/whats-new-in-power-platform-may-2026-feature-update/)（5 月 14 日）— Copilot / Claude Code 経由の自然言語による InfoPath → Canvas Apps 移行。
+
+**エージェントセキュリティ** —
+- [RAMPART](https://github.com/microsoft/RAMPART)（5 月 20 日、Microsoft）— エージェント AI 向けの pytest ネイティブなホワイトボックス安全性/セキュリティテストフレームワーク。PyRIT の CI/CD フレンドリーな開発者向け counterparts。MIT。
+- [Clarity](https://www.microsoft.com/en-us/security/blog/2026/05/20/introducing-rampart-and-clarity-open-source-tools-to-bring-safety-into-agent-development-workflow/)（5 月 20 日、Microsoft）— AI エージェント向けの構造化設計レビューツール。コード前の「生きた成果物」。
+
+**パーソナル AI エージェント** —
+- [QwenPaw](https://github.com/agentscope-ai/QwenPaw)（2026 年 5 月に CoPaw から改名）🇨🇳 — Qwen / AgentScope ファミリーのセルフホスト可能なパーソナルアシスタント。ローカルファーストのメモリ、マルチエージェント協調、マルチチャネル。
+
+**エンタープライズエージェントプラットフォーム** —
+- [Kore.ai Artemis Agent Platform](https://venturebeat.com/technology/kore-ai-launches-artemis-ai-agent-platform-expands-challenge-to-microsoft-and-salesforce)（5 月 22 日）— Azure 上でローンチされた AI ネイティブのエンタープライズプラットフォーム。新しい **Agent Blueprint Language (ABL)** 付き。
+- [FPT Flezi Foundry™](https://lasvegassun.com/news/2026/may/22/fpt-launches-flezi-foundry-advancing-ai-augmented-/)（5 月 22 日）— ADLC + AMS モードを Service-as-a-Software ガバナンス下で提供する AI 強化デリバリープラットフォーム。
+
+**2026 年の注目エージェントプロジェクト** —
+- 複合ストーリー: Google Antigravity 2.0 + Microsoft RAMPART + xAI Grok Build — 8 日間（5 月 14〜22 日）の 3 つの構造的エージェントスタック変化。
+
+### ~ 変更
+
+- **ヘッダーバッジ** — `Last Updated` → `2026 年 5 月 25 日`、`Spam_Audited` → `2026-05-25`、`Resources` 420+ → **435+**（3 つの README すべて）。
+- **クイックナビの件数** — ツール & API 15+ → **18+**、エージェントセキュリティ 14+ → **16+**、コーディングエージェント 24+ → **27+**、パーソナル AI 10+ → **11+**、エンタープライズプラットフォーム 16+ → **18+**。
+- **2026 AI タイムライン** — `README.md` / `README.zh-CN.md` / `README.ja.md` に 5 月 1〜22 日の新規 10 行を追加。
+- **zh-CN / ja 完全同期** — 以前 zh-CN に欠けていた EN の 44 エントリと ja に欠けていた 47 エントリを補完し、EN のセクション順序とエントリ集合をミラー。5 月 18〜24 日の新規エントリもすべて zh-CN と ja に、直訳ではないロケールに適した表現でミラー。
+
+### ✕ 未追加（明示的なアンチスパム保留）
+
+- **Fetch.ai「Agent Launch on BNB Chain」** — トークン経済の暗号 AI サーフェス。範囲外（暗号トークン化インフラはキュレーションしない）。
+- **Splunk MCP Server v1.1.3** — すでに掲載済みカテゴリの routine なポイントリリース。構造的変更なし。
+- **mabl ローカル MCP サーバーの非推奨** — 非推奨であり、新ツールではない。
+
+---
+
+## 2026-05-20 — 大規模拡張: シナリオガイド + 20 の比較表 + Start Here
+
+### + 追加
+- 🗺️ **シナリオガイド** — 5 カテゴリ（構築 / モデル選定 / インフラ / 評価 / エコシステム）にまたがる 50+ の厳選シナリオ→ツール対応
+- 🧩 **スタックレシピ** — 一般的なユースケース向けの 8 つの厳選マルチツール構成
+- ⚠️ **アンチピック** — 2026 年の本番実態に基づく 15 の「何に使うべきでないか」推奨
+- 🚀 新しい読者向け **Start Here** ガイド（EN + zh-CN + ja）
+- 📊 **20 の新しい比較表**: 基盤モデル API / 基盤モデル Local / エージェントメモリ / 音声 & オーディオ / 画像生成 / 動画生成 / RAG フレームワーク / ベクトル DB / パーソナル AI アシスタント / MCP サーバー / エンタープライズプラットフォーム / 埋め込み / セキュリティツール / Computer Use / Physical AI / 中国 AI / TypeScript フレームワーク / メタ比較 / モバイル AI / アンチピック
+- 🏷️ **6 つの新しいステータスバッジ**: 🔥 Hot / ⚡ Updated / 🧪 Experimental / 💰 Freemium / 🔐 Audited / 🇨🇳 China-first
+- すべての追加について zh-CN / ja の同等性（機械翻訳ではないローカライズ）
+
+### ~ 変更
+- Resources バッジ: 380+ → 420+
+- フッターのリソース件数を 420+ に更新
+
+---
+
+## 2026-05-20 — 週次リフレッシュ: 5 月 16〜20 日の拡張（Google I/O 2026 + Alibaba Hangzhou）+ zh-CN / ja 同期
+
+### + 追加（7 セクションに約 21 エントリ）
+
+**基盤モデル**（今週の重心）:
+- **Google I/O 2026** — [Gemini 3.5 Flash](https://blog.google/innovation-and-ai/sundar-pichai-io-2026/) が Gemini アプリ + Search AI Mode のデフォルトモデルとして GA（約 4 倍高速、主要ベンチマークで 3.1 Pro を上回る）。[Gemini Omni / Omni Flash](https://blog.google/innovation-and-ai/sundar-pichai-io-2026/) は AGI に向けたワールドモデル系統。[Gemini Spark](https://blog.google/innovation-and-ai/sundar-pichai-io-2026/) は 30+ の MCP ツール統合を備えた 24/7 パーソナルエージェント。新しい [Google AI Ultra](https://blog.google/innovation-and-ai/sundar-pichai-io-2026/) は月額 $100 のティア。
+- **Alibaba Cloud Summit Hangzhou（5 月 20 日）** — [Qwen 3.7-Max](https://www.scmp.com/tech/big-tech/article/3354212/alibaba-unveils-new-qwen-model-custom-chips-bid-become-chinas-ai-factory) が GA。長期的な多段階ミッション向けに設計されたエージェント型コーディングフラッグシップ。T-Head **Zhenwu M890** AI アクセラレータ。フルスタック AI インフラのアップグレード。プレビューのはしご [Qwen 3.7-Max-Preview / Plus-Preview](https://www.scmp.com/tech/tech-trends/article/3354087/alibaba-teases-new-qwen-previews-highest-ranking-chinese-ai-models-arena)（5 月 18 日、LM Arena のテキスト+視覚で中国最高位モデル）。
+- **OpenAI** — [OpenAI ↔ Dell Codex](https://openai.com/news/company-announcements/)（5 月 18 日、オンプレミス Codex 配布）、[ChatGPT 安全性アップグレード](https://www.edtechinnovationhub.com/news/openai-updates-chatgpt-safety-systems-to-track-risk-across-sensitive-conversations)（5 月 18 日、機密会話をまたぐリスク追跡）、[OpenAI Guaranteed Capacity / Compute Annual Pass](https://openai.com/news/company-announcements/)（5 月 19 日、1/2/3 年のコンピュート予約）、[OpenAI ↔ Google SynthID + C2PA コンテンツ来歴](https://openai.com/index/advancing-content-provenance/)（5 月 19 日）。
+- **Anthropic** — [Bristol Myers Squibb ↔ Claude Enterprise](https://news.bms.com/news/corporate-financial/2026/Bristol-Myers-Squibb-Announces-Strategic-Agreement-with-Anthropic-to-Position-Claude-Enterprise-as-the-Shared-Intelligence-Platform-Across-Its-Global-Operations/default.aspx)（5 月 20 日、製薬トップ 5）、[Anthropic が Claude Mythos について FSB に説明](https://www.theguardian.com/technology/2026/may/18/anthropic-ai-claude-mythos-cyber-financial-stability-board-fsb)（5 月 18 日）、[Code with Claude 2026 のセッションを YouTube で公開](https://www.infoq.com/news/2026/05/code-with-claude/)（5 月 18 日）、[フロンティア AI に関する対話の拡大](https://www.anthropic.com/news/widening-conversation-ai)（5 月 19 日）。
+- **DeepSeek** — [Agent Harness チーム](https://www.scmp.com/tech/big-tech/article/3354113/deepseek-recruits-former-jane-street-engineer-catch-ai-agents-revenue-race)（5 月 19 日、Jane Street 出身者を採用。DeepSeek が自律エージェントの製品化へ軸足を移すシグナル）。
+
+**Physical AI** —
+- [Figure F.03 対 人間 8 時間荷物仕分けチャレンジ](https://incrypted.com/en/figure-ai-held-a-human-vs-robot-marathon/)（5 月 18 日、人間 12,924 対 ロボット 12,732。これまで公表された最小の差）。
+- [Boston Dynamics Atlas の 100 lb 操作 + Hyundai 25K 計画](https://www.techtimes.com/articles/316854/20260519/boston-dynamics-reveals-how-atlas-learned-lift-100-pound-loads-hyundai-plans-30000-per-year.htm)（5 月 18〜19 日）。
+- [Unitree G1 が JAL 羽田に](https://www.techtimes.com/articles/316862/20260519/jal-deploys-unitree-g1-robots-haneda-us-congress-moves-blacklist-supplier-national-security.htm)（初の商用航空会社でのヒューマノイド試行。同じ週に米議会が Unitree をエンティティリスト入りさせる動き）。
+
+**フレームワーク** —
+- [LlamaIndex ↔ Google Agents API 統合](https://www.kucoin.com/news/flash/google-launches-agents-api-llama-index-integrates-llamaparse-for-unstructured-document-processing)（5 月 20 日）— LlamaParse / LiteParse + Sandboxed-Lit ランタイム + ParseBench（エージェント向け初の OCR ベンチマーク）。
+
+**マルチモーダル / 動画** —
+- [Runway Agent](https://chatlyai.app/news/runway-agent-launch-may-2026)（5 月 13 日、Gen-4 / Aleph 上のエンドツーエンド「ブリーフから完成動画」エージェント）。バックフィル — 5 月 16 日のカットで漏れていた。
+
+**エンタープライズプラットフォーム** —
+- OpenAI Guaranteed Capacity を Enterprise 下に重複掲載。Anthropic Priority Tier への構造的な応答。
+- Bristol Myers Squibb の Claude Enterprise 展開を、今年最も具体的な製薬エージェントのコミットメントとして重複掲載。
+
+**2026 年の注目プロジェクト** — Google I/O 2026 基調講演、Alibaba Hangzhou サミット、OpenAI Guaranteed Capacity のローンチを 5 月 16〜20 日の 3 大転換点として追加。
+
+### ~ 変更
+
+- **ヘッダーバッジ** — 3 つの README すべてで `Last Updated` → `2026 年 5 月 20 日`、`Spam_Audited` → `2026-05-20`、`Resources` 360+ → **380+**。
+- **クイックナビの件数** — 基盤モデル 75+ → **80+**（I/O 2026 + Alibaba Hangzhou）、Physical AI 19+ → **22+**、エンタープライズプラットフォーム 14+ → **16+**。
+- **2026 AI タイムライン** — `README.md` / `README.zh-CN.md` / `README.ja.md` に 5 月 17〜20 日の新規 16 行（およびバックフィルの 5 月 13 日 Runway Agent 行）を追加。プレースホルダー「I/O 2026 starts」のスタブを具体的な発表に置換。
+- **zh-CN / ja の同等性** — すべての新しい英語エントリを、直訳ではないロケールに適した表現でミラー。
+
+### ✕ 未追加（明示的なアンチスパム保留）
+
+- **Computex 2026 NVIDIA 基調講演** — 2026 年 6 月 1 日（台湾時間）予定。時期尚早。
+- **AMD Advancing AI 2026** — 2026 年 7 月 22〜23 日予定。時期尚早。
+- **Microsoft Build 2026** — 2026 年 6 月 2〜3 日予定。Copilot Studio ガバナンスの 5 月のロールアウトのみ既存項目で捕捉済み。
+- **Tesla Optimus の Fremont 転換** — 既存の Optimus Gen 3 項目内で第 3 四半期の生産ライン再編として扱い、5 月 17〜20 日固有の公開製品発表はない。
+- **Unitree mecha GD01** — 前回のリフレッシュ（5 月 12 日発表）ですでに追加済み。
+- **Sakana / Zyphra の週次更新** — 5 月 14 日の Diffusion-Preview 項目以降、新しい出荷はない。
+
+---
+
+## 2026-05-16 — 週次リフレッシュ: 5 月 11〜16 日の拡張 + zh-CN / ja 同期
+
+### + 追加（6 セクションに約 24 エントリ）
+
+**基盤モデル** —
+- [OpenAI Deployment Company / DeployCo](https://openai.com/index/openai-launches-the-deployment-company/)（5 月 11 日、$4B+ のエンタープライズサービス部門 + Tomoro 買収）。
+- [Codex on Mobile](https://9to5mac.com/2026/05/14/openai-brings-codex-control-to-chatgpt-for-iphone-and-android/)（5 月 14 日、macOS Codex アプリ向けの ChatGPT iOS/Android リモートコントロール。Free / Plus / Go にプレビュー）。
+- [OpenAI ↔ Malta ChatGPT Plus 提携](https://openai.com/index/malta-chatgpt-plus-partnership/)（5 月 16 日、「OpenAI for Countries」下の初の全国規模契約）。
+- [Anthropic ↔ SpaceX Colossus 1](https://www.siliconrepublic.com/business/anthropic-joins-forces-with-spacex-for-colossus-capacity)（5 月 6 日、300+ MW / 220K GPU の推論能力。Claude Code のレート制限が 2 倍に）。
+- [Claude for Legal](https://www.anthropic.com/news/claude-for-legal)（5 月 12 日、20+ の MCP コネクタ + 12 の実務分野プラグイン。iManage、NetDocuments、DocuSign、LexisNexis、Westlaw、Harvey、Everlaw、Relativity、CourtListener…）。
+- [Claude for Small Business](https://www.anthropic.com/news/claude-for-small-business)（5 月 13 日、15 の既成ワークフロー + QuickBooks / PayPal / HubSpot / Canva / DocuSign / Google Workspace / Microsoft 365 向けコネクタ + 全米 10 都市のワークショップツアー）。
+- [Anthropic ↔ Gates Foundation 2 億ドル提携](https://www.anthropic.com/news/gates-foundation-partnership)（5 月 14 日、世界保健 + ライフサイエンス + 教育 + 農業）。
+- [Anthropic ↔ PwC 戦略提携の拡大](https://www.pwc.com/us/en/about-us/newsroom/press-releases/anthropic-pwc-expand-alliance-agentic-enterprise.html)（5 月 14 日、Claude Code + Cowork のグローバル展開、PwC の専門家 30,000 名が認定）。
+- [Gemini 3.1 Flash-Lite GA](https://cloud.google.com/blog/products/ai-machine-learning/gemini-3-1-flash-lite-is-now-generally-available)（5 月 8 日）。
+- 新しい **Sakana AI** サブセクション — [Sakana RL Conductor](https://venturebeat.com/orchestration/how-sakana-trained-a-7b-model-to-orchestrate-gpt-5-claude-sonnet-4-and-gemini-2-5-pro)（論文 4 月 27 日）+ [Sakana Fugu](https://sakana.ai/fugu-beta/)（ベータ 4 月 24〜25 日）。
+- 新しい **Zyphra** サブセクション — [ZAYA1-8B](https://www.zyphra.com/post/zaya1-8b)（5 月 6 日）+ [ZAYA1-8B-Diffusion-Preview](https://www.zyphra.com/post/zaya1-8b-diffusion-preview)（5 月 14 日、初の AR→MoE 拡散変換、AMD で 7.7 倍高速化）。
+
+**エージェントフレームワーク** — [Genkit Middleware](https://developers.googleblog.com/announcing-genkit-middleware-intercept-extend-and-harden-your-agentic-apps/)（5 月 14 日、Google のオープンソースエージェントミドルウェアシステム）。
+
+**コーディングエージェント** — [Cursor 3.4 Cloud Agent Environments](https://cursor.com/changelog)（5 月 13 日、マルチリポジトリ、Dockerfile ビルドシークレット、キャッシュレイヤー 70% 高速化、監査ログ）、[Visual Studio 2026 Agent Mode + Skills](https://devblogs.microsoft.com/visualstudio/agent-skills-in-visual-studio/)（5 月 12〜15 日 Insiders）。
+
+**Computer Use** — [ChatGPT Workspace Agents](https://venturebeat.com/orchestration/openai-unveils-workspace-agents-a-successor-to-custom-gpts-for-enterprises-that-can-plug-directly-into-slack-salesforce-and-more)（研究プレビュー 4 月 22 日、クレジット価格 5 月 6 日、EKM サポート 5 月 7 日）。
+
+**エンタープライズプラットフォーム** — [SAP Business AI Platform + Joule Studio 2.0 + Autonomous Suite](https://news.sap.com/2026/05/sap-sapphire-sap-unveils-autonomous-enterprise/)（SAP Sapphire 2026 5 月 11〜13 日、2026 年 6 月から GA）、[Microsoft Agent 365 + Microsoft 365 E7](https://techcommunity.microsoft.com/blog/agent-365-blog/microsoft-365-e7--agent365-from-where-you-are-to-enterprise-ai-at-scale/4519969)（5 月 1 日 GA + 5 月の更新）。
+
+**Physical AI** — [Figure Helix 02 荷物仕分け 72 時間連続稼働](https://www.businessinsider.com/figure-ai-turned-a-humanoid-sorting-packages-must-see-tv-2026-5)（5 月 13〜16 日、F.03 フリートで約 72 時間に約 88K 荷物）。
+
+**2026 年の注目プロジェクト** — OpenAI DeployCo、Anthropic ↔ SpaceX Colossus 1、DeepSeek の政府支援 40 億ドルラウンド、Vatican AI Commission の発表を追加。
+
+### ~ 変更
+
+- **ヘッダーバッジ** — 3 つの README すべてで `Last Updated` と `Spam_Audited` を `2026 年 5 月 16 日` / `2026-05-16` に更新。`Resources` バッジを 340+ → 360+ に。
+- **クイックナビの件数** — 基盤モデル 65+ → 75+（Sakana / Zyphra サブセクション + 新しい Anthropic / OpenAI エントリ）、フレームワーク 22+ → 23+、コーディングエージェント 22+ → 24+、Physical AI 18+ → 19+、Computer Use 9+ → 10+、エンタープライズ 12+ → 14+。
+- **2026 AI タイムライン** — README.md / README.zh-CN.md / README.ja.md に 5 月 11〜16 日の新規 13 行を追加: SAP Sapphire 2026、Claude for Legal、Claude for Small Business、Cursor 3.4 environments、VS 2026 Agent Skills、Figure Helix 02 72h run、Anthropic ↔ Gates、Anthropic ↔ PwC、Genkit Middleware、Zyphra Diffusion、Pope Leo XIV の Vatican AI commission、OpenAI ↔ Malta、DeepSeek $4B raise。
+- **zh-CN / ja の同等性** — すべての新しい英語エントリを、直訳ではないロケールに適した表現でミラー。
+
+### ✕ 未追加（明示的なアンチスパム保留）
+
+- **Sakana「RL Conductor / Trinity」研究論文** — 製品化された Fugu ベータが市場にあるため、新しい Sakana AI セクションのモデル項目として掲載。基盤となる Conductor + Trinity の研究は重複を避けるため、別の「研究のみ」行ではなく同じ項目内に置いた。
+- **Microsoft MDASH セキュリティハーネス** — タイムライン（5 月 13 日）では既存の Microsoft Agent 365 行の中でのみ言及。公開成果物（論文 / SDK）が出るまで独自のセキュリティ項目には昇格しない。
+- **「OpenAI Daybreak EU 拡張」** — 既存の 5 月 12 日 Daybreak 項目で扱う。5 月 14〜16 日の動きは段階的ロールアウトであり新製品ではないため、新しい行は追加しない。
+
+---
+
+## 2026-05-15 — PR トリアージ + 5 月 11〜14 日の拡張（8 セクション）
+
+### + 追加
+
+- **エージェントフレームワーク** — [Bernstein](https://github.com/sipyourdrink-ltd/bernstein)（PR #18、358 stars、Apache-2.0、HMAC 連鎖監査付きの決定論的 CLI エージェントオーケストレーター、git worktree 分離。2026-05-14 に 8 つの awesome リストへの並行大量投稿がフラグされたが品質基準は満たす）。
+- **音声とマルチモーダルエージェント** — [OpenYabby](https://github.com/OpenYabby/OpenYabby)（issue #10、29 stars、MIT、Realtime API 上の macOS 音声駆動マルチエージェントオーケストレーター。idovmamane による第三者推薦）。
+
+**基盤モデル** — OpenAI Daybreak（5 月 12 日のサイバー防御プラットフォーム）、Foundry/OCI 上の Grok 4.3 GA、Claude Code with Claude 2026（Add-ins/Dreaming/Outcomes/マルチエージェントオーケストレーション）。
+
+**コーディングエージェント** — Cursor SDK（5 月 4 日、TypeScript SDK + v2.5 セキュリティパッチ）、Cursor 3.4（5 月 11〜13 日、Teams + 並列エージェント + Vulnerability Scanner + `/multitask`）、Claude Code の 2026 年 5 月更新ライン（v2.1.128〜2.1.141、`/goal`、エージェントビュー、プラグインの .zip/URL ロード、Ctrl+R グローバル履歴検索）、Codex CLI の 2026 年 5 月更新（Chrome 拡張、`codex remote-control`、**Codex on Mobile プレビュー 5 月 14 日**）。
+
+**エージェントフレームワーク** — LangGraph v1.2 の 2026 年 5 月変更履歴（`DeltaChannel`、ノードごとのタイムアウト、コンテンツブロックストリーミング v3）。Microsoft Agent 365 は 5 月 1 日 GA。
+
+**エージェントメモリ** — Mem0 の 2026 年 4 月アルゴリズム更新（単一パスの add-only 抽出、エンティティリンク、マルチシグナル検索。55K+ stars、21+ 統合）。
+
+**エージェント評価とオブザーバビリティ** — Langfuse が 2026 年 1 月に ClickHouse に買収 + オブザベーション中心のデータモデル + Cloud Japan + LLM-as-a-Judge API。
+
+**音声とマルチモーダルエージェント** — Vapi の $50M シリーズ B + 10 億プラットフォーム通話（5 月 12 日）+ Squads v2 / Composer / Simulations / Soniox トランスクライバー。
+
+**Physical AI / 身体性** — Figure 04 の設計確定（5 月 13 日）、Unitree GD01（2026 年 5 月の有人メカ、約 $650K）。
+
+**パーソナル AI エージェント** — Gemini Intelligence（5 月 12 日 Android Show: I/O Edition）、Gemini Spark（5 月 14 日の I/O 前インサイト）。
+
+### ~ 変更
+
+- **OpenClaw** — v2026.4.21 → v2026.5.12 に更新。
+- **Mem0 / Langfuse / Vapi / LangGraph / Codex / Cursor / Claude Code** — 既存項目を、4 月のみの古いスナップショットではなく 2026 年 5 月のリリースラインを反映するよう更新。
+- **2026 AI タイムライン** — 上記と Google I/O 2026 の開始をカバーする 5 月 1〜19 日の新規 13 行を追加。
+
+### ~ 変更
+
+- **OpenClaw** — 説明を v2026.4.21 から **v2026.5.12**（2026 年 5 月 14 日）に更新: ネイティブなモデルアイデンティティ注入、分離された Telegram ポーリングワーカー、MEMORY.md の自動コンパクション、オーナー/exec 承認の保護された設定パス。
+- **2026 AI タイムライン** — Tools 下に 2026-05-14 の OpenClaw v2026.5.12 リリース項目を追加。
+
+### ✕ マージ/掲載せずクローズ（PR & issue トリアージ）
+
+- **PR #19** MisarBlog — クローズ。品質基準不合格: `mrgulshanyadav/misarblog-mcp` は GitHub stars 0、未知のプロジェクトの単独メンテナ（単独メンテナルール）、提案項目は周囲の箇条書きセクションと不整合な表形式を使用。同一著者は過去 2 か月で 5+ の awesome リスト（`punkpeye/awesome-mcp-servers`、`jaw9c/awesome-remote-mcp-servers`、`e2b-dev/awesome-ai-agents`、`caramaschiHG/awesome-ai-agents-2026` など）に並行提出している。第三者の採用が検証できれば再提出を歓迎。
+- **Issue #16** Nobulex (Trust Capital) — 重複としてクローズ。すでに エージェントセキュリティの 506 行目に、Microsoft AGT マージ + npm ダウンロードの不一致 + 15+ awesome リストへの大量投稿をカバーする `⚠️ Unverified` 注意付きで掲載済み。この issue に新しい証拠はない。
+- **Issue #20** Nobulex (Security & Governance) — #16 の重複としてクローズ。同じ投稿者 / プロジェクト / 主張はすでに監査済み。
+
+---
+
+## 2026-05-10 — 週次リフレッシュ、PR 監査 & グローバルモデル拡張
+
+### + 追加（8 セクションにわたるモデル & ツール拡張）
+
+**基盤モデル** — GPT-5.5 Instant、GPT-Realtime-2 / Translate / Whisper、Claude Finance Agents、Claude Finance JV、Mistral Medium 3.5、Voxtral TTS、MiniMax M2.7 / M2.5 / Hailuo 02 / Music 2.6、Doubao 2.0、Seedance 2.0、StepFun Step 3.5 Flash、Baichuan-M3 Plus を追加。Llama 5、Meta Muse Spark を含む新しい **Meta (Llama)** サブセクション。
+
+**画像生成** — Midjourney V8.1、Flux 2 ファミリー（Pro/Flex/Dev/Klein）、Recraft V4、Nano Banana 2、Kling IMAGE 3.0。既存項目を再編。
+
+**動画生成** — Veo 3.1 + Veo 4 の示唆、Kling VIDEO 3.0（2026 年 2 月）、Sora 2 via Runway、Seedance 2.0、Hailuo 02。Sora は 📦 提供終了と表示。
+
+**音声 & 音楽** — ElevenLabs v3 + ElevenAgents、Eleven Music + Scribe v2、Cartesia Sonic 3 / Line Agents、Deepgram Nova-3 + Aura-2 + Flux Multilingual、MiniMax Music 2.6、Voxtral TTS。
+
+**エージェントフレームワーク** — Mastra（TypeScript）、VoltAgent（TypeScript）。
+
+**エージェントメモリ** — Mem0g（グラフ）、Graphiti、LangMem（LangGraph 0.3.19 スピンアウト）、Claude Managed Agents Memory。
+
+**RAG & ナレッジ** — Morphik（マルチモーダル RAG）、Cognee（ナレッジグラフ + メモリ）。
+
+**コーディングエージェント** — Codex Security、Codex Chrome 拡張の注記、Roo Code、Void（オープンソースの Cursor 代替）、Cursor 3.3、価格付き Devin 2.2。
+
+**Physical AI / ヒューマノイド** — 量産仕様付き Tesla Optimus V3、Figure 03 + Helix AI、Figure 02 + Helix 02、Unitree G1 + H1-2 + R1 Air + Gen 2 の生体風スキン。
+
+**音声とマルチモーダルエージェント** — ElevenAgents、Cartesia Line、Deepgram Voice Agent API、OpenAI Realtime API（GPT-Realtime-2）。
+
+**ベンチマーク** — Terminal-Bench 2.0、GDPval / GDPval-MM、SWE-bench Pro、Hieroglyphic Benchmark（Gemini 3.5 リーク）、LLM-Stats Live Leaderboard。
+
+**純増**: 459 → **516 エントリ（+57）**、25 カテゴリは変更なし。zh-CN / ja は別の i18n パスで追いつく。タイムラインとバッジのフィールドは 3 言語すべてですでに同期済み。
+
+## 2026-05-10 — 週次リフレッシュ & PR 監査
+
+### — クローズ（アンチスパムポリシー）
+
+3 件のオープン PR をアンチスパムのコントリビューションガイドラインに照らしてレビューし、**マージせずクローズ**した:
+
+- **#13** *Add AI for Database*（`dann26parr69`）— `awesome-ai-agents-2027` というフォーク。投稿者アカウントは 2026-02 作成、フォロワー 0、**3 週間で 20+ の同一 PR を awesome リスト全体に**出し、上流で複数回クローズされている。ツールはクローズドソースのマーケティングサイト（公開リポジトリなし）。
+- **#14** *feat: add P2PCLAW*（`Agnuxo1`）— 自己宣伝。プロジェクト説明は以前フラグされた BenchClaw を再利用し、「OpenClaw ファミリーの一部」という虚偽の主張（掲載済みの [openclaw/openclaw](https://github.com/openclaw/openclaw) とは無関係）、ベンチマーク数値（「PyTorch より 43 倍高速」「メモリ 88.7% 削減」）は独立再現されていない。
+- **#15** *Add Awesome AI Startups*（`ununununium`）— `awesome-ai-agents-2027` というフォーク。投稿者は `NotFair` MCP サーバーのために **1 時間未満で 20+ の awesome リストに大量 PR**。提案されたリスト自体（`nowork-studio/awesome-ai-startups`、CC0、88 エントリ）は正当だが、並行大量投稿 PR を受理するとスパム行為を奨励することになる。リポジトリポリシーによりクローズ。リストは後日、スパムでないコントリビューターによって追加されうる。
+
+### + 追加（2026-05-04 → 2026-05-09 のタイムラインイベント）
+
+- **2026-05-04** — Google が Project Mariner を終了。技術は Gemini Agent に統合。
+- **2026-05-04** — Anthropic + Goldman Sachs + Blackstone が 15 億ドルの Claude 展開 JV を発表。
+- **2026-05-05** — OpenAI が **GPT-5.5 Instant** を新しい ChatGPT デフォルトモデルとして展開。
+- **2026-05-05** — Anthropic が **Claude Finance Agents**（10 の専門エージェント）をローンチ。
+- **2026-05-05** — OpenAI ↔ PwC の金融サービスエージェント提携。
+- **2026-05-07** — Google が **Agent Mode for Flow**（Veo ベースの AI 映画制作）を準備中。
+- **2026-05-08** — OpenAI が **GPT-Realtime-2 / Realtime-Translate / Realtime-Whisper** をローンチ。
+- **2026-05-09** — OpenAI が ChatGPT Enterprise で **Workspace Agents** を展開。
+
+### ~ 変更
+
+- **Google Project Mariner** を 🆕 New → 📦 Discontinued（2026-05-04）に移動。ブラウザエージェント機能は現在 Gemini Agent にある。
+- Last-Updated と Spam-Audited バッジを **2026-05-10** に更新。
+- 同じ編集を 3 つの README（英語、中文、日本語）すべてに適用。
+
+---
+
+## 2026-05-05 — スパム監査 & 拡張パス
+
+### + 追加（新しいセクション）
+
+- 🧪 **エージェントサンドボックスと計算分離** — E2B、Daytona、Modal、Microsandbox、SandboxFusion、Northflank、Firecracker
+- 🛠️ **エージェント IDE とビジュアルビルダー** — LangGraph Studio、Dify、Agenta、Vellum、Cozeloop、Restack、Bisheng、n8n
+- 🎮 **エージェントシミュレーションと世界モデル** — Generative Agents、Voyager、SWE-Gym、WebArena、WorkArena、Genie 3/4、NVIDIA Cosmos
+- 🌐 **ブラウザと Web エージェント** — Browser Use、Stagehand、Steel Browser、Skyvern、AgentQL、Hyperbrowser MCP、Playwright MCP、MultiOn、Browserbase
+- 📱 **モバイルエージェント** — Mobile-Agent、AppAgent、Apple Intelligence、Galaxy AI、Gemini for Android、Microsoft Magma
+- 🇨🇳 **中国 AI エコシステム** — Dify、Lobe Chat、Cozeloop、AgentScope、Bisheng、MetaGPT、FastGPT、QAnything、RAGFlow、LightRAG、AppFlowy、Manus、Coze、Tongyi、Doubao、Kilo Code、Cherry Studio、ScienceOne 100
+- 📝 **比較 — サイドバイサイド表**: フレームワーク、サンドボックス、ブラウザスタック、評価 & オブザーバビリティ、コーディングエージェント
+
+### + 追加（既存セクション内）
+
+- エージェントセキュリティ: AgentDojo、ModelScan、PyRIT
+- 評価 & オブザーバビリティ: DeepEval、Agenta、LangSmith SDK、AutoEvals
+- 学習リソース: Hugging Face Agents Course、Anthropic Cookbook、Google Gemini Cookbook、Maxime Labonne LLM course、Anthropic Courses
+
+### ~ 変更
+
+- バッジ直下に **🏷️ ステータス凡例**（🆕 / 📦 Archived / 💤 Stale / ⚠️ Unverified / 🇨🇳 Chinese ecosystem）を追加。
+- **4 つのアーカイブ済みプロジェクト**をマークし、歴史的参照のみのために残していることを読者に示す:
+  - `gpt-engineer-org/gpt-engineer`（2025-05 アーカイブ）
+  - `reworkd/AgentGPT`（2025-04 アーカイブ）
+  - `vanna-ai/vanna`（2026-02 アーカイブ）
+  - `protectai/rebuff`（2024-08 アーカイブ）
+- **10 の停滞プロジェクト**（6 か月以上コミットなし）をマーク: Vigil、Bark、GPQA、01 Light、Vocode、SuperAGI、e2b-dev/awesome-ai-agents、Motorhead、Flux、Devika。
+- 多数の awesome リストへの並行大量投稿 PR 経由でマージされた **3 つの未検証エントリ**をマーク。削除せず残し、読者がプロジェクトを確認できるようにしつつ、明示的な注意を付す:
+  - `The Colony` — 15+ の awesome リストに提出。org と SDK リポジトリは作成 30 日未満、各 0〜2 stars。
+  - `BenchClaw` — 8 つの awesome リストに提出され、**7 つで却下**。単独メンテナで 2 stars。
+  - `PromptEden` — 同日に 10 の awesome リストへ提出。独立した traction のない商用 SaaS。
+- Shenzhen Humanoid Pilot Line の汎用 `www.sz.gov.cn/` リンクを、検証済みのニュースソースに置換。
+- クイックナビ表を 25 カテゴリに更新し、目次リストを更新。
+
+### — クローズ
+
+- PR #4（`Add Web Agent Bridge (WAB)`）— *マージせず*クローズ。説明は npm の `@wab/mcp-server`（404）、「180+ コミット」（実際は約 30）を主張し、同じ PR は `kyrolabs/awesome-agents` ですでに却下されていた。
+
+---
+
+## 2026-05-04 — PR #5 マージ
+
+- `+ PromptEden`（エージェント評価とオブザーバビリティ）
+- `~ feat(update)` 週次リフレッシュ
+
+## 2026-04-30 — PR #3 マージ
+
+- `+ BenchClaw`（エージェント評価とオブザーバビリティ）— 2026-05-05 に ⚠️ Unverified としてフラグ。
+
+## 2026-04-29 — PR #2 マージ
+
+- `+ The Colony`（ツールと API 連携）— 2026-05-05 に ⚠️ Unverified としてフラグ。
+- 2026 年 4 月 29 日時点の最新モデル更新。
+
+## 2026-04-27
+
+- `+ The Colony` を初追加（後に PR #2 で置換）。
+
+## 2026-04-24
+
+- ~ 最新モデルリフレッシュ（GPT-5.5、Muse Spark、DeepSeek V4-Pro、Qwen3.6）+ リンク監査。
+- `+ Octomind`（エージェントフレームワーク）。
+- ~ 新カテゴリを加えた月次リフレッシュ。
+
+## 2026-04-07
+
+- ~ LLM を包括的にカバー — 20+ プロバイダーの主要モデルをすべて追加。
+- ~ 大規模なコンテンツ拡張 — 2026 年の AI モデル、プロトコル、マルチモーダル AI、100+ の新リソース。
+
+## 2026-03-24
+
+- 🎉 初回リリース。
+
+---
+
+## このファイルの読み方
+
+- **+ 追加** — 新規エントリ / 新規セクション。
+- **— 削除** — リストから削除されたエントリ（理由付き）。
+- **~ 変更** — 実質的な文言、タグ、またはリンクの変更。
+- **クローズ** — 却下されたプルリクエスト（透明性のためここに保持）。
+
+ステータスタグの変更（タグなし → 📦 / 💤 / ⚠️）は「Changed」の下に記録し、読者が注意書きがいつ追加されたか分かるようにしている。
+
+## 2026-05-05（パート 2）— 中国語 + 日本語の完全な同等性
+
+### + 追加
+
+- `README.zh-CN.md`（中文版）— 完全な並行翻訳。906 行、451
+  エントリ（25 セクション全体 + 5 つの比較表 + 完全な 2026
+  タイムライン）。「英語版を参照」というスタブはもうない。
+- `README.ja.md`（日本語版）— 完全な日本語並行翻訳。909
+  行、同じ同等性。適切なカタカナ表記に従った
+  ネイティブな技術日本語。
+- 3 つの README すべての言語切替バッジが相互にリンク。
+- CONTRIBUTING の参照を更新し、3 言語版が同じアンチスパム品質基準を
+  共有することを明記。
+
+### 翻訳ポリシー
+
+- すべてのステータスタグ（🆕 / 📦 / 💤 / ⚠️ / 🇨🇳）を言語間でそのまま
+  保持。
+- すべての URL は同一。翻訳するのはエントリの説明のみ。
+- 自然な読みのための軽微な差異は許容（例: クイックナビの
+  表ヘッダーはバッジ行に合わせて英語では分割が異なる）。
+- 英語 README が引き続き信頼できる唯一の情報源 — 相違は
+  英語を優先して解決する。
