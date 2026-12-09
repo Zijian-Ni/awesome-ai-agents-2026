@@ -138,7 +138,7 @@ img { max-width: 100%; }
 .thumb { display: none; }
 @media (min-width: 1320px) and (min-height: 700px) {
   .thumb { display: flex; flex-direction: column; position: fixed; right: 0; top: calc(var(--mast-h) + 44px); bottom: 18px;
-    justify-content: center; z-index: 30; gap: 1px; }
+    justify-content: center; align-items: flex-end; z-index: 30; gap: 1px; }
   .thumb a { position: relative; display: flex; align-items: center; justify-content: center; width: 34px; flex: 1 1 0; max-height: 26px; min-height: 14px;
     background: var(--inset); border: 1px solid var(--rule); border-right: 0; border-radius: 5px 0 0 5px; text-decoration: none;
     font: 500 10.5px/1 var(--mono); color: var(--ink-2); transition: width var(--t) var(--ease), background var(--t) var(--ease); }
@@ -508,8 +508,9 @@ body.has-tray > .toast { bottom: var(--tray-space); }
 .q-x::before, .q-x::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1.5px; background: var(--ink-2); transition: transform var(--t) var(--ease); }
 .q-x::after { transform: rotate(90deg); }
 .scen[open] .q-x::after { transform: rotate(0); }
-.scen-a { position: relative; margin: 0 0 18px 52px; padding: 2px 34px 2px 16px; border-left: 2px solid var(--red); font-size: 15px; line-height: 1.65; }
+.scen-a { position: relative; margin: 0 0 18px 52px; padding: 2px 0 2px 16px; border-left: 2px solid var(--red); font-size: 15px; line-height: 1.65; }
 .scen-a p { margin: 0; }
+.scen-a > p { padding-right: 34px; }
 .scen-link { position: absolute; right: 0; top: 0; font: 500 13px/1 var(--mono); color: var(--ink-3); text-decoration: none; }
 .scen:target summary .q-t, .scen.flash summary .q-t { color: var(--red); }
 
@@ -741,7 +742,7 @@ dialog > .toast { position: sticky; bottom: 8px; left: auto; width: max-content;
   .lang-switch a { min-width: 40px; }
   .toolbar .chips { flex-basis: 100%; }
   .toc-chips a { min-height: 40px; padding-block: 9px; }
-  .scen-a { padding-right: 44px; }
+  .scen-a > p { min-height: 40px; padding-right: 44px; }
   .scen-link { display: grid; place-items: center; width: 40px; height: 40px; }
   .tbl tbody .pick { padding: 0; }
   .tbl th[data-sort] { height: 40px; }

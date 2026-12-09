@@ -165,6 +165,12 @@ class Smoke:
                 sub = page.evaluate("document.querySelector('.subnav').getBoundingClientRect().top")
                 mast = page.evaluate("document.querySelector('.mast').getBoundingClientRect().bottom")
                 self.check(f"{label}: sub-navigation sticks under masthead", abs(sub - mast) <= 2, f"{sub} vs {mast}")
+                if vp is DESKTOP:
+                    tabs = page.locator(".thumb a")
+                    self.check("thumb index: all chapter tabs fit against the right edge",
+                               tabs.count() == len(self.chapters) and tabs.evaluate_all(
+                                   """a => a.every(e => { const r = e.getBoundingClientRect();
+                                       return r.right === document.documentElement.clientWidth && r.top >= 0 && r.bottom <= innerHeight; })"""))
 
         # search palette with a CJK query
         with self.scenario("zh/", PHONE) as (page, errors):
