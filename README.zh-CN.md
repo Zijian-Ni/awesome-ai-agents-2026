@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Last Updated](https://img.shields.io/badge/Last%20Updated-December%209%2C%202026-blue.svg)](#)
-[![Resources](https://img.shields.io/badge/Resources-1090%2B-orange.svg)](#)
+[![Resources](https://img.shields.io/badge/Resources-1180%2B-orange.svg)](#)
 [![Audited](https://img.shields.io/badge/Spam_Audited-2026--12--09-success.svg)](#️-状态图例)
 [![English](https://img.shields.io/badge/Lang-English-informational.svg)](README.md)
 [![日本語](https://img.shields.io/badge/Lang-日本語-red.svg)](README.ja.md)
@@ -33,7 +33,7 @@
 - 🔐 **Audited** — 已通过独立第三方安全审计或形式化验证。
 - 🇨🇳 **China-first** — 主要面向中文语言、国内合规或国产云基础设施。
 
-[基础大模型](#-基础大模型-2026) · [多模态](#-多模态与生成式-ai) · [协议](#-agent-协议与标准) · [框架](#️-agent-框架) · [IDE 与构建器](#️-agent-ide-与可视化构建器) · [记忆](#-agent-记忆) · [工具](#-工具与-api-集成) · [沙箱](#-agent-沙箱与计算隔离) · [安全](#️-agent-安全) · [RAG](#-rag-与知识库) · [编程](#-编程-agent) · [Physical AI](#-physical-ai--具身智能) · [仿真](#-agent-仿真与世界模型) · [评测](#-评测与-leaderboard) · [Computer Use](#️-computer-use--桌面-agent) · [浏览器与 Web](#-浏览器与-web-agent) · [语音](#️-语音与多模态-agent) · [个人](#-个人-ai-agent) · [手机](#-手机-agent) · [企业](#-企业级-agent-平台) · [评估](#-agent-评估与可观测性) · [研究工具](#-ai-研究工具) · [学习](#-学习资源) · [中国生态](#-中国-ai-生态) · [对比](#-横向对比表) · [2026 看点](#-2026-年值得关注的-agent-项目) · [时间线](#-2026-ai-时间线)
+[基础大模型](#-基础大模型-2026) · [多模态](#-多模态与生成式-ai) · [协议](#-agent-协议与标准) · [框架](#️-agent-框架) · [IDE 与构建器](#️-agent-ide-与可视化构建器) · [记忆](#-agent-记忆) · [工具](#-工具与-api-集成) · [沙箱](#-agent-沙箱与计算隔离) · [安全](#️-agent-安全) · [RAG](#-rag-与知识库) · [本地运行时](#️-本地-llm-运行时与推理服务) · [网关](#-llm-网关路由与成本控制) · [微调](#-微调后训练与-agent-强化学习) · [提示词](#-提示词编程与结构化输出) · [文档 AI](#-文档-aiocr-与解析) · [网页数据](#️-面向-agent-的网页搜索抓取与数据-api) · [编程](#-编程-agent) · [Physical AI](#-physical-ai--具身智能) · [仿真](#-agent-仿真与世界模型) · [评测](#-评测与-leaderboard) · [Computer Use](#️-computer-use--桌面-agent) · [浏览器与 Web](#-浏览器与-web-agent) · [语音](#️-语音与多模态-agent) · [个人](#-个人-ai-agent) · [手机](#-手机-agent) · [企业](#-企业级-agent-平台) · [评估](#-agent-评估与可观测性) · [研究工具](#-ai-研究工具) · [学习](#-学习资源) · [中国生态](#-中国-ai-生态) · [对比](#-横向对比表) · [2026 看点](#-2026-年值得关注的-agent-项目) · [时间线](#-2026-ai-时间线)
 
 </div>
 
@@ -71,6 +71,12 @@
 | [🧪 Agent 沙箱与计算隔离](#-agent-沙箱与计算隔离) | 运行 Agent 生成代码的安全沙箱 | 10+ |
 | [🛡️ Agent 安全](#️-agent-安全) | Prompt 注入防御与护栏 | 45+ |
 | [🔍 RAG 与知识库](#-rag-与知识库) | 检索增强生成系统 | 20+ |
+| [⚙️ 本地 LLM 运行时](#️-本地-llm-运行时与推理服务) | 开源权重的运行时与推理服务 | 20+ |
+| [🚦 LLM 网关](#-llm-网关路由与成本控制) | 网关、路由与花费控制 | 10+ |
+| [🎯 微调与 Agent RL](#-微调后训练与-agent-强化学习) | 微调、后训练与 Agent 强化学习 | 15+ |
+| [🧩 提示词编程](#-提示词编程与结构化输出) | 提示词语言与 JSON Schema 输出 | 10+ |
+| [📄 文档 AI 与 OCR](#-文档-aiocr-与解析) | PDF、OCR 与文档解析 | 10+ |
+| [🕸️ 网页搜索与抓取 API](#️-面向-agent-的网页搜索抓取与数据-api) | 搜索、抓取与页面文本 API | 10+ |
 | [💻 编程 Agent](#-编程-agent) | AI 驱动的软件工程 | 65+ |
 | [🤖 Physical AI / 具身智能](#-physical-ai--具身智能) | 人形机器人、具身智能、工业自动化 | 55+ |
 | [🎮 Agent 仿真与世界模型](#-agent-仿真与世界模型) | 训练与压力测试 Agent 的仿真环境 | 10+ |
@@ -105,6 +111,12 @@
 - [🧪 Agent 沙箱与计算隔离](#-agent-沙箱与计算隔离)
 - [🛡️ Agent 安全](#️-agent-安全)
 - [🔍 RAG 与知识库](#-rag-与知识库)
+- [⚙️ 本地 LLM 运行时与推理服务](#️-本地-llm-运行时与推理服务)
+- [🚦 LLM 网关、路由与成本控制](#-llm-网关路由与成本控制)
+- [🎯 微调、后训练与 Agent 强化学习](#-微调后训练与-agent-强化学习)
+- [🧩 提示词编程与结构化输出](#-提示词编程与结构化输出)
+- [📄 文档 AI、OCR 与解析](#-文档-aiocr-与解析)
+- [🕸️ 面向 Agent 的网页搜索、抓取与数据 API](#️-面向-agent-的网页搜索抓取与数据-api)
 - [💻 编程 Agent](#-编程-agent)
 - [🤖 Physical AI / 具身智能](#-physical-ai--具身智能)
 - [🎮 Agent 仿真与世界模型](#-agent-仿真与世界模型)
@@ -955,6 +967,159 @@
 - [Milvus 3.0](https://github.com/milvus-io/milvus/releases/tag/v3.0.0) - 🆕 **v3.0.0 于 2026-07-29 打标**（2026 年 5 月为公测）。这个大规模向量数据库转向「湖原生」架构 —— External Collections 可零拷贝直查 S3/GCS/Azure 对象存储里的 Parquet / Lance / Iceberg 表，基于 manifest 的 Storage V3 列式引擎、Spark DataSource V2 集成、运行时 schema 演进、`TEXT` 成为一等类型，以及支持后交互（ColBERT 式）检索的多向量 `StructList`。
 
 ---
+
+## ⚙️ 本地 LLM 运行时与推理服务
+
+*在自有机器上运行或服务开源权重模型的引擎与桌面应用。*
+
+### 桌面、Apple 芯片与单 GPU
+
+- [llama.cpp](https://github.com/ggml-org/llama.cpp) - ⚡ MIT 协议的 C/C++ 推理引擎。[v1.1.1](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1)（**2026 年 12 月 4 日**）加入 Qwen4-35B-A3B、Amazon-FMR/Ergo（1.1T MoE，MXFP4）以及 `llama-server` 的后台 shell 任务，并把 ggml 更新到 v1.2.0。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fggml-org%2Fllama.cpp&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Ollama](https://github.com/ollama/ollama) - ⚡ MIT 本地运行器。[v0.40.21](https://github.com/ollama/ollama/releases/tag/v0.40.21)（**2026 年 12 月 4 日**）加入 Qwen4-35B-A3B、面向 Windows on Arm 的 sm120 CUDA 预设，并把内置 llama.cpp 升到 b12973。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Follama%2Follama&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [LM Studio](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.30) - ⚡ Element Labs 的桌面应用。[0.4.30](https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.30)（**2026 年 12 月 5 日**，Build 2）改进了惰性读取 GGUF（含 Qwen4 35B-A3B）的内存估算，并为 LM Link 加入后量子密钥交换。
+- [MLX](https://github.com/ml-explore/mlx) - 面向 Apple 芯片的 MIT 数组框架。最新标签 [v0.32.5](https://github.com/ml-explore/mlx/releases/tag/v0.32.5)（**2026 年 11 月 25 日**）；仓库在 2026 年 12 月 9 日仍有推送。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fml-explore%2Fmlx&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [mlx-lm](https://github.com/ml-explore/mlx-lm) - 用 MLX 运行 LLM 的 MIT 包。最新标签 [v0.32.2](https://github.com/ml-explore/mlx-lm/releases/tag/v0.32.2)（**2026 年 10 月 16 日**）；仓库在 2026 年 12 月 4 日仍有推送。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fml-explore%2Fmlx-lm&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [LocalAI](https://github.com/mudler/LocalAI) - ⚡ MIT、OpenAI 兼容引擎，覆盖 LLM 以及视觉、语音、图像和视频，仓库说明无需 GPU。[v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0)（**2026 年 12 月 5 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fmudler%2FLocalAI&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Jan](https://github.com/janhq/jan) - Apache-2.0 离线桌面应用（仓库自述为 ChatGPT 的开源替代）。最新标签 [v0.8.8](https://github.com/janhq/jan/releases/tag/v0.8.8)（**2026 年 10 月 28 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fjanhq%2Fjan&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [llamafile](https://github.com/mozilla-ai/llamafile) - ⚡ 用单个文件分发并运行 LLM 的 Apache-2.0 项目（[LICENSE](https://github.com/mozilla-ai/llamafile/blob/main/LICENSE)）。[0.10.7](https://github.com/mozilla-ai/llamafile/releases/tag/0.10.7)（**2026 年 12 月 4 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fmozilla-ai%2Fllamafile&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [ExLlamaV3](https://github.com/turboderp-org/exllamav3) - ⚡ 面向消费级 NVIDIA GPU 的 MIT 量化与本地推理库。[v1.7.1](https://github.com/turboderp-org/exllamav3/releases/tag/v1.7.1)（**2026 年 12 月 7 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fturboderp-org%2Fexllamav3&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [KTransformers](https://github.com/kvcache-ai/ktransformers) - 🇨🇳 Apache-2.0 的 CPU–GPU 异构推理与微调框架。最新标签 [v0.7.2](https://github.com/kvcache-ai/ktransformers/releases/tag/v0.7.2)（**2026 年 10 月 15 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fkvcache-ai%2Fktransformers&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+
+### 集群服务与 KV 缓存
+
+- [vLLM](https://github.com/vllm-project/vllm) - ⚡ Apache-2.0 高吞吐服务引擎。[v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)（**2026 年 12 月 8 日**）可服务 Kimi K3.1 Pro、HY4 和 Inkling 2，在 A100 与 H100 上运行 DeepSeek-V4/V4.1，并把发行镜像切到 Python 3.14、CUDA 13.2.1 和 ROCm 10.1。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fvllm-project%2Fvllm&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [SGLang](https://github.com/sgl-project/sglang) - ⚡ 面向语言和多模态模型的 Apache-2.0 服务框架。[v1.0.0](https://github.com/sgl-project/sglang/releases/tag/v1.0.0)（**2026 年 12 月 4 日**）改为拒绝无法兑现的设置，不再静默覆盖，并用 sgl-router 0.1.0 取代 sgl-model-gateway。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fsgl-project%2Fsglang&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) - NVIDIA 的 LLM 推理 Python API。仓库主体为 Apache-2.0，列明的内核目录使用 NVIDIA Software License（[LICENSE](https://github.com/NVIDIA/TensorRT-LLM/blob/main/LICENSE)）。最新稳定标签 [v1.3.0](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.3.0)（**2026 年 11 月 20 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FNVIDIA%2FTensorRT-LLM&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [NVIDIA Dynamo](https://github.com/ai-dynamo/dynamo) - ⚡ 数据中心规模的分布式推理框架。除部分随附的 DeepSeek 测试文件为 MIT 外，其余为 Apache-2.0（[LICENSE](https://github.com/ai-dynamo/dynamo/blob/main/LICENSE)）。[v1.7.1](https://github.com/ai-dynamo/dynamo/releases/tag/v1.7.1)（**2026 年 12 月 4 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fai-dynamo%2Fdynamo&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [LMDeploy](https://github.com/InternLM/lmdeploy) - 🇨🇳 用于压缩、部署和服务 LLM 的 Apache-2.0 工具包。最新标签 [v0.18.0](https://github.com/InternLM/lmdeploy/releases/tag/v0.18.0)（**2026 年 9 月 28 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FInternLM%2Flmdeploy&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Xinference](https://github.com/xorbitsai/inference) - 🇨🇳 ⚡ Apache-2.0 推理平台，用多种引擎服务语言、视觉、嵌入、重排序、图像、音频和视频模型。[v5.0.0](https://github.com/xorbitsai/inference/releases/tag/v5.0.0)（**2026 年 12 月 5 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fxorbitsai%2Finference&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [vLLM-Ascend](https://github.com/vllm-project/vllm-ascend) - 🇨🇳 ⚡ 在华为昇腾上运行 vLLM 的 Apache-2.0 社区插件。[v0.30.0.post2](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.30.0.post2)（**2026 年 12 月 8 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fvllm-project%2Fvllm-ascend&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Mooncake](https://github.com/kvcache-ai/Mooncake) - 🇨🇳 用于 Kimi（月之暗面）的 Apache-2.0 服务平台，围绕 KVCache 构建。最新标签 [v0.3.14](https://github.com/kvcache-ai/Mooncake/releases/tag/v0.3.14)（**2026 年 11 月 3 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fkvcache-ai%2FMooncake&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [LMCache](https://github.com/LMCache/LMCache) - ⚡ 面向 LLM 服务的 Apache-2.0 KV 缓存层。[v0.5.9](https://github.com/LMCache/LMCache/releases/tag/v0.5.9)（**2026 年 12 月 2 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FLMCache%2FLMCache&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Text Generation Inference](https://github.com/huggingface/text-generation-inference) - 📦 2026 年 3 月 21 日归档。Apache-2.0 的 Hugging Face 服务程序。最后版本 [v3.3.7](https://github.com/huggingface/text-generation-inference/releases/tag/v3.3.7)（**2025 年 12 月 19 日**）。仓库现为只读。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fhuggingface%2Ftext-generation-inference&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+
+## 🚦 LLM 网关、路由与成本控制
+
+*用同一套 API 把请求分到多家模型供应商的代理与托管路由，并管理密钥、回退和花费。*
+
+### 自建网关
+
+- [LiteLLM](https://github.com/BerriAI/litellm) - ⚡ AI 网关。`litellm/enterprise/` 以外的代码为 MIT（[LICENSE](https://github.com/BerriAI/litellm/blob/main/LICENSE)）。[v1.113.0](https://github.com/BerriAI/litellm/releases/tag/v1.113.0)（**2026 年 12 月 8 日**）。仓库说明包含 Rust 核心、Python SDK，以及带成本跟踪和负载均衡的 OpenAI 格式调用。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FBerriAI%2Flitellm&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Bifrost](https://github.com/maximhq/bifrost) - ⚡ Maxim 的 Apache-2.0 网关。仓库说明用一个 OpenAI 兼容 API 承接 LLM、MCP 和 Agent 流量，并带故障转移与负载均衡。HTTP 传输 [v2.9.0](https://github.com/maximhq/bifrost/releases/tag/transports/v2.9.0)（**2026 年 12 月 8 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fmaximhq%2Fbifrost&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Portkey Gateway](https://github.com/Portkey-AI/gateway) - 带护栏的 MIT 网关（仓库说明）。最新版本 [v1.15.2](https://github.com/Portkey-AI/gateway/releases/tag/v1.15.2)（**2026 年 1 月 12 日**）；GitHub 在 2026 年 11 月 20 日仍记录到推送。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FPortkey-AI%2Fgateway&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Higress](https://github.com/higress-group/higress) - 🇨🇳 ⚡ Apache-2.0 的 AI 原生 API 网关。[v2.2.8](https://github.com/higress-group/higress/releases/tag/v2.2.8)（**2026 年 11 月 30 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fhigress-group%2Fhigress&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Agent Router](https://github.com/theagentrouter/agent-router) - 基于 Envoy Gateway 的 Apache-2.0 生成式 API 网关（仓库说明）。`envoyproxy/ai-gateway` 现已指向该仓库。[v1.3.0](https://github.com/theagentrouter/agent-router/releases/tag/v1.3.0)（**2026 年 11 月 18 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Ftheagentrouter%2Fagent-router&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [New API](https://github.com/QuantumNous/new-api) - 🇨🇳 ⚡ AGPL-3.0 自建网关，提供 OpenAI、Claude 和 Gemini 兼容 API、路由与成本核算（仓库说明）。最新标签是候选版本 [v1.0.0-rc.52](https://github.com/QuantumNous/new-api/releases/tag/v1.0.0-rc.52)（**2026 年 11 月 27 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FQuantumNous%2Fnew-api&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Helicone](https://github.com/Helicone/helicone) - Apache-2.0 的 LLM 可观测平台；代理路径是它在本章的网关角度。最新标签 [v2025.08.21-1](https://github.com/Helicone/helicone/releases/tag/v2025.08.21-1)（**2025 年 8 月 21 日**）。GitHub 在 2026 年 12 月 9 日仍记录到推送，因此不标为停滞。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FHelicone%2Fhelicone&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [TensorZero](https://github.com/tensorzero/tensorzero) - 📦 已归档。Apache-2.0 LLMOps 平台，把网关与可观测、评估和优化放在一起。最终版本 [2026.6.0](https://github.com/tensorzero/tensorzero/releases/tag/2026.6.0)（**2026 年 6 月 4 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Ftensorzero%2Ftensorzero&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [RouteLLM](https://github.com/lm-sys/RouteLLM) - 💤 用于服务和评估 LLM 路由器的 Apache-2.0 框架。没有 GitHub Release；最后推送是 **2024 年 8 月 10 日**。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Flm-sys%2FRouteLLM&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+
+### 托管网关
+
+- [OpenRouter](https://openrouter.ai/) - 托管的多供应商推理 API。适合要一个端点对接多家模型厂商、而不是自己跑进程的场景。
+- [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/changelog/) - ⚡ 放在模型供应商前面的代理。[更新日志](https://developers.cloudflare.com/ai-gateway/changelog/)（**2026 年 12 月 4 日**）加入了谁可以调用哪些模型、以及花费上限的策略。**2026 年 12 月 2 日**记录的多供应商路由，从 **2026 年 12 月 9 日**起对新建网关默认开启。
+- [Kong AI Proxy](https://docs.konghq.com/plugins/ai-proxy/) - Kong Gateway 插件。文档说明它接受几种标准化的 OpenAI 请求格式，翻译成所配置供应商的格式，再把响应翻译回来。
+- [Vercel AI Gateway](https://vercel.com/docs/ai-gateway/models-and-providers) - 托管的统一模型 API。文档描述了供应商路由、回退，以及无需认证的公开模型列表 `https://ai-gateway.vercel.sh/v1/models`。
+
+## 🎯 微调、后训练与 Agent 强化学习
+
+*微调开源权重模型，或用强化学习训练 Agent 的库与托管 API。*
+
+### 监督与偏好微调
+
+- [Unsloth](https://github.com/unslothai/unsloth) - ⚡ Apache-2.0。仓库说明这是在本地运行并训练 LLM 与扩散模型的界面。[v0.1.931-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.931-beta)（**2026 年 12 月 8 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Funslothai%2Funsloth&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [TRL](https://github.com/huggingface/trl) - ⚡ 用强化学习训练语言模型的 Apache-2.0 Hugging Face 库。[v1.20.0](https://github.com/huggingface/trl/releases/tag/v1.20.0)（**2026 年 12 月 9 日**）在 AsyncGRPO 里对 Qwen4（`qwen4_moe`）和 Qwen3.8-Flash-Next 做 tree-pack。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fhuggingface%2Ftrl&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Axolotl](https://github.com/axolotl-ai-cloud/axolotl) - Apache-2.0。README 称其为自由开源的 LLM 微调框架。[v0.21.1](https://github.com/axolotl-ai-cloud/axolotl/releases/tag/v0.21.1)（**2026 年 10 月 27 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Faxolotl-ai-cloud%2Faxolotl&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [LLaMA-Factory](https://github.com/hiyouga/LlamaFactory) - 🇨🇳 Apache-2.0。仓库标语：统一高效微调 100+ LLM 与 VLM（ACL 2024）。最新标签 [v0.9.5](https://github.com/hiyouga/LlamaFactory/releases/tag/v0.9.5)（**2026 年 5 月 30 日**）；默认分支在 2026 年 12 月 8 日仍有推送。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fhiyouga%2FLlamaFactory&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [ms-swift](https://github.com/modelscope/ms-swift) - 🇨🇳 ⚡ Apache-2.0 的 ModelScope 工具包，支持 PEFT 或全参数的 CPT、SFT、DPO 和 GRPO。[v4.6.2](https://github.com/modelscope/ms-swift/releases/tag/v4.6.2)（**2026 年 12 月 7 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fmodelscope%2Fms-swift&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [torchtune](https://github.com/meta-pytorch/torchtune) - BSD-3-Clause 的 PyTorch 原生后训练库。仓库现位于 `meta-pytorch/torchtune`。最新标签 [v0.6.1](https://github.com/meta-pytorch/torchtune/releases/tag/v0.6.1)（**2025 年 4 月 7 日**）；GitHub 在 2026 年 11 月 19 日仍记录到推送。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fmeta-pytorch%2Ftorchtune&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [PEFT](https://github.com/huggingface/peft) - Hugging Face 的 Apache-2.0 参数高效微调库。[v0.22.0](https://github.com/huggingface/peft/releases/tag/v0.22.0)（**2026 年 11 月 19 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fhuggingface%2Fpeft&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Tinker](https://tinker-docs.thinkingmachines.ai/changelog/) - ⚡ Thinking Machines 的托管后训练 API。[更新日志](https://tinker-docs.thinkingmachines.ai/changelog/)（**2026 年 12 月 4 日**）写明 `ServiceClient.create_training_client_from_state()` 可以加载 LoRA `sampler_weights` 检查点，Tinker Cookbook 0.7.0 提供 `hyperparam_utils.get_lr(model)`。
+- [Fireworks full-parameter RL](https://docs.fireworks.ai/fine-tuning/full-parameter-rl-tuning) - 🧪 Fireworks 文档描述了全参数 RL（`loraRank=0`），调用形态类似 Tinker 的 `forward()`、`forward_backward_custom()` 和 `optim_step()`。同一页写明该功能是面向部分客户的私有预览。
+
+### Agent 强化学习
+
+- [verl](https://github.com/verl-project/verl) - 🇨🇳 ⚡ Apache-2.0 的 RL 后训练框架（HybridFlow）。[v0.10.0](https://github.com/verl-project/verl/releases/tag/v0.10.0)（**2026 年 12 月 3 日**）。`volcengine/verl` 会重定向到这里。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fverl-project%2Fverl&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [OpenRLHF](https://github.com/OpenRLHF/OpenRLHF) - ⚡ 基于 Ray 的 Apache-2.0 Agent RL 框架。仓库点名 PPO、DAPO、REINFORCE++ 和 vLLM。[v0.12.0](https://github.com/OpenRLHF/OpenRLHF/releases/tag/v0.12.0)（**2026 年 11 月 27 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FOpenRLHF%2FOpenRLHF&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [NeMo RL](https://github.com/NVIDIA-NeMo/RL) - NVIDIA 的 Apache-2.0 模型强化工具包。[v0.8.0](https://github.com/NVIDIA-NeMo/RL/releases/tag/v0.8.0)（**2026 年 11 月 6 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FNVIDIA-NeMo%2FRL&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [SkyRL](https://github.com/skyrl-project/SkyRL) - 面向 LLM 的 Apache-2.0 模块化全栈 RL 库。[skyrl-v0.5.0](https://github.com/skyrl-project/SkyRL/releases/tag/skyrl-v0.5.0)（**2026 年 11 月 17 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fskyrl-project%2FSkyRL&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [rLLM](https://github.com/rllm-org/rllm) - 面向 LLM 的 Apache-2.0 强化学习库。最新标签是预发布 [v0.3.0-pre](https://github.com/rllm-org/rllm/releases/tag/v0.3.0-pre)（**2026 年 4 月 30 日**）；仓库在 2026 年 12 月 1 日仍有推送。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Frllm-org%2Frllm&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [ART](https://github.com/OpenPipe/ART) - OpenPipe 的 Apache-2.0 Agent Reinforcement Trainer。仓库说明用 GRPO 训练多步 Agent。[v0.5.24](https://github.com/OpenPipe/ART/releases/tag/v0.5.24)（**2026 年 11 月 4 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FOpenPipe%2FART&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [AReaL](https://github.com/areal-project/AReaL) - 🇨🇳 ⚡ Apache-2.0。仓库称其为基于 LLM 的 Agent 应用的 RL 桥梁。`inclusionAI/AReaL` 会重定向到这里。[v2.1.2](https://github.com/areal-project/AReaL/releases/tag/v2.1.2)（**2026 年 12 月 5 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fareal-project%2FAReaL&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [ROLL](https://github.com/alibaba/ROLL) - 🇨🇳 面向大语言模型强化学习的 Apache-2.0 扩展库。[v0.4.0](https://github.com/alibaba/ROLL/releases/tag/v0.4.0)（**2026 年 9 月 29 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Falibaba%2FROLL&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [slime](https://github.com/THUDM/slime) - 🇨🇳 清华 THUDM 的 Apache-2.0 LLM 训练框架，面向 RL 扩展。[v0.4.0](https://github.com/THUDM/slime/releases/tag/v0.4.0)（**2026 年 10 月 9 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FTHUDM%2Fslime&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [prime-rl](https://github.com/PrimeIntellect-ai/prime-rl) - ⚡ Prime Intellect 的 Apache-2.0 Agent RL 训练库。[v0.12.1](https://github.com/PrimeIntellect-ai/prime-rl/releases/tag/v0.12.1)（**2026 年 12 月 9 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FPrimeIntellect-ai%2Fprime-rl&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+
+## 🧩 提示词编程与结构化输出
+
+*把模式变成模型输出的语言与解码器，以及各大 API 的 JSON Schema 模式。*
+
+### 提示词编程
+
+- [DSPy](https://github.com/stanfordnlp/dspy) - MIT。仓库把它描述为编程语言模型调用、而不是手写提示的框架。[3.5.0](https://github.com/stanfordnlp/dspy/releases/tag/3.5.0)（**2026 年 11 月 10 日**）。本条取编程这一面；同一项目也列在框架章。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fstanfordnlp%2Fdspy&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [BAML](https://github.com/BoundaryML/baml) - ⚡ Apache-2.0。仓库称其为面向 Agent 的编程语言。最新 Release 标签 [baml-wrapper-0.4.2](https://github.com/BoundaryML/baml/releases/tag/baml-wrapper-0.4.2)（**2026 年 12 月 8 日**）是 wrapper 包，不一定是语言本身的版本号。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FBoundaryML%2Fbaml&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Instructor](https://github.com/567-labs/instructor) - ⚡ MIT 结构化输出库。[v1.18.0](https://github.com/567-labs/instructor/releases/tag/v1.18.0)（**2026 年 11 月 26 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2F567-labs%2Finstructor&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Guidance](https://github.com/guidance-ai/guidance) - 💤 用于控制语言模型的 MIT guidance 语言。最新标签 [0.3.2](https://github.com/guidance-ai/guidance/releases/tag/0.3.2)（**2026 年 3 月 18 日**）；最后推送 **2026 年 5 月 21 日**。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fguidance-ai%2Fguidance&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [LMQL](https://github.com/eth-sri/lmql) - 💤 面向约束引导 LLM 编程的 Apache-2.0 语言。最新标签 [v0.7.3](https://github.com/eth-sri/lmql/releases/tag/v0.7.3)（**2023 年 10 月 14 日**）；最后推送 **2025 年 5 月 22 日**。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Feth-sri%2Flmql&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Promptfoo](https://github.com/promptfoo/promptfoo) - ⚡ 仅作交叉引用。MIT 的提示词、Agent 和 RAG 测试工具，仓库说明包含红队测试。[0.127.0](https://github.com/promptfoo/promptfoo/releases/tag/0.127.0)（**2026 年 12 月 2 日**）。它是评估工具，不是提示词语言。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fpromptfoo%2Fpromptfoo&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+
+### 约束解码
+
+- [Outlines](https://github.com/dottxt-ai/outlines) - Apache-2.0 结构化生成库。[1.3.3](https://github.com/dottxt-ai/outlines/releases/tag/1.3.3)（**2026 年 8 月 6 日**）；仓库在 2026 年 12 月 1 日仍有推送。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fdottxt-ai%2Foutlines&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [llguidance](https://github.com/guidance-ai/llguidance) - MIT。仓库称其为超快的结构化输出。没有 GitHub Release；**2026 年 12 月 8 日**仍有推送。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fguidance-ai%2Fllguidance&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [XGrammar](https://github.com/mlc-ai/xgrammar) - Apache-2.0 结构化生成引擎。[v0.2.9](https://github.com/mlc-ai/xgrammar/releases/tag/v0.2.9)（**2026 年 11 月 9 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fmlc-ai%2Fxgrammar&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [vLLM structured outputs](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) - ⚡ 服务端语法约束。[v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)（**2026 年 12 月 8 日**）可以在同一台服务器上挂多个结构化输出后端，并移除了 `lm-format-enforcer` 后端。
+
+### 厂商 JSON Schema API
+
+- [OpenAI Structured Outputs](https://platform.openai.com/docs/guides/structured-outputs) - 官方指南。Structured Outputs 让模型遵守你提供的 JSON Schema。该页说明可以通过函数调用或 `json_schema` 响应格式使用，覆盖 2024-08-06 起的 GPT-4o 快照及之后的模型。
+- [Anthropic Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) - 官方指南。两项能力：通过 `output_config.format` 得到 JSON 输出，以及通过 `strict: true` 做严格工具调用。该页列出了一般可用的 Claude 模型。
+- [Gemini Structured Outputs](https://ai.google.dev/gemini-api/docs/structured-output) - Gemini API 官方指南。把 `response_mime_type` 设为 `application/json` 并传入 `response_json_schema`。该页说明模式是 JSON Schema 的一个子集。
+- [xAI Structured Outputs](https://docs.x.ai/developers/model-capabilities/text/structured-outputs) - 官方文档。主要控制项是 Responses API 上的 `text.format`，包括 `json_schema`。该页说明受支持的模式特性会保证匹配，并且 Draft 2020-12 的模式效果最好。
+
+## 📄 文档 AI、OCR 与解析
+
+*把 PDF、Office 文件和页面图像转成文本或结构化数据，供 Agent 使用的解析器。*
+
+### 开源解析器
+
+- [Docling](https://github.com/docling-project/docling) - ⚡ 面向生成式 AI 的 MIT 文档转换库。[v2.157.0](https://github.com/docling-project/docling/releases/tag/v2.157.0)（**2026 年 12 月 8 日**）。RAG 章从检索角度收录；本条看解析。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fdocling-project%2Fdocling&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [MinerU](https://github.com/opendatalab/MinerU) - 🇨🇳 ⚡ 把 PDF 和 Office 文件转成 markdown 或 JSON（仓库说明）。Apache-2.0 另加条款：月活超过 1 亿或月收入超过 2000 万美元时需要单独的商业许可，在线服务必须注明使用了 MinerU（[LICENSE.md](https://github.com/opendatalab/MinerU/blob/master/LICENSE.md)）。标签 [mineru-4.4.1-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.1-released)（**2026 年 12 月 9 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fopendatalab%2FMinerU&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Marker](https://github.com/datalab-to/marker) - ⚡ 把 PDF 转成 markdown 和 JSON 的 Apache-2.0 转换器。[v2.2.1](https://github.com/datalab-to/marker/releases/tag/v2.2.1)（**2026 年 12 月 7 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fdatalab-to%2Fmarker&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) - 🇨🇳 ⚡ Apache-2.0 OCR 工具包。仓库说明它把 PDF 和图像转成结构化数据，并支持 100+ 种语言。[v3.8.0](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0)（**2026 年 12 月 3 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FPaddlePaddle%2FPaddleOCR&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Unstructured](https://github.com/Unstructured-IO/unstructured) - ⚡ 把文档转成语言模型可用结构化数据的 Apache-2.0 ETL。[0.27.39](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.39)（**2026 年 12 月 2 日**）。RAG 章收录加载器；本条看解析。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FUnstructured-IO%2Funstructured&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [olmOCR](https://github.com/allenai/olmocr) - 💤 Ai2 的 Apache-2.0 PDF 线性化工具包。[v0.4.27](https://github.com/allenai/olmocr/releases/tag/v0.4.27)（**2026 年 3 月 12 日**）；最后推送 **2026 年 3 月 25 日**。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fallenai%2Folmocr&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR) - 💤 🇨🇳 MIT。仓库描述：Contexts Optical Compression。没有 GitHub Release；最后推送 **2026 年 1 月 27 日**。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fdeepseek-ai%2FDeepSeek-OCR&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [DeepSeek-OCR-2](https://github.com/deepseek-ai/DeepSeek-OCR-2) - 💤 🇨🇳 Apache-2.0。仓库描述：Visual Causal Flow。没有 GitHub Release；最后推送 **2026 年 2 月 3 日**。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fdeepseek-ai%2FDeepSeek-OCR-2&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [dots.ocr](https://github.com/studio-dots-ai/dots.ocr) - 💤 🇨🇳 MIT 多语言文档版面模型。没有 GitHub Release；最后推送 **2026 年 3 月 24 日**。当前仓库是 `studio-dots-ai/dots.ocr`。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fstudio-dots-ai%2Fdots.ocr&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+
+### 托管与地区 OCR
+
+- [Mistral OCR](https://docs.mistral.ai/capabilities/document_ai/basic_ocr) - 托管 OCR。文档说明别名 `mistral-ocr-latest` 从 PDF 和图像中抽出文本、表格和块。独立的表格格式需要 OCR 2512 或更新版本；`include_blocks` 需要 OCR 4 或更新版本。
+- [YomiToku](https://github.com/kotaro-kinoshita/yomitoku) - 面向日文页面的文档图像分析库（README 列出检测、识别、版面和表格）。[v0.16.3](https://github.com/kotaro-kinoshita/yomitoku/releases/tag/v0.16.3)（**2026 年 11 月 19 日**）。GitHub 没有为该仓库报告 SPDX 许可证。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fkotaro-kinoshita%2Fyomitoku&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [NDLOCR-Lite](https://github.com/ndl-lab/ndlocr-lite) - 日本国立国会图书馆实验室（ndl-lab）的 CC-BY-4.0 OCR 应用。[2.0.0](https://github.com/ndl-lab/ndlocr-lite/releases/tag/2.0.0)（**2026 年 11 月 24 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fndl-lab%2Fndlocr-lite&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+
+## 🕸️ 面向 Agent 的网页搜索、抓取与数据 API
+
+*把页面文本交给 Agent 的搜索与抓取 API，而不是让 Agent 自己去开浏览器。*
+
+### 抓取与抽取
+
+- [Firecrawl](https://github.com/firecrawl/firecrawl) - AGPL-3.0。仓库称它是把 Agent 接到网上的知识基础设施。最新标签 [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0)（**2026 年 6 月 19 日**）；仓库在 2026 年 12 月 9 日仍有推送。工具集成章也从抓取 API 角度收录。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Ffirecrawl%2Ffirecrawl&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Crawl4AI](https://github.com/unclecode/crawl4ai) - 💰 Apache-2.0 爬虫。仓库同时描述了托管云，提供免费 API key 和每月 1,000 额度。[v0.9.6](https://github.com/unclecode/crawl4ai/releases/tag/v0.9.6)（**2026 年 11 月 20 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Funclecode%2Fcrawl4ai&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Jina Reader](https://github.com/jina-ai/reader) - Apache-2.0。仓库说明给任意 URL 加上前缀 `https://r.jina.ai/` 即可变成模型输入。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fjina-ai%2Freader&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) - 用模型驱动抽取的 MIT Python 爬虫（仓库：基于 AI 的 Python scraper）。[v2.3.1](https://github.com/ScrapeGraphAI/Scrapegraph-ai/releases/tag/v2.3.1)（**2026 年 10 月 6 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FScrapeGraphAI%2FScrapegraph-ai&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Crawlee](https://github.com/apify/crawlee) - ⚡ 面向为 Agent 抽取数据的 Apache-2.0 Node.js 爬取与浏览器自动化库。[v4.0.0](https://github.com/apify/crawlee/releases/tag/v4.0.0)（**2026 年 12 月 3 日**）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fapify%2Fcrawlee&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Apify](https://apify.com/) - 发布 Crawlee（`apify/crawlee`）的 Apify 组织的商业网站。要库用 Crawlee；要托管 Actor 平台用这个网站。
+
+### 搜索 API
+
+- [Exa](https://exa.ai/) - 💰 面向 Agent 的托管搜索。主页列出 Search、Contents、Agent 和 Monitors API，并宣布 Exa 3.0。该页 FAQ 写明每个账户每月有 10 美元免费额度。
+- [Tavily](https://docs.tavily.com/documentation/api-reference/introduction) - 面向 Agent 的搜索 API。该页 OpenAPI 说明还列出 Extract、Crawl、Map 和 Research，服务地址是 `https://api.tavily.com/`。
+- [Brave Search API](https://brave.com/search/api/) - 基于 Brave 自有索引的搜索 API。产品页记录了 LLM Context 端点 `https://api.search.brave.com/res/v1/llm/context`，并说明查询不会转给 Google 或 Bing。
+- [Perplexity Agent API](https://docs.perplexity.ai/docs/sonar/quickstart) - 迁移指南写明 Sonar Chat Completions 的支持已于 **2026 年 9 月 27 日**结束。同步的 Sonar 调用会被改写成 Agent API 请求。新项目应使用包含网页搜索的 `POST https://api.perplexity.ai/v1/agent`。
+- [SerpApi](https://serpapi.com/) - 💰 返回 Google 及其他搜索引擎结构化结果的 API。主页列出免费计划为每月 250 次搜索，Starter 计划为每月 25 美元、1,000 次搜索。
+- [SearXNG](https://github.com/searxng/searxng) - AGPL-3.0 元搜索引擎。仓库说明它聚合其他搜索服务，并且不跟踪或画像用户。没有 GitHub Release；**2026 年 12 月 6 日**仍有推送。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fsearxng%2Fsearxng&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 
 ## 💻 编程 Agent
 
