@@ -394,7 +394,9 @@ a.xref:hover { color: var(--red); text-decoration-style: solid; }
 
 /* ---------- Tables ---------- */
 .tbl-wrap { overflow-x: auto; margin: 16px 0 24px; border: 1px solid var(--rule); background: var(--surface); -webkit-overflow-scrolling: touch; }
-.tbl { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.45; }
+.tbl { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.45; overflow-wrap: break-word; }
+/* phone: let wide tables scroll inside .tbl-wrap rather than crushing cells to a word or two per line */
+@media (max-width: 640px) { .tbl td:not(.pick) { min-width: 7.5em; } }
 .tbl th, .tbl td { padding: 10px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); }
 .tbl thead th { font: 500 11px/1.3 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--ink-2); background: var(--inset);
   border-bottom: 1.5px solid var(--ink); white-space: nowrap; position: sticky; top: 0; }
