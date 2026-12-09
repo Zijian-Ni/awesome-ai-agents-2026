@@ -87,8 +87,8 @@
 | [🇨🇳 中国 AI エコシステム](#-中国-ai-エコシステム) | 中国チームの主要プロジェクト | 40+ |
 | [📝 比較 — サイドバイサイド表](#-比較--サイドバイサイド表) | 横並び比較表 | — |
 | [🗺️ シナリオガイド — 何に何を使うべきか](#️-シナリオガイド--何に何を使うべきか) | シナリオとツールの対応 | 58 |
-| [📋 スタックレシピ — ツール構成例](#-スタックレシピ--ツール構成例) | 厳選されたマルチツール構成 | 8 |
-| [⚠️ アンチピック — 使ってはいけないケース](#️-アンチピック--使ってはいけないケース) | 使うべきでないものとその理由 | 19 |
+| [📋 スタックレシピ — ツール構成例](#-スタックレシピ--ツール構成例) | 厳選されたマルチツール構成 | 23 |
+| [⚠️ アンチピック — 使ってはいけないケース](#️-アンチピック--使ってはいけないケース) | 使うべきでないものとその理由 | 39 |
 
 ---
 
@@ -2205,18 +2205,33 @@
 
 ## 📋 スタックレシピ — ツール構成例
 
-*以下の八つは構成の出発点です。統合、ライセンス、データフロー、実行品質は実際の環境で確認してください。*
+*以下は 23 通りの構成例です。統合、ライセンス、データフロー、実行品質は実際の環境で確認してください。*
 
 | # | レシピ名 | スタック | 最適対象 |
 |---|------------|-------|----------|
-| 1 | **軽量コーディング Agent** | Claude Code + E2B + Langfuse | サンドボックスとトレースを別途設定する開発フロー |
-| 2 | **ローカルモデル SWE エージェント** | OpenHands + Ollama + Qwen3.8-27B + Qdrant | 各サービスの接続先を設定したローカルモデル開発 |
-| 3 | **エンタープライズ RAG** | LlamaIndex + Qdrant + Qwen3-Embedding-8B + Langfuse + Claude Sonnet 5.5 | 社内文書の検索と評価 |
-| 4 | **音声アシスタント** | LiveKit + Whisper (STT) + Claude Sonnet 5.5 + ElevenLabs v3 (TTS) | 独自音声パイプライン。全体遅延を測定 |
-| 5 | **ブラウザ自動化** | Browser Use + Stagehand + Claude Sonnet 5.5 + Langfuse | 再試行と結果検証を設定するブラウザ操作 |
-| 6 | **ローカルプライバシースタック** | Ollama + Qwen3.8-27B + Open WebUI + Qdrant + n8n | 外部接続とテレメトリを無効化したローカルサービス |
-| 7 | **TypeScript エージェント** | Mastra + Vercel AI SDK + Gemini 3.8 Flash + Qdrant + Langfuse | TypeScript アプリの出発点 |
-| 8 | **中国市場スタック** | Qwen3.8 API + RAGFlow + Milvus + Langfuse | 中国リージョンの接続先。規約とデータフローを確認 |
+| 1 | **軽量コーディング Agent** | Claude Code + E2B + Langfuse | 隔離サンドボックスとトレース確認を備えた集中コーディング |
+| 2 | **ローカルモデル SWE エージェント** | OpenHands + Ollama + Qwen4-35B-A3B + Qdrant | コードとプロンプトをローカルハードウェアに留めるリポジトリ作業 |
+| 3 | **エンタープライズ RAG** | LlamaIndex + Qdrant + Qwen3-Embedding-8B + Langfuse + Claude Sonnet 5.5 | 検索と回答を別々に評価する社内文書検索 |
+| 4 | **音声アシスタントパイプライン** | LiveKit Agents + Deepgram Nova-3 + Claude Sonnet 5.5 + ElevenLabs Eleven v4 | STT → LLM → TTS を各段で制御する独自音声エージェント |
+| 5 | **ブラウザ自動化** | Browser Use + Stagehand + Claude Sonnet 5.5 + Langfuse | 明示的な再試行・検証・トレースを伴うブラウザ操作 |
+| 6 | **ローカルプライバシースタック** | Ollama + Qwen4-35B-A3B + Open WebUI + Qdrant + n8n | 外部接続とテレメトリを無効化したオフライン対応アシスタント |
+| 7 | **TypeScript エージェント** | Mastra + Vercel AI SDK + Gemini 4 Hydrogen + Qdrant + Langfuse | 高速で低コストなモデル層を使う TypeScript 優先エージェント |
+| 8 | **中国市場スタック** | Qwen4-Max API + RAGFlow + Milvus 3.0 + Langfuse | 中国リージョンの接続先で国内モデルと検索基盤を構成 |
+| 9 | **セルフホスト個人アシスタント** | Hermes Agent + vLLM + Qwen4-35B-A3B + Mem0 | 永続メモリとローカル推論を備えた私有の常時稼働アシスタント |
+| 10 | **文書重視 RAG** | Docling + MinerU + LlamaIndex + Qdrant + Claude Haiku 5.5 | スキャン PDF・表・複雑なレイアウトなど単純な分割が破綻する文書 |
+| 11 | **Text-to-SQL 分析** | Wren AI + PostgreSQL + Claude Sonnet 5.5 + Langfuse | リレーショナル DWH に対する統制された自然言語分析 |
+| 12 | **カスタマーサポート Agent** | Chatwoot + Dify + Qdrant + Claude Haiku 5.5 | 人への引き継ぎ経路を持つ問い合わせトリアージと返信 |
+| 13 | **SRE / インシデント Agent** | HolmesGPT + Prometheus + Kubernetes + Claude Sonnet 5.5 | 本番テレメトリを読み修復案を提示するインシデント対応 |
+| 14 | **Web 検索付きリサーチ Agent** | Exa + Tavily + Firecrawl + LangGraph + Claude Sonnet 5.5 | 検索・クロール・引用履歴を組み合わせたマルチソース調査 |
+| 15 | **ファインチューニング / RL パイプライン** | Unsloth + TRL + verl + Weights & Biases | 実験追跡を伴うドメイン適応と選好/RL 学習 |
+| 16 | **コスト管理付き LLM ゲートウェイ** | LiteLLM + Langfuse + PostgreSQL | キー別予算と支出配分を備えたマルチプロバイダー経路 |
+| 17 | **ワークフロー自動化** | n8n + Dify + Qdrant + Claude Haiku 5.5 | 決定的な処理と小型モデル呼び出しを混在させる業務フロー |
+| 18 | **日本市場スタック** | PLaMo 3.0 Fin + Sarashina3.2 + LINE Messaging API + Dify | LINE 経由で提供する日本語・金融業務ワークフロー |
+| 19 | **オンデバイス / モバイル** | MLX + llama.cpp + Gemma 4 E4B + ExecuTorch | ネットワーク呼び出しが許されない端末・ノート PC 上のローカル推論 |
+| 20 | **リアルタイム音声 Agent** | OpenAI Realtime API + LiveKit Agents + Twilio | 割り込み処理に対応する低遅延の音声間 Agent |
+| 21 | **MCP + A2A マルチ Agent** | Microsoft Agent Framework + MCP + A2A + GPT-6.2 Sol | A2A で相互運用しツールを共有するフレームワーク横断 Agent |
+| 22 | **評価優先 Agent** | Langfuse + DeepEval + Promptfoo + LangGraph | トレース・データセット・回帰スイートをリリース条件にするチーム |
+| 23 | **低コスト API スタック** | DeepSeek V4.1-Flash + GPT-6 Luna + OpenRouter + LiteLLM | プロバイダー冗長化と最小トークン費用を両立する高負荷 Agent |
 
 ---
 
@@ -2238,13 +2253,33 @@
 | 常にマルチエージェント構成 | 単純な単発タスク | **モデルやツールの直接呼び出し** | 追加の計画や引き継ぎが費用と遅延を増やす場合がある |
 | 非公式 Midjourney ラッパー | サポート対象 API への依存 | ベンダーが文書化した画像 API | 公式の Web・Discord コマンド資料は第三者 API のサポートを示さない（[資料](https://docs.midjourney.com/)） |
 | 未評価の汎用視覚プロンプト | 高精度の文書 OCR | 文書 OCR パイプラインと代表的な評価セット | 誤り率と費用は言語、レイアウト、スキャン品質に依存する |
-| 廃止済みの動画エンドポイント | 新しい動画アプリ | 現在利用できるベンダーの動画 API | 導入前にエンドポイント、地域、サービスの提供期間を確認する |
+| 廃止済みの動画エンドポイント（例：Sora API） | 新しい動画アプリ | 現在利用できるベンダーの動画 API | Sora の Web・アプリ体験は 2026-04-26 に終了し、Sora API は 2026-09-24 に停止した（[OpenAI の案内](https://help.openai.com/en/articles/20001152-what-you-need-to-know-about-the-sora-app-discontinuation)） |
 | 検索評価のないベクトル検索 | 高精度 RAG | 自前のコーパスでハイブリッド検索と再ランクを評価 | 改善幅はデータセットに依存し、普遍的な再現率はない |
 | 料金だけで選ぶ高速モデル | 複雑で影響の大きい推論 | タスク別評価と人の確認で高性能モデルを比較 | 製品のティア名は信頼性を保証しない |
 | 未公開のモデル名 | 本番依存関係の計画 | **自分が重みや API にアクセスできる**モデル | 公式モデルカードと実際の利用権限を確認する |
 | 一つのランキングの点数 | コーディングエージェント選定 | 複数のベンチマークと**自前のリポジトリ評価** | ハーネス、課題分布、テスト品質は異なる。[OpenRouter 2026 年次報告](https://openrouter.ai/state-of-ai/2026)（2026-11-30 時点）でもベンチマーク順位と実トークン比率の乖離が顕著 |
 | 未修正のブラウザ内蔵エージェントハーネス（例：Pydantic AI ≤2.79.0） | 信頼できないページや攻撃者制御ページの閲覧 | **Pydantic AI `v2.80.0+`** とネットワーク層エグレス隔離 | 高深刻度 [CVE-2026-148141](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) ではリダイレクト・Worker・Speculation Rules 経由で `PlaywrightBrowser`/`CDPBrowser` のエグレス制限を迂回しローカル／内部網へ到達可能であり、ネットワーク層隔離が引き続き必須 |
 | SSD KV キャッシュの見出し削減率（例：MFlashKV の「99.4% 安価」） | 推論総コストの見積りや一般的なローカル運用 | **対象ハードウェアと推論スタックでのエンドツーエンド実測** | 99.4% は GB 当たり NVMe SSD と HBM の媒体単価比較であり、重み・演算・ホットキャッシュには依然 HBM が必要で、企業向け NIC/SSD との強い結合を伴う（[MFlashKV](https://github.com/MiniMax-AI/MFlashKV)） |
+| OpenAI `gpt-5` / `gpt-5-mini` / `gpt-5-nano` / `gpt-5-pro` | 2026-12-11 以降の新規 API 構築 | `gpt-6.2-sol` / `gpt-6.1-terra` / `gpt-6-luna` | これらのモデル ID は 2026-12-11 に API で停止する。OpenAI の非推奨表が代替モデルを示している（[非推奨表](https://developers.openai.com/api/docs/deprecations)） |
+| `o3` / `o3-pro` / `o4-mini` | 停止日以降の推論呼び出し | `reasoning.mode: pro` を指定した `gpt-6.2-sol` | `o4-mini` は 2026-10-23 に、`o3`/`o3-pro` は 2026-12-11 に終了する（[非推奨表](https://developers.openai.com/api/docs/deprecations)） |
+| `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | 新しい Claude 統合 | **Claude Sonnet 5.5**（`claude-sonnet-5-5`） | 2026-11-30 に Anthropic 運用基盤で退役し、現在は呼び出すとエラーになる（[退役のお知らせ](https://claude.com/changelog/claude-sonnet-4-5-retired)） |
+| `gemini-4-argon` | 新しい Gemini API 構築 | **Gemini 4 Carbon**（`gemini-4-carbon`）または **Gemini 4 Neon** | Argon は非推奨。2026-12-15 から AI Studio で選択できなくなり、API リクエストは Carbon の料金で Carbon にルーティングされる（[非推奨](https://aistudio.google.com/docs/deprecations)） |
+| GitHub Copilot の Gemini 3.8 Flash | 2026-12-14 以降の Copilot Chat・編集・エージェントモード | **Gemini 4 Hydrogen** | GitHub は 2026-12-14 に全 Copilot 面で Gemini 3.8 Flash を廃止し、Hydrogen を推奨している（[変更履歴](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)） |
+| Sora API | 新しい動画生成機能 | **Kling 3.0** や **Veo 3.1** などのサポート中の動画 API | Sora の Web・アプリ体験は 2026-04-26 に終了し、Sora API は 2026-09-24 に停止した（[OpenAI の案内](https://help.openai.com/en/articles/20001152-what-you-need-to-know-about-the-sora-app-discontinuation)） |
+| 「Llama 5」チェックポイント | 本番計画 | **Llama 4** または **Muse Spark** | Meta の `meta-llama` 組織に Llama 5 の重みは存在しない。最新の Llama アップロードは Llama 4 で、Meta の 2026 年ラインは Muse Spark（[Llama 4 モデルカード](https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct)） |
+| 存在を前提にした `gemini-3.5-pro` エンドポイント | 新しい Google 構築 | **Gemini 3.1 Pro** または **Gemini 4 Carbon** | 公開 Gemini モデル目録に `gemini-3.5-pro` エンドポイントはない。発表済みモデルは Google が出荷するまでエンドポイントではないため、接続前にモデル ID を確認する（[モデル目録](https://ai.google.dev/gemini-api/docs/models)） |
+| 新規のテキスト to SQL サービスに Vanna | 本番分析 | **Wren AI** または **asksql** | Vanna は 2026-03-29 にアーカイブされ、約 227 件の未解決 issue が残る。コミュニティの後継は asksql（[asksql](https://pypi.org/project/asksql/)） |
+| n8n コミュニティ版 | 有料のホスト型自動化サービス | **Temporal** | n8n の Sustainable Use License は無償・非商業目的の配布のみを許し、サービスとしてのホストを制限する（[ライセンス](https://docs.n8n.io/n8n-community-license)） |
+| Dify ソースをマルチテナント SaaS に利用 | ホワイトラベルのエージェント基盤 | Dify の商用ライセンスまたは緩いライセンスのランタイム | Dify の改変 Apache 2.0 ライセンスは書面の許可なくマルチテナント環境を運用することを禁じ、コンソールのロゴ削除も禁じる（[LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)） |
+| Terraform（BUSL） | 競合するマネージド IaC 製品の構築 | **OpenTofu**（MPL-2.0） | HashiCorp の Business Source License は Terraform を競合するホスト型またはマネージド製品として提供することを制限する（[BUSL](https://www.hashicorp.com/legal/business-source-license)） |
+| 既定で Redis 7.4+ / Redis 8 を使う | キャッシュやエージェントメモリを再販サービスに組み込む | **Valkey** または **PostgreSQL** | Redis 8 は RSALv2・SSPLv1・AGPLv3 の三重ライセンスで、AGPLv3 はネットワーク copyleft 義務を追加し、8 以前の条件はマネージド提供を制限する（[ライセンス](https://redis.io/legal/licenses/)） |
+| Ollama を認証プロキシなしで `0.0.0.0` にバインド | 共有またはインターネット到達可能な推論エンドポイント | ループバックのみにバインドし、認証付きリバースプロキシを前置 | Ollama は既定で `127.0.0.1:11434` にバインドする。`OLLAMA_HOST` を `0.0.0.0` に変えると API がループバック外に公開される（[FAQ](https://docs.ollama.com/faq)） |
+| ruflo < 3.16.3 | MCP ブリッジを公開した既定の Docker Compose 展開 | **ruflo 3.16.3+** とネットワーク分離 | CVE-2026-59726 により既定展開の MCP ブリッジ経由で未認証のリモートコード実行が可能。修正版は 3.16.3（[CVE](https://nvd.nist.gov/vuln/detail/CVE-2026-59726)） |
+| Langflow < 1.3.0 | ビジュアルビルダーを信頼できないネットワークに公開 | **Langflow 1.3.0+** を認証の背後に配置 | CVE-2025-3248 により未認証の攻撃者が `/api/v1/validate/code` 経由で任意コードを実行できる。修正版は 1.3.0（[勧告](https://github.com/advisories/GHSA-rvqx-wpfh-mfx7)） |
+| Llama 4 をコミュニティライセンスで大規模運用 | 月間アクティブユーザー 7 億超 | **Gemma 4** または **Qwen4-35B-A3B**（Apache-2.0） | Llama 4 コミュニティライセンスは OSI オープンソースではなく、7 億 MAU 超では別途許可が必要（[モデルカード](https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct)） |
+| Qwen3.8-Max の重みを緩いオープンソースとみなす | 再配布やモデル・アズ・ア・サービス製品 | **Qwen4-35B-A3B**（Apache-2.0）または Qwen 商用ライセンス | Qwen3.8-Max は MAU・売上・MaaS の閾値を持つ Qwen 独自ライセンスで、Qwen4-35B-A3B は Apache-2.0（[Qwen3.8-Max](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B)） |
+| Voxtral TTS を商用音声製品に利用 | 生成音声の提供 | **ElevenLabs Eleven v4** または **Cartesia Sonic-3.6** | Voxtral TTS は非推奨とされ、重みは CC BY-NC 4.0 のため商用利用は許諾されていない（[モデルカード](https://docs.mistral.ai/models/voxtral-tts-26-03)） |
+| EU でラベルなしの AI エージェントを提供 | 2026-08-02 以降の消費者向け合成コンテンツ | 開示、電子透かし、コンテンツクレデンシャル | AI 法第 50 条の透明性義務は 2026-08-02 から適用され、AI 生成コンテンツとチャットボットの開示を対象とする（[EU ガイドライン](https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems)） |
 
 ---
 

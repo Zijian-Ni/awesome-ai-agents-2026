@@ -88,8 +88,8 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 | [🇨🇳 Chinese AI Ecosystem](#-chinese-ai-ecosystem) | Major projects from China-based teams | 40+ |
 | [📝 Compare](#-compare--side-by-side-tables) | Side-by-side comparison tables | — |
 | [🗺️ Scenario Guide](#️-scenario-guide--what-should-i-use-for) | Curated scenario-to-tool mappings | 58 |
-| [📋 Stack Recipes](#-stack-recipes--curated-tool-combinations) | Curated multi-tool combinations | 8 |
-| [⚠️ Anti-Picks](#️-anti-picks--what-not-to-use-for) | What NOT to use and why | 19 |
+| [📋 Stack Recipes](#-stack-recipes--curated-tool-combinations) | Curated multi-tool combinations | 23 |
+| [⚠️ Anti-Picks](#️-anti-picks--what-not-to-use-for) | What NOT to use and why | 39 |
 
 ---
 
@@ -2201,18 +2201,33 @@ Measure the complete agent workflow and document evaluator limitations.
 
 ## 📋 Stack Recipes — Curated Tool Combinations
 
-*Eight illustrative starting configurations. Integration, licensing, data flows and runtime quality must be validated for the chosen deployment.*
+*Twenty-three illustrative starting configurations. Integration, licensing, data flows and runtime quality must be validated for the chosen deployment.*
 
 | # | Recipe Name | Stack | Best For |
 |---|------------|-------|----------|
-| 1 | **Lean Coding Agent** | Claude Code + E2B + Langfuse | Coding workflow with separate sandbox and tracing |
-| 2 | **Local-Model SWE Agent** | OpenHands + Ollama + Qwen3.8-27B + Qdrant | Local-model coding after configuring every service endpoint |
-| 3 | **Enterprise RAG** | LlamaIndex + Qdrant + Qwen3-Embedding-8B + Langfuse + Claude Sonnet 5.5 | Retrieval and evaluation for internal documents |
-| 4 | **Voice Assistant Pipeline** | LiveKit + Whisper (STT) + Claude Sonnet 5.5 + ElevenLabs v3 (TTS) | Custom voice pipeline; measure end-to-end latency |
-| 5 | **Browser Automation** | Browser Use + Stagehand + Claude Sonnet 5.5 + Langfuse | Browser tasks with explicit retry and validation |
-| 6 | **Local-Only Privacy Stack** | Ollama + Qwen3.8-27B + Open WebUI + Qdrant + n8n | Local services after disabling remote connectors and telemetry |
-| 7 | **TypeScript Agent** | Mastra + Vercel AI SDK + Gemini 3.8 Flash + Qdrant + Langfuse | TypeScript application starting point |
-| 8 | **Chinese Market Stack** | Qwen3.8 API + RAGFlow + Milvus + Langfuse | China-region endpoints subject to provider terms and data-flow review |
+| 1 | **Lean Coding Agent** | Claude Code + E2B + Langfuse | Focused coding loops with an isolated sandbox and trace review |
+| 2 | **Local-Model SWE Agent** | OpenHands + Ollama + Qwen4-35B-A3B + Qdrant | Repository work when code and prompts must stay on local hardware |
+| 3 | **Enterprise RAG** | LlamaIndex + Qdrant + Qwen3-Embedding-8B + Langfuse + Claude Sonnet 5.5 | Internal-document retrieval with retrieval and answer evaluation |
+| 4 | **Voice Assistant Pipeline** | LiveKit Agents + Deepgram Nova-3 + Claude Sonnet 5.5 + ElevenLabs Eleven v4 | Custom STT → LLM → TTS agents where you control each hop |
+| 5 | **Browser Automation** | Browser Use + Stagehand + Claude Sonnet 5.5 + Langfuse | Browser tasks with explicit retries, validation and tracing |
+| 6 | **Local-Only Privacy Stack** | Ollama + Qwen4-35B-A3B + Open WebUI + Qdrant + n8n | Offline-capable assistants after disabling remote connectors and telemetry |
+| 7 | **TypeScript Agent** | Mastra + Vercel AI SDK + Gemini 4 Hydrogen + Qdrant + Langfuse | TypeScript-first agents with a fast, low-cost model tier |
+| 8 | **Chinese Market Stack** | Qwen4-Max API + RAGFlow + Milvus 3.0 + Langfuse | China-region endpoints on a domestic model and retrieval stack |
+| 9 | **Self-Hosted Personal Assistant** | Hermes Agent + vLLM + Qwen4-35B-A3B + Mem0 | A private always-on assistant with persistent memory and local inference |
+| 10 | **Document-Heavy RAG** | Docling + MinerU + LlamaIndex + Qdrant + Claude Haiku 5.5 | Scanned PDFs, tables and mixed layouts that break naive chunking |
+| 11 | **Text-to-SQL Analytics** | Wren AI + PostgreSQL + Claude Sonnet 5.5 + Langfuse | Governed natural-language analytics over a relational warehouse |
+| 12 | **Customer-Support Agent** | Chatwoot + Dify + Qdrant + Claude Haiku 5.5 | Support triage and replies with a human handoff path |
+| 13 | **SRE / Incident Agent** | HolmesGPT + Prometheus + Kubernetes + Claude Sonnet 5.5 | Incident triage that reads production telemetry and proposes remediation |
+| 14 | **Research Agent with Web Search** | Exa + Tavily + Firecrawl + LangGraph + Claude Sonnet 5.5 | Multi-source research with search, crawling and citation trails |
+| 15 | **Fine-Tuning / RL Pipeline** | Unsloth + TRL + verl + Weights & Biases | Domain adaptation and preference/RL training with tracked experiments |
+| 16 | **LLM Gateway with Cost Control** | LiteLLM + Langfuse + PostgreSQL | Multi-provider routing with per-key budgets and spend attribution |
+| 17 | **Workflow Automation** | n8n + Dify + Qdrant + Claude Haiku 5.5 | Business workflows that mix deterministic steps with small-model calls |
+| 18 | **Japanese-Market Stack** | PLaMo 3.0 Fin + Sarashina3.2 + LINE Messaging API + Dify | Japanese-language and finance workflows delivered through LINE |
+| 19 | **On-Device / Mobile** | MLX + llama.cpp + Gemma 4 E4B + ExecuTorch | Phone- and laptop-local inference where network calls are not allowed |
+| 20 | **Realtime Voice Agent** | OpenAI Realtime API + LiveKit Agents + Twilio | Low-latency speech-to-speech agents with interruption handling |
+| 21 | **Multi-Agent with MCP + A2A** | Microsoft Agent Framework + MCP + A2A + GPT-6.2 Sol | Cross-framework agents that share tools and talk over A2A |
+| 22 | **Evaluation-First Agent** | Langfuse + DeepEval + Promptfoo + LangGraph | Teams that gate releases on traces, datasets and regression suites |
+| 23 | **Low-Cost API Stack** | DeepSeek V4.1-Flash + GPT-6 Luna + OpenRouter + LiteLLM | High-volume agents that need provider fallback at the lowest token cost |
 
 ---
 
@@ -2234,13 +2249,33 @@ Measure the complete agent workflow and document evaluator limitations.
 | Multi-agent orchestration by default | A simple one-shot task | **Direct model/tool call** | Extra planning and handoffs can add cost and latency without helping |
 | Unofficial Midjourney wrappers | A dependency on a supported generation API | A vendor-documented image API | Midjourney's documented web/Discord commands do not establish support for a third-party API ([docs](https://docs.midjourney.com/)) |
 | Unmeasured general vision prompts | High-accuracy document OCR | A document OCR pipeline plus a representative evaluation set | Error rates and cost depend on language, layout and scan quality |
-| Retired video endpoints | New video applications | A currently available vendor video API | Verify the endpoint, access region and service lifecycle before integrating |
+| Retired video endpoints (e.g. Sora API) | New video applications | A currently available vendor video API | The Sora web and app experiences ended 2026-04-26 and the Sora API shut down 2026-09-24 ([OpenAI notice](https://help.openai.com/en/articles/20001152-what-you-need-to-know-about-the-sora-app-discontinuation)) |
 | Vector search without retrieval evaluation | High-precision RAG | Evaluate hybrid search and reranking on your corpus | Reranking gains are dataset-dependent; no universal recall percentage applies |
 | A fast model chosen only by price | Complex high-stakes reasoning | Compare capable models with task-specific evaluation and review | A provider tier name is not a reliability guarantee |
 | An unreleased model name | Production dependency planning | A model whose **weights or API are available to you** | Verify the official model card and your actual entitlement |
 | One leaderboard score | Choosing a coding agent | Multiple benchmarks plus **your own repository eval** | Harnesses, task distributions and test quality differ; [OpenRouter's 2026 report](https://openrouter.ai/state-of-ai/2026) (through 2026-11-30) also shows benchmark rank diverging sharply from real token share |
 | Unpatched browser-enabled agent harnesses (e.g. Pydantic AI ≤2.79.0) | Opening untrusted or attacker-influenced pages | **Pydantic AI `v2.80.0+`** plus network-level egress isolation | High-severity [CVE-2026-148141](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) allowed `PlaywrightBrowser`/`CDPBrowser` egress bypasses to loopback/private networks via redirects, workers or speculation rules; network isolation remains necessary |
 | SSD-KV-cache headline savings (e.g. MFlashKV "99.4% cheaper") | Sizing total inference cost or general local deployment | **Measure end-to-end on your target hardware and serving stack** | 99.4% compares per-GB NVMe SSD vs HBM storage-media cost only; weights, active compute and hot caches still require HBM, with enterprise NIC/SSD hardware coupling ([MFlashKV](https://github.com/MiniMax-AI/MFlashKV)) |
+| OpenAI `gpt-5` / `gpt-5-mini` / `gpt-5-nano` / `gpt-5-pro` | New API builds after 2026-12-11 | `gpt-6.2-sol` / `gpt-6.1-terra` / `gpt-6-luna` | These model IDs shut down on the API on 2026-12-11, and OpenAI's deprecations table names the replacements ([deprecations](https://developers.openai.com/api/docs/deprecations)) |
+| `o3` / `o3-pro` / `o4-mini` | Reasoning calls after their shutdown dates | `gpt-6.2-sol` with `reasoning.mode: pro` | `o4-mini` ended on 2026-10-23 and `o3`/`o3-pro` end on 2026-12-11 ([deprecations](https://developers.openai.com/api/docs/deprecations)) |
+| `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | New Claude integrations | **Claude Sonnet 5.5** (`claude-sonnet-5-5`) | The model retired on Anthropic-operated platforms on 2026-11-30 and calls now return an error ([retirement notice](https://claude.com/changelog/claude-sonnet-4-5-retired)) |
+| `gemini-4-argon` | New Gemini API builds | **Gemini 4 Carbon** (`gemini-4-carbon`) or **Gemini 4 Neon** | Argon is deprecated; from 2026-12-15 it leaves Google AI Studio and requests route to Carbon at Carbon's rates ([deprecations](https://aistudio.google.com/docs/deprecations)) |
+| Gemini 3.8 Flash in GitHub Copilot | Copilot Chat, edits or agent mode after 2026-12-14 | **Gemini 4 Hydrogen** | GitHub retires Gemini 3.8 Flash across all Copilot surfaces on 2026-12-14 and suggests Hydrogen ([changelog](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)) |
+| Sora API | New video-generation features | A supported video API such as **Kling 3.0** or **Veo 3.1** | The Sora web and app experiences ended 2026-04-26 and the Sora API shut down 2026-09-24 ([OpenAI notice](https://help.openai.com/en/articles/20001152-what-you-need-to-know-about-the-sora-app-discontinuation)) |
+| A “Llama 5” checkpoint | Production planning | **Llama 4** or **Muse Spark** | Meta's `meta-llama` organisation contains no Llama 5 weights; the newest Llama upload is Llama 4, and Meta's 2026 line is Muse Spark ([Llama 4 model card](https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct)) |
+| An assumed `gemini-3.5-pro` endpoint | New Google builds | **Gemini 3.1 Pro** or **Gemini 4 Carbon** | No `gemini-3.5-pro` endpoint appears in the public Gemini model catalogue; an announced model is not an endpoint until Google ships it, so verify the model ID before wiring it in ([models](https://ai.google.dev/gemini-api/docs/models)) |
+| Vanna for a new text-to-SQL service | Production analytics | **Wren AI** or **asksql** | Vanna was archived on 2026-03-29 with about 227 open issues, and asksql is the community continuation ([asksql](https://pypi.org/project/asksql/)) |
+| n8n Community Edition | A paid hosted automation service | **Temporal** | n8n's Sustainable Use License permits distribution only free of charge for non-commercial purposes and restricts hosting it as a service ([license](https://docs.n8n.io/n8n-community-license)) |
+| Dify source as a multi-tenant SaaS | A white-label agent platform | A commercial Dify license or a permissively licensed runtime | Dify's modified Apache 2.0 license forbids operating a multi-tenant environment without written authorization and forbids removing the console logo ([LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)) |
+| Terraform (BUSL) | Building a competing managed IaC product | **OpenTofu** (MPL-2.0) | HashiCorp's Business Source License restricts offering Terraform as a competing hosted or managed product ([BUSL](https://www.hashicorp.com/legal/business-source-license)) |
+| Redis 7.4+ / Redis 8 by default | Embedding a cache or agent memory in a resold service | **Valkey** or **PostgreSQL** | Redis 8 is tri-licensed under RSALv2, SSPLv1 and AGPLv3; AGPLv3 adds network-copyleft obligations and the pre-8 terms restrict managed offerings ([licenses](https://redis.io/legal/licenses/)) |
+| Ollama bound to `0.0.0.0` without an authenticating proxy | A shared or internet-reachable inference endpoint | Loopback binding plus an authenticating reverse proxy | Ollama binds `127.0.0.1:11434` by default; changing `OLLAMA_HOST` to `0.0.0.0` publishes the API beyond loopback ([FAQ](https://docs.ollama.com/faq)) |
+| ruflo < 3.16.3 | A default Docker Compose deployment with its MCP bridge exposed | **ruflo 3.16.3+** plus network isolation | CVE-2026-59726 allows unauthenticated remote code execution through the MCP bridge in default deployments; the fix is 3.16.3 ([CVE](https://nvd.nist.gov/vuln/detail/CVE-2026-59726)) |
+| Langflow < 1.3.0 | Exposing the visual builder to untrusted networks | **Langflow 1.3.0+** behind authentication | CVE-2025-3248 lets an unauthenticated attacker execute arbitrary code through `/api/v1/validate/code`; the fix is 1.3.0 ([advisory](https://github.com/advisories/GHSA-rvqx-wpfh-mfx7)) |
+| Llama 4 at platform scale | Anything above 700 million monthly active users | **Gemma 4** or **Qwen4-35B-A3B** (Apache-2.0) | The Llama 4 Community License is not OSI open source and requires separate permission above 700 million MAU ([model card](https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct)) |
+| Qwen3.8-Max weights as permissive open source | Redistribution or a model-as-a-service product | **Qwen4-35B-A3B** (Apache-2.0) or a Qwen commercial license | Qwen3.8-Max uses a custom Qwen license with monthly-active-user, revenue and MaaS thresholds, while Qwen4-35B-A3B is Apache-2.0 ([Qwen3.8-Max](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B)) |
+| Voxtral TTS for a commercial voice product | Shipping generated speech | **ElevenLabs Eleven v4** or **Cartesia Sonic-3.6** | Voxtral TTS is marked deprecated and its weights are CC BY-NC 4.0, so commercial use is not licensed ([model card](https://docs.mistral.ai/models/voxtral-tts-26-03)) |
+| Shipping an unlabelled AI agent in the EU | Consumer-facing synthetic content after 2026-08-02 | Disclosure, watermarking and content credentials | Article 50 transparency obligations apply from 2026-08-02 and cover AI-generated content and chatbot disclosure ([EU guidelines](https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems)) |
 
 ---
 
