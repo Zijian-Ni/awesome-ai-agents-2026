@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Last Updated](https://img.shields.io/badge/Last%20Updated-December%209%2C%202026-blue.svg)](#)
-[![Resources](https://img.shields.io/badge/Resources-1090%2B-orange.svg)](#)
+[![Resources](https://img.shields.io/badge/Resources-1210%2B-orange.svg)](#)
 [![Audited](https://img.shields.io/badge/Spam_Audited-2026--12--09-success.svg)](#️-ステータス凡例)
 [![English](https://img.shields.io/badge/Lang-English-informational.svg)](README.md)
 [![中文](https://img.shields.io/badge/Lang-中文-red.svg)](README.zh-CN.md)
@@ -33,7 +33,7 @@
 - 🔐 **Audited** — 第三者機関によるセキュリティ監査または形式検証済み。
 - 🇨🇳 **China-first** — 中国語・国内規制・中国クラウドインフラに最適化されたプロジェクト。
 
-[基盤モデル](#-基盤モデル-2026) · [マルチモーダル](#-マルチモーダルと生成-ai) · [プロトコル](#-エージェントプロトコルと標準) · [フレームワーク](#️-エージェントフレームワーク) · [IDE & ビジュアル](#️-エージェント-ide-とビジュアルビルダー) · [メモリ](#-エージェントメモリ) · [ツール](#-ツールと-api-連携) · [サンドボックス](#-エージェントサンドボックスと計算分離) · [セキュリティ](#️-エージェントセキュリティ) · [RAG](#-rag-とナレッジ) · [コーディング](#-コーディングエージェント) · [Physical AI](#-physical-ai--身体性エージェント) · [シミュレーション](#-エージェントシミュレーションと世界モデル) · [ベンチマーク](#-ベンチマークとリーダーボード) · [Computer Use](#️-computer-use--デスクトップエージェント) · [ブラウザ & Web](#-ブラウザと-web-エージェント) · [音声](#️-音声とマルチモーダルエージェント) · [パーソナル](#-パーソナル-ai-エージェント) · [モバイル](#-モバイルエージェント) · [エンタープライズ](#-エンタープライズエージェントプラットフォーム) · [評価](#-エージェント評価とオブザーバビリティ) · [研究ツール](#-ai-研究ツール) · [学習](#-学習リソース) · [中国エコシステム](#-中国-ai-エコシステム) · [比較](#-比較--サイドバイサイド表) · [2026 注目](#-2026-年に注目すべきエージェントプロジェクト) · [タイムライン](#-2026-ai-タイムライン)
+[基盤モデル](#-基盤モデル-2026) · [マルチモーダル](#-マルチモーダルと生成-ai) · [プロトコル](#-エージェントプロトコルと標準) · [フレームワーク](#️-エージェントフレームワーク) · [IDE & ビジュアル](#️-エージェント-ide-とビジュアルビルダー) · [メモリ](#-エージェントメモリ) · [ツール](#-ツールと-api-連携) · [サンドボックス](#-エージェントサンドボックスと計算分離) · [セキュリティ](#️-エージェントセキュリティ) · [RAG](#-rag-とナレッジ) · [コーディング](#-コーディングエージェント) · [Physical AI](#-physical-ai--身体性エージェント) · [シミュレーション](#-エージェントシミュレーションと世界モデル) · [ベンチマーク](#-ベンチマークとリーダーボード) · [Computer Use](#️-computer-use--デスクトップエージェント) · [ブラウザ & Web](#-ブラウザと-web-エージェント) · [音声](#️-音声とマルチモーダルエージェント) · [パーソナル](#-パーソナル-ai-エージェント) · [モバイル](#-モバイルエージェント) · [エンタープライズ](#-エンタープライズエージェントプラットフォーム) · [ホスティング](#-エージェントホスティングとデプロイランタイム) · [ワークフロー](#-ワークフロー自動化とエージェントパイプライン) · [データ分析](#-データ分析text-to-sql-エージェント) · [CX・営業](#-カスタマーサービス営業マーケティングエージェント) · [DevOps・SRE](#️-devopssresecops-エージェント) · [科学・医療](#-科学医療ライフサイエンスエージェント) · [金融・法務](#️-金融法務プロフェッショナルサービスエージェント) · [評価](#-エージェント評価とオブザーバビリティ) · [研究ツール](#-ai-研究ツール) · [学習](#-学習リソース) · [中国エコシステム](#-中国-ai-エコシステム) · [比較](#-比較--サイドバイサイド表) · [2026 注目](#-2026-年に注目すべきエージェントプロジェクト) · [タイムライン](#-2026-ai-タイムライン)
 
 </div>
 
@@ -81,6 +81,13 @@
 | [📱 パーソナル AI エージェント](#-パーソナル-ai-エージェント) | 生産性と日常生活のアシスタント | 25+ |
 | [📱 モバイルエージェント](#-モバイルエージェント) | スマホ操作エージェント（Android / iOS） | 10+ |
 | [🏢 エンタープライズエージェントプラットフォーム](#-エンタープライズエージェントプラットフォーム) | エンタープライズ級エージェント展開 | 40+ |
+| [🚀 ホスティング＆ランタイム](#-エージェントホスティングとデプロイランタイム) | 本番エージェントの実行場所：マネージドランタイム、永続実行、サーバーレスサンドボックス | 15+ |
+| [🔄 ワークフロー自動化](#-ワークフロー自動化とエージェントパイプライン) | エージェントと決定論的ステップを同じパイプラインで編成する基盤 | 15+ |
+| [📈 データ分析エージェント](#-データ分析text-to-sql-エージェント) | 統制されたセマンティックレイヤーを持つ Text-to-SQL・分析・BI エージェント | 15+ |
+| [🎧 CX・営業エージェント](#-カスタマーサービス営業マーケティングエージェント) | 解決単位で課金される会話・営業・マーケティングエージェント | 15+ |
+| [🛠️ DevOps・SRE・SecOps](#️-devopssresecops-エージェント) | 障害・クラスター・セキュリティ運用のレスポンダー | 15+ |
+| [🧬 科学・医療エージェント](#-科学医療ライフサイエンスエージェント) | AI サイエンティスト、ラボ copilot、臨床エビデンスエージェント | 15+ |
+| [⚖️ 金融・法務エージェント](#️-金融法務プロフェッショナルサービスエージェント) | 法的調査、デューデリジェンス、財務ワークフローのエージェント | 15+ |
 | [📊 エージェント評価とオブザーバビリティ](#-エージェント評価とオブザーバビリティ) | テスト・モニタリング・ベンチマーク | 30+ |
 | [🔬 AI 研究ツール](#-ai-研究ツール) | AI / ML 研究・実験ツール | 20+ |
 | [📚 学習リソース](#-学習リソース) | 論文、コース、チュートリアル | 25+ |
@@ -115,6 +122,13 @@
 - [📱 パーソナル AI エージェント](#-パーソナル-ai-エージェント)
 - [📱 モバイルエージェント](#-モバイルエージェント)
 - [🏢 エンタープライズエージェントプラットフォーム](#-エンタープライズエージェントプラットフォーム)
+- [🚀 エージェントホスティングとデプロイランタイム](#-エージェントホスティングとデプロイランタイム)
+- [🔄 ワークフロー自動化とエージェントパイプライン](#-ワークフロー自動化とエージェントパイプライン)
+- [📈 データ・分析・Text-to-SQL エージェント](#-データ分析text-to-sql-エージェント)
+- [🎧 カスタマーサービス・営業・マーケティングエージェント](#-カスタマーサービス営業マーケティングエージェント)
+- [🛠️ DevOps・SRE・SecOps エージェント](#️-devopssresecops-エージェント)
+- [🧬 科学・医療・ライフサイエンスエージェント](#-科学医療ライフサイエンスエージェント)
+- [⚖️ 金融・法務・プロフェッショナルサービスエージェント](#️-金融法務プロフェッショナルサービスエージェント)
 - [📊 エージェント評価とオブザーバビリティ](#-エージェント評価とオブザーバビリティ)
 - [🔬 AI 研究ツール](#-ai-研究ツール)
 - [📚 学習リソース](#-学習リソース)
@@ -1357,6 +1371,163 @@
 - [YPipe](https://ypipe.com/) - ⚠️ **未検証**（レビュー時 GitHub 15 スター、ベンダー自身の提出、独立したエンタープライズ導入実績は未検証）。iunera によるローカル優先 AI ワークフロー基盤兼 MCP クライアント（[リリース・ブループリント](https://github.com/iunera/ypipe)、v2.0.1）。Ollama・llama.cpp・vLLM モデルのローカル実行と Node.js/uv/JBang 同梱 MCP ランタイムを備える；Community Edition は無料のプロプライエタリ技術プレビュー（非オープンソース）で、別配布の [GLiNER 抽出モデル](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor)は Apache-2.0。
 
 ---
+
+## 🚀 エージェントホスティングとデプロイランタイム
+
+*本番エージェントが実際に動く場所——ハイパースケーラーのマネージドランタイム、永続実行バックエンド、アイドル時間ではなくセッション単位で課金されるサーバーレスサンドボックス。*
+
+- [Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore/) - **2025 年 10 月に正式提供（GA）、AWS 9 リージョン**。Runtime、Memory、Gateway、Identity、Code Interpreter、Browser ツールを提供。Runtime は稼働中の CPU とメモリのみで課金されるため、I/O 待ちの多いエージェントセッションは常時稼働コンテナより大幅に安い（[料金](https://aws.amazon.com/bedrock/agentcore/pricing/)）。2026 年には [AgentCore Payments](https://aws.amazon.com/about-aws/whats-new/2026/04/amazon-bedrock-agentcore-payments-preview/) が x402 と Stripe のツール決済に対応。
+- [Google Vertex AI Agent Engine](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/overview) - ADK・LangGraph・CrewAI エージェント向けのマネージドランタイムで、現在は Gemini Enterprise Agent Platform 内で提供。セッション、TTL 付き長期 Memory Bank、サンドボックス化された Code Execution を備える。ランタイム価格は引き下げられ、Sessions・Memory Bank・Code Execution は **2026 年 1 月 28 日** から従量課金が開始（[リリースノート](https://cloud.google.com/vertex-ai/docs/release-notes)）。
+- [Microsoft Foundry Hosted Agents](https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/) - 🆕 **Ignite 2026（2026 年 11 月 18 日）**。持ち込みコンテナ（BYOC）のエージェントを顧客自身の Azure ネットワーク境界内でセッション分離して実行。共有サブネット IP が GA となり、同一サブネットから多数のセッションを実行できる。
+- [LangSmith Deployment（旧 LangGraph Platform）](https://docs.langchain.com/langsmith/deployments) - 2026 年に改称し、**2026 年 2 月 9 日** から Google Cloud Marketplace で提供。`langgraph deploy` は任意の `langgraph.json` グラフを 1 ステップでデプロイ（**2026 年 3 月 16 日**）。SaaS、ハイブリッド、完全セルフホスト（GKE Helm Chart と Terraform）に対応し、本番デプロイはマシン分単位で課金。
+- [Cloudflare Agents SDK](https://developers.cloudflare.com/agents/) - Workers と Durable Objects 上のエージェント。状態、スケジューリング、WebSocket ヒバネーションを標準搭載。Agents Week 2026 では Durable Object Facets を追加し、AI が生成した各アプリが Dynamic Workers 内に独立した SQLite データベースを持てるように（[まとめ](https://blog.cloudflare.com/agents-week-in-review/)）。
+- [Vercel AI SDK 7](https://vercel.com/blog/ai-sdk-7) - **2026 年** の TypeScript 本番エージェント向け大型リリース。`ToolLoopAgent`、ツール承認フロー、そして shell・ファイル・コードツールがローカル開発・CI・本番で同じ実行環境を使える `SandboxSession` 抽象を提供。
+- [Modal](https://modal.com/) - コールドスタートが速くゼロまでスケールするサーバーレス CPU/GPU サンドボックス。**2026 年 7 月 21 日** に `modal-devin`（alpha）を公開し、Devin Outpost セッションをセッションごとに起動する GPU 付き Modal Sandbox で実行、終了時に停止する（[ブログ](https://modal.com/blog/devin-outposts-run-devin-in-modal-sandoxes)）。
+- [Letta Cloud](https://www.letta.com/) - MemGPT チームによるステートフルエージェントのホスト型ランタイム。エージェントはセッションを跨いで長期記憶を保持し、ランタイムは稼働時間に応じたクレジット課金、停止中のサンドボックスストレージは課金されない（[料金](https://docs.letta.com/pricing)）。
+- [Agno AgentOS](https://www.agno.com/) - AgentOS は Agno スタックのランタイム側で、マルチエージェントシステムの実行・セッション管理・ストレージを担う。**Agno v2.5（2026 年 2 月 18 日）** でランタイム、コントロールプレーン、UI が揃った（[発表](https://www.agno.com/blog/the-agent-stack-is-finally-complete)）。
+- [Temporal](https://temporal.io/) - 長時間実行エージェント向けの永続実行と決定論的リプレイ。OpenAI Agents SDK・LangGraph・Pydantic AI との公式連携により、モデル呼び出しやツール呼び出しがリトライ可能な activity になる（[AI ドキュメント](https://docs.temporal.io/ai)）。セルフホスト（MIT）または Temporal Cloud。
+- [Restate](https://restate.dev/) - リクエスト／レスポンス型サービス向けの永続実行。**2026 年** に TypeScript 向け durable coroutines を追加し、並行するエージェント処理がミリ秒オーダーのオーバーヘッドで復旧する（[発表](https://restate.dev/blog/durable_coroutines)）。ソース公開型（BSL 1.1）で、各リリースの 4 年後に Apache-2.0 へ移行（[ライセンス](https://github.com/restatedev/restate/blob/main/LICENSE)）。
+- [Inngest AgentKit](https://agentkit.inngest.com) - Inngest の永続ステップ関数上でのエージェントオーケストレーション。リトライを跨ぐ `step.ai` モデル呼び出しでマルチステップのエージェントワークフローを構築する。AgentKit は現在もアーリーアクセス（[発表記事](https://www.inngest.com/blog/ai-orchestration-with-agentkit-step-ai)）。
+- [Beam](https://beam.cloud/) - エージェント向け CPU/GPU マシンをミリ秒単位で課金。メモリを保持したまま一時停止する VM も用意し、サンドボックス・VM・デプロイ済みアプリは Performance、Shared、Spot の各容量ティアで実行可能（[ドキュメント](https://docs.beam.cloud/v2/agents/introduction)）。
+- [Northflank](https://northflank.com/) - エージェント基盤を 1 つにまとめたプラットフォーム。分離サンドボックス、シークレット、永続ストレージ、GPU 計算、BYOC を提供し、**2026 年 9 月 15 日** に自律研究エージェントを大規模運用するリファレンスアーキテクチャを公開（[ガイド](https://northflank.com/blog/how-to-run-autonomous-research-agents-at-scale)）。
+- [Cerebrium](https://cerebrium.ai/) - リアルタイム AI 向けサーバーレス GPU 基盤。サブ秒のコールドスタートと即時オートスケールを備え、音声エージェントのテンプレート（Pipecat + Twilio、LiveKit アウトバウンド）や任意のコンテナ化モデルサーバーを提供。
+
+---
+
+## 🔄 ワークフロー自動化とエージェントパイプライン
+
+*ビジュアル／コードファーストの自動化基盤が、エージェントと決定論的ステップを同じパイプラインで編成する——多くの企業が実際にエージェントを載せている層。*
+
+- [n8n](https://github.com/n8n-io/n8n) - Fair-code（Sustainable Use License、OSI 非認定）のワークフロー自動化基盤。AI Agent ノード、ベクトルストア、MCP ツールを標準装備し、**n8n 2.40.0（2026 年 9 月 15 日）** で初回反復の強制ツール呼び出しと Anthropic thinking ブロックの保持を追加（[リリース](https://github.com/n8n-io/n8n/releases/tag/n8n%402.40.0)）。セルフホストまたはクラウド。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fn8n-io%2Fn8n&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [AI by Zapier（旧 Zapier Agents）](https://zapier.com/blog/zapier-agents-is-now-ai-by-zapier/) - 🆕 **2026 年 10 月 6 日**。Zapier は独立製品だった Agents を Zap エディタ内の AI ステップに統合し、接続済みアプリとナレッジソースに対して推論する。旧 agents.zapier.com のエージェントは移行が必要（[ガイド](https://help.zapier.com/hc/en-us/articles/47402591569805)）。
+- [Make](https://www.make.com/) - ビジュアル自動化キャンバス。**2026 年** に視覚的推論を備えた AI Agents を追加し、各ルーティング判断を検証可能にした。共有可能な既製エージェントも提供。SaaS は operations 単位の課金で、エージェントも通常モジュールと同じく operations を消費する（[発表](https://www.make.com/blog/make-ai-agents-trust-through-transparency)）。
+- [Activepieces](https://github.com/activepieces/activepieces) - MIT ライセンスのコミュニティ版で、オープンソース monorepo に **771 の連携** を収録。AI エージェントは通常ステップと同じコネクタをツールとして使い、モデルのトークンは接続したプロバイダー側で課金される（[ガイド](https://www.activepieces.com/blog/activepieces-ai-agents-how-to-build-them-2026-guide)）。無料セルフホストまたは有料クラウド。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Factivepieces%2Factivepieces&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Pipedream](https://pipedream.com/) - コードファーストの連携基盤（Node/Python ステップ、ワークフロー、MCP）。Agents beta は、ワークスペースの MCP URL で本人の Okta アクセストークンを検証することで特定のユーザーとして動作し、そのユーザーのグループと委任の範囲に限定される（**ドキュメント更新 2026 年 11 月 15 日**）。
+- [Windmill](https://github.com/windmill-labs/windmill) - AGPL-3.0 のスクリプト／フロー開発基盤。**2026 年** の Launch Week で AI サンドボックスと volume を追加し、Claude Code や Codex を分離実行しながら実行間に S3、Azure Blob、GCS へファイルを同期できる（[発表](https://www.windmill.dev/blog/launch-week-ai-sandboxes)）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fwindmill-labs%2Fwindmill&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Trigger.dev](https://github.com/triggerdotdev/trigger.dev) - オープンソースのバックグラウンドジョブ基盤。`chat.agent` はエージェントを Slack に配置し、永続 waitpoint によって保留中の人間承認が再起動や再デプロイを跨いで保持される（[human-in-the-loop ドキュメント](https://trigger.dev/human-in-the-loop-ai-agents)）。セルフホストまたはクラウド。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Ftriggerdotdev%2Ftrigger.dev&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Temporal](https://temporal.io/) - エージェントパイプラインの骨格として使われる永続ワークフローエンジン。モデル呼び出し・ツール呼び出し・人間承認がすべてリトライとリプレイを備えた activity になり、落ちたパイプラインは最初からではなく中断点から再開する。セルフホスト（MIT）または Temporal Cloud。
+- [Kestra](https://github.com/kestra-io/kestra) - Apache-2.0 の宣言的オーケストレーション。**Kestra 2.0（2026 年）** はエンジンを刷新し、worker を任意の場所で実行、任意のフローを MCP 経由でエージェントから呼べる名前付きツールとして公開する。内蔵 Kestra アシスタントは実行ログを読んで障害診断も行う（[リリースノート](https://kestra.io/blogs/release-2-0)）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fkestra-io%2Fkestra&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Node-RED](https://nodered.org/) - Apache-2.0 のローコードフローエディタ。`node-red-contrib-ai-agents` などのコミュニティパッケージが 5 つのモデルプロバイダーと MCP ツールノードを、IoT や産業オートメーションと同じキャンバスに接続する。"ai agent" ノードは完全なツール呼び出しループを実行できる（[npm](https://www.npmjs.com/package/node-red-contrib-ai-agents)）。
+- [Coze Studio](https://github.com/coze-dev/coze-studio) - 🇨🇳 ByteDance が Coze エージェント基盤の中核をオープンソース化（**Apache-2.0、2025 年 7 月**）。ビジュアルなエージェント／ワークフロービルダー、プラグイン、ナレッジベース、Docker セルフホストを提供し、Coze Loop が評価とトレーシングを担う。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fcoze-dev%2Fcoze-studio&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Dify](https://github.com/langgenius/dify) - ビジュアルワークフロー、RAG、エージェントノードを備えた LLM アプリ基盤。**2026 年** に Agent を独立アプリ兼再利用可能リソースへ昇格し、Web アプリや API として公開して複数ワークフローで再利用できるようにした（[発表](https://dify.ai/blog/introducing-new-dify-agent)）。Apache-2.0 ベースに追加条件を付したライセンスで、クラウドまたはセルフホスト。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Flanggenius%2Fdify&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Gumloop](https://www.gumloop.com/) - GTM／運用チーム向けのノーコード AI ワークフロービルダー。**2026 年 3 月 31 日** から外部アプリのイベントでエージェントを起動でき、実行前に複数アプリと条件をまたいで分岐できる（[発表](https://www.gumloop.com/blog/trigger-gumloop-agents-with-any-app)）。SaaS。
+- [Lindy](https://www.lindy.ai/) - 💰 メール、CRM、会議ワークフロー向けの AI エージェント（"Lindies"）。承認・フィードバック・確認のステップを委任モデルに組み込み、Gmail、HubSpot、Salesforce、Slack と連携する。フリーミアム SaaS。
+- [Camunda 8.10](https://camunda.com/blog/2026/10/camunda-8-10-the-great-process-re-engineering-starts-now/) - **2026 年 10 月**。あらゆるプロセスをガバナンス、監査証跡、ガードレールを保ったまま発見可能な MCP ツールとして公開でき、オーケストレーターはサブエージェントへの委任、互いを知らないエージェント間のメッセージ相関、必要時の人間へのエスカレーションを文脈を失わずに行える。
+- [Retool Agents](https://docs.retool.com/agents) - Retool 基盤（セルフホスト **3.253.0-stable** 以降）でエージェントを構築・テスト・デプロイ。テストケースの入出力は任意で S3 に保存できる。エージェントは社内アプリやデータベースと並んで既存の権限の下で動作する。
+- [Microsoft Power Automate + Copilot](https://learn.microsoft.com/en-us/power-automate/copilot-overview) - 自然言語によるフロー作成、プロセスマイニング、デスクトップフロー。クラウドフローは Microsoft Copilot Studio のエージェントからツールとして呼び出せる。Microsoft 365 内のユーザー単位・フロー単位ライセンス。
+
+---
+
+## 📈 データ・分析・Text-to-SQL エージェント
+
+*問いをクエリ、ノートブック、ダッシュボードに変えるエージェント——そしてその SQL を信頼できるものにするセマンティックレイヤー。*
+
+- [Vanna](https://github.com/vanna-ai/vanna) - 📦 **2026 年 3 月 29 日にアーカイブ**（MIT、アーカイブ時点で約 227 件の未解決 issue）。DDL・ドキュメント・過去クエリで学習して質問に答える RAG-to-SQL の先駆けで、現在は参照用としてのみ保存。コミュニティの継続プロジェクトは [asksql](https://pypi.org/project/asksql/) で、生成 SQL を既定で読み取り専用にする。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fvanna-ai%2Fvanna&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Wren AI](https://www.getwren.ai/) - Postgres、BigQuery、Snowflake などの上にセマンティックレイヤー（MDL）を置くオープンソースの Text-to-SQL／BI ワークスペース。Wren Cloud は **2026 年 11 月 16 日** に全面リニューアルし、セルフホスト版は **11 月 25 日** に追随（[リリース記事](https://www.getwren.ai/post/wren-ai-new-look)）。コアは AGPL-3.0 でクラウド版あり。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FCanner%2FWrenAI&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [PandasAI](https://github.com/Sinaptik-AI/pandas-ai) - 💤 pandas DataFrame 向けの対話型データ分析。ノートブック内で自然言語によるクエリ、グラフ作成、修正ができる。オープンソースリポジトリは 6 か月以上コミットがなく、有料プラットフォームのみ継続（[メンテナンス状況](https://security.snyk.io/package/pip/pandasai)）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FSinaptik-AI%2Fpandas-ai&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Julius AI](https://julius.ai/) - 💰 ホスト型データ分析エージェント。CSV／Excel をアップロードして自然言語で質問すると、Python や R の分析、グラフ、統計検定を返す。固定モデルではなく最新のフロンティアモデルを追従し、**2026 年 7 月 10 日** に Claude Fable 5.1、**9 月 9 日** に Muse Spark 1.3 を追加（[変更履歴](https://julius.ai/changelog)）。フリーミアム。
+- [Databricks Genie + Agent Bricks](https://www.databricks.com/blog/introducing-genie-one-genie-ontology-and-genie-agents) - **Genie Ontology**（2026 年 6 月 16 日）を知識基盤とし Unity Catalog で統制されたエージェント型データ coworker。Agent Bricks の Document Intelligence と Custom Agents が GA となり、Genie に Agent Mode も追加（[発表](https://www.databricks.com/blog/agent-bricks-governed-enterprise-agent-platform)）。Databricks 上でサーバーレス実行。
+- [Snowflake Cortex Analyst + Intelligence](https://www.snowflake.com/en/blog/engineering/inside-snowflake-intelligence-enterprise-agentic-ai/) - Cortex Analyst は業務上の質問をセマンティックビュー上の SQL に変換し、呼び出し元のウェアハウスロールで実行する。Snowflake は **2026 年** のガイダンスで Cortex Agents 経由の利用を推奨し、REST API はメッセージ単位、Agents はトークン単位で課金される。
+- [BigQuery conversational analytics data agents](https://cloud.google.com/bigquery/docs/conversational-analytics) - 指示、同義語、説明、検証済みクエリを設定できるデータエージェント。テーブルやプロパティグラフに対して動作し、呼び出し元が既に読めるデータにしか到達できない権限認識型。BigQuery と Gemini Enterprise を通じて課金。
+- [DB-GPT](https://github.com/eosphoros-ai/DB-GPT) - 🇨🇳 Apache-2.0 のデータアシスタント基盤。**v0.8.1（2026 年）** でスケジュールタスク、プロセス内 LiteLLM による OpenAI・Anthropic・Vertex・Bedrock・Ollama へのルーティング、長距離エージェントを追加し、デモから本番データワークフローへ移行。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Feosphoros-ai%2FDB-GPT&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Chat2DB](https://chat2db-ai.com/) - 🇨🇳 AI SQL クライアント兼 BI ワークスペース。**5.3.5 オフライン版（2026 年 8 月 28 日）** で AI アシスタントが設定済みの全データソースを参照・操作し、目的に応じてデータベース／スキーマを選べるように。5.2.4 から MCP 対応（[変更履歴](https://chat2db-ai.com/resources/changelog/local-changelog)）。Apache-2.0 コミュニティ版。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FCodePhiliaX%2FChat2DB&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Hex AI](https://learn.hex.tech/docs/getting-started/ai-overview) - Hex エージェント（旧 Hex Magic）は SQL／Python セル、グラフ、生成アプリを書き・直し・修正し、変更ごとに承認を求める。すべての有料プランに月次のシート単位 AI クレジットが付き、Community プランには小規模なトライアルがある。
+- [Deepnote Agent](https://deepnote.com/changelog/2026-10-09) - 🆕 **2026 年 10 月 9 日**。単一のエージェントが最初の指示から完成したノートブックまで同じ文脈で実行し、ツール呼び出しを逐次表示する。Auto AI は Agent サイドバーに統合され、プロンプトキャッシュが AI クレジット消費を抑える。
+- [Defog SQLCoder](https://huggingface.co/defog/sqlcoder-7b-2) - 💤 Postgres 形式の SQL 向けに微調整されたオープンウェイトの Text-to-SQL ファミリー（7B/15B）。旧モデルカードは自身のリポジトリを「大幅に陳腐化」と明記してこの版を指し、Defog のホスト製品が保守されている経路（[旧カード](https://huggingface.co/defog/sqlcoder)）。セルフホストのベースライン向きで、フロンティアモデルではない。
+- [ThoughtSpot Spotter 3](https://docs.thoughtspot.com/cloud/26.10.0.cl/coming-soon-26-2-0-cl) - **2026 年 2 月（26.2.0.cl）**。構造化データと非構造化データを横断して推論するエージェント型分析で、MCP サーバーを通じて ThoughtSpot の機能を独自エージェントに開放する。
+- [Omni AI](https://docs.omni.co/demos/2026/20261009) - **2026 年 10 月 9 日** のリリースでチャット内 Python、サブエージェント試作、スプレッドシート AI、CSV／Excel のチャットアップロードを追加——一度に 28 のデモ。クラウド BI で、有料プランに AI を含む。
+- [Metabase 60](https://www.metabase.com/releases-ai/metabase-60) - **2026 年 4 月 16 日**。AI 機能をオープンソース化し、公式 MCP サーバー、Slack 上の Metabot、独自分析エージェント構築用 Agent API を提供。AGPL のオープンソースコアと有料の Pro／Enterprise。
+- [SuperSonic](https://github.com/tencentmusic/supersonic) - 🇨🇳 テンセント・ミュージックの Chat BI + Headless BI 基盤。統制されたセマンティックレイヤーが LLM の SQL を制約してチャット回答をダッシュボードと一致させ、セマンティックパーサーが幻覚的な join を減らす。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Ftencentmusic%2Fsupersonic&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+
+---
+
+## 🎧 カスタマーサービス・営業・マーケティングエージェント
+
+*会話、パイプライン、キャンペーンを端から端まで担うエージェント——多くの場合、席数ではなく解決件数で課金される。*
+
+- [Intercom Fin](https://www.intercom.com/pricing) - **1 解決あたり $0.99** の AI エージェント（1 会話につき最大 1 解決）。Intercom ヘルプデスクに組み込まれ、Salesforce、HubSpot、Freshdesk とも併用可能。全チャネルで応答し、必要なら人間の受信箱へ引き継ぐ。
+- [Sierra](https://sierra.ai/) - 顧客接点エージェント向けのエンタープライズ会話 AI 基盤。**2026 年 7 月 14 日** に SoftBank が Sierra を日本へ導入する戦略的提携を発表し、HP の Sage エージェントは 12 言語で約 300 万件の会話を処理（[SoftBank リリース](https://www.softbank.jp/en/corp/news/press/sbkk/2026/20260714_01/)）。成果ベースの課金。
+- [Decagon](https://decagon.ai/) - 🆕 **2026 年 10 月 1 日（Dialogues）**。Voice 3、Agent Modules、Duet Apprentice、そして顧客自身のエージェントを識別して対応する Personal Agent Gateway を発表——エージェント間コマースへの早期の回答。
+- [Zendesk Resolution Platform](https://www.zendesk.com/blog/zendesk-insights/innovation/relate-2025-resolution-platform-ai-agents/) - 自律型サービス基盤。AI エージェントがチャネルとシステムを跨いで受付から解決まで対応し、人間へは文脈を保ったまま引き継ぐ。ドキュメントは **2026 年 7 月 28 日** 更新。自動解決単位の課金。
+- [Ada](https://www.ada.cx/blog/introducing-proactive-outreach/) - 🆕 **2026 年 10 月 13 日**。Proactive Outreach により、同じ Ada エージェントが受電対応だけでなくアウトバウンド発信も行える。2 つ目のボットを作らず、同じナレッジベース、Playbook、ツール群を使う。
+- [Salesforce Agentforce Service](https://www.salesforce.com/news/stories/salesforce-simplifies-editions-2026/) - **成果ベース課金**（問題が解決したときのみ支払う）の自律型サービスエージェント。Winter '27 の各エディションに Agentforce Help Agent と Agentforce IT Service を同梱。Agentforce と Data 360 のスタック上で動作。
+- [HubSpot Breeze](https://www.hubspot.jp/spotlight) - HubSpot の CRM ネイティブエージェント。**2026 年秋の Spotlight** では自然言語の説明からカスタムエージェントを作成でき（例：停滞商談の要約、月曜のパイプライン見直し）、標準の Breeze エージェントと併存する。HubSpot の各プランに含まれる。
+- [Clay](https://www.clay.com/blog/sculpt-2026-recap) - 🆕 **Sculpt 2026（2026 年 10 月 8 日）**。GTM データ基盤をエージェント型ビルダー中心に刷新。Clay Workflows と Inbound SDR Agent が、ICP と GTM 戦略を記録する Knowledge Hub に基づいて推論する。
+- [11x](https://www.11x.ai/) - 2 体の「デジタルワーカー」：アウトバウンドの Alice とインバウンドの Julian。いずれも常時稼働し CRM を情報源として、商談化した会議を営業担当へ引き渡す。成果はベンダー公表で、エンタープライズ契約で提供。
+- [Regie.ai](https://regie.ai/blog/why-we-built-regiego) - 🆕 **2026 年 11 月 2 日**。個人営業とチーム向けの AI プロスペクティング製品 RegieGO を発表。企業サイトを読み、狙うべき企業と役職を提案する。既存のアウトバウンド執筆ツールと並ぶ製品。
+- [Qualified Piper](https://www.salesforce.com/salesforce-on-salesforce-stories/agentic-presales-qualified-piper/) - Qualified（2025 年末に Salesforce が買収）の AI SDR エージェント。ウェブ訪問者をリアルタイムに識別・適格化し、フォームなしで高意向リードを営業へ引き渡す。Agentforce Sales で提供中、約 30 日で設定可能。
+- [Chatwoot Captain](https://www.chatwoot.com/) - MIT ライセンスのオープンソースヘルプデスクに搭載された Captain。顧客対応 AI エージェントと、人間オペレーター向け copilot からなり、会話を読み、答えを探し、アカウント確認・ラベル付与・解決といった操作を実行する。セルフホストまたはクラウド。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fchatwoot%2Fchatwoot&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Parloa](https://www.parloa.com/) - 音声とチャットのエンタープライズ AI エージェント管理基盤。**2026 年** に Personal Agent Middleware を導入し、顧客のパーソナルエージェントと企業システムの間に入るガバナンス層を提供。従量課金の SaaS。
+- [Gorgias AI Agent](https://helpcenter.gorgias.com/en-US/intro-to-ai-agent-for-support-497772) - Shopify ストアごとに 1 体の EC サポートエージェント。会話自体を担い、既存のルールがタグ付けとルーティングを続ける（**2026 年 9 月 8 日** 更新）。自動対応単位の課金。
+- [Cresta Deputy Agent](https://cresta.com/press/cresta-launches-deputy-agent-an-ai-agent-that-keeps-working-long-after-the-customer-hangs-up) - 通話終了後に業務的な後処理を完了する長時間稼働のバックオフィスエージェント。リアルタイム型エージェントが落としがちな部分を担い、Cresta のコンタクトセンター AI スタックに属する。
+
+## 🛠️ DevOps・SRE・SecOps エージェント
+
+*障害、クラスター、セキュリティ対応キューに常駐するレスポンダー——独立系のオープンソースエージェントとハイパースケーラー製サービスの比率が高まっている。*
+
+- [k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) - Apache-2.0 の CLI で、Kubernetes クラスターをスキャンし、失敗しているリソースを平易な言葉で説明して修正案を示す。現在も継続リリース中（**v0.4.41、2026 年 10 月 21 日**）で、CI や Operator 向けのサーバーモードも備える（[バージョン](https://pkg.go.dev/github.com/k8sgpt-ai/k8sgpt?tab=versions)）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fk8sgpt-ai%2Fk8sgpt&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [HolmesGPT](https://github.com/robusta-dev/holmesgpt) - CNCF sandbox の SRE エージェント。Robusta 発で Microsoft も貢献し、Kubernetes、VM、クラウド、データベース、SaaS を跨いでアラートを調査する。数十の組み込み連携に加え Slack と Robusta のフロントエンドを持つ。Apache-2.0。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Frobusta-dev%2Fholmesgpt&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [AWS DevOps Agent](https://aws.amazon.com/blogs/news/announcing-general-availability-of-aws-devops-agent/) - **2026 年 3 月 31 日 GA**。AWS、オンプレミス、マルチクラウドのリソースを横断してインシデントのトリアージと根本原因分析を行う常駐運用エージェント。GA 時にエンタープライズ向けの統制機能を追加。
+- [AWS Security Agent](https://aws.amazon.com/blogs/news/aws-security-agent-on-demand-penetration-testing-now-generally-available/) - オンデマンドのペネトレーションテストが一般提供に。SAST、DAST、ペンテストを 1 つの文脈認識エージェントに統合し、検出事項を個別のチケットにせず横断して推論する。
+- [Azure SRE Agent](https://developer.microsoft.com/blog/try-azure-sre-agent-with-no-always-on-charges/) - 🆕 **2026 年 8 月 25 日**。Azure のインシデント調査エージェント。VNet 統合が GA（送信トラフィックを委任サブネット、NSG、プライベート DNS、ファイアウォール経由で通す）となり、Live Reports がパブリックプレビューに。アイドル中は常時課金なし。
+- [PagerDuty SRE Agent](https://www.pagerduty.com/blog/product/the-path-to-autonomous-operations-pagerduty-spring-26-release/) - **Spring '26 リリース（2026 年 3 月 12 日）**。「バーチャルレスポンダー」として動作し、権限設定、過去インシデントと診断の記憶、修復の実行か提案のみかの選択ができる。
+- [Datadog Bits AI SRE](https://www.datadoghq.com/blog/ai/introducing-scout-sre-specialized-model-bits-ai/) - Bits Investigation は SRE 特化モデル **Scout 1.0** が支える。推論コストを下げ、調査をより早く、桁違いの頻度で実行できるようにした。今回の更新ではモデルルーティングの改善と Datadog MCP サーバー経由のコード実行も追加。
+- [Resolve AI](https://resolve.ai/) - 本番システムのコード、設定、可観測性データを使ってインシデントを調査する AI プロダクションエンジニア。チャットアシスタントではなく、常駐の一次対応者として位置づけられる。
+- [Cleric](https://cleric.ai/) - 自己学習型 AI SRE。インフラをマッピングし、アラートとオンコールから調査を実行、使い捨てのプロンプトではなく再利用可能な「スキル」を蓄積する。可観測性が整っている環境で最も力を発揮すると明言している。
+- [Microsoft Security Copilot agents](https://learn.microsoft.com/en-us/copilot/security/whats-new-copilot-security) - 🆕 **2026 年 4 月（パブリックプレビュー）**。Security Analyst Agent は Microsoft Defender と Microsoft Sentinel のテレメトリに対してマルチステップ調査を行い、反復的に推論して優先度付きリスクを証拠の連鎖とともに返す。KQL は不要。
+- [Google Project Zero Big Sleep](https://projectzero.google/2026/10/fuzzing-v-AI.html) - **2026 年 10 月**。Project Zero のエージェント型脆弱性研究システム。JavaScript エンジン上で Fuzzilli ファザーと直接比較され、ファザーでは到達しにくい V8 の変種を発見。エージェント型のバグ探索が古典的ファジングを補完することを示した。
+- [Dropzone AI](https://www.dropzone.ai/blog/announcing-the-agentic-soc) - 協調するアナリスト群による「エージェント型 SOC」。AI SOC Analyst に加え、AI Threat Hunter（ベータ）と 2026 年夏予定の AI Threat Intel Analyst が、人間の戦略の下で 24 時間アラートキューを処理する。
+- [incident.io AI agent](https://incident.io/changelog/plug-your-skills-and-tools-into-the-agent) - 🆕 **2026 年 10 月 28 日**。インシデントエージェントが文書化された「スキル」と接続ツールを取り込めるようになり、Slack、ダッシュボード、モバイル、MCP 経由で自社システムについて回答し、チームの手順に従って動く。
+- [Rootly AI](https://rootly.com/changelog) - Slack 内のインシデント対応エージェント。AI タイムライン（アーリーアクセス）、オンコール照会、代行、振り返りを担い、インシデントデータ、チャネル議論、通話記録を読み取り専用で参照する。
+- [Komodor Klaudia](https://komodor.com/blog/klaudia-memory-launch/) - **2026 年**。Kubernetes 向け AI SRE。ナレッジベース連携と Klaudia.md ポリシーファイルに加えて Klaudia Memory を導入し、各セッション開始時に環境の文脈と修復ルールを読み込む。
+
+---
+
+## 🧬 科学・医療・ライフサイエンスエージェント
+
+*AI サイエンティスト、ラボ copilot、臨床エージェント——自律エージェントが真に新しい知見を生み出すことに最も近づき、同時に証拠基準が最も厳しい領域。*
+
+- [Google Co-Scientist](https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research/) - **2026 年 5 月 19 日**。仮説を生成・討論・進化させるマルチエージェントの研究パートナーで、Nature に掲載。Google Labs の実験的ツール Hypothesis Generation を通じて個人研究者へ順次開放。
+- [Edison Scientific Kosmos](https://edisonscientific.com/news/accelerating-science-at-scale) - FutureHouse のスピンアウトによる AI サイエンティスト（調達額は約 7,000 万ドル）。**2026 年 3 月 16 日** に NVIDIA と提携し、Incyte と Pfizer で導入。Kosmos は Aviary エージェントスタック上で文献とデータの長期的な分析を行う。
+- [Biomni](https://github.com/snap-stanford/Biomni) - スタンフォードの汎用生物医学エージェント。**Science（2026 年 8 月 20 日）** に掲載され、Phylo としてスピンアウト。**Biomni Everywhere（2026 年 6 月 25 日）** でデスクトップ、モバイル、MCP サーバーを追加し、Claude や Codex から Integrated Biology Environment を呼べるようにした（[発表](https://phylo.bio/blog/biomni-everywhere)）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fsnap-stanford%2FBiomni&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [ChemCrow](https://www.nature.com/articles/s42256-024-00832-8) - ツール拡張型の化学エージェント（18 の専門ツールとロボットプラットフォーム連携）で、合成を計画・実行する。2026 年の化学エージェント総説でも参照設計として繰り返し引用される（[JACS Au](https://pubs.acs.org/doi/10.1021/jacsau.6c00213)）。コードは [ur-whitelab/chemcrow-public](https://github.com/ur-whitelab/chemcrow-public)。
+- [Sakana AI Scientist](https://github.com/SakanaAI/AI-Scientist-v2) - アイデア生成、実験実行、論文執筆まで行う自動研究パイプライン。AI Scientist-v2 は人間の査読を通過した初の完全 AI 生成論文を生み、その成果は [Nature](https://www.nature.com/articles/s41586-026-10265-5) に掲載された。Apache-2.0。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FSakanaAI%2FAI-Scientist-v2&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [ChatGPT for academic researchers（OpenAI for Science）](https://openai.com/index/chatgpt-for-academic-researchers/) - 🆕 **2026 年 11 月 16 日更新**。指定機関の研究者にフロンティアモデルとツールを無償提供。まず約 1 万人から始め、2027 年末までに科学者・数学者・エンジニア 10 万人を対象とする計画。
+- [Microsoft Discovery](https://azure.microsoft.com/en-us/blog/announcing-microsoft-discovery-general-availability-and-microsoft-discovery-app-preview/) - **Build 2026 で GA**。シミュレーション、文献、実験データを含む研究開発のエージェント型ワークフローを科学・工学の各分野で構築・統制する Azure 基盤。Discovery アプリのプレビューも提供。
+- [Isomorphic Labs](https://www.isomorphiclabs.com/) - 🆕 **2026 年 11 月 17 日**。50 億ドルのシリーズ C を調達し、創薬設計エンジン IsoDDE を拡張。シミュレーションモデルと生物学的システムを推論するエージェントを統合し、腫瘍・免疫領域で良好な前臨床結果を報告（[発表](https://en.yna.co.kr/view/RPR20261117010000353)）。
+- [AlphaFold 3](https://deepmind.google/technologies/alphafold3/) - Google DeepMind のタンパク質・複合体構造予測モデルで、拡散による精緻化ステップを追加。2026 年には T 細胞受容体の抗原特異性予測などに応用されている（[Science Advances](https://www.science.org/doi/full/10.1126/sciadv.aef5674)）。
+- [Elicit](https://elicit.com/) - 学術文献を対象とする研究エージェント。**2026 年 6 月 30 日** にワークフロー回数制限から月次利用プールへ移行し、**8 月 4 日** にはライフサイエンスの意思決定ベンチマークを公開して Research Agent が首位に（[機能情報](https://elicit.com/blog/tag/features)）。
+- [Consensus](https://consensus.app/) - 査読論文を対象に、主張レベルの根拠付きで回答する AI 検索。**2026 年 10 月 21 日** に API と MCP サーバーへ Threads を追加し、接続したエージェントが追加質問や過去の調査の取得を行えるように（[変更履歴](https://help.consensus.app/en/articles/11954907-consensus-product-changelog)）。
+- [Hippocratic AI Polaris 6.0 Ultra](https://hippocraticai.com/polaris-6-ultra/) - 医療特化のフロンティアモデルとエージェントスタック（AI Front Door 6.0）。629 の薬剤名で発音精度 96%（主要 TTS は 75%）とベンダーは報告し、稼働前にエージェントの安全性を認証する。
+- [Abridge](https://www.abridge.com/) - 会話を構造化された診療記録と根拠に変換する臨床文書化・臨床医インテリジェンス基盤。**2026 年** に患者中心のプラットフォームへ拡張し、Northwestern Medicine が全病院で全社導入。
+- [OpenEvidence](https://www.openevidence.com/) - 🆕 **2026 年 9 月 3 日**。医療モデルファミリーを発表——ベッドサイド向けに約 5 秒で回答する Osler、深い検索に約 30 秒かける Sackett、そして第 4 のモデル。各回答の根拠と推論を公開する。
+- [TxGemma](https://developers.google.com/health-ai-developer-foundations/txgemma) - 創薬タスク向けの Google のオープンな治療モデル（予測版と対話版）。ローカル実行も、医療 AI のセーフガード付きで Vertex AI Model Garden のエンドポイントとしてもデプロイ可能。
+
+---
+
+## ⚖️ 金融・法務・プロフェッショナルサービスエージェント
+
+*情報源の提示が求められる高リスクな知識業務——法的調査、デューデリジェンス、財務モデリング、監査。*
+
+- [Harvey](https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence) - 🆕 **2026 年 9 月 9 日**。評価額 155 億ドルで 5 億 5,000 万ドルを調達（オンタリオ教員年金基金の追加出資を含め総額約 6 億ドル）。初のポストトレーニング済みオープンウェイトモデルと、法的エージェントベンチマーク Harvey LAB が背景にあり、LAB は幻覚チェックを加えた v1.1 に（[LAB-AA v1.1](https://artificialanalysis.ai/articles/harvey-lab-aa-v1-1)）。
+- [Legora](https://legora.com/) - 80 以上の市場、2,000 以上の法律事務所、14 万人超の法務専門家が使うエージェント型リーガルワークスペース。**2026 年** に Microsoft Teams での法務受付（一般提供）と Microsoft 365 データ横断のエージェント検索を追加（[ニュースルーム](https://legora.com/newsroom/legora-extends-offering-with-legal-intake-in-microsoft-teams-and-agentic-search-across-microsoft-365)）。
+- [CoCounsel Legal（Thomson Reuters）](https://www.thomsonreuters.com/en/press-releases/2026/august/thomson-reuters-launches-next-generation-of-cocounsel-legal-the-ai-ecosystem-built-for-legal-professionals) - **2026 年 8 月 GA**。Westlaw と Practical Law を根拠とし、Westlaw Deep Research を搭載した次世代 CoCounsel。シニアアソシエイト水準の調査・起案・計画を狙う。
+- [Lexis+ AI Protégé](https://www.lexisnexis.com/community/amp-insights/108/integrated-legal-ai-platform) - 🆕 **2026 年 10 月 29 日**。2026 年 8 月に提供開始したエージェントスキルに、拡充中の Skills Library と管理機能を追加し、事務所が反復可能な法務ワークフローを構築・改善・再利用できるようにした。
+- [Hebbia](https://www.hebbia.com/blog/whats-new-april-disclosure-2026) - **2026 年 4 月**。Matrix ワークフローエンジンで Projects を拡張し、金融特化のスキルとエージェント、プレゼンとパースの改善を追加。文書量の多いデューデリジェンスとリサーチ向け。
+- [Rogo](https://rogo.ai/news/february-product-update) - **2026 年 2 月**。金融 AI ワークスペース。全顧客に SharePoint 連携を開放し、決算資料とカバレッジ向けの iOS アプリ、フロンティア推論と金融向けルーティングを組み合わせた Rogo Fast/Pro モデルを提供。
+- [Brightwave](https://www.brightwave.io/release-notes/big-changes-under-the-hood) - **2026 年 2 月 5 日**。金融リサーチ基盤を並列リサーチエージェントへ移行し、競合分析や複数社デューデリジェンスの結果を最大 3 倍速く返す。
+- [AlphaSense SuperAnalyst](https://www.alpha-sense.com/resources/product-articles/alphasummit-2026-product-announcements/) - **AlphaSummit 2026**。AlphaSense のコーパス全体で専門エージェント群を調整し、調査、根拠分析、コード実行を行って意思決定可能な成果物を生む常駐エージェント。
+- [FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) - AI4Finance による Apache-2.0 のオープンソース金融エージェント基盤。金融 AI エージェント、LLM アルゴリズム、LLMOps／エージェント、マルチソース基盤の 4 層構成で、株式調査、バリュエーション、ERP ワークフローをカバー（[論文](https://arxiv.org/abs/2405.14767)）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FAI4Finance-Foundation%2FFinRobot&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [TradingAgents](https://github.com/TauricResearch/TradingAgents) - Apache-2.0 のマルチエージェント型トレーディング研究フレームワーク（アナリスト、リサーチャー、トレーダー、リスクの各チーム）。**v0.3.1（2026 年 7 月）** で `openai_compatible` バックエンドを追加し、vLLM や LM Studio に対して実行できる。研究用であり投資助言ではない。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FTauricResearch%2FTradingAgents&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Claude for Financial Advisors](https://claude.com/blog/claude-for-financial-advisors) - **2026 年 9 月 14 日**。Claude をカストディアン、ポートフォリオ基盤、CRM（Addepar、Orion、Redtail）に接続し、世帯レビュー、会議準備、フォローアップ向けのアドバイザー専用スキルを提供。
+- [ChatGPT for Financial Services](https://openai.com/index/introducing-chatgpt-financial-services/) - 🆕 **2026 年 9 月 10 日**。金融データを内蔵し GPT-6 Astra を搭載した専用 ChatGPT ワークスペース。Morgan Stanley と Evercore と共同設計し、調査、モデリング、顧客向け資料作成に用いる。適格な金融機関向けに提供。
+- [Microsoft Copilot for Finance](https://blogs.windows.com/japan/2026/11/11/microsoft-copilot-for-finance-purpose-built-for-the-way-finance-teams-work/) - 🆕 **2026 年 11 月 11 日**。Microsoft Copilot 全体に 25 以上の財務スキルとパートナー製プラグインを追加。2026 年 6 月に Excel 内 Copilot へ提供した財務スキルを拡張したもの。
+- [Luminance](https://www.luminance.com/press-releases/luminance-launches-new-legal-ai-with-institutional-memory-addressing-enterprise-amnesia-and-giving-legal-teams-30-of-their-time-back) - **2026 年**。組織記憶、「審査員団」方式のモデルアンサンブル（基盤モデル、独自モデル、微調整モデル）、10 年以上の法務データを軸にしたリーガルグレード AI の刷新。法務チームの時間を 30% 取り戻すとベンダーは主張。
+- [EvenUp](https://www.evenuplaw.com/blog/communications-agents-eliminate-admin-work/) - **2026 年 1 月 28 日**。人身傷害法務向け基盤で、Communication Agents と AI Drafts の強化を発表し、治療、請求、交渉の各段階で案件を前進させる。プロプライエタリで事務所単位の契約。
+- [Daloopa](https://daloopa.com/blog/press-release/daloopa-microsoft-365-copilot-mcp-connector) - **2026 年 6 月 25 日**。AI ワークフロー向けの金融データ基盤。新しい MCP コネクタで正規化済みの財務データを Microsoft 365 Copilot に取り込み、アナリストが出典に紐づくデータから Word、Excel、PowerPoint の成果物を作れるようにした。
+- [Trellis](https://blog.trellis.law/trellis/trellis-brings-state-trial-court-research-to-microsoft-365-copilot/) - 🆕 **2026 年 10 月 15 日**。州の第一審裁判所データ（申立て、裁判官、相手方弁護士）を Microsoft 365 Copilot に取り込み、上訴審と連邦資料しか扱わない調査ツールの空白を埋める。
+- [MNTSQ](https://mntsq.co.jp/) - 自社の法務 LLM を用いた日本語の契約レビュー／法務ワークフロー基盤。AI 時代の法務組織をテーマに MNTSQ Meeting を開催し（**2026 年 9 月**）、企業法務部門を主対象とする。
+- [LegalOn](https://legalontech.jp/11174/) - 契約レビュー AI。2026 年に Agent Builder（ベータ）を提供開始し、法務チームが定義したタスクを実行するエージェントを設定できる。AI エージェント利用者の 52% が業務の一部のみ委任しているという自社調査に基づく。
 
 ## 📊 エージェント評価とオブザーバビリティ
 
