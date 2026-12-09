@@ -744,6 +744,7 @@ dialog > .toast { position: sticky; bottom: 8px; left: auto; width: max-content;
   .scen-a { padding-right: 44px; }
   .scen-link { display: grid; place-items: center; width: 40px; height: 40px; }
   .tbl tbody .pick { padding: 0; }
+  .tbl th[data-sort] { height: 40px; }
   .tbl .pick label { min-width: 40px; min-height: 40px; }
   .cmp-tray li { height: 42px; }
   .cmp-tray button { flex: 0 0 40px; height: 40px; }

@@ -203,6 +203,9 @@ class Smoke:
         # compare: up to five rows -> side-by-side sheet inside the viewport; a sixth is refused
         for vp, label in ((NARROW, "320px"), (DESKTOP, "desktop")):
             with self.scenario("en/compare/", vp) as (page, _):
+                if vp is NARROW:
+                    self.check("compare: sortable headings have phone-sized hit areas", page.locator(".cmp [data-sort]").evaluate_all(
+                        "heads => heads.every(h => h.offsetHeight >= 40 && h.offsetWidth >= 40)"))
                 boxes = page.locator("table.cmp").first.locator("input[type=checkbox]")
                 n = min(6, boxes.count())
                 for i in range(n):
