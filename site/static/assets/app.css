@@ -721,3 +721,9 @@ body.has-tray .main, body.has-tray .foot { padding-bottom: 72px; }
 .pal-help dt code { cursor: pointer; font: 500 12px/1.4 var(--mono); color: var(--blue); overflow-wrap: anywhere; }
 .pal-help dd { margin: 0; color: var(--ink-2); }
 @media (max-width: 560px) { .pal-help dl div { grid-template-columns: 1fr; gap: 0; padding-bottom: 4px; } .sort span { display: none; } }
+/* keep anchored / focused content clear of the sticky header and the floating compare tray */
+html { scroll-padding-top: calc(var(--mast-h) + 16px); }
+body.has-tray { scroll-padding-bottom: 90px; }
+html:has(body.has-tray) { scroll-padding-bottom: 90px; }
+body.has-tray .toast { bottom: 84px; }
+@media (max-width: 640px) { body.has-tray .toast { bottom: 132px; } }

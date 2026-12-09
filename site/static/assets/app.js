@@ -807,7 +807,10 @@
     var it = tray.map(function (x) { return resolve(x, d); }), n = it.length, groups = [];
     var row = function (label, vals) {
       var txt = vals.map(function (v) { return v == null || v === "" ? "" : norm(stripTags(String(v))).replace(/\s+/g, " ").trim(); });
-      var filled = txt.filter(Boolean), diff = n > 1 && filled.length > 0 && (filled.length < n || filled.some(function (v) { return v !== filled[0]; }));
+      var filled = txt.filter(Boolean);
+      if (!filled.length) return null;   // nothing known for any item: leave the row out
+      // a difference means two known values disagree; "unknown" alone is not a difference
+      var diff = filled.some(function (v) { return v !== filled[0]; });
       return { diff: diff, html: '<tr' + (diff ? ' class="diff"' : "") + '><th scope="row">' + label + "</th>" +
         vals.map(function (v) { return "<td>" + (v == null || v === "" ? '<span class="nil">—</span>' : v) + "</td>"; }).join("") + "</tr>" };
     };

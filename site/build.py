@@ -149,6 +149,7 @@ class Site:
         self.names: dict[str, dict[str, str]] = {}
         self.url_ids: dict[str, dict[str, str]] = {}
         self.tables: dict[str, list] = {}
+        self._name_keys: dict[str, list[str]] = {}
         self.pages: list[tuple[str, str]] = []   # (lang, route) for the sitemap
         for lang in LANGS:
             self._prepare(lang)
@@ -228,18 +229,40 @@ class Site:
         return re.sub(r"<strong>(.+?)</strong>", repl, frag)
 
     def entry_for(self, lang: str, md: str) -> str:
-        """Catalogue entry id for a table cell / product name, or ''."""
-        for u in re.findall(r"\]\((https?://[^)\s]+)\)", md):
-            eid = self.url_ids[lang].get(norm_url(u))
-            if eid:
-                return eid
+        """Catalogue entry id for a table cell / product name, or ''.
+
+        Exact label variants win. A link target or a label prefix is accepted only when every
+        word and version number of the cell also appears in the entry label, so a vendor-wide
+        URL cannot turn "Claude Haiku 5.5" into the Haiku 4.5 entry."""
         txt = plain(md).lower().strip()
-        names = self.names[lang]
+        names, idx = self.names[lang], self.cat.entry_index[lang]
         cands = [txt, re.sub(r"\s*\(.*?\)\s*", " ", txt).strip(), re.sub(r"[*_`]", "", txt)]
         cands += [v.strip() for v in re.split(r"\s+/\s+|\s*,\s*", txt)]
         for v in cands:
             if v and v in names:
                 return names[v]
+        words = re.findall(r"[\w.+#-]{2,}", cands[1])
+
+        def fits(eid: str) -> bool:
+            label = plain(idx[eid].label).lower()
+            return bool(words) and all(w.strip(".-") in label for w in words)
+
+        for u in re.findall(r"\]\((https?://[^)\s]+)\)", md):
+            eid = self.url_ids[lang].get(norm_url(u))
+            if eid and fits(eid):
+                return eid
+        keys = self._name_keys.get(lang)
+        if keys is None:
+            keys = self._name_keys[lang] = sorted((k for k in names if len(k) >= 4), key=len, reverse=True)
+        base = cands[1]
+        if len(base) >= 4:
+            for k in keys:   # longest label that the cell extends: "Portkey Gateway" -> Portkey
+                if base.startswith(k + " ") and fits(names[k]):
+                    return names[k]
+            if " " in base:  # shortest label extending a multi-word cell: "Cloudflare Agents" -> … SDK
+                for k in reversed(keys):
+                    if k.startswith(base + " ") and fits(names[k]):
+                        return names[k]
         return ""
 
     def _scenarios(self, lang: str) -> list[dict]:
