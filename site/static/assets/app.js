@@ -904,7 +904,7 @@
   }
   if (cmpSheet) {
     cmpSheet.addEventListener("close", function () {
-      if (document.activeElement === body) restoreTrayFocus();
+      if (document.activeElement === body || cmpSheet.contains(document.activeElement)) restoreTrayFocus();
     });
     cmpSheet.addEventListener("click", function (ev) {
       if (ev.target === cmpSheet || ev.target.closest("[data-sheet-close]")) { cmpSheet.close(); return; }

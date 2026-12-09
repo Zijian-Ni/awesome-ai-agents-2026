@@ -232,6 +232,15 @@ class Smoke:
                            page.is_checked("[data-cmp-only]") and page.evaluate("document.activeElement.matches('.cx [data-cmp-rm]')"))
                 page.keyboard.press("Escape")
                 self.check(f"compare {label}: Escape closes sheet", not page.is_visible("[data-cmp-sheet]"))
+                if vp is NARROW:
+                    page.click("[data-cmp-go]")
+                    for _column in range(tray - 1):
+                        remove = page.locator("table.cx [data-cmp-rm]").first
+                        remove.focus()
+                        page.keyboard.press("Enter")
+                    page.wait_for_selector("[data-cmp-sheet]", state="hidden")
+                    self.check("compare: removing the last item returns focus to the page",
+                               page.evaluate("document.activeElement.matches('table.cmp input:focus-visible')"))
 
         with self.scenario("en/", NARROW, True) as (page, _):
             page.keyboard.press("/")
