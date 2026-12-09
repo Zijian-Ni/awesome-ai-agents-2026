@@ -1175,7 +1175,7 @@ location.replace('{b}'+p+'/'+location.search+location.hash)}})()</script>
   <p class="nf-code">404</p>
   {''.join(f'<section lang="{HTML_LANG[l]}"><h1>{e(nf_t[l]["notfound_title"])}</h1><p>{e(nf_t[l]["notfound_body"])} <a href="{b}{l}/">{e(nf_t[l]["site_name"])}</a></p></section>' for l in LANGS)}
 </main>
-<script>(function(){{var b='{b}',p=location.pathname;if(p.indexOf(b)!==0)return;var r=p.slice(b.length).split('/');
+<script>(function(){{var b='{b}',p=location.pathname;if(p.indexOf(b)!==0||p===b+'404.html')return;var r=p.slice(b.length).split('/');
 var L={langs_js};if(L.indexOf(r[0])<0&&r[0]){{location.replace(b+'en/'+r.join('/')+location.search+location.hash);return}}
 if(r[1]==='c'&&r[2]){{location.replace(b+r[0]+'/?q='+encodeURIComponent(r[2].replace(/-/g,' ')));}}}})()</script>
 </body></html>"""

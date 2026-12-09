@@ -115,6 +115,9 @@ class Smoke:
         with self.scenario("ja/", {"width": 561, "height": 800}) as (page, _):
             self.check("Japanese masthead: tools fit when the brand name reappears",
                        page.locator(".mast-tools").evaluate("e => e.getBoundingClientRect().right <= innerWidth"))
+        with self.scenario("404.html", NARROW, True) as (page, errors):
+            self.check("404: standalone page renders all three language links", page.locator(".nf-main a").count() == 3)
+            self.check("404: no browser errors", not errors, "; ".join(errors))
 
         # mobile menu: opens above content, closes on outside tap and Escape
         for home, dark in (("zh/", False), ("en/", True), ("ja/", False)):
