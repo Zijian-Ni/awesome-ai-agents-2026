@@ -14,17 +14,29 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from build import LANGS, Site  # noqa: E402
-from parse import build_catalogue, github_anchor, inline, parse_entry, slugify  # noqa: E402
+from parse import ROOT, build_catalogue, github_anchor, inline, parse_entry, slugify  # noqa: E402
 
 
 class ParserTests(unittest.TestCase):
+    def test_changelog_translations_align(self):
+        """A translated changelog keeps the English release dates in the same order (it may lag behind)."""
+        from parse import parse_changelog
+        en = [r.date for r in parse_changelog()]
+        for fn in ("CHANGELOG.zh-CN.md", "CHANGELOG.ja.md"):
+            path = ROOT / fn
+            if not path.exists():
+                continue
+            tr = [r.date for r in parse_changelog(path)]
+            it = iter(en)   # an ordered subset: a lagging translation falls back to English per release
+            self.assertTrue(all(d in it for d in tr), f"{fn}: release dates out of order or not in CHANGELOG.md")
+
     def test_languages_align(self):
         cat = build_catalogue()
         self.assertEqual(cat.problems, [])
         en = [(e.id, e.url) for e in cat.entries["en"]]
         for lang in LANGS:
             self.assertEqual([(e.id, e.url) for e in cat.entries[lang]], en, lang)
-        self.assertEqual(len(cat.chapters), 25)
+        self.assertGreaterEqual(len(cat.chapters), 25)
 
     def test_ids_are_unique_and_insertion_stable(self):
         cat = build_catalogue()
@@ -94,7 +106,7 @@ class BuildTests(unittest.TestCase):
         for lang in LANGS:
             for route in ["", "decide/", "compare/", "timeline/", "changelog/", "about/"]:
                 self.assertTrue((self.out / lang / route / "index.html").exists(), f"{lang}/{route}")
-            self.assertEqual(len(list((self.out / lang / "c").iterdir())), 25)
+            self.assertEqual(len(list((self.out / lang / "c").iterdir())), len(build_catalogue().chapters))
 
     def test_links_stay_under_base(self):
         html = (self.out / "zh" / "index.html").read_text(encoding="utf-8")

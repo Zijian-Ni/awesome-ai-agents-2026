@@ -22,6 +22,7 @@ import threading
 from pathlib import Path
 
 PHONE = {"width": 380, "height": 760}
+NARROW = {"width": 320, "height": 800}
 DESKTOP = {"width": 1440, "height": 900}
 
 
@@ -53,6 +54,8 @@ class Smoke:
     def __init__(self, browser, root_url: str):
         self.browser, self.root = browser, root_url
         self.failures: list[str] = []
+        self.chapters: list[str] = []
+        self.translated: dict[str, bool] = {}
         self.passed = 0
 
     def check(self, name: str, ok: bool, detail: str = "") -> None:
@@ -64,13 +67,14 @@ class Smoke:
 
     def page(self, path: str, viewport: dict, dark: bool = False):
         ctx = self.browser.new_context(viewport=viewport, color_scheme="dark" if dark else "light",
-                                       is_mobile=viewport is PHONE, has_touch=viewport is PHONE)
+                                       is_mobile=viewport["width"] <= 380, has_touch=viewport["width"] <= 380)
         # live GitHub calls are decoration; keep the test hermetic
-        ctx.route("https://api.github.com/**", lambda r: r.fulfill(status=503, body=""))
+        ctx.route("https://api.github.com/**", lambda r: r.fulfill(json={}))
         ctx.route("https://fonts.googleapis.com/**", lambda r: r.fulfill(status=200, body="", content_type="text/css"))
         page = ctx.new_page()
         errors: list[str] = []
         page.on("pageerror", lambda e: errors.append(str(e)))
+        page.on("console", lambda msg: errors.append(msg.text) if msg.type == "error" else None)
         page.goto(self.root + path, wait_until="load")
         page.wait_for_timeout(250)
         return ctx, page, errors
@@ -95,12 +99,25 @@ class Smoke:
                              [container, x, y])
 
     def run(self) -> None:
-        pages = ["en/", "zh/", "ja/", "en/c/agent-frameworks/", "zh/c/coding-agents/", "ja/decide/",
-                 "en/compare/", "zh/timeline/", "ja/changelog/", "en/about/"]
-        for path in pages:  # every page type, phone width
+        pages = [f"{l}/{r}" for l in ("en", "zh", "ja") for r in
+                 ["", "decide/", "compare/", "timeline/", "changelog/", "about/", *(f"c/{c}/" for c in self.chapters)]]
+        for path in pages:  # every page, every language, phone width
             with self.scenario(path, PHONE) as (page, errors):
                 self.no_overflow(f"phone {path}", page)
                 self.check(f"phone {path}: no JS errors", not errors, "; ".join(errors))
+
+        for path in ("en/", "ja/about/"):
+            with self.scenario(path, NARROW) as (page, _):
+                self.no_overflow(f"320px {path}", page)
+                self.check(f"320px {path}: legend fits its container", page.locator(".legend").evaluate(
+                    "e => e.scrollWidth <= e.clientWidth"))
+
+        with self.scenario("ja/", {"width": 561, "height": 800}) as (page, _):
+            self.check("Japanese masthead: tools fit when the brand name reappears",
+                       page.locator(".mast-tools").evaluate("e => e.getBoundingClientRect().right <= innerWidth"))
+        with self.scenario("404.html", NARROW, True) as (page, errors):
+            self.check("404: standalone page renders all three language links", page.locator(".nf-main a").count() == 3)
+            self.check("404: no browser errors", not errors, "; ".join(errors))
 
         # mobile menu: opens above content, closes on outside tap and Escape
         for home, dark in (("zh/", False), ("en/", True), ("ja/", False)):
@@ -148,6 +165,12 @@ class Smoke:
                 sub = page.evaluate("document.querySelector('.subnav').getBoundingClientRect().top")
                 mast = page.evaluate("document.querySelector('.mast').getBoundingClientRect().bottom")
                 self.check(f"{label}: sub-navigation sticks under masthead", abs(sub - mast) <= 2, f"{sub} vs {mast}")
+                if vp is DESKTOP:
+                    tabs = page.locator(".thumb a")
+                    self.check("thumb index: all chapter tabs fit against the right edge",
+                               tabs.count() == len(self.chapters) and tabs.evaluate_all(
+                                   """a => a.every(e => { const r = e.getBoundingClientRect();
+                                       return r.right === document.documentElement.clientWidth && r.top >= 0 && r.bottom <= innerHeight; })"""))
 
         # search palette with a CJK query
         with self.scenario("zh/", PHONE) as (page, errors):
@@ -179,20 +202,146 @@ class Smoke:
             chip = page.locator("[data-filter]:not([data-filter=''])").first
             key = chip.get_attribute("data-filter")
             chip.click()
-            shown = page.evaluate("[...document.querySelectorAll('.entry')].filter(e => !e.hidden).length")
+            shown = page.evaluate("[...document.querySelectorAll('.entry')].filter(e => e.offsetParent !== null).length")
             tagged = page.evaluate("k => [...document.querySelectorAll('.entry')].filter(e => (' '+e.dataset.tags+' ').includes(' '+k+' ')).length", key)
             self.check("filter: shows exactly the tagged entries", shown == tagged and shown > 0, f"{shown} vs {tagged}")
 
-        # compare: two rows -> side-by-side sheet inside the viewport
-        with self.scenario("en/compare/", PHONE) as (page, _):
-            boxes = page.locator("table.cmp").first.locator("input[type=checkbox]")
-            boxes.nth(0).check()
-            boxes.nth(1).check()
-            bar = page.locator("[data-cmp-bar]").bounding_box()
-            self.check("compare: bar inside viewport", bool(bar and bar["x"] >= 0 and bar["x"] + bar["width"] <= PHONE["width"]), str(bar))
-            page.click("[data-cmp-go]")
-            sheet = page.locator("[data-cmp-sheet]").bounding_box()
-            self.check("compare: sheet inside viewport", bool(sheet and sheet["x"] >= 0 and sheet["x"] + sheet["width"] <= PHONE["width"]), str(sheet))
+        # compare: up to five rows -> side-by-side sheet inside the viewport; a sixth is refused
+        for vp, label in ((NARROW, "320px"), (DESKTOP, "desktop")):
+            with self.scenario("en/compare/", vp) as (page, _):
+                if vp is NARROW:
+                    self.check("compare: sortable headings have phone-sized hit areas", page.locator(".cmp [data-sort]").evaluate_all(
+                        "heads => heads.every(h => h.offsetHeight >= 40 && h.offsetWidth >= 40)"))
+                boxes = page.locator("table.cmp").first.locator("input[type=checkbox]")
+                n = min(6, boxes.count())
+                for i in range(n):
+                    boxes.nth(i).evaluate("e => e.scrollIntoView({block: 'center'})")
+                    boxes.nth(i).click()
+                tray = page.locator(".cmp-tray li").count()
+                self.check(f"compare {label}: tray holds at most five", tray == min(5, n), f"{tray} of {n} clicked")
+                bar = page.locator("[data-cmp-bar]").bounding_box()
+                self.check(f"compare {label}: bar inside viewport",
+                           bool(bar and bar["x"] >= 0 and bar["x"] + bar["width"] <= vp["width"] and bar["y"] + bar["height"] <= vp["height"]), str(bar))
+                page.click("[data-cmp-go]")
+                page.wait_for_selector("table.cx")
+                cols = page.locator("table.cx thead th").count()
+                self.check(f"compare {label}: one column per item", cols == tray, f"{cols} vs {tray}")
+                sheet = page.locator("[data-cmp-sheet]").bounding_box()
+                self.check(f"compare {label}: sheet inside viewport", bool(sheet and sheet["x"] >= 0 and sheet["x"] + sheet["width"] <= vp["width"]), str(sheet))
+                self.check(f"compare {label}: labels stay in view at the last column", page.locator(".cx-wrap").evaluate(
+                    """e => { e.scrollLeft = e.scrollWidth;
+                        return Math.abs(e.querySelector('.corner').getBoundingClientRect().left - e.getBoundingClientRect().left) < 2; }"""))
+                before = page.evaluate("[...document.querySelectorAll('table.cx tbody tr')].filter(r => r.offsetParent).length")
+                page.check("[data-cmp-only]")
+                after = page.evaluate("[...document.querySelectorAll('table.cx tbody tr')].filter(r => r.offsetParent).length")
+                self.check(f"compare {label}: 'only differences' hides rows", 0 < after <= before, f"{before} -> {after}")
+                page.locator("table.cx [data-cmp-rm]").first.click()
+                self.check(f"compare {label}: remove from sheet", page.locator("table.cx thead th").count() == tray - 1)
+                self.check(f"compare {label}: removing a column keeps the filter and keyboard position",
+                           page.is_checked("[data-cmp-only]") and page.evaluate("document.activeElement.matches('.cx [data-cmp-rm]')"))
+                page.keyboard.press("Escape")
+                self.check(f"compare {label}: Escape closes sheet", not page.is_visible("[data-cmp-sheet]"))
+                if vp is NARROW:
+                    page.click("[data-cmp-go]")
+                    for _column in range(tray - 1):
+                        remove = page.locator("table.cx [data-cmp-rm]").first
+                        remove.focus()
+                        page.keyboard.press("Enter")
+                    page.wait_for_selector("[data-cmp-sheet]", state="hidden")
+                    self.check("compare: removing the last item returns focus to the page",
+                               page.evaluate("document.activeElement.matches('table.cmp input:focus-visible')"))
+
+        with self.scenario("en/", NARROW, True) as (page, _):
+            page.keyboard.press("/")
+            page.fill("[data-pal-input]", "a" * 180)
+            page.wait_for_selector(".pal-empty")
+            help_btn = page.locator("[data-pal-help]")
+            self.check("palette: long query keeps help on screen", help_btn.evaluate(
+                "e => e.getBoundingClientRect().right <= document.documentElement.clientWidth"))
+            help_btn.click()
+            example = page.locator(".pal-help dt button").first
+            example.focus()
+            page.keyboard.press("Enter")
+            self.check("palette: keyboard activates syntax example",
+                       bool(page.input_value("[data-pal-input]")) and not page.is_visible("[data-pal-help-body]"))
+            page.click("[data-pal-close]")
+            self.check("palette: touch close", not page.is_visible("[data-palette]"))
+
+        # the tray follows the reader: add from a chapter's drawer, still there on another page
+        with self.scenario("en/c/coding-agents/", PHONE) as (page, errors):
+            page.locator(".e-open").first.click()
+            page.wait_for_selector("[data-drawer][open]")
+            page.click("[data-cmp-add]")
+            self.check("tray: drawer adds to compare", page.get_attribute("[data-cmp-add]", "aria-pressed") == "true")
+            page.keyboard.press("Escape")
+            page.goto(self.root + "en/c/agent-memory/")
+            page.wait_for_timeout(300)
+            self.check("tray: persists across pages", page.locator(".cmp-tray li").count() == 1)
+            self.no_overflow("tray visible", page)
+            self.check("tray: no JS errors", not errors, "; ".join(errors))
+
+        # fuzzy + advanced search
+        with self.scenario("en/", DESKTOP) as (page, errors):
+            page.click(".mast [data-search]")
+            names = page.evaluate("fetch(document.body.dataset.base + 'data/search.en.json').then(r => r.json()).then(d => d.entries.map(e => e[1]))")
+            def top(q, k=10):
+                page.fill("[data-pal-input]", q)
+                page.wait_for_timeout(200)
+                return page.eval_on_selector_all(".pal-list li[data-i] .pal-title", f"els => els.slice(0,{k}).map(e => e.textContent)")
+            if any(n.lower().startswith("seedance") for n in names):
+                self.check("search: 'sd' finds Seedance in the top 10", any("Seedance" in t for t in top("sd")))
+            self.check("search: typo 'cluade' finds Claude first", (top("cluade", 1) or [""])[0].startswith("Claude"))
+            page.fill("[data-pal-input]", "is:new")
+            page.wait_for_timeout(200)
+            ok = page.evaluate("[...document.querySelectorAll('.pal-list li[data-i]')].slice(0,20).every(li => li.querySelector('.s-new'))")
+            self.check("search: is:new returns only new listings", ok)
+            page.fill("[data-pal-input]", "type:table vector")
+            page.wait_for_timeout(200)
+            sel = page.get_attribute(".pal-tabs [aria-selected=true]", "data-k")
+            self.check("search: type:table selects the table tab", sel == "table", str(sel))
+            page.fill("[data-pal-input]", "")
+            page.click("[data-pal-help]")
+            self.check("search: syntax help opens", page.is_visible("[data-pal-help-body]"))
+            self.check("search: no JS errors", not errors, "; ".join(errors))
+
+        # on-page filter + sort (chapter), filter (decision desk, chronicle, revisions)
+        with self.scenario("en/c/agent-frameworks/", PHONE) as (page, _):
+            total = page.locator(".entry").count()
+            page.fill("input[data-find]", "zzzzqqqq")
+            page.wait_for_timeout(250)
+            vis = page.evaluate("[...document.querySelectorAll('.entry')].filter(e => e.offsetParent).length")
+            self.check("chapter filter: nonsense hides everything", vis == 0, str(vis))
+            page.fill("input[data-find]", "")
+            page.wait_for_timeout(250)
+            vis = page.evaluate("[...document.querySelectorAll('.entry')].filter(e => e.offsetParent).length")
+            self.check("chapter filter: clearing restores all", vis == total, f"{vis}/{total}")
+            page.select_option("[data-sort-entries]", "stars")
+            st = page.evaluate("[...document.querySelectorAll('.ledger')][0] ? [...document.querySelectorAll('.ledger')[0].querySelectorAll(':scope > li.entry')].map(e => +e.dataset.stars || 0) : []")
+            self.check("chapter sort: most stars first", st == sorted(st, reverse=True), str(st[:8]))
+        for path in ("en/decide/", "zh/timeline/", "ja/changelog/"):
+            with self.scenario(path, PHONE) as (page, errors):
+                if path == "en/decide/":
+                    page.locator(".sg-chips a").last.click()
+                    page.wait_for_function("""() => location.hash &&
+                        document.getElementById(location.hash.slice(1)).getBoundingClientRect().top < innerHeight / 2""")
+                    self.check("decision desk: group heading clears the sticky filter", page.evaluate(
+                        """() => document.getElementById(location.hash.slice(1)).getBoundingClientRect().top >=
+                            document.querySelector('.scen-filter').getBoundingClientRect().bottom"""))
+                page.fill("input[data-find]", "zzzzqqqq")
+                page.wait_for_timeout(250)
+                sel = page.get_attribute("input[data-find]", "data-find")
+                vis = page.evaluate("s => [...document.querySelectorAll(s)].filter(e => e.offsetParent).length", sel)
+                self.check(f"{path}: filter hides non-matches", vis == 0, str(vis))
+                self.check(f"{path}: no JS errors", not errors, "; ".join(errors))
+
+        # revisions are shown in the reader's language when a translation exists
+        for lang in ("zh", "ja"):
+            with self.scenario(f"{lang}/changelog/", DESKTOP) as (page, _):
+                total = page.locator(".release").count()
+                orig = page.locator(".release .orig-en").count()
+                self.check(f"{lang} revisions: rendered", total > 0)
+                if self.translated.get(lang):
+                    self.check(f"{lang} revisions: translated", orig < total * 0.2, f"{orig}/{total} still English")
 
         # language switch keeps the page
         with self.scenario("en/decide/", DESKTOP) as (page, _):
@@ -219,6 +368,9 @@ def main() -> None:
     with sync_playwright() as p:
         browser = p.chromium.launch()
         smoke = Smoke(browser, url)
+        smoke.chapters = sorted(p.name for p in (root / "en" / "c").iterdir() if p.is_dir())
+        repo = Path(__file__).resolve().parent.parent
+        smoke.translated = {"zh": (repo / "CHANGELOG.zh-CN.md").exists(), "ja": (repo / "CHANGELOG.ja.md").exists()}
         try:
             smoke.run()
         finally:

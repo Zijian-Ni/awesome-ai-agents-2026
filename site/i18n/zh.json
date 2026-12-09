@@ -33,7 +33,7 @@
   "tape_title": "2026 时间带",
   "tape_desc": "每月有明确日期的发布与事件数量。点击月份进入编年史。",
   "atlas_title": "章节总览",
-  "atlas_desc": "二十五个章节，像手册一样编号。横条表示各章节的条目数。",
+  "atlas_desc": "{n} 个章节，像手册一样编号。横条表示各章节的条目数。",
   "recipes_title": "技术栈配方",
   "antipicks_title": "反推荐",
   "antipicks_desc": "做选择之前值得了解的工程取舍。",
@@ -61,18 +61,18 @@
   "mentioned_in": "被引用于",
   "no_results": "没有找到与“{q}”匹配的内容。试试厂商名、能力，或 tag:new 这样的标签。",
   "results": "{n} 条结果",
-  "search_tips": "技巧：tag:new · tag:unverified · cat:coding · -tag:archived",
+  "search_tips": "模糊搜索：sd → Seedance · cluade → Claude · 按 ? 查看语法",
   "kind_entry": "条目",
   "kind_scenario": "场景",
   "kind_event": "事件",
   "kind_chapter": "章节",
   "decide_title": "选型台",
   "decide_lede": "从你想做的事情出发。每个答案都给出具体工具，以及落地前应该做的检查。",
-  "scenario_filter": "筛选 {n} 个场景…",
+  "scenario_filter": "筛选 {n} 个场景——支持模糊，如 rag、语音、自托管",
   "start_here": "从这里开始",
   "compare_title": "横向对比",
-  "compare_lede": "并排的决策矩阵。任意列可排序，勾选两行即可逐项对照。",
-  "compare_pick": "勾选两行进行对照",
+  "compare_lede": "并排的决策矩阵。任意列可排序，最多勾选五行逐项对照——附带 GitHub 数据和它们出现过的所有对比表。",
+  "compare_pick": "勾选 2–5 行进行对照",
   "compare_selected": "对照",
   "clear": "清除",
   "timeline_title": "2026 编年史",
@@ -81,7 +81,6 @@
   "category": "类别",
   "changelog_title": "修订记录",
   "changelog_lede": "每一次维护：核对过的来源、审阅过的 PR。",
-  "english_only": "修订记录以英文原文维护。",
   "about_title": "关于本年鉴",
   "about_lede": "本站由 Awesome AI Agents 2026 仓库自动生成，没有任何手写内容：修改 README，网站就会重建。",
   "about_how": "如何保持实时",
@@ -100,12 +99,125 @@
   "footer_note": "由 Awesome AI Agents 2026 维护者整理 · MIT 许可 · 由仓库自动生成。",
   "notfound_title": "年鉴里没有这一页",
   "notfound_body": "可能是章节重组后页面移动了。试试搜索，或选择语言：",
+  "original_english": "英文原文",
+  "changelog_untranslated": "有 {n} 条较早的修订尚未翻译，暂以英文原文显示。",
+  "filter_changelog": "筛选修订记录——如 2026-11、Gemini、PR #150",
+  "filter_chapter": "筛选 {n} 个条目——支持模糊：sd、cluade、stars:>1k、is:new",
+  "filter_timeline": "筛选事件——支持模糊，如 openai、2026-11、机器人",
+  "filter_compare": "查找对比表或产品——如 vllm、向量、编程",
+  "n_shown": "显示 {n} 项",
+  "sort": "排序",
+  "sort_default": "目录顺序",
+  "sort_new": "最新",
+  "sort_stars": "Star 最多",
+  "sort_name": "名称 A–Z",
+  "kind_all": "全部",
+  "kind_table": "对比表",
+  "search_help": "搜索语法",
+  "help_rows": [
+    [
+      "sd · cluade · gpt5",
+      "模糊：首字母、缩写、拼写错误都能找到"
+    ],
+    [
+      "\"computer use\"",
+      "精确短语"
+    ],
+    [
+      "-crypto",
+      "排除某个词"
+    ],
+    [
+      "语音|voice",
+      "任意一个词"
+    ],
+    [
+      "is:new  is:hot  -is:archived",
+      "状态标记"
+    ],
+    [
+      "in:coding  cat:memory",
+      "限定章节"
+    ],
+    [
+      "stars:>5k  stars:1k..10k",
+      "GitHub Star 数"
+    ],
+    [
+      "after:2026-10  year:2026",
+      "条目日期"
+    ],
+    [
+      "lang:rust  license:apache",
+      "仓库语言 / 许可证"
+    ],
+    [
+      "type:scenario  type:table",
+      "只看某类结果"
+    ],
+    [
+      "sort:stars  sort:new",
+      "结果排序"
+    ]
+  ],
+  "jump_group": "跳到分组",
+  "add_compare": "加入对比",
+  "in_compare": "已加入对比 ✓",
+  "compare_n": "对比 · {n}/5",
+  "compare_need": "至少选择两项（最多五项）。",
+  "compare_full": "最多对比五项，请先移除一项。",
+  "cmp_overview": "概览",
+  "cmp_category": "章节",
+  "cmp_status": "状态",
+  "cmp_date": "日期",
+  "cmp_summary": "简介",
+  "cmp_archived": "已归档",
+  "cmp_only_diff": "只看差异",
+  "cmp_highlight": "高亮差异",
+  "cmp_remove": "移除",
+  "cmp_open": "查看详情",
+  "yes": "是",
+  "no": "否",
+  "cmp_from_tables": "来自对比表",
   "tags": {
-    "new": "新收录", "hot": "热门", "updated": "近期更新", "unverified": "待验证",
-    "experimental": "实验性", "freemium": "免费增值", "audited": "已审计",
-    "cn": "中国", "stale": "停滞", "archived": "已归档"
+    "new": "新收录",
+    "hot": "热门",
+    "updated": "近期更新",
+    "unverified": "待验证",
+    "experimental": "实验性",
+    "freemium": "免费增值",
+    "audited": "已审计",
+    "cn": "中国",
+    "stale": "停滞",
+    "archived": "已归档"
   },
-  "months": ["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"],
-  "months_long": ["一月", "二月", "三月", "四月", "五月", "六月", "七月", "八月", "九月", "十月", "十一月", "十二月"],
+  "months": [
+    "1月",
+    "2月",
+    "3月",
+    "4月",
+    "5月",
+    "6月",
+    "7月",
+    "8月",
+    "9月",
+    "10月",
+    "11月",
+    "12月"
+  ],
+  "months_long": [
+    "一月",
+    "二月",
+    "三月",
+    "四月",
+    "五月",
+    "六月",
+    "七月",
+    "八月",
+    "九月",
+    "十月",
+    "十一月",
+    "十二月"
+  ],
   "undated": "未标日期"
 }
