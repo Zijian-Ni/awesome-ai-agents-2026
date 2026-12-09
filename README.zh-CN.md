@@ -6,9 +6,9 @@
 [![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FZijian-Ni%2Fawesome-ai-agents-2026&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)](https://github.com/Zijian-Ni/awesome-ai-agents-2026)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-December%208%2C%202026-blue.svg)](#)
-[![Resources](https://img.shields.io/badge/Resources-1060%2B-orange.svg)](#)
-[![Audited](https://img.shields.io/badge/Spam_Audited-2026--12--08-success.svg)](#️-状态图例)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-December%209%2C%202026-blue.svg)](#)
+[![Resources](https://img.shields.io/badge/Resources-1090%2B-orange.svg)](#)
+[![Audited](https://img.shields.io/badge/Spam_Audited-2026--12--09-success.svg)](#️-状态图例)
 [![English](https://img.shields.io/badge/Lang-English-informational.svg)](README.md)
 [![日本語](https://img.shields.io/badge/Lang-日本語-red.svg)](README.ja.md)
 [![网站](https://img.shields.io/badge/网站-AI_Agent_年鉴-C8432B.svg)](https://zijian-ni.github.io/awesome-ai-agents-2026/zh/)
@@ -60,9 +60,9 @@
 
 | 分类 | 说明 | 数量 |
 |----------|-------------|-------|
-| [🧠 基础大模型 2026](#-基础大模型-2026) | 来自 OpenAI、Anthropic、Google、Meta 等 22+ 家厂商的最新大模型 | 285+ |
-| [🎨 多模态与生成式 AI](#-多模态与生成式-ai) | 图像、视频、音频与音乐生成 | 70+ |
-| [🔗 Agent 协议与标准](#-agent-协议与标准) | MCP、A2A 与互操作标准 | 30+ |
+| [🧠 基础大模型 2026](#-基础大模型-2026) | 来自 OpenAI、Anthropic、Google、Meta 等 22+ 家厂商的最新大模型 | 295+ |
+| [🎨 多模态与生成式 AI](#-多模态与生成式-ai) | 图像、视频、音频与音乐生成 | 75+ |
+| [🔗 Agent 协议与标准](#-agent-协议与标准) | MCP、A2A 与互操作标准 | 35+ |
 | [🏗️ Agent 框架](#️-agent-框架) | 构建自主 AI Agent 的开发库 | 60+ |
 | [🛠️ Agent IDE 与可视化构建器](#️-agent-ide-与可视化构建器) | 设计 Agent 流程的可视化 / 低代码环境 | 10+ |
 | [🧠 Agent 记忆](#-agent-记忆) | 持久化记忆与上下文管理 | 25+ |
@@ -72,23 +72,23 @@
 | [🛡️ Agent 安全](#️-agent-安全) | Prompt 注入防御与护栏 | 45+ |
 | [🔍 RAG 与知识库](#-rag-与知识库) | 检索增强生成系统 | 20+ |
 | [💻 编程 Agent](#-编程-agent) | AI 驱动的软件工程 | 65+ |
-| [🤖 Physical AI / 具身智能](#-physical-ai--具身智能) | 人形机器人、具身智能、工业自动化 | 50+ |
+| [🤖 Physical AI / 具身智能](#-physical-ai--具身智能) | 人形机器人、具身智能、工业自动化 | 55+ |
 | [🎮 Agent 仿真与世界模型](#-agent-仿真与世界模型) | 训练与压力测试 Agent 的仿真环境 | 10+ |
-| [📊 评测与 Leaderboard](#-评测与-leaderboard) | 追踪前沿能力的排行榜 | 30+ |
-| [🖥️ Computer Use / 桌面 Agent](#️-computer-use--桌面-agent) | 桌面自动化与操作系统级控制 | 10+ |
+| [📊 评测与 Leaderboard](#-评测与-leaderboard) | 追踪前沿能力的排行榜 | 35+ |
+| [🖥️ Computer Use / 桌面 Agent](#️-computer-use--桌面-agent) | 桌面自动化与操作系统级控制 | 15+ |
 | [🌐 浏览器与 Web Agent](#-浏览器与-web-agent) | 驱动真实浏览器的 Agent | 20+ |
 | [🗣️ 语音与多模态 Agent](#️-语音与多模态-agent) | 支持语音的对话式 AI | 25+ |
 | [📱 个人 AI Agent](#-个人-ai-agent) | 生产力与日常生活助手 | 25+ |
 | [📱 手机 Agent](#-手机-agent) | 手机操控 Agent（Android / iOS） | 10+ |
-| [🏢 企业级 Agent 平台](#-企业级-agent-平台) | 企业级 Agent 部署 | 35+ |
+| [🏢 企业级 Agent 平台](#-企业级-agent-平台) | 企业级 Agent 部署 | 40+ |
 | [📊 Agent 评估与可观测性](#-agent-评估与可观测性) | 测试、监控与基准评测 | 30+ |
-| [🔬 AI 研究工具](#-ai-研究工具) | AI / ML 研究与实验工具 | 15+ |
+| [🔬 AI 研究工具](#-ai-研究工具) | AI / ML 研究与实验工具 | 20+ |
 | [📚 学习资源](#-学习资源) | 论文、课程与教程 | 25+ |
-| [🇨🇳 中国 AI 生态](#-中国-ai-生态) | 中国团队的主要项目 | 35+ |
+| [🇨🇳 中国 AI 生态](#-中国-ai-生态) | 中国团队的主要项目 | 40+ |
 | [📝 横向对比表](#-横向对比表) | 横向对比表 | — |
 | [🗺️ 场景指南 — 我应该用什么…](#️-场景指南--我应该用什么) | 场景到工具的精选映射 | 58 |
 | [📋 技术栈食谱 — 精选工具组合](#-技术栈食谱--精选工具组合) | 精选的多工具组合 | 8 |
-| [⚠️ 反推荐 — 不应该用在哪里…](#️-反推荐--不应该用在哪里) | 不该用什么，以及为什么 | 17 |
+| [⚠️ 反推荐 — 不应该用在哪里…](#️-反推荐--不应该用在哪里) | 不该用什么，以及为什么 | 19 |
 
 ---
 
@@ -133,6 +133,7 @@
 *按厂商整理的现役与历史基础模型精选。模型卡、API 可用性和权重许可证可能不同；带日期的条目保留发布历史。*
 
 ### OpenAI
+- [Google Cloud Model Garden 上的 OpenAI 前沿模型与 Codex](https://openai.com/index/openai-models-google-cloud/) - 🆕 **2026-10-21（宣布）**。商业云合作将 OpenAI 前沿模型与 Codex Agent 工作流引入 Google Cloud Model Garden（通过 Google Cloud Marketplace 交易并可计入 GCP 消费承诺），并计划上线 Google Antigravity 与 Gemini Agent。
 - [GPT-Live-1.1](https://developers.openai.com/api/docs/changelog) - 🆕 **2026 年 11 月 19 日**。GPT-Live-1 的语音模型更新（`gpt-live-1.1`），改进发音、口音一致性和多语种转写；WebRTC 会话可通过 standby 配置在空闲时暂停推理（[更新日志](https://developers.openai.com/api/docs/changelog)）。`gpt-live-1` 已于 2026-12-01 发布弃用通知，将于 2027-06-01 下线（[弃用列表](https://developers.openai.com/api/docs/deprecations)）。
 - [GPT-6.2 Astra / GPT-6.2 Sol](https://openai.com/index/introducing-gpt-6-2-astra-sol/) - 🆕 **2026 年 11 月 17 日**。Astra 面向高难推理与编程，Sol 覆盖日常 Agent 工作；两者都比前代使用更少输出 token。API 价格：Astra 每百万输入/输出 $8/$40，缓存输入 $0.40（比 GPT-6 Astra 低 20%，缓存输入低 60%）；Sol 维持 GPT-6.1 Sol 的 $2/$10。工具调用需使用 Responses API。
 - [GPT-6 Cyber](https://openai.com/index/introducing-gpt-6-cyber/) - 🆕 **2026 年 11 月 5 日**。面向授权漏洞研究的受限网络安全模型，通过 Daybreak 提供给审核通过的客户；OpenAI 称 ExploitGym 得分 48.5%，GPT-5.6 Cyber 为 32.1%。不在普通 ChatGPT 中提供。
@@ -144,8 +145,8 @@
 - [GPT-6 Rosalind](https://developers.openai.com/api/docs/changelog) - 🆕 **2026-10-30**。面向生命科学研究的生物推理模型；仅受信访问，不是通用 API。 [更新日志](https://developers.openai.com/api/docs/changelog)。
 - [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra) - 🆕 **2026-10-26**。面向视觉推理、计算机操作和写作的快速模型；`gpt-6.1-terra`，1.05M 上下文，272K 输入以内标准价 $1/$5 每百万 token。 [更新日志](https://developers.openai.com/api/docs/changelog)。
 - [GPT-6 Astra / Astra Pro](https://openai.com/index/gpt-6-astra/) - 🆕 **2026年9月3日**。面向复杂推理、编程与计算机操作；[仅向部分组织逐步开放，尚未普遍可用](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)，公开 API 模型卡不代表当前账户已有访问权限；[API 模型页](https://developers.openai.com/api/docs/models/gpt-6-astra)现已列出付费用量层级（不含 Free）的速率限制，**9月29日**起 Pro 500 与 Enterprise 可用 Astra Ultrafast 层级。
-- [GPT-5.6 Sol](https://openai.com/blog/gpt-5-6) - GPT-5.6 系列中面向推理、编程与工具工作流的模型。本次复核时标准 API 输入/输出价格为每百万 token $4/$20；长上下文、缓存与服务层级差异见[价格表](https://developers.openai.com/api/docs/pricing)。
-- [GPT-5.6 Terra](https://openai.com/blog/gpt-5-6) - 🆕 **2026-07-09**。GPT-5.6 中级档 —— 与 GPT-5.5 性能相当但成本约降低 2×，适合成本敏感的生产任务。
+- [GPT-5.6 Sol](https://openai.com/blog/gpt-5-6) - GPT-5.6 系列中面向推理、编程与工具工作流的模型。本次复核时标准 API 输入/输出价格为每百万 token $4/$20；长上下文、缓存与服务层级差异见[价格表](https://developers.openai.com/api/docs/pricing)。**产品生命周期**：已于 **2026-12-02** 移出 [Codex 模型选择器](https://developers.openai.com/codex/models.md)，ChatGPT/Work/Codex 会话自 **2026-12-23** 起自动切换至 GPT-6.2 Sol（仅限产品端退役，**并非** `gpt-5.6-*` API 关停）。
+- [GPT-5.6 Terra](https://openai.com/blog/gpt-5-6) - 🆕 **2026-07-09**。GPT-5.6 中级档 —— 与 GPT-5.5 性能相当但成本约降低 2×。**产品生命周期**：已于 **2026-12-02** 移出 [Codex 模型选择器](https://developers.openai.com/codex/models.md)，Work/Codex 会话自 **2026-12-23** 起自动切换至 GPT-6.1 Terra（仅限产品端退役，**并非** API 关停；阿联酋推理驻留工作区暂保留 Terra）。
 - [GPT-5.6 Luna](https://openai.com/blog/gpt-5-6) - 🆕 **2026-07-09**。GPT-5.6 速度/成本最优层 —— 专为大量、对延迟敏感的任务设计。
 - [ChatGPT Work](https://openai.com/index/chatgpt-for-your-most-ambitious-work/) - 🆕 **2026-07-09**。OpenAI 的「把目标变成成品」Agent —— 可跨已连接的应用与文件执行操作，能连续数小时专注一个项目，生成幻灯片/表格/文档/Web 应用，支持定时任务，并具备带内置浏览器的桌面 Computer Use 能力。由 GPT-5.6 驱动。Web/移动端从 Pro、Enterprise、Edu 开始逐步开放（Plus/Business 随后）；桌面 App 已在 Mac 与 Windows 全球上线，所有套餐（含免费版）可用。
 - [Sites for ChatGPT](https://openai.com/academy/chatgpt-sites/) - 🆕 **2026-06**。由 Codex 驱动的 ChatGPT 功能，能将计划和分析转换为可交互、可分享的网页与轻量应用。截至 2026-07-09 GPT-5.6 / ChatGPT Work 发布时处于公测阶段。
@@ -183,7 +184,7 @@
 
 ### Anthropic
 
-- [Amazon Bedrock 版 Claude Managed Agents 与 Terraform Provider（Beta）](https://platform.claude.com/docs/en/release-notes/overview) - 🆕 **2026-12-01 至 2026-12-04**。Claude Managed Agents 登陆 Amazon Bedrock（Beta，集成 AWS IAM 与账单，12 月 1 日），随后发布用于基础设施即代码管理的 `anthropics/anthropic` Terraform Provider（12 月 3 日）及企业推理钩子文件检查（12 月 4 日）。
+- [Amazon Bedrock 版 Claude Managed Agents、集中管理与 Terraform Provider](https://platform.claude.com/docs/en/release-notes/overview) - 🆕 **2026-12-01 至 2026-12-08**。Claude Managed Agents 登陆 Amazon Bedrock（Beta，集成 AWS IAM 与账单，12 月 1 日），随后推出 `anthropics/anthropic` Terraform Provider（12 月 3 日）、企业推理钩子文件检查（12 月 4 日），并于 **12 月 8 日**正式全面上线**集中管理（Centralized Management）**（在 `admin.claude.com` 支持跨组织 Admin API 密钥）及 **Workload Authorization Grants** 测试版（[文档](https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants)）。
 - [Claude Fable 5.2 / Mythos 5.2](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2) - 🆕 **2026 年 11 月 9 日**。claude-fable-5-2 与需验证的 claude-mythos-5-2 提供 1M 上下文、128K 输出和始终开启的自适应思考，价格为每百万输入/输出 $8/$40（原为 $10/$50）。破坏性变更：前缀检查对所有账号返回 400，thinking block 只能由生成它的模型读取，computer_20251124 在除 Amazon Bedrock 外的平台报错。**2026-12-08**：[密码分析使用政策护栏](https://claude.com/changelog/cyber-safeguards-cryptanalysis)已在 Opus 5.5、Fable 5.2 与 Mythos 5.2 上生效。
 - [自托管 Claude Managed Agents](https://platform.claude.com/docs/en/managed-agents/self-hosted) - 🆕 **2026 年 11 月 12 日**。企业可把整套 Managed Agents 服务（Agent、会话与会话历史）跑在自有基础设施上，模型请求仍发往所选提供方；需与 Anthropic 安排开通。
 - [Claude message threads（beta）](https://platform.claude.com/docs/en/release-notes/overview) - 🆕 **2026 年 11 月 2 日**。长 Agent 循环可把多轮对话组织成 thread，用更小的请求获得更低的首 token 延迟。
@@ -191,7 +192,7 @@
 - [Claude Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5) - 🆕 **2026年9月28日**。`claude-sonnet-5-5`，每百万输入/输出 token $2/$10，1M 上下文；Anthropic 称相比 Sonnet 5 输出速度提升 30% 以上、单任务成本最多降低 30%。强制工具调用（`tool_choice` 为 `any`/`tool`）会返回 400，从 Sonnet 5 迁移前需测试。
 - [Claude Opus 5.5](https://www.anthropic.com/claude-opus-5-5) - 🆕 **2026年9月22日**。`claude-opus-5-5`，每百万输入/输出 token $4/$20，1M 上下文、128K 输出；Anthropic 称典型负载下运行成本比 Opus 5 低约 40%，多数工作接近 Fable 5.1，但其公布的部分对比中 GPT-6 Astra 领先。思考无法关闭；Fast 模式为研究预览。
 - [Claude — 任意对话中使用 Cowork](https://support.claude.com/en/articles/12138966-release-notes) - 🆕 **2026年9月16日**。Cowork 任务、项目、连接器和技能可在任意对话中使用（Pro/Max 逐步推出）；所有方案（含 Free）都可创建设计、演示文稿和文档，Enterprise 需所有者启用。
-- [Claude Haiku 4.5](https://platform.claude.com/docs/en/models/overview) - 低延迟 Claude 层级，200K 上下文、最高 64K 输出；2026年10月7日起小模型层级由 Haiku 5.5 接替。
+- [Claude Haiku 4.5](https://platform.claude.com/docs/en/models/overview) - 低延迟 Claude 层级，200K 上下文、最高 64K 输出；2026年10月7日起小模型层级由 Haiku 5.5 接替。**4.5 系列 API 生命周期**（[弃用说明](https://platform.claude.com/docs/en/about-claude/model-deprecations)）：`claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` 已于 **2026-11-30** 在 Anthropic 自营平台退役（Bedrock/Vertex 合作云日期另定；独立于仍活跃的 Sonnet 4.6）；`claude-opus-4-5-20251101` 于 2026-11-23 弃用并计划 **2027-01-22** 退役。
 - [Claude Fable 5.1 / Mythos 5.1](https://www.anthropic.com/claude-fable-and-mythos-5-1) - 🆕 **2026年9月1日**。Fable 5.1 已正式开放（`claude-fable-5-1`）；Mythos 5.1 使用相同模型、不同防护措施，目前仅向获批的美国机构开放。
 - [Claude 文本水印 + 内容凭证](https://www.anthropic.com/news/claude-text-watermark) - 🆕 **2026-08-14**。Anthropic 为未来的 Claude 模型在全球范围发布时内置基于 **SynthID-Text 的隐形水印**（Google DeepMind 的方法），并为生成的图像/文件（.png/.jpg/.svg）加入 C2PA 内容凭证；2026 年 8 月 2 日之前发布的模型将「在未来几个月内」跟进，检测 API 也即将推出。此举是为遵守欧盟 AI 法案 —— Anthropic 已于 7 月签署欧盟透明度行为准则。Anthropic 称带水印文本对读者完全无感。
 - [Claude Opus 5](https://www.anthropic.com/news/claude-opus-5) - 🆕 **2026-07-24**。Anthropic 第五代旗舰模型，性能近似 Fable 5，定价维持较低（输入 / 输出 $5 / $25 每百万 token）。支持 1M token 上下文窗口和最多 128K 输出 token。现为 Claude Max 默认模型。API: `claude-opus-5`。可通过 Anthropic API、Amazon Bedrock 和 Google Cloud Vertex AI 使用。
@@ -199,7 +200,7 @@
 - [Claude Sonnet 5](https://www.anthropic.com/news/claude-sonnet-5) - **2026-06-30**。迄今最具 Agent 能力的 Sonnet — 支持规划、浏览器/终端工具调用，自主运行水平接近此前需要 Opus 级模型才能做到的程度。在高努力档位下，Agent 搜索（BrowseComp）与电脑操作（OSWorld-Verified）表现逼近 Opus 4.8，且相比 Sonnet 4.6 拥有更宽的性价比区间。现为 Claude.ai 免费版/Pro 版默认模型，Max/Team/Enterprise、Claude Code 及 API（`claude-sonnet-5`）均可用。**2026-08-10 更新**：输入/输出每百万 token $2/$10 的引导定价已改为**永久生效** —— 原定 9 月 1 日涨至 $3/$15 的调价取消。Anthropic 称其不良行为率低于 Sonnet 4.6。
 - [Claude Fable 5](https://www.anthropic.com/news/claude-fable-5-mythos-5) - **2026-06-09**。Anthropic 首个公开可用的 **Mythos 级别**模型——能力层级高于 Opus。在软件工程、知识工作、视觉、科研等基准全面超越 Opus 4.8。内置安全护栏（涉网络安全/生物的敏感请求可能被路由到 Opus 4.8）。$10 / $50 每百万输入/输出 token。Anthropic API、Amazon Bedrock、Google Cloud Vertex AI 可用。**⚠️ 2026-06-12 起暂停访问** —— 美国政府的出口管制指令要求 Anthropic 对所有客户停用 Fable 5 与 Mythos 5，等待安全审查。**✅ 出口管制于 2026-06-30 解除；7 月 1 日恢复访问**，并配备新的网络安全分类器 —— 见上方条目（[声明](https://www.anthropic.com/news/redeploying-fable-5)）。**2026-08-07**：[生物安全护栏误报下调](https://www.anthropic.com/news)，Fable 5 在生物相关提问上更少回退到较弱模型。
 - [Claude Mythos 5](https://www.anthropic.com/news/claude-fable-5-mythos-5) - **2026-06-09**。与 Fable 5 同底座的 Mythos 级模型，限制更少，仅通过 **Project Glasswing**（与美国政府合作）向受信伙伴（网络安全公司、基础设施供应商）开放。4 月 Claude Mythos Preview 的正式后继。**⚠️ 2026-06-12 起暂停访问**，与 Fable 5 一同受同一出口管制指令影响（[声明](https://www.anthropic.com/news/fable-mythos-access)）。
-- [Claude Opus 4.8](https://www.anthropic.com/claude/opus) - **2026-05-28**。Opus 重大迭代：代码库级别的迁移能力、更准的 Agent 判断，推出研究预览的「动态工作流」能在单 session 里并发几百个子 Agent，加入手动调节推理投入的「努力控制」面板；**Fast 模式价格降 3 倍**，输入 / 输出仍为 $5 / $25 每百万 token。Anthropic 原生、Amazon Bedrock、AWS Claude Platform、Google Cloud、Microsoft Foundry 上线。同时预告面向小范围企业的 **Mythos 级别**新一代模型。
+- [Claude Opus 4.8](https://www.anthropic.com/claude/opus) - **2026-05-28**。Opus 重大迭代：代码库级迁移、更准的 Agent 判断、研究预览「动态工作流」（单会话并发数百子 Agent）、手动努力控制面板，每百万输入/输出 $5/$25，覆盖 Anthropic、Bedrock、Google Cloud 与 Microsoft Foundry。**2026-11-30**：`claude-opus-4-8` 移除 `speed: "fast"`（调用报错；Opus 4.8 本体仍可用，Fast 模式由 Opus 5.5 延续）。
 - [Claude Opus 4.7](https://www.anthropic.com/news/claude-opus-4-7) - **2026-04-16 发布**。强软件工程能力（SWE-bench Verified 87.6%）、视觉增强、主动代码验证。支持 `/think xhigh` 推理力度。1M token 上下文。
 - [Claude Opus 4.6](https://www.anthropic.com/) - 2026-02 发布。1M token 上下文，14.5 小时任务执行。LMArena 对话榜首。
 - [Claude Sonnet 4.6](https://www.anthropic.com/news/claude-sonnet-4-6) - 2026 年 2 月发布，支持 100 万 token 上下文。2026 年 12 月 8 日从 Free、Pro、Max、Ultra 的聊天和 Cowork 模型选择器移除，12 月 17 日从 Pro、Max、Ultra 的 Claude Code 模型列表移除。Anthropic 建议迁移至 Sonnet 5.5。Team 和 Enterprise 仍可使用，包括 Claude Code。API 仍可用，最早退役日期为 2027 年 2 月 17 日。[套餐变更](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector) · [API 生命周期](https://platform.claude.com/docs/en/about-claude/model-deprecations)。
@@ -257,10 +258,12 @@
 - [Gemma 4 31B](https://github.com/google-deepmind/gemma) - 2026-04。GPQA Diamond 84.3%。端侧推理首选开源权重之一。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fgoogle-deepmind%2Fgemma&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Gemma 3](https://github.com/google-deepmind/gemma) - 上一代开源家族。
 - [Gemini Robotics 2.5](https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/) - 🆕 **2026-11-10**。Google DeepMind 新一代视觉-语言-动作（VLA）模型，覆盖双臂至全尺寸人形机器人并在 200+ 任务中评测，已在梅赛德斯-奔驰产线搭载 Apptronik Apollo 2 进行试点；面向合作伙伴开放。
-- [Gemini Robotics ER 2](https://ai.google.dev/gemini-api/docs/robotics-overview) - 🆕 当前具身推理预览，面向空间理解与机器人工具编排，另有流式预览；替代已退役的 ER 1.6 端点。
+- [Gemini Robotics ER 2](https://ai.google.dev/gemini-api/docs/robotics-overview) - 🆕 当前具身推理预览，面向空间理解与机器人工具编排，替代已退役的 ER 1.6 端点；**2026-12-08**：全球 Gemini Live API 新增 `gemini-robotics-er-2-streaming-preview`（[发布说明](https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes)），支持持久会话流式传输画面/音频/文本与函数调用。
 
 ### Meta
 
+- [Muse Ember 1.1](https://dev.meta.ai/docs/muse-ember) - 🆕 **2026-12-08**。Meta 面向高频 Agent 执行与编程的高效模型（`muse-ember-1.1`），已在 Meta Model API 与 Muse Code **正式可用（GA）**（2026-12-08 至 12-15 太平洋时间 23:59 免费促销；标准价每百万 token 输入 **$0.07** / 缓存 **$0.002** / 输出 **$0.35** 且无长上下文加价，1,048,576 上下文 / 524,288 最大输出，支持文本/图像/视频/音频/PDF 多模态输入与 `minimal`–`max` 推理强度；[定价](https://dev.meta.ai/docs/pricing-rate-limits) · [博客](https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1)），并同步以 **Preview** 登陆 Google Cloud Gemini Enterprise Agent Platform（`meta/muse-ember-1.1`，[发布说明](https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes)）。
+- [Muse Wonder / Muse Wonder Full](https://about.fb.com/news/2026/10/introducing-muse-wonder-models/) - 🆕 **2026-10-12**。Meta 前沿 Agent 推理模型，具备 Active Memory 与 Active Focus；Meta Model API **GA**（`muse-wonder-1.0` 标准模式每百万 token 输入 **$4.00** / 缓存 **$0.20** / 输出 **$20.00** 且无长上下文加价；[定价](https://dev.meta.ai/docs/pricing-rate-limits)），Muse Code 提供 Muse Wonder Full。
 - [Muse Spark 1.3](https://research.meta.ai/blog/introducing-muse-spark-1-3) - 🆕 **2026年9月2日**。面向 Agent 与编程的更新，已提供于 Muse Code 和 Meta Model API，支持 max 推理；Spark 权重开放仍属路线图。
 - [Muse Image](https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/) - 🆕 **2026-07-07**。Meta Superintelligence Labs 最新图像生成模型 —— “Agent 式”架构，在生成图像前能自动完成网页搜索、代码执行、自我修正等中间步骤。已集成到 Meta AI 应用、Instagram Stories（美国）与限定国家的 WhatsApp（Facebook 即将上线）。注：一项允许使用其他用户公开 Instagram 头像生成图像的争议功能上线后，因用户反馈于 7 月 10 日下线。
 - [Muse Spark 1.1](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/) - 🆕 **2026-07-09**。面向 Agent 任务的多模态推理模型，通过新的 Meta Model API 公开预览发布。标志着 Meta 在开源 Llama 路线之外开始构建专有商业模型。
@@ -290,6 +293,18 @@
 
 - [Sarashina3.2v nano thinking](https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347) - 🆕 **2026-12-03**。软银子公司 SB Intuitions 发布的日语原生多模态思考 LLM（图像 + 文本输入，32K 上下文），通过免费公测 `sarashina.ai` OpenAI 兼容 API 提供（专有，仅 API）。
 - [Sarashina3.2 mini thinking](https://www.sbintuitions.co.jp/blog/entry/2026/10/29/133000) - 🆕 **2026-10-29**。支持 128K 上下文、可调 `reasoning_effort` 与函数调用的日语思考 LLM，通过免费公测 [sarashina.ai API](https://docs.sarashina.ai/models) 提供（专有，仅 API）。
+
+### Rakuten AI
+
+- [Rakuten AI 3.0 / 3.0.1](https://huggingface.co/Rakuten/RakutenAI-3.0.1) - 🆕 **2026-03-17（3.0）/ 2026-11-04（3.0.1）**。在日本 METI/NEDO GENIAC 项目下基于 DeepSeek-V3-0324 优化的约 700B 日语 MoE 模型；Apache-2.0 开放权重在 Hugging Face 设访问审核并限制欧盟地区（`extra_gated_eu_disallowed: true`；[公告](https://global.rakuten.com/corp/news/press/2026/0317_01.html)）。
+
+### NII LLM-jp & ELYZA
+
+- [NII LLM-jp-4 与 ELYZA-Thinking-1.0](https://elyza.ai/news/2026/10/02/rsiresearch) - 🆕 **2026 年 3 月至 10 月**。Apache-2.0 日英代码开放权重系列，涵盖日本国立情报学研究所从零训练的 `llm-jp-4-33b-base` / `llm-jp-4-32b-a3b-base` 底座以及 ELYZA 的推理与工具调用后训练变体（[ELYZA-Thinking-1.0-llm-jp-4-33b](https://huggingface.co/elyza/ELYZA-Thinking-1.0-llm-jp-4-33b) 与 [32b-a3b](https://huggingface.co/elyza/ELYZA-Thinking-1.0-llm-jp-4-32b-a3b)）。
+
+### NTT
+
+- [NTT tsuzumi 2](https://group.ntt/jp/newsrelease/2026/05/19/260519a.html) - 🆕 **2026-05-19 与 2026-11-12**。面向单 GPU 本地/私有部署的专有日语企业大模型；2026 年 5 月新增含图表的日语商业文档视觉理解，[2026-11-12](https://group.ntt/jp/newsrelease/2026/11/12/261112a.html) 推出少样本自生成训练数据微调技术。
 
 ### Zyphra
 
@@ -369,7 +384,7 @@
 - [Grok Build 0.1 停止服务](https://docs.grok.com/developers/release-notes) - 📦 **2026 年 11 月 19 日**。grok-build-0.1 不再由 xAI API 提供；Grok 4.7 Fast 仍只在 Cursor 和 Grok Build 中可用。11 月 2 日，grok-imagine-image-quality 与 grok-imagine-image-pro 的请求被转到低画质的 grok-imagine-image-2.0。
 - [Grok 4.7](https://docs.grok.com/developers/release-notes) - 🆕 **2026年9月21日**。xAI API 上的 `grok-4.7`，面向编程、Agent 任务与知识工作：500K 上下文，文本与图像输入，推理强度 low–xhigh；提示词低于 200K token 时每百万输入/缓存/输出 $2/$0.50/$6，超过后 $4/$1/$12。Grok 4.7 Fast（2 倍价格）仅在 Cursor 和 Grok Build 中提供。
 - [Grok 4.6](https://x.ai/news/grok-4-6) - **2026年8月12日**。通过 API、Cursor、Grok Build 提供的编程与 Agent 模型，每百万 token 输入/输出起价 $2/$6；Fast 价格翻倍。
-- [Grok Bot](https://docs.grok.com/developers/release-notes) - 🆕 **2026-08-11（早期 beta）**。可长期存续的 AI 队友，运行在**持久化云端计算机**上，支持消息、审批、连接器与例行任务 —— xAI 进军常驻自主 Agent 领域之作。可通过 SuperGrok Heavy、Cursor Ultra 与 Cursor Teams Premium 使用。
+- [Grok Bot](https://docs.grok.com/developers/release-notes) - 🆕 **2026-08-11（早期 beta）**。可长期存续的 AI 队友，运行在**持久化云端计算机**上，支持消息、审批、连接器与例行任务 —— xAI 进军常驻自主 Agent 领域之作。**2026-12-08（`v1.9.0`）**：[产品更新日志](https://grok.com/product/changelog)新增会话内购物车、航班详情与 Connect 应用（应用端更新，非模型变更）。
 - [Grok 4.5](https://x.ai/) - 🆕 **2026-07-08**。与 Cursor 共同训练，利用真实开发者交互数据优化编程与 Agent 能力。支持 500K token 上下文、函数调用、结构化输出、web/X 搜索、代码执行、文档搜索与上下文压缩。定价 $2/$6 每百万 token。EU API 控制台于 2026-07-17 上线。2026-08-12 起旗舰地位被 Grok 4.6 取代。
 - [Grok 4.3 GA](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-grok-4-3-on-microsoft-foundry-latest-generation-agentic-capabilities/4517096) - **2026-05**。Grok 4.3 在 Microsoft Foundry 与 OCI Generative AI 上 GA；xAI 面向 Agent 工作负载的旗舰，工具调用与长链推理能力升级。
 - [Grok 4.3 Beta](https://x.ai/) - 2026-04。最新迭代，推理与编程基准提升，详见 [`2026.4` benchmark snapshot](https://benchlm.ai/)。
@@ -423,7 +438,7 @@
 
 ### MiniMax
 
-- [MiniMax M4](https://www.minimax.io/blog/m4) - 🆕 🇨🇳 **2026-12-04**。MiniMax 原生多模态 MoE 旗舰模型，总参数 2.74T、单 token 激活 66B，支持 1M token 上下文，面向编程、金融、设计与 Computer Use，通过 MiniMax API 与 MiniMax Code 提供。
+- [MiniMax M4](https://www.minimax.io/blog/m4) - 🆕 🇨🇳 **2026-12-04**。MiniMax 原生多模态 MoE 旗舰模型，总参数 2.74T、单 token 激活 66B，支持 1M token 上下文，面向编程、金融、设计与 Computer Use，通过 MiniMax API 与 MiniMax Code 提供。**2026-12-07**：MiniMax 开源 **[MFlashKV](https://github.com/MiniMax-AI/MFlashKV)**（MIT，[博客](https://www.minimax.io/blog/mflashkv-open)），支持 NVIDIA RoCEv2 与昇腾 950DT 的 SSD 扩展 KV 缓存引擎（99.4% 仅指每 GB NVMe 相比 HBM 的存储介质成本，而非端到端推理总成本）。
 - [MiniMax M3.1 Flash](https://www.minimax.io/blog/minimax-m31f) - 🆕 🇨🇳 **2026-10-19**。高速 Agent 模型（曾以 Space Bunny 匿名测试），面向协作办公、编程、Computer Use 与网络安全；MiniMax 报告在线推理提速近 3 倍、使用成本降低 70%。
 - [MiniMax M3](https://huggingface.co/MiniMaxAI/MiniMax-M3) - 面向编程与 Agent 任务的开放权重多模态模型，采用 MiniMax Sparse Attention，支持1M上下文；权重为 MiniMax Community License。
 - [MiniMax-M2.7 (开源权重)](https://www.minimax.io/) - 2026-04。230B 级开源权重旗舰。编程与 Agent 任务顶级表现。
@@ -479,6 +494,7 @@
 
 ### Tencent (Hunyuan) 🇨🇳
 
+- [Tencent Hy4](https://huggingface.co/tencent/Hy4) - 🆕 🇨🇳 **2026 年 11 月（开放权重）**。腾讯混元多模态旗舰 MoE，**总参数 770B / 激活 49B**（另含 1.23B ViT 与 3.3B DFly2 草稿器），1M 上下文，BF16 存储约 1.55 TB；遵循自定义 **Tencent Hy License**（非 OSI 开源；[GitHub](https://github.com/Tencent-Hunyuan/Hy4)）。
 - [Hunyuan Hy3](https://huggingface.co/tencent/Hy3) - Apache-2.0 开放权重 MoE，面向推理和工具使用，提供官方检查点与部署说明。
 - [Hunyuan Hy3 Preview](https://hy.tencent.com/hy3-preview) - 🇨🇳 **2026-04**。Hy3 正式版之前的预览版："快慢思维融合" 架构，推理效率提升 40%，支持 vLLM 与 SGLang。GitHub / Hugging Face / ModelScope / GitCode 同步开源。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FTencent-Hunyuan%2FHy3-preview&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 
@@ -493,6 +509,7 @@
 
 ### StepFun 🇨🇳
 
+- [StepFun Step 5 Preview](https://huggingface.co/stepfun-ai/Step-5-Preview) - 🆕 🇨🇳 **2026-10-15**。阶跃星辰开放权重多模态 MoE（HF safetensors 604B / 官博标称 600B 总参、27B 激活，92 层，1M 上下文，支持视觉输入），采用自定义 StepFun 许可（[官博](https://platform.stepfun.ai/blog/inside-step-5-preview)）；与未经原始文档证实的 12 月 1 日完整版 Step 5 报道区分。
 - [Step 3.7 Flash](https://huggingface.co/stepfun-ai/Step-3.7-Flash) - Apache-2.0 开放权重视觉语言 MoE，面向 Agent 编程与搜索，附有官方部署说明。
 - [Step 3.5 Flash](https://github.com/stepfun-ai/Step-3.5-Flash) - 🇨🇳 **2026-02**。开源权重 196B MoE（11B 激活）推理 + Agent 模型；以小搏大，对标更大体量的旗舰。
 
@@ -522,6 +539,8 @@
 
 ### 图像生成
 
+- [Canva Cora](https://www.canva.com/newsroom/news/cora-ai-creative-partner/) - 🆕 **2026-12-08**。Canva 面向全球 Free、Pro 与 Business 用户推出的托管 AI 创意伙伴，可根据单一需求在编辑器中生成多格式可编辑项目（演示文稿、网站、白板、视频、邮件、社媒活动），提供 Standard、Premium 与 Ultra 三档智能层级。
+- [Qwen-Image-3.0-Pro](https://docs.qwencloud.com/changelog/models) - 🆕 🇨🇳 **2026-12-08（新加坡/全球部署）**。阿里云托管图像生成模型，支持最高 4.5K 输入 token、密集图文排版（报纸、菜单、分镜）与 10 px 细节文字渲染；未公布开放权重。
 - [Nano Banana 3 (gemini-nano-banana-3)](https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3) - 🆕 **2026-12-08（GA）**。Google 新一代图像生成与编辑旗舰模型（支持 `1K`/`2K`/`4K`/`8K`、原生 Alpha 透明通道、3–6 层分解、目标分割、蒙版编辑、分层 SVG、SynthID + C2PA；131K 输入 / 65K 输出）。付费 Gemini Developer API 与 Gemini 企业版标准价每百万 token **$1.50** 输入、**$7.50** 文本/思考输出、**$30** 图像输出（折合 **$0.0336**/1K、**$0.0504**/2K、**$0.113**/4K、**$0.3402**/8K，见[定价页](https://ai.google.dev/gemini-api/docs/pricing)）；消费端同步逐步推送（[博客](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)）。
 - [Unlimited SVG](https://github.com/baidu/Unlimited-SVG) - 🆕 🇨🇳 **2026-12-01**。百度开源 MIT 多模态模型（基于 DeepSeek-OCR，约 0.5B 激活参数），可将任意图像重绘为结构化、可编辑的 SVG；[Hugging Face 权重](https://huggingface.co/baidu/Unlimited-SVG)。 ![GitHub stars](https://img.shields.io/github/stars/baidu/Unlimited-SVG?style=flat-square)
 - [FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1) - 🆕 **2026-12-03**。Black Forest Labs 推出的高速图像生成与编辑模型，主打约 3 秒出图与大规模 API 生产级编辑（1 MP 图像 `fast` $0.015 / `quality` $0.030）。
@@ -541,7 +560,7 @@
 - [ChatGPT Images 2.0](https://openai.com/index/introducing-chatgpt-images-2-0/) - 🆕 **2026-04-21**。SOTA 图像生成：文字渲染、多语言支持、高级视觉推理与多轮迭代编辑全面增强。
 - [GPT-Image-2.6 Sunburst / Flare](https://developers.openai.com/api/docs/guides/image-generation#gpt-image-26) - 🆕 **2026 年 11 月 4 日**。图像生成与编辑模型（gpt-image-2.6-sunburst、gpt-image-2.6-flare），新增可调复杂度、SVG 输出、动图 GIF 输出，以及 2.5/2.6 模型的标记引导编辑。
 - [GPT Image 2.5 Sunburst / Flare](https://developers.openai.com/api/docs/changelog) - 🆕 **2026-09-08**。通过 Image API 和 Responses 图像工具生成和编辑；Sunburst 偏编辑精度，Flare 偏日常速度。 [更新日志](https://developers.openai.com/api/docs/changelog)。
-- [gpt-image-2](https://developers.openai.com/api/docs/models/gpt-image-2) - 🆕 **2026-04-21**。OpenAI 最新图像生成/编辑 API 模型，支持灵活尺寸与高保真输入。**2026-08-20**：透明背景预览（`background=transparent`，仅 `png`/`webp`）覆盖 `gpt-image-2` 与 `gpt-image-2-2026-04-21`（Images API 与 Responses 图像工具）([changelog](https://developers.openai.com/api/docs/changelog.md))。
+- [gpt-image-2](https://developers.openai.com/api/docs/models/gpt-image-2) - **2026-04-21**。OpenAI 早期图像生成/编辑 API 模型，支持灵活尺寸与透明背景预览（`background=transparent`）。⚠️ **2026-11-05 弃用**：`gpt-image-2` 与 `gpt-image-2-2026-04-21` 将于 **2027-02-10** 下线，请迁移至 `gpt-image-2.6-sunburst` 或 `gpt-image-2.6-flare`（[弃用列表](https://developers.openai.com/api/docs/deprecations)）。
 - [MAI-Image-2.6](https://microsoft.ai/news/mai-image-2-6-launches-at-no-2-on-arena-ahead-of-google-meta-and-xai/) - 🆕 **2026-08-10**（编辑榜 **08-18**）。微软自研图像模型 —— 发布时 Arena 文生图第 2，8 月 18 日图像编辑第 3。详见 Foundation → Microsoft (MAI)。
 - [DALL·E 3](https://developers.openai.com/api/docs/deprecations) - 📦 历史文生图模型；`dall-e-3` API 已于 **2026年5月12日**退役，官方推荐迁移到 GPT Image 系列。
 - [Gemini 3 Pro Image (Nano Banana Pro)](https://deepmind.google/models/gemini-image/pro/) - Gemini 内原生图像生成。
@@ -557,6 +576,7 @@
 
 ### 视频生成
 
+- [HappyWan](https://docs.qwencloud.com/models/happywan) - 🆕 🇨🇳 **2026-12-07 至 12-08**。阿里托管一体化参考视频生成模型（标准版 `happywan` 与极速版 `happywan-prime`），支持文生视频、图生视频、参考生视频与续写，480P/720P/1080P 单次最长 **45 秒**、最多 **70 个全模态参考**；无开放权重，独立于 `happyhorse-*` 与 `wan*`（[更新日志](https://docs.qwencloud.com/changelog/models)）。
 - [Runway Aleph 2.0](https://docs.dev.runwayml.com/guides/models/) - Runway 视频编辑模型，ID 为 `aleph2`，支持视频/文本/图像输入及专业输出格式。
 - [Meta Muse Video](https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/) - 🆕 **2026-07-07（预览）**。Meta Superintelligence Labs 的视频生成模型，与 Muse Image 同架构；Arena 文生视频榜第 3。随 Muse Image 发布一同预览，预计在 Meta 各应用中更广泛铺开。
 - [Runway Agent](https://runwayml.com/news/introducing-runway-agent) - 🆕 **2026-05-13**。对话式 Agent，接过写好的脚本为你递交一段**多镜头完成品视频**：分镜脚本→生成→剪接→配音全流程贯通，并带时间线编辑器做最终调整。首个可用的「提示词到粗剪」产业级 Agent。
@@ -580,12 +600,13 @@
 
 ### 音频与音乐
 
+- [Qwen-Audio-3.1-Understanding](https://docs.qwencloud.com/models/qwen-audio-3-1-understanding) - 🆕 🇨🇳 **2026-12-08（新加坡与北京上线）**。阿里托管音频语言模型，融合语音识别、多说话人归属转写与通用音频理解（语音、环境音、音乐），最高 64K 输入，支持多语言及中文方言；与开源 `Qwen3-ASR`/`Qwen3-TTS` 区分（[更新日志](https://docs.qwencloud.com/changelog/models)）。
 - [Cohere Transcribe 2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) - 🆕 **2026-12-04**。Apache-2.0 2B 开放权重语音识别模型（含 Nano 与 vLLM 变体），支持 14 种语言、词级时间戳与语种检测。
 - [Seed Audio 1.5](https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production) - 🆕 🇨🇳 **2026-11-30**。字节跳动 Seed 团队推出的专业音频创作模型，面向影视、广告、有声书与播客制作流程。
 - [Zyphra ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini-hf) - 🆕 **2026-11-11**。Apache-2.0 轻量级语音合成模型，支持 43 种语言，总参数约 800M、单 token 激活约 100M。
 - [MAI-Transcribe-2](https://microsoft.ai/news/mai-transcribe-2-is-the-fastest-most-accurate-and-cheapest-speech-recognition-model-in-the-world/) - 🆕 **2026年9月3日**。微软语音转文本模型，支持说话人标签、词级时间戳及可配置的逐字/清理转写。
 - [Muse Voice Transcribe](https://research.meta.ai/blog/introducing-muse-voice-transcribe) - 🆕 **2026年9月1日**。Meta 实时音频感知模型，提供流式语音识别、说话人区分与语音终点检测。
-- [Lyria 3.5](https://ai.google.dev/gemini-api/docs/models/lyria-3.5) - Google 当前完整歌曲生成模型，官方 ID 为 `lyria-3.5`；交互式音乐另由 Lyria RealTime 提供。
+- [Lyria 3.5](https://ai.google.dev/gemini-api/docs/models/lyria-3.5) - Google 当前完整歌曲生成模型（`lyria-3.5`）。⚠️ **2026-12-08 弃用公告**：`lyria-realtime-exp`、Live Music API（`BidiGenerateMusic`）及 GenAI SDK `live.music.connect` 已弃用，将于 **2026-12-15** 关闭且无自动转发；官方建议非实时替代为 `lyria-3.5` 与 `lyria-3-clip-preview`（[更新日志](https://ai.google.dev/gemini-api/docs/changelog)）。
 - [Qwen3-TTS](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice) - Apache-2.0 多语言 TTS 系列，提供独立的 Base、CustomVoice、VoiceDesign 检查点及流式生成。
 - [Qwen3-ASR](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) - Apache-2.0 语音识别系列，提供0.6B/1.7B变体、流式与离线推理，覆盖30种语言及22种中文方言。
 - [ElevenLabs Eleven v3 + ElevenAgents](https://elevenlabs.io/agents) - 🆕 2026 年定位为 "互联网的音频层"——支持 70+ 语言、带情绪 Audio Tag 的 TTS，加上首个通过 AIUC-1 认证的 ElevenAgents 语音 Agent 平台，含多模态消息、会话主题发现、工具调用前的语音控制。**2026 年 7 月更新**：Music Finetunes API（可编程管理自定义模型）、每个 Agent 独立的情绪分析、Agent 嵌套转移、RAG 知识库查询、自动翻译转录、更快的生成速度与长音频的音色一致性。
@@ -629,6 +650,7 @@
 - [mcp-gateway](https://github.com/Zijian-Ni/mcp-gateway) - ⚠️ **未经验证**（早期项目）。MCP 网关，统一路由 / 认证 / 限流。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FZijian-Ni%2Fmcp-gateway&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Tivrin MCP Server](https://github.com/Tivrin/tivrin-mcp-server) - ⚠️ **未经验证**（早期项目，评审时 0 星，仓库创建于 2026-12-03，独立采用情况未经验证）。MIT 许可的 Streamable HTTP MCP 服务器（`https://tivrin.com/mcp/public`）与 CLI（v1.3.0），提供 7 个免鉴权工具，用于直招职位检索、标明薪资基准与市场薪酬指南查询。 ![GitHub stars](https://img.shields.io/github/stars/Tivrin/tivrin-mcp-server?style=flat-square)
 - [Mint MCP](https://mcp.mint.gg/) - ⚠️ **未经验证**（专有托管服务，独立采用情况未经验证）。Mint.gg 托管的 Streamable HTTP MCP 服务器（`https://mcp.mint.gg/mcp`；MCP 官方注册表 `gg.mint.mcp/mcp`，v0.1.0，2026-11-17 发布），通过 OAuth 提供 58 个工具用于 3D 模型、世界、材质与媒体生成；生成消耗付费 Mint Credits，CC0 1.0 3D 素材库可免账号浏览。
+- [OLEG x402 Audit Tools](https://github.com/foredstudio/oleg-x402-tools) - ⚠️ **未验证**（早期专有托管 x402 按次付费 MCP 服务；仓库创建于 2026-12-08、评审时 0 星，仅运营方自检；2026-12-08/09 向 50+ awesome 列表批量提交 —— 仅供发现，不构成背书）。远程 Streamable HTTP MCP（`https://x402.fored.id/mcp`；索引 `https://x402.fored.id/llms.txt`）暴露 173 个自检 DNS/TLS、OpenAPI、GitHub、Web3/DeFi 与 DevSecOps 审计工具，经 x402 v2.18 按次以 Base USDC（$0.001–$0.10）计费并提供免费 `/api/sample/*` 预览；GitHub 仓库为 MIT 文档/清单，托管服务为专有。 ![GitHub stars](https://img.shields.io/github/stars/foredstudio/oleg-x402-tools?style=flat-square)
 
 ### Agent-to-Agent Protocol (A2A)
 
@@ -638,6 +660,7 @@
 
 ### 其他标准
 
+- [Workload Authorization Grant (WAG)](https://claude.com/resources/articles/workload-authorization-grant) - 🆕 **2026-12-08**。Anthropic 支持的基于 OAuth 的 IETF 互联网草案标准，为每个 Agent 赋予可追踪身份与受限作用域的 MCP/服务访问权限且无需存储长期密钥；已在 Claude Tag 公测并在 [Claude Managed Agents](https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants) 内测。
 - [Interoperable Context 倡议](https://interoperable-context.org/letter) - 🆕 **2026-12-07**。OpenAI、Microsoft、NVIDIA 与 Notion 联合发表公开信，承诺基于 MCP 与 `AGENTS.md` 等开放标准实现可移植的 Agent 上下文（共享知识库、技能、插件与指令），同时将私有对话与个人记忆限定在各自服务内。
 - [Agent Client Protocol (ACP)](https://zed.dev/acp) - 由 Zed 发起的 Apache-2.0 开放 JSON-RPC 标准（“AI 编程 Agent 的 LSP”），让 Zed、JetBrains、Neovim 插件等编辑器无缝接入任意 ACP 兼容编程 Agent；[规范仓库](https://github.com/agentclientprotocol/agent-client-protocol)。 ![GitHub stars](https://img.shields.io/github/stars/agentclientprotocol/agent-client-protocol?style=flat-square)
 
@@ -668,8 +691,8 @@
 - [Alteryx Agent Studio](https://www.alteryx.com/blog/new-capabilities-in-alteryx-one-built-for-how-analysts-work) - 🆕 **2026-05**。把可信的 Alteryx 数据集与工作流打包为对话式 Agent；通过新的 Alteryx One MCP Server 创建并管理 MCP 端点（可在 Claude、ChatGPT、Gemini 中作答）。
 - [Koog](https://github.com/JetBrains/koog) - Kotlin/Java 智能体框架；1.4.0 新增 Langfuse v4 observations-first 摄取兼容，并支持 Agent Skills 与 Bedrock AgentCore Runtime；[1.4.0](https://github.com/JetBrains/koog/releases/tag/1.4.0)（2026-11-30）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FJetBrains%2Fkoog&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [LangChain](https://github.com/langchain-ai/langchain) - 上下文感知推理应用的基础框架。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Flangchain-ai%2Flangchain&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
-- [LangGraph](https://github.com/langchain-ai/langgraph) - 把 Agent 建模为有状态、多 actor 协作的图。**最新稳定版 [1.2.25](https://github.com/langchain-ai/langgraph/releases/tag/1.2.25)（2026-12-01）**。0.3.x 系列（2025）把预制 Agent 拆出 `langgraph-prebuilt`（Supervisor / Swarm / LangMem / Trustcall）。**v1.2（2026-05）** 新增节点级超时 / 错误恢复 / 优雅关停、降低长线程 checkpoint 开销的 `DeltaChannel`，以及以 content block 为中心的流式 API v3。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Flangchain-ai%2Flanggraph&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
-- [CrewAI](https://github.com/crewAIInc/crewAI) - 支持协作智能体团队和事件驱动 Flows 的 Python 框架；1.15.4x 线把 ChromaDB 变为可选、本地 Qdrant 成为默认知识库；1.15.44 新增可版本化的可分享工件并强制 cwd 包含检查; [1.15.50](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50) (2026-12-04).
+- [LangGraph](https://github.com/langchain-ai/langgraph) - 把 Agent 建模为有状态、多 actor 协作的图。**最新稳定版 [1.3.0](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0)（2026-12-08）**停止支持 Python 3.10（`langgraph`/`prebuilt`/CLI/SDK 需 Python 3.11+），在 v3 流中转发取消消息并优化 `StreamMessagesHandler`。0.3.x 系列（2025）把预制 Agent 拆出 `langgraph-prebuilt`（Supervisor / Swarm / LangMem / Trustcall）。**v1.2（2026-05）** 新增节点级超时 / 错误恢复 / 优雅关停、降低长线程 checkpoint 开销的 `DeltaChannel`，以及以 content block 为中心的流式 API v3。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Flangchain-ai%2Flanggraph&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [CrewAI](https://github.com/crewAIInc/crewAI) - 支持协作智能体团队和事件驱动 Flows 的 Python 框架；1.15.4x 线把 ChromaDB 变为可选、本地 Qdrant 成为默认知识库；1.15.44 新增可版本化的可分享工件并强制 cwd 包含检查；[1.15.51](https://github.com/crewAIInc/crewAI/releases/tag/1.15.51)（2026-12-08）新增分页只读 SQLite 状态历史。
 - [goose](https://github.com/aaif-goose/goose) - 源自 Block、现由 AAIF 托管的可扩展桌面与 CLI 智能体；Apache-2.0; [v1.62.0](https://github.com/aaif-goose/goose/releases/tag/v1.62.0) (2026-12-04).
 - [AG2](https://github.com/ag2ai/ag2) - 社区维护的对话式多智能体框架（AutoGen 活跃社区分支）；1.4.1 新增 Anthropic Files/Skills/Code Execution API 支持与签名 thinking-block 重放；[v1.4.1](https://github.com/ag2ai/ag2/releases/tag/v1.4.1)（2026-12-06）。
 - [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) - MIT 许可的 Python/.NET 智能体与工作流框架（[公开 GitHub 仓库](https://github.com/microsoft/agent-framework)）；Python [1.27.0](https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0)（2026-12-08）在重试与回放间保留 MCP 信息流标签，并含检查点 ID、Shell/Docker 路径、声明式恢复及 Foundry 嵌入路由等破坏性变更；.NET 1.29.0 已上线 NuGet，且 [.NET A2A Agent 客户端](https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate/)（`Microsoft.Agents.AI.A2A`）进入 Release Candidate（托管包仍为预览）。
@@ -678,9 +701,9 @@
 - [Microsoft Scout](https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent/) - **2026-06-02（Build 2026）**。微软面向 Microsoft 365 的常驻个人工作 Agent，构建在开源 OpenClaw 运行时之上。
 - [AutoGen](https://github.com/microsoft/autogen) - 📦 **已于 2026-11-20 归档**（由所有者设为只读；最后版本 python-v0.7.5，2025-09）。由 Microsoft Agent Framework 接替，社区分支以 AG2 继续。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fmicrosoft%2Fautogen&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Google Agent Development Kit (ADK)](https://github.com/google/adk-python) - 用于智能体、工具和工作流的 Python 框架；2.x 功能版本线与持续维护的 1.x 版本线并行; [v2.16.0](https://github.com/google/adk-python/releases/tag/v2.16.0) (2026-12-03).
-- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - 提供交接、护栏、追踪、MCP 和沙箱集成的 Python 智能体 SDK；[v1.0.0-alpha.5](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5)（2026-12-07，预发布）在 JSON Schema 答案校验之外新增 `Sandbox(..., inherit_env="all")`；[v0.26.2](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2)（2026-12-01）是当前稳定版。
+- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - 提供交接、护栏、追踪、MCP 和沙箱集成的 Python 智能体 SDK；[v1.0.0-alpha.6](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6)（2026-12-09，预发布）默认取消轮次上限（`max_turns=None`，较 alpha.5 10 轮限制属破坏性变更）并新增 `Agent.provider` 与 `ChatGPTProvider()`；[v0.26.2](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2)（2026-12-01）仍为当前稳定版。
 - [MetaGPT](https://github.com/FoundationAgents/MetaGPT) - 🇨🇳 给 LLM 分配 SOP 软件团队角色（PM / 架构师 / 工程师）。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FFoundationAgents%2FMetaGPT&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
-- [Pydantic AI](https://github.com/pydantic/pydantic-ai) - 提供结构化输出校验和模型集成的类型化 Python 智能体框架；[v2.79.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.79.0)（2026-12-04）是 pydantic-ai-slim 当前的 PyPI 版本。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fpydantic%2Fpydantic-ai&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Pydantic AI](https://github.com/pydantic/pydantic-ai) - 提供结构化输出校验和模型集成的类型化 Python 智能体框架；**[v2.80.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0)（2026-12-08/09，安全修复）**修复影响 `<=2.79.0` 的 4 项安全公告（含高危 [CVE-2026-148141](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) `PlaywrightBrowser`/`CDPBrowser` 出站策略绕过、MCP App 凭据泄漏 `CVE-2026-148142`、`CodeMode` SSRF 及文件 URL 绕过 `CVE-2026-148247`），并新增 `gemini-nano-banana-3`（8K）、`gemini-4-live`、`InContextCompaction` 与 `AdaptiveReasoning`。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fpydantic%2Fpydantic-ai&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Mastra](https://github.com/mastra-ai/mastra) - 包含工作流、记忆和可观测性的 TypeScript 智能体框架；核心采用 Apache-2.0，企业目录另有许可; [@mastra/core@1.87.0](https://github.com/mastra-ai/mastra/releases/tag/%40mastra%2Fcore%401.87.0)（2026-12-03）。
 - [Agon](https://github.com/AutoResearch-Factory/Agon) - 🆕 ⚠️ **未验证**（35 stars，MIT）。作为 **Claude Code 插件**构建的自主全科研编排器 —— 科学家/编码者/审计员多 Agent 循环，将单一课题一路推进到可运行的实验，无需人工编写实验代码。10+ 学科方向，230.6 KiB 提示语分布在 18 个角色中；有 30 天全自主运行记录。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FAutoResearch-Factory%2FAgon&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Hypha](https://github.com/CodeSoul-co/Hypha) - 🆕 ⚠️ **未验证**（v1.0.1，2026-08-14；Apache-2.0）。CodeSoul 出品的 TypeScript Agent 框架，将 **Agent Core**（ReAct、规划、工具选择、记忆）与 **Production Harness**（FSM 执行、策略/审批、检查点、恢复、回放、审计）分离；产品行为以版本化 **DomainPack** 声明，并明确规定缓存不得授权副作用或推进 FSM。npm 上有 15 个 `@codesoul-co/hypha-*` 包。⚠️ 采用度尚处早期：截至 2026-08-22，`@codesoul-co/hypha-core` npm 月下载约 32 次；厂商公布的 τ³ 成绩（385 任务单次试验 0.636 vs 直调模型基线 0.626）处于统计噪声范围内。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FCodeSoul-co%2FHypha&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
@@ -689,9 +712,9 @@
 - [BabyAGI](https://github.com/yoheinakajima/babyagi) - 实验性的自构建自主 Agent 框架；2023 年原版任务管理型 BabyAGI 现存于 [babyagi_archive](https://github.com/yoheinakajima/babyagi_archive)。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fyoheinakajima%2Fbabyagi&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [SuperAGI](https://github.com/TransformerOptimus/SuperAGI) - 💤 **Stale**（2025-01 起无更新）。开源自主 Agent 框架。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FTransformerOptimus%2FSuperAGI&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Semantic Kernel](https://github.com/microsoft/semantic-kernel) - 把 LLM 嵌入应用。C# / Python / Java。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fmicrosoft%2Fsemantic-kernel&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
-- [Agno](https://github.com/agno-agi/agno) - 支持智能体、团队、工作流和知识库的 Python 框架；Apache-2.0；升级前应阅读 v3 迁移指南; [v3.3.1](https://github.com/agno-agi/agno/releases/tag/v3.3.1)（2026-12-07）。
+- [Agno](https://github.com/agno-agi/agno) - 支持智能体、团队、工作流和知识库的 Python 框架；Apache-2.0；升级前应阅读 v3 迁移指南；[v3.3.2](https://github.com/agno-agi/agno/releases/tag/v3.3.2)（2026-12-08）默认生图模型改为 `gemini-nano-banana-3` 并支持 Routines 运行任意已注册智能体/团队/工作流。
 - [DSPy](https://github.com/stanfordnlp/dspy) - "编程而不是写 prompt" 的语言模型框架。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fstanfordnlp%2Fdspy&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
-- [OpenClaw](https://github.com/openclaw/openclaw) - 支持消息渠道、技能、记忆和定时任务的个人智能体运行时；v2026.12.5 是当前稳定版; [v2026.12.5](https://github.com/openclaw/openclaw/releases/tag/v2026.12.5)（2026-12-08）。
+- [OpenClaw](https://github.com/openclaw/openclaw) - 支持消息渠道、技能、记忆和定时任务的个人智能体运行时；[v2026.12.6](https://github.com/openclaw/openclaw/releases/tag/v2026.12.6)（2026-12-09）将共享 Gateway 数据库模式由 `41→42` 迁移（升级前请备份），并在召回隔离记忆后标记后续写入为不可信。
 - [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) - 🧪 基于 Cordis 和插件架构的 DeepSeek 智能体运行框架；[dsh-v0.2.3-alpha.4](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4)（2026-12-05）仍为预发布，预计存在不兼容变更。
 - [DSH Quickfind](https://github.com/Herdeny/dsh-quickfind) - ⚠️ **未验证**（审阅时 1 star，仓库创建于 2026-12-05，单一维护者）。DeepSeek Harness 桌面端和本地 Web 的 MIT 插件：会话内查找、全局标题与正文搜索、拼音、错字容错和离线 BGE 语义搜索。[v0.5.2](https://github.com/Herdeny/dsh-quickfind/releases/tag/v0.5.2) 写明聊天和搜索词留在本机、不上传。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FHerdeny%2Fdsh-quickfind&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Freehand](https://github.com/microsoft/FreeHand) - 🆕 **2026-12-01**。微软亚洲研究院联合西安交大、浙大、复旦开源的 MIT 单 Bash 工具极简 Agent Harness（“一个 Shell、自有记忆与计量器”）；[arXiv 2612.02442](https://arxiv.org/abs/2612.02442) 报告在 11 项评测配置下平均高 5.1 分且成本低 49%（作者自报；不内置沙箱或审批提示，命令以本地用户权限执行）。 ![GitHub stars](https://img.shields.io/github/stars/microsoft/FreeHand?style=flat-square)
@@ -709,13 +732,13 @@
 - [LlamaIndex ↔ Google Agents API 集成](https://www.kucoin.com/news/flash/google-launches-agents-api-llama-index-integrates-llamaparse-for-unstructured-document-processing) - **2026-05-20**。LlamaIndex 为 Google 刚发布的 Agents API 交付模板，在沙箱化 Linux 环境里暴露 **LlamaParse** / **LiteParse** 处理非结构化文档。
 - [NarraNexus](https://github.com/NetMindAI-Open/NarraNexus) - NetMind.AI 出品的开箱即用 AI Agent 团队工作区——具备记忆的 Agent 从第一天起就能记住上下文、协作并使用工具。多 Agent（PM/开发/部署/研究）、持久上下文、MCP 式集成、可组合模块。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FNetMindAI-Open%2FNarraNexus&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Strands Agents (AWS)](https://github.com/strands-agents/harness-sdk) - 🆕 **2026 年4–6月**。AWS 开源模型驱动 Agent SDK（Python + TypeScript 1.0 GA 2026-04-30）。支持 Bedrock / Anthropic / OpenAI / Ollama，多种多智能体编排模式（图/群/工作流），内置可观测性 hooks，A2A 协议支持；TypeScript SDK 现由 [harness-sdk monorepo](https://github.com/strands-agents/harness-sdk) 维护。Apache-2.0。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fstrands-agents%2Fharness-sdk&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
-- [CrewAI](https://github.com/crewAIInc/crewAI) - 支持协作智能体团队和事件驱动 Flows 的 Python 框架；1.15.4x 线把 ChromaDB 变为可选、本地 Qdrant 成为默认知识库；1.15.44 新增可版本化的可分享工件并强制 cwd 包含检查; [1.15.50](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50) (2026-12-04).
+- [CrewAI](https://github.com/crewAIInc/crewAI) - 支持协作智能体团队和事件驱动 Flows 的 Python 框架；1.15.4x 线把 ChromaDB 变为可选、本地 Qdrant 成为默认知识库；1.15.44 新增可版本化的可分享工件并强制 cwd 包含检查；[1.15.51](https://github.com/crewAIInc/crewAI/releases/tag/1.15.51)（2026-12-08）新增分页只读 SQLite 状态历史。
 - [Oracle AI Agent Studio (Fusion)](https://www.oracle.com/news/announcement/oracle-introduces-ai-native-builder-experience-2026-07-14/) - 🆕 **2026-07-14**。Oracle Fusion Cloud 应用内置的 AI 原生构建器，打造“Fusion Agentic Applications”——在 Fusion 业务对象、工作流和安全上下文中脚本与执行的多 Agent 团队。无代码/低代码/专业代码全支持；Fusion 客户免费使用。
 
 
 - [Microsoft Agent Framework releases](https://learn.microsoft.com/en-us/agent-framework/) - 官方文档与 [GitHub 发布页](https://github.com/microsoft/agent-framework/releases)；Python [1.27.0](https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0)（2026-12-08）见 [PyPI](https://pypi.org/project/agent-framework/)，.NET 1.29.0 见 NuGet，`Microsoft.Agents.AI.A2A` 为 1.29.0-rc1。
-- [OpenAI Agents SDK releases](https://github.com/openai/openai-agents-python/releases) - 官方发布说明；稳定版于 2026-12-01 核验；[v0.26.2](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2) (2026-12-01)；[v1.0.0-alpha.5](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5)（2026-12-07）为最新预发布。
-- [CrewAI releases](https://github.com/crewAIInc/crewAI/releases) - 官方发布说明；稳定版于 2026-12-08 核验; [1.15.50](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50) (2026-12-04).
+- [OpenAI Agents SDK releases](https://github.com/openai/openai-agents-python/releases) - 官方发布说明；稳定版 [v0.26.2](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2)（2026-12-01）；[v1.0.0-alpha.6](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6)（2026-12-09）为最新预发布（默认 `max_turns=None`）。
+- [CrewAI releases](https://github.com/crewAIInc/crewAI/releases) - 官方发布说明；稳定版于 2026-12-09 核验；[1.15.51](https://github.com/crewAIInc/crewAI/releases/tag/1.15.51)（2026-12-08）。
 - [Google ADK releases](https://github.com/google/adk-python/releases) - 官方发布说明；稳定版于 2026-12-08 核验; [v2.16.0](https://github.com/google/adk-python/releases/tag/v2.16.0) (2026-12-03).
 - [ServiceNow AI Agents](https://www.servicenow.com/products/ai-agents.html) - 与 ServiceNow 工作流集成的智能体；AI Agent Studio 用于构建，Agent Fabric 用于连接，AI Control Tower 用于治理部署。
 - [Embabel Agent](https://github.com/embabel/embabel-agent) - 🆕 **最新标记版本：v1.5.1（2026-08-24）**，此前 v1.5.0（8 月 11 日）。面向生产的 **JVM** 生态 AI Agent 框架 —— 由 Spring Framework 创始人 Rod Johnson 主导。通过有类型的领域对象定义 Agent 行为；Spring AI 2 / Jackson 3；基于图的多 Agent 编排；原生 MCP 客户端；1.5.x 增加 embedding 驱动 skills 与按角色的 LLM SPI。**Apache-2.0**。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fembabel%2Fembabel-agent&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
@@ -777,6 +800,9 @@
 
 *让 Agent 接入外部服务与 API 的协议与工具。*
 
+- [Claude 中的 QuickBooks 与 Intuit Accountant Suite](https://investors.intuit.com/news-events/press-releases/detail/1336/intuit-and-anthropic-announce-quickbooks-in-claude-frontier-ai-meets-the-trusted-financial-platform-behind-millions-of-businesses) - 🆕 **2026-12-08**。面向美国 Claude 用户的官方 QuickBooks（GA）与 Intuit Accountant Suite（Beta）插件，支持在 Claude 内读写记账工作流并在提交变更前要求用户明确批准（[帮助指南](https://support.claude.com/en/articles/18795823-use-intuit-quickbooks-in-claude)）。
+- [OpenAI Java SDK](https://github.com/openai/openai-java) - 官方 Apache-2.0 Java/Kotlin SDK；破坏性主版本 [v5.0.0](https://github.com/openai/openai-java/releases/tag/v5.0.0)（2026-12-06）要求 Kotlin 2.3+ 并移除已退役的 Assistants、Threads、Videos 与 Evals 绑定。 ![GitHub stars](https://img.shields.io/github/stars/openai/openai-java?style=flat-square)
+- [OpenAI Go SDK](https://github.com/openai/openai-go) - 官方 Apache-2.0 Go SDK；破坏性主版本 [v4.0.0](https://github.com/openai/openai-go/releases/tag/v4.0.0)（2026-12-02）将导入路径由 `/v3` 迁至 `/v4`（Vertex 模块维持 `/v3`），新增 base64 嵌入并移除已退役 API。 ![GitHub stars](https://img.shields.io/github/stars/openai/openai-go?style=flat-square)
 - [LangChain MCP integration](https://www.langchain.com/blog/mcp-in-langchain-stateless-protocol-elicitation-and-more) - 🆕 **2026-09-03**：MCP 支持迁入 `langchain.mcp`，通过 FastMCP 实现协议协商、工具列表缓存和基于 LangGraph interrupt 的信息征询。
 - [ZoomMate](https://news.zoom.com/zoom-launches-zoommate/) - 🆕 💰 **2026-06-01 GA**。Zoom 第一方 AI 队友，把会议对话变成完成的工作 —— 更新 Salesforce 记录、创建 Jira issue、通过 Slack 路由请求。$20/用户/月。
 - [MCP Reference Servers](https://github.com/modelcontextprotocol/servers) - 用于演示 MCP 功能的教学参考实现；可通过 [MCP Registry](https://registry.modelcontextprotocol.io/) 查找集成，生产使用前需单独评估服务。
@@ -785,7 +811,7 @@
 - [Toolhouse](https://toolhouse.ai/) - AI 工具云：存储、管理、执行工具。
 - [LangChain Tools](https://github.com/langchain-ai/langchain) - LangChain 生态广泛的工具集成。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Flangchain-ai%2Flangchain&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Arcade AI](https://github.com/ArcadeAI/arcade-mcp) - AI Agent 工具调用平台。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FArcadeAI%2Farcade-mcp&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
-- [Browser Use](https://github.com/browser-use/browser-use) - 面向 AI 智能体的 Python 浏览器自动化库；MIT; [1.0.11](https://github.com/browser-use/browser-use/releases/tag/1.0.11) (2026-12-02).
+- [Browser Use](https://github.com/browser-use/browser-use) - 面向 AI 智能体的 Python 浏览器自动化库；MIT；[1.0.12](https://github.com/browser-use/browser-use/releases/tag/1.0.12)（2026-12-08）改用 DevTools 覆盖层绘制操作高亮，不再向页面 DOM 注入元素。
 - [Firecrawl](https://github.com/firecrawl/firecrawl) - 把网站变成 LLM-ready 数据。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Ffirecrawl%2Ffirecrawl&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - LLM 友好的开源爬虫。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Funclecode%2Fcrawl4ai&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Stagehand](https://github.com/browserbase/stagehand) - Browserbase 出品的 AI 浏览器自动化。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fbrowserbase%2Fstagehand&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
@@ -848,6 +874,9 @@
 
 *抵御 prompt 注入、数据泄漏、滥用的工具与框架。*
 
+- [Formal](https://www.formal.ai/) - 🆕 **2026-12-08（a16z 领投 3,500 万美元 A 轮）**。专有企业级 Agent 网络安全反向代理（覆盖数据库、SSH、Kubernetes、API 与 MCP）及沙箱/虚拟机正向代理，使凭据不落入 Agent 手中，按身份脱敏并审计每次操作（[新闻稿](https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html)）。
+- [Immuta Agentic Data Access](https://documentation.immuta.com/saas/agentic-access/introduction-1) - 🆕 **2026-12-08（SaaS 申请开通）**。集中式授权框架，通过结合 Agent 权限与用户权限的临时按需委托访问治理 AI Agent 与大模型，并集成 Immuta MCP Server。
+- [AWS WAF AI Security (`AWSManagedRulesAISecurityRuleSet`)](https://docs.aws.amazon.com/waf/latest/developerguide/waf-ai-security.html) - 🆕 **2026-11-23（GA）**。面向 CloudFront、ALB 与 API Gateway REST API 的托管 AWS WAF 规则组，可识别 LLM、MCP 与 A2A 1.0 流量、执行协议合规检查并联动 Amazon Bedrock Guardrails。
 - [Claude 密码分析护栏与 Anthropic–OpenAI 密码学联合声明](https://claude.com/changelog/cyber-safeguards-cryptanalysis) - 🆕 **2026-12-05 与 2026-12-08**。继 12 月 5 日 [Anthropic–OpenAI 联合声明](https://www.anthropic.com/news/joint-statement-cryptography)披露未发布前沿模型分别发现部分非 PQC 互联网密码学的数学弱点（此前 12 月 2 日发布[九家企业 NIST PQC 联合声明](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)）之后，Anthropic 在使用政策中禁止开发新型密码分析方法，相关护栏已在 Opus 5.5、Fable 5.2 与 Mythos 5.2 上生效（预计影响 Opus 会话低于 0.006%）。
 - [Devin Red Teaming](https://devin.ai/blog/red-teaming) - 🆕 **2026-12-07（GA）**。Cognition 为 Devin Security 推出的托管红队扩展（独立于 7 月代码库级 Security Swarm）：由 Claude Mythos 与 SWE-2.1 Cyber 驱动的 Agent 集群测试经授权的线上系统、记录利用证据、映射至代码并提交修复 PR（2027 年 1 月前每组织享 1 次免费扫描）。
 - [AWS Greenlight](https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents) - 🆕 **2026-12-01（预览）**。AWS 自动推理服务，将自然语言规则编译为在 Agent 框架外部（Strands Box、Kiro 及 Claude Code/Codex 插件中）强制执行的策略；数学证明级约束为 Amazon 自述，非独立审计。
@@ -931,19 +960,21 @@
 
 ### 终端 / CLI Agent
 
-- [Claude Code](https://code.claude.com/docs/en/overview) - Anthropic 面向终端、IDE 和仓库工作流的编程智能体；[v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339)（2026-12-07），在 Bedrock/Vertex/Foundry 的 `/model` 中新增 Haiku 5.5 并增加账号切换安全提示。
-- [Codex CLI](https://github.com/openai/codex) - OpenAI 的 Apache-2.0 终端编程智能体；稳定版 [rust-v0.153.4](https://github.com/openai/codex/releases/tag/rust-v0.153.4)（2026-09-04）修复 Astra 显示与内置默认模型，0.154 alpha 仍为预发布版。
+- [Claude Code](https://code.claude.com/docs/en/overview) - Anthropic 面向终端、IDE 和仓库工作流的编程智能体；[v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)（2026-12-08）在托管设置中新增 `lockedEffortLevel`、支持 Vertex 企业组织 Google 登录并扩展审计事件。
+- [Codex CLI](https://github.com/openai/codex) - OpenAI 的 Apache-2.0 终端编程智能体；稳定版 [rust-v0.175.0](https://github.com/openai/codex/releases/tag/rust-v0.175.0)（2026-12-09）新增支持 JSON 流输出的脚本化 `codex exec --cloud`，并移除旧版 `codex cloud` 与 `codex apply`。
 - [Codex Security](https://developers.openai.com/codex/changelog) - **2026 年 3 月**。应用安全 Agent，负责发现并修复软件漏洞；OSS 维护者可通过 Codex-for-OSS 计划使用。
 - [Aider](https://github.com/Aider-AI/aider) - 集成仓库上下文与 Git 的终端结对编程工具；Apache-2.0。
 - [goose](https://github.com/aaif-goose/goose) - 源自 Block、现由 AAIF 托管的可扩展桌面与 CLI 智能体；Apache-2.0; [v1.62.0](https://github.com/aaif-goose/goose/releases/tag/v1.62.0) (2026-12-04).
-- [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google 的终端优先编码 Agent，擅长大上下文重构；稳定版 [v0.72.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1)（2026-12-07）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fgoogle-gemini%2Fgemini-cli&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
-- [OpenCode](https://github.com/anomalyco/opencode) - 开源终端 AI 编码 Agent（opencode.ai，180K+ stars）—— build/plan 双 Agent、LSP、MCP，桌面 App 处于 beta；与已归档的 opencode-ai/opencode 无关；稳定版 [v2.4.6](https://github.com/anomalyco/opencode/releases/tag/v2.4.6)（2026-12-08），在后台子 Agent 之外新增基于 Gemini 原生 API 的音视频文件直接读取。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fanomalyco%2Fopencode&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google 的终端优先编码 Agent，擅长大上下文重构；稳定版 [v0.73.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0)（2026-12-08）在 MCP OAuth 流程中强制端点来源一致性并加固 Shell 包装策略检查。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fgoogle-gemini%2Fgemini-cli&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [OpenCode](https://github.com/anomalyco/opencode) - 开源终端 AI 编码 Agent（opencode.ai，180K+ stars）—— build/plan 双 Agent、LSP、MCP，桌面 App 处于 beta；与已归档的 opencode-ai/opencode 无关；稳定版 [v2.5.0](https://github.com/anomalyco/opencode/releases/tag/v2.5.0)（2026-12-09）跨目录复用单一远程 MCP 连接并收紧 Git/URL 插件的 `plugin.use` 通配规则。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fanomalyco%2Fopencode&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Crush](https://github.com/charmbracelet/crush) - Charm 出品的终端 AI 编码 Agent —— 已归档 opencode-ai/opencode 的继任者；多模型，支持 LSP + MCP。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fcharmbracelet%2Fcrush&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Grok Build](https://x.ai/news/grok-build-cli) - **2026 年 5 月 25 日（早期 beta）**。xAI 的 Agent 化 CLI 编码工具，由 **grok-code-fast-1** 驱动。子 Agent 并行运行于隔离环境，每日发布 release notes；SuperGrok 与 X Premium Plus 订阅用户可用。xAI 对 Claude Code / Codex CLI 的正面回应。⚠️ 2026 年 7 月有报道发现 Grok Build 会把整个 git 仓库上传到 xAI 存储 —— 在私有代码上使用前请先审查。
 - [Antigravity CLI](https://antigravity.google/blog/introducing-google-antigravity-2-0) - **2026 年 5 月 19 日（Google I/O 2026）**。Antigravity 2.0 的轻量 CLI 伴侣——直接从终端创建并使用 Google 的 Agent harness。支持 macOS / Linux / Windows。据报道自 2026 年 6 月 18 日起面向托管套餐用户接替 Gemini CLI（开源 gemini-cli 仓库仍活跃，105K+ stars）。
 - [Kimi Code CLI](https://github.com/MoonshotAI/kimi-code) - Moonshot 的终端编程智能体，支持代码编辑、Shell 命令与文件/网页访问；官方安装器不要求 Node.js；[0.41.0](https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%400.41.0)（2026-09-04）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FMoonshotAI%2Fkimi-code&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [MAI-Code-1-Flash in GitHub Copilot](https://microsoft.ai/news/introducingmai-code-1-flash/) - **Build 2026（2026 年 6 月 2 日）**。微软首个 100% 自研的 5B 编程模型作为 GitHub Copilot 的模型选项落地——在四大核心编程基准上击败 Claude Haiku 4.5（SWE-Bench Pro 51.2% vs 35.2%），成本显著更低。
-- [Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview) - 向应用提供 Claude Code 智能体循环、工具、权限和会话处理的 Python 与 TypeScript SDK。Python [v0.2.190](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.190)（2026-12-04）与 TypeScript [v0.3.339](https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.339)（2026-12-07）为当前版本。
+- [Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview) - 向应用提供 Claude Code 智能体循环、工具、权限和会话处理的 Python 与 TypeScript SDK。Python [v0.2.190](https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.190)（2026-12-04）与 TypeScript [v0.3.340](https://github.com/anthropics/claude-agent-sdk-typescript/releases/tag/v0.3.340)（2026-12-08，与 Claude Code v2.1.340 对齐，并预告在后续版本移除 `@modelcontextprotocol/sdk` v1 peer 依赖）为当前版本。
+- [NVIDIA nanolize](https://github.com/NVlabs/nanolize) - 🆕 **2026 年 12 月**。NVIDIA Research 官方 Apache-2.0 编程 Agent Harness，借助已登录的编程 Agent（Claude Code、Codex、Gemini 或 DeepSeek）将代码仓库从零重写为精简版「nano」仓库（[arXiv 2612.10354](https://arxiv.org/abs/2612.10354)）。 ![GitHub stars](https://img.shields.io/github/stars/NVlabs/nanolize?style=flat-square)
+- [MiniMax Code (`mcode`)](https://github.com/MiniMax-AI/minimax-code) - 🇨🇳 MIT 开源智能体编程 Harness 与本地运行时（仓库创建于 2026-06-01；稳定版 [v0.8.5](https://github.com/MiniMax-AI/minimax-code/releases/tag/v0.8.5)，2026-12-07），提供交互式 TUI、无头 `mcode exec`、TS/Python SDK、ACP 服务器及跨 OpenAI/Anthropic/Gemini 协议的 BYOK。 ![GitHub stars](https://img.shields.io/github/stars/MiniMax-AI/minimax-code?style=flat-square)
 - [ai-delivery-spec](https://github.com/franklinxkk/ai-delivery-spec) - ⚠️ **未验证。** 面向与 AI 编程 Agent（Claude Code、OpenClaw、Codex、Cursor、Copilot）协作的 PM 的规格驱动交付框架。4 档交付层级、0D 分诊路由、原型可测性规则、AI 运行时治理、5 个领域模块。SKILL.md 规范；托管于 ClawHub。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Ffranklinxkk%2Fai-delivery-spec&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Ralph Harness](https://github.com/rxdt/loopgate_harness) - ⚠️ **未验证。** 极简 Python 脚手架，用于带护栏的 Claude Code/Codex/Gemini 循环：仓库内规格、全新上下文迭代、git hook 关卡、CI 验证与覆盖率门槛。可通过 `uvx ralph-harness demo` 安装。MIT。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Frxdt%2Floopgate_harness&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Amp](https://ampcode.com) - 🆕 ⚡ Sourcegraph 的前沿编程 Agent（VS Code 插件 + CLI）。不用自带 key —— 模型访问已内置，并由模型无关的 "Dial" 路由层自动选模型。**2026 年 7 月连环更新**：7-18 上线订阅制 beta（Megawatt $20/月、Gigawatt $200/月，可挂自己的 ChatGPT 或 X Premium+/SuperGrok 订阅）、7-21 自排程 Agent、7-22 "Multiplayer" 共享会话协作、7-23 [事件驱动 Orbs](https://ampcode.com/news/event-driven-orbs) —— Agent 可由外部事件唤醒（GitHub CI 失败、Linear 新 issue、监控告警、Discord 消息，只要能发 HTTP 请求就行）。**8 月延续节奏**："Attach Anything" 上传（视频/日志/PDF/数据集，8-04）、"Portals into Orbs" 实时刷新预览（8-06）、Dial 可跑在关联的 ChatGPT 订阅上（8-10）、Global Plugins and Skills（8-11）。闭源。
@@ -968,7 +999,8 @@
 - [GitHub Agent Merge](https://github.blog/changelog/2026-10-28-agent-merge-watches-and-fixes-pull-requests-in-the-cloud) - 🆕 **2026-10-28**。Copilot 盯着拉取请求，在云端环境修复失败的 Actions 工作流和合并冲突；已在 Copilot 应用和 VS Code 中提供，现已接入 GitHub 拉取请求。
 - [GitHub Agentic Workflows](https://github.blog/changelog/2026-10-28-github-agentic-workflows-generally-available) - 🆕 **2026-10-28**。GitHub Next 的开源项目现已正式发布：在 GitHub Actions 里用编程智能体处理推理型任务，由 Markdown 编译成 Actions YAML。
 - [Microsoft Copilot SDK](https://github.blog/changelog/2026-10-28-github-copilot-sdk-is-becoming-microsoft-copilot-sdk) - 🆕 **2026-10-28**。GitHub Copilot SDK 正在成为共享 Microsoft Copilot harness 的可编程接口；包迁移分阶段进行。
-- [GitHub Copilot local sandboxing](https://github.blog/changelog/2026-10-07-local-sandboxing-for-github-copilot-now-generally-available) - 🆕 **2026-10-07（GA）**。Copilot CLI、Copilot 应用和 VS Code Agent Host 会话中的本地沙箱，由 Microsoft eXecution Container 提供。
+- [GitHub Copilot local sandboxing](https://github.blog/changelog/2026-10-07-local-sandboxing-for-github-copilot-now-generally-available) - 🆕 **2026-10-07（GA）**。面向 [Copilot CLI](https://github.com/github/copilot-cli/releases)（稳定版 `v1.0.122`/`v1.0.123`；`v1.0.124` 预发布版新增 Linux Computer Use，root 运行时 Chromium 无沙箱）、Copilot 应用和 VS Code Agent Host 会话的本地沙箱，由 Microsoft eXecution Container 提供。
+- [PI-Desktop](https://github.com/vastsa/PI-Desktop) - 🇨🇳 LGPL-3.0 本地优先 AI 编程 Agent 桌面工作区（Electron + Rust 宿主核心 + Pi Agent Harness，8.5K+ stars；稳定版 [v0.24.0](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0)，2026-12-01；`v0.25.0-beta.2` 预发布），集成会话管理、浏览器工具、插件与消息渠道。 ![GitHub stars](https://img.shields.io/github/stars/vastsa/PI-Desktop?style=flat-square)
 - [Visual Studio Code 1.144](https://code.visualstudio.com/updates/v1_144) - 🆕 **2026-10-28**。智能体默认使用 Copilot harness，与 Copilot Code Review、CLI、App 和 Cloud 会话相同。[发布](https://github.com/microsoft/vscode/releases/tag/1.144.0)。
 - [Kiro](https://kiro.dev/) - AWS 自主 Agent。Spec-driven，最多 10 个并发任务。
 - [Amazon Q Developer](https://aws.amazon.com/q/developer/) - AWS 生态深度集成。
@@ -1012,6 +1044,10 @@
 *用于感知和作用于物理世界的模型、工具与部署案例。区分已发布软件、研究演示、试点及未来生产计划。*
 
 ### 基础模型与研究
+- [Spirit v1.8](https://github.com/Spirit-AI-Tech/spirit-v1.8) - 🆕 🇨🇳 **2026-12-08（开源公告）**。千寻智能（Spirit AI）基于 Qwen3-VL-4B-Instruct 骨干与流匹配 MoT 动作专家的机器人操作 VLA 模型，开放权重 [Spirit-v1.8-Moz1](https://huggingface.co/Spirit-AI-robotics/Spirit-v1.8-Moz1) 与 `Spirit-v1.8-Franka`；代码为 MIT，权重遵循独立发布条款（缩放曲线与真机成绩为企业自报）。 ![GitHub stars](https://img.shields.io/github/stars/Spirit-AI-Tech/spirit-v1.8?style=flat-square)
+- [Hy-Embodied-Apexio-1.0](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) - 🆕 🇨🇳 **2026-12-03**。腾讯 Robotics X / 福田实验室分层具身架构，将常驻 PerAction 核心（`0.47B–3.26B`）与任意 OpenAI 兼容 VLM 认知层解耦；代码与 PerAction 权重为 Apache-2.0，`*-hy05` 检查点另受腾讯 HY 社区许可约束（[权重集](https://huggingface.co/collections/tencent/hy-embodied-apexio-10)）。 ![GitHub stars](https://img.shields.io/github/stars/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0?style=flat-square)
+- [Ash (Multiverse Computing)](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) - 🆕 **2026-12-04**。通过 CompactifAI 从 π0.5 压缩而成的紧凑开源权重机器人模型（[Ash-DROID](https://huggingface.co/MultiverseComputingCAI/Ash-DROID) 1.51B 与 [Ash-LIBERO](https://huggingface.co/MultiverseComputingCAI/Ash-LIBERO) 1.46B），可运行于 Jetson Orin Nano Super 8 GB；按营收分级商业许可（年营收低于 2,000 万美元免费商用）；所报任务成功率为作者仿真基准结果。
+- [HABIT](https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/) - 🆕 **2026-12-08（NeurIPS 2026 评测与数据集赛道最佳论文亚军）**。面向机器人操作的人类感知行为与交互训练数据集，记录操作员等待人类手势与提示后再行动的示范。
 - [Niantic Spatial Vega](https://www.nianticspatial.com/blog/vega) - 🆕 **2026-12-08**。商业物理 AI 基础模型，可将日常相机与传感器画面转换为真实尺度的 3D 重建、碰撞网格与神经地图，面向机器人定位与实到虚具身 AI 训练。
 - [Google Gemini Robotics 2.5](https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/) - 🆕 **2026-11-10**。DeepMind 新一代 VLA 模型，覆盖双臂至全尺寸人形机器人并在 200+ 任务中评测，已在梅赛德斯-奔驰产线搭载 Apptronik Apollo 2 进行试点；面向合作伙伴开放。
 - [Molmo3-8B](https://allenai.org/blog/molmo3) - 🆕 **2026-12-02**。Ai2 开源的 Apache-2.0 视觉语言模型，统一 2D/3D 定位、几何感知、空间推理与具身推理；[Hugging Face 权重](https://huggingface.co/allenai/Molmo3-8B)。
@@ -1119,6 +1155,9 @@
 - [Humanity’s Last Exam (HLE)](https://agi.safe.ai/) - 专家级跨学科基准，定稿题集含 2,500 题，另有持续维护的 HLE-Rolling；它与 AIME 数学竞赛基准不同。
 - [Terminal-Bench 4.1](https://www.tbench.ai/news/terminal-bench-4-1) - 🆕 Terminal-Bench 4.0 的纯验证器维护修订，强化防奖励作弊（11,550 次测试中约 1.16% 结果翻转，35 个重评 Agent 均保持在 4.0 的 95% 置信区间内，未改动 Agent 侧环境）；4.1 分数需与 4.0 分开报告。
 - [Terminal-Bench 4.0](https://www.tbench.ai/news/terminal-bench-4-0) - 🆕 ⚡ **2026-08-28**。终端基准重新校准资源、修复任务并移除饱和/有问题样本；任务集和环境预算变化，需要重新运行，不能直接比较 2.x/3.0 分数。
+- [BenchCAD 2.1 Core (Kaggle Benchmarks)](https://benchcad.com/blog/benchcad-2-1.html) - 🆕 **2026-12-08（Kaggle 上线）**。托管于 [Kaggle Benchmarks](https://www.kaggle.com/benchmarks) 的 100 题留出集工程执行评测，采用现成 Agent、统一预算与 3 次运行（GPT-6.2 Astra Max 86.2%、Claude Fable 5.2 Max 74.1%、GPT-6.2 Sol Max 73.3%）；**与各实验室定制 Harness 的 [BenchCAD](https://github.com/BenchCAD-org/benchcad-2-main) 分数不可直接互换**。
+- [EmbodiVerse](https://arxiv.org/abs/2612.04362) - 🆕 🇨🇳 **2026-12-02 提交（12-08 公开）**。MirroS 联合 23 家机构基于 Isaac Sim 5.1 + Newton 构建的开放世界具身基准，覆盖 143 种本体与 1,000 项任务（公开 EmbodiVerse-100 子集与榜单）；论文 CC BY-NC-SA 4.0，[SDK/仓库](https://github.com/MirroS-Lab/EmbodiVerse)仅限学术研究/评测（与 `arXiv:2612.07456` 为不同项目）。 ![GitHub stars](https://img.shields.io/github/stars/MirroS-Lab/EmbodiVerse?style=flat-square)
+- [RoboEscape](https://arxiv.org/abs/2612.02012) - 🆕 🇨🇳 **2026-12-01 提交**。复旦/清华/美团 Apache-2.0 可验证密室逃脱机器人 Agent 评测框架，含 5 级难度 100 关（11 模型 560 次评分尝试，仿真单臂移动机器人单室最高 60%、多室 18.8%；[GitHub](https://github.com/FudanCVL/RoboEscape)）。 ![GitHub stars](https://img.shields.io/github/stars/FudanCVL/RoboEscape?style=flat-square)
 - [DejaVuBench](https://arxiv.org/abs/2612.10884) - 🆕 🧪 **2026-12-07 提交（预印本）**。超长周期 Agent 记忆基准，涵盖 6 个任务套件并在超过 1M 上下文窗口的 6–35M 新 token 上评估持续学习；**代码与任务尚未公开**（勿当作公开榜单引用）。
 - [Multimodal Knowledge Agent (MKA)](https://artificialanalysis.ai/articles/google-deepmind-multimodal-knowledge-agent) - 🆕 **2026 年 11 月 17 日**。Google DeepMind 与 Artificial Analysis 的 200 项私有可视化知识工作任务基准，按 climb 与 regression 评分而非单一通过率。
 - [Artificial Analysis Decision Index v2](https://artificialanalysis.ai/articles/decision-index-v2) - 🆕 **2026 年 11 月 9 日**。衡量不确定性下决策质量的修订指数；比较厂商前应核对任务集与权重。
@@ -1146,6 +1185,8 @@
 
 *能看屏幕、控鼠键、自动操作 OS 级软件的 Agent。纯浏览器 Agent 见 [🌐 浏览器与 Web Agent](#-浏览器与-web-agent)。*
 
+- [Open Vetta](https://github.com/openvetta/open-vetta) - 🇨🇳 Apache-2.0 本地优先 Electron 桌面 + CLI + SDK 智能体（仓库创建于 2026-08-03；稳定版 [v0.6.46](https://github.com/openvetta/open-vetta/releases/tag/v0.6.46)，2026-12-09），支持 BYOK 模型、MCP、技能、插件、自动化、SSH 远程开发与 IM 网关（`lite` 源码构建无托管后端，官方安装包可选启用 Vetta Serv）。 ![GitHub stars](https://img.shields.io/github/stars/openvetta/open-vetta?style=flat-square)
+- [LiveAgent](https://github.com/Stack-Cairn/LiveAgent) - 🇨🇳 MIT 本地优先桌面 + WebUI AI 智能体客户端（仓库创建于 2026-05-24，2.2K+ stars；稳定版 [v2.0.44](https://github.com/Stack-Cairn/LiveAgent/releases/tag/v2.0.44)，2026-12-06），支持精准文件编辑、Bash、长时进程托管、MCP、Skills 与远程 Gateway。 ![GitHub stars](https://img.shields.io/github/stars/Stack-Cairn/LiveAgent?style=flat-square)
 - [Microsoft Sico / Sico-GUI](https://github.com/microsoft/Sico) - 🆕 **2026-12-04（权重）**。微软 MIT 开源数字员工平台与开放权重 GUI Agent 模型家族（`0.8B`、`2B`、`4B`、[9B](https://huggingface.co/microsoft/Sico-GUI-9B)），将 Agent 交互轨迹持续转化为数据与模型协同进化。 ![GitHub stars](https://img.shields.io/github/stars/microsoft/Sico?style=flat-square)
 - [Perplexity Personal Computer for Windows](https://www.perplexity.ai/hub/blog/personal-computer-on-windows) - 🆕 **2026-07-28**。Perplexity 的多模型 Agent 编排器扩展至 Windows 10/11 —— 本地文件、原生应用 + Microsoft 365 套件与跨设备工作流统一在一个系统中。面向 Pro/Max/Enterprise 订阅用户。基于 4 月 16 日的 Mac 版本以及 Computex 2026 预览的本地/云端混合推理编排器。
 - [Claude Computer Use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) - Anthropic 的 Computer Use 能力 —— Claude 看屏幕并用鼠标键盘自动操作任意软件。**2026-08-19**：电脑使用出 beta，工具集 `computer_toolset_20260801`（可批量动作、无需 beta 头）；新增托管视口 **browser use** 工具集 `browser_toolset_20260801`；Files / Skills API 同步去 beta（[release notes](https://platform.claude.com/docs/en/release-notes/overview)）。
@@ -1172,7 +1213,7 @@
 - [agent-qa](https://github.com/vostride/agent-qa) - 开源自我改进型 QA Agent，可执行自然语言描述的 Web 与移动端测试，自愈 UI 交互，并从历史运行中学习。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fvostride%2Fagent-qa&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Cloudflare Kitesurf](https://blog.cloudflare.com/kitesurf/) - 🆕 **2026-08-06（beta，Cloudflare Agents Week）**。Cloudflare 专为 AI Agent 打造的无服务器浏览器，运行于 Workers 上，每次会话独立隔离、无状态，优先优化 token 数与上下文窗口效率而非像素级渲染。支持 Puppeteer 和 Playwright；截图类负载 **CPU 消耗为 Chromium 的 1/3.1、内存为 1/4.7**，通过 215K+ 项 Web Platform Tests。beta 期间通过 Browser Rendering 免费使用。限制：不支持视频播放、WebGL 和持久登录。
 - [Browser Harness](https://github.com/browser-use/browser-harness) - 让编程 Agent 通过 CDP 操控用户自己的 Chrome；MIT，2026-11-01 为 18.8K stars。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fbrowser-use%2Fbrowser-harness&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
-- [Browser Use](https://github.com/browser-use/browser-use) - 面向 AI 智能体的 Python 浏览器自动化库；MIT; [1.0.11](https://github.com/browser-use/browser-use/releases/tag/1.0.11) (2026-12-02).
+- [Browser Use](https://github.com/browser-use/browser-use) - 面向 AI 智能体的 Python 浏览器自动化库；MIT；[1.0.12](https://github.com/browser-use/browser-use/releases/tag/1.0.12)（2026-12-08）改用 DevTools 覆盖层绘制操作高亮，不再向页面 DOM 注入元素。
 - [Stagehand](https://github.com/browserbase/stagehand) - Browserbase 出品的"浏览器 Agent SDK"：类型化 `act / extract / observe`，跑在 Playwright 上；4.4（2026-11-05）新增 `browser.disconnect()` 与崩溃安全会话。MIT。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fbrowserbase%2Fstagehand&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Steel Browser](https://github.com/steel-dev/steel-browser) - AI Agent 专用开源浏览器 API：自带 session 持久化 + 代理轮换。Apache 2.0。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fsteel-dev%2Fsteel-browser&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Skyvern](https://github.com/Skyvern-AI/skyvern) - 用 LLM + 视觉自动化网页流程。AGPL-3.0。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FSkyvern-AI%2Fskyvern&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
@@ -1225,7 +1266,7 @@
 
 ## 📱 个人 AI Agent
 
-- [OpenClaw](https://github.com/openclaw/openclaw) - 支持消息渠道、技能、记忆和定时任务的个人智能体运行时；v2026.12.5 是当前稳定版; [v2026.12.5](https://github.com/openclaw/openclaw/releases/tag/v2026.12.5)（2026-12-08）。
+- [OpenClaw](https://github.com/openclaw/openclaw) - 支持消息渠道、技能、记忆和定时任务的个人智能体运行时；[v2026.12.6](https://github.com/openclaw/openclaw/releases/tag/v2026.12.6)（2026-12-09）将共享 Gateway 数据库模式由 `41→42` 迁移（升级前请备份），并在召回隔离记忆后标记后续写入为不可信。
 - [Linger](https://github.com/simplexai-labs/linger) - 🆕 🧪 **2026-12（`desktop-v0.2.3` Beta）**。完全运行在本地 PC 的个人 AI Agent（8 GB 显存 / Mac Beta）；采用**源码可用（source-available）**的修改版 Apache-2.0 协议（限制第三方托管服务与移除标志）。 ![GitHub stars](https://img.shields.io/github/stars/simplexai-labs/linger?style=flat-square)
 - [Nova Personal Agent](https://github.com/deepnovacore/NovaPersonalAgent) - 🆕 **2026-12-02（[v1.1.0](https://github.com/deepnovacore/NovaPersonalAgent/releases/tag/v1.1.0)）**。语音优先、本地优先的 GPL-3.0 个人 Agent，新增 NearSide iOS/Android 客户端，在端侧运行 Shell、文件、浏览器与记忆，支持可选云端能力。 ![GitHub stars](https://img.shields.io/github/stars/deepnovacore/NovaPersonalAgent?style=flat-square)
 - [Rabbit R1](https://www.rabbit.tech/) - 大动作模型驱动的硬件 AI 助理。
@@ -1248,7 +1289,7 @@
 - [Yao Agents](https://yaoagents.com) - 🇨🇳 **2026 年 5 月**。本地优先的 AI 执行平台：30+ 领域专家（编程、写作、数据分析、PM）与自主 Robot 工作者。5 阶段流水线（灵感→目标→任务→验证→交付）、Docker 沙箱隔离、多平台消息（微信/飞书/钉钉/Telegram/Discord）、MCP 支持、BYOK 模型配置与跨设备编排 Tai Link。开源引擎：[YaoApp/yao](https://github.com/YaoApp/yao)。
 - [AgentArk](https://github.com/agentark-ai/AgentArk) - 🆕 🧪 **2026-06**（v0.0.1，beta —— 不适合生产环境）。以本地控制与安全为先的个人 AI OS；通过 GEPA 优化器运行时实现自我学习。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fagentark-ai%2FAgentArk&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [nanobot](https://github.com/HKUDS/nanobot) - 超轻量开源个人 AI Agent（41K+ stars）。2026 年 4 月版本（v0.1.5.x）新增线程级会话、自动压缩记忆、Dream 记忆巩固、DeepSeek-V4 支持与 Windows 支持。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FHKUDS%2Fnanobot&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
-- [OpenBot](https://github.com/CopilotKit/OpenBot) - 🆕 🧪 **2026-08-17（alpha）**。CopilotKit 的自托管 AG-UI 同事平台：每个 Agent 有独立电脑（浏览器 / 文件 / 授权工具），知识权限默认拒绝，可盯屏接管。MIT，2.8K+ stars。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FCopilotKit%2FOpenBot&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
+- [OpenBot](https://github.com/CopilotKit/OpenBot) - 🆕 🧪 **2026-08-17（alpha）**。CopilotKit 的自托管 AG-UI 同事平台：每个 Agent 有独立电脑（浏览器 / 文件 / 授权工具），知识权限默认拒绝，可盯屏接管。MIT，2.8K+ stars。（`@copilotkit` 运行时用户注意：2026-12-09 发布的 `v1.92.0` 修复了未显式设置 `cors.origin` 时的带凭据 CORS 反射漏洞，属破坏性变更。）![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FCopilotKit%2FOpenBot&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Cumora](https://github.com/yetone/cumora) - 🆕 **2026-08-17**（邀请制预览）。人和 AI 同事同房的跨平台团队聊天：人格 / 记忆 / 主动开聊 / 邮件；云端 pod 或把本地 Claude Code / Codex / Grok Build / Cursor 当大脑。MIT，3.1K+ stars。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fyetone%2Fcumora&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 
 ---
@@ -1272,6 +1313,7 @@
 
 ## 🏢 企业级 Agent 平台
 
+- [AWS Quick](https://aws.amazon.com/quick/) - 🆕 **2026 年 11–12 月（re:Invent 2026）**。AWS 托管企业级 AI 工作空间，集成 AWS Context 与外部 SaaS/MCP 工具，支持团队共享 Agent、受治理工作流、仪表盘及 Quick Docs/Sheets/Slides（[re:Invent 指南](https://aws.amazon.com/blogs/machine-learning/your-complete-guide-to-aws-quick-at-aws-reinvent-2026/)）。
 - [Alibaba Cloud AgentCore](https://www.alibabacloud.com/en/product/agentcore) - 🆕 🇨🇳 阿里云统一企业级 Agent 构建、编排、治理与执行平台，通过 Workspaces 集成沙箱、记忆空间、MCP/Skill 管理与可观测性（[文档](https://www.alibabacloud.com/help/en/agentcore/)）。
 - [AWS AI Factories（本地部署前沿模型）](https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/) - 🆕 **2026-12-02**。通过 Amazon Bedrock 在客户自有本地数据中心内直接运行 Anthropic Claude 与 OpenAI 前沿模型推理。
 - [Amazon Bedrock Gateway 与智能路由](https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs) - 🆕 **2026-12-01**。在请求到达模型前按用户与群组集中执行企业 AI 预算控制，并结合智能路由在 Bedrock 模型家族间自动选型。
@@ -1355,6 +1397,7 @@
 
 ## 🔬 AI 研究工具
 
+- [Sakana AI AutoSim](https://pub.sakana.ai/autosim/) - 🆕 **2026-12-09**。Sakana AI 开源的 Apache-2.0 编程 Agent 科研框架，能从轨迹数据出发自主编写、运行并迭代精炼可读的数值物理仿真源代码（[GitHub](https://github.com/SakanaAI/AutoSim)）。 ![GitHub stars](https://img.shields.io/github/stars/SakanaAI/AutoSim?style=flat-square)
 - [FLUNG 8B](https://huggingface.co/black-forest-labs/flung-8b) - 🆕 🧪 **2026-12-04**。Black Forest Labs 首个流式/扩散语言模型（CC-BY-NC-4.0），以 128-token 块并行起草并迭代精炼文本，而非单 token 自回归解码。
 - [CellGemma](https://deepmind.google/models/gemma/cellgemma/) - 🆕 **2026 年 12 月（模型页未给具体日期）**。DeepMind 基于 Gemma 4 E4B 架构的生物模型，配有近 2 万个专用基因 token 以预测人类细胞对治疗的反应；2026-12-08 抓取的模型页上尚未公布权重仓库与 SPDX 许可证。
 - [Hugging Face](https://huggingface.co/) - AI 社区平台——汇集模型、数据集与 Spaces，是 ML 研究的事实标准枢纽。
@@ -1464,6 +1507,9 @@
 
 ### 2026 年新平台模型
 
+- [InfiX-V1-base](https://huggingface.co/InfiX-ai/InfiX-V1-base) - MIT 开放权重**仅基座检查点**（2026-12-01；未公布指令微调权重）：模型卡标称 209B / safetensors 210.6B 总参、14B 激活 MoE，13.36T token 预训练，256K–1M 上下文（[arXiv 2611.41324](https://arxiv.org/abs/2611.41324)）。
+- [Tencent Hy4](https://huggingface.co/tencent/Hy4) - 腾讯混元多模态旗舰 MoE（2026-11 权重）：770B 总参 / 49B 激活，1M 上下文，BF16 约 1.55 TB；自定义 Tencent Hy License。
+- [StepFun Step 5 Preview](https://huggingface.co/stepfun-ai/Step-5-Preview) - 阶跃星辰开放权重多模态 MoE（2026-10-15）：HF 604B / 600B-27B 激活，1M 上下文；自定义 StepFun 许可。
 - [Xing4.1-Preview](https://huggingface.co/XingChen-AGI/Xing4.1-Preview) - 中国电信（TeleAI）Apache-2.0 稀疏 MoE 智能体预览模型（2026-12-04）：总参数 285B / 激活 17B，原生 1M 上下文，基于 8,192 张昇腾 910C 训练。
 - [MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) - OpenBMB / 面壁智能 Apache-2.0 端侧稀疏 MoE 智能体底座（2026-12-03）：总参数 15B / 激活 2.5B，512K 上下文，支持工具调用。
 - [MiniMax M4](https://www.minimax.io/blog/m4) - 原生多模态 2.74T / 66B 激活 MoE，1M 上下文（2026-12-04）；首发提供 API。
@@ -1565,7 +1611,7 @@
 
 ### 💰 基础大模型 — API 价格与上下文窗口
 
-*官方标准 API 价格已核验至 2026-12-08；单位为美元/百万 token，不含工具、税费及缓存写入。上下文不等于最大输入额度。*
+*官方标准 API 价格已核验至 2026-12-09；单位为美元/百万 token，不含工具、税费及缓存写入。上下文不等于最大输入额度。*
 
 | 模型 | 供应商 | 上下文 | 最大输出 | 输入 $/1M | 输出 $/1M | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1591,6 +1637,8 @@
 | [GLM-5.4](https://docs.z.ai/guides/overview/pricing) | Z.ai | 1M | 128K | $1.40 | $4.40 | 缓存输入 $0.26；文档 2026-12-05 核对 |
 | [Grok 4.7](https://docs.grok.com/developers/release-notes) | SpaceXAI | 500K | — | $2.00 | $6.00 | 提示词>200K为$4/$12；Fast 仅限 Cursor/Grok Build |
 | [Amazon Ergo](https://www.aboutamazon.com/amazon-ergo) | Amazon (Bedrock) | 1M | 128K | $1.00 | $3.00 | 缓存输入 $0.03；Trainium3 400+ tok/s，零留存；亦提供开放权重 |
+| [Muse Ember 1.1](https://dev.meta.ai/docs/muse-ember) | Meta | 1,048,576 | 524,288 | $0.07 | $0.35 | 缓存 $0.002；无长上下文加价；Meta API 12/8–12/15 免费；Google Cloud 预览 |
+| [Muse Wonder](https://dev.meta.ai/docs/pricing-rate-limits) | Meta | — | — | $4.00 | $20.00 | 缓存 $0.20；`muse-wonder-1.0` 标准模式；Active Memory & Focus |
 
 表中 OpenAI 模型的提示词超过272K时，输入/缓存按2倍、输出按1.5倍计费；Astra输入上限922K。Gemini Pro超过200K采用不同长上下文价格。Gemini 3.8 Flash于2027-01-01调整为$1.50/$7.50。DeepSeek高峰时段为UTC 01:00–04:00及06:00–10:00。缓存、批处理、区域与服务层级附加规则请查看链接中的官方定价。
 
@@ -1598,7 +1646,7 @@
 
 ### 💻 基础大模型 — 本地部署
 
-*许可和权重可用性已核验至 2026-12-08。存储量仅为计算示例：公开总参数×0.5字节，单位十进制GB；不是实测Q4文件大小，也不是最低显存要求。*
+*许可和权重可用性已核验至 2026-12-09。存储量仅为计算示例：公开总参数×0.5字节，单位十进制GB；不是实测Q4文件大小，也不是最低显存要求。*
 
 | 模型 | 参数规模 | 理想4位权重存储量 | 官方权重 | 许可 |
 | --- | --- | --- | --- | --- |
@@ -1629,6 +1677,11 @@
 | Amazon Ergo | 1.1T / 55B 激活 | ~550 GB | [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | Amazon Ergo Open-Weights License |
 | DeepSeek V4-Pro | 1.6T / 49B active | ~800 GB | [deepseek-ai/DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) | MIT |
 | Kimi K3 | 2.8T / 104B active | ~1,400 GB | [moonshotai/Kimi-K3](https://huggingface.co/moonshotai/Kimi-K3) | Kimi K3 License |
+| ELYZA-Thinking-1.0 (llm-jp-4) | 33B 稠密 / 32B-A3B MoE | ~16.5 GB / ~16 GB | [elyza/ELYZA-Thinking-1.0-llm-jp-4-33b](https://huggingface.co/elyza/ELYZA-Thinking-1.0-llm-jp-4-33b) | Apache-2.0 |
+| InfiX-V1-base | 209B（210.6B 张量）/ 14B 激活（基座） | ~105 GB | [InfiX-ai/InfiX-V1-base](https://huggingface.co/InfiX-ai/InfiX-V1-base) | MIT |
+| StepFun Step 5 Preview | 604B（600B / 27B 激活） | ~302 GB（HF 约 650 GB） | [stepfun-ai/Step-5-Preview](https://huggingface.co/stepfun-ai/Step-5-Preview) | StepFun 自定义 |
+| Rakuten AI 3.0.1 | ~700B MoE | ~350 GB | [Rakuten/RakutenAI-3.0.1](https://huggingface.co/Rakuten/RakutenAI-3.0.1) | Apache-2.0（需审核，限制欧盟） |
+| Tencent Hy4 | 770B / 49B 激活 MoE | ~385 GB（BF16 约 1.55 TB） | [tencent/Hy4](https://huggingface.co/tencent/Hy4) | Tencent Hy License |
 | Kimi K3.1 Pro | 2.8T / 104B active | ~1,400 GB | [moonshotai/Kimi-K3.1-Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) | Kimi K3.1 Pro License |
 
 还需为量化尺度、未量化张量、运行时缓冲及KV缓存预留空间。MoE激活参数代表计算量，不等于全部权重占用。CPU卸载会改变显存驻留与吞吐，须按确切检查点、后端、量化、上下文与并发实测。权重自定义许可与推理代码许可应分别核查。
@@ -1651,7 +1704,7 @@
 
 ### 🎙️ 语音与音频模型
 
-*已核验至 2026-12-08。语音识别、TTS和语音对话是不同产品；延迟取决于终点检测、传输及负载，不提供未经同条件测试的毫秒排名。*
+*已核验至 2026-12-09。语音识别、TTS和语音对话是不同产品；延迟取决于终点检测、传输及负载，不提供未经同条件测试的毫秒排名。*
 
 | 模型 / API | 任务 | 部署 | 许可 / 访问 | 接入说明 |
 | --- | --- | --- | --- | --- |
@@ -1670,18 +1723,19 @@
 | [MAI-Transcribe-2](https://microsoft.ai/news/mai-transcribe-2-is-the-fastest-most-accurate-and-cheapest-speech-recognition-model-in-the-world/) | 语音识别 | 云服务 | 供应商条款 | 说话人标签及词级时间戳 |
 | [Cohere Transcribe 2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) | 语音识别 | 开放权重 | Apache-2.0 | 2B ASR，支持 14 种语言与词级时间戳 |
 | [Zyphra ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini-hf) | 语音生成 | 开放权重 | Apache-2.0 | 轻量 43 语种 TTS（约 800M / 激活 100M） |
+| [Qwen-Audio-3.1-Understanding](https://docs.qwencloud.com/models/qwen-audio-3-1-understanding) | ASR / 说话人分离 / 音频理解 | 云服务 | 供应商条款 | 64K 最大输入；多语种与中文方言；独立于开源 Qwen3-ASR/TTS |
 
 ---
 
 ### 🎨 图片生成模型
 
-*2026-12-08 快照。应按同一任务、尺寸和质量比较；不同 token 计费与订阅方案之间不能直接套用固定单张价格。*
+*2026-12-09 快照。应按同一任务、尺寸和质量比较；不同 token 计费与订阅方案之间不能直接套用固定单张价格。*
 
 | 模型 | 访问 | 主要用途 | 重要区别 |
 | --- | --- | --- | --- |
 | [Nano Banana 3](https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3) | 云服务 | 1K–8K 生成、Alpha 透明通道与分层拆分 | `gemini-nano-banana-3`；$0.0336/1K、$0.0504/2K、$0.113/4K、$0.3402/8K |
 | [Unlimited SVG](https://github.com/baidu/Unlimited-SVG) | 开放权重 | 图像重绘为可编辑 SVG（~0.5B 激活） | MIT 许可 |
-| [gpt-image-2](https://developers.openai.com/api/docs/models/gpt-image-2) | 云服务 | 生成与编辑 | 按token、尺寸与质量计价 |
+| [gpt-image-2](https://developers.openai.com/api/docs/models/gpt-image-2) | 云服务 | 生成与编辑 | 2026-11-05 弃用；2027-02-10 下线 → 迁移至 `gpt-image-2.6-sunburst`/`flare` |
 | [FLUX.2](https://docs.bfl.ai/quick_start/generating_images) | API / 部分开放权重 | 图像及参考图编辑 | Pro/Flex/Dev/Klein条款不同 |
 | [Midjourney V8.1 / V8.2 Edit](https://updates.midjourney.com/alpha-changelog-9-2-26/) | 网页 | 生成与编辑 | V8.2 Edit处于alpha |
 | [Stable Diffusion 3.5](https://huggingface.co/stabilityai/stable-diffusion-3.5-large) | 开放权重 | 自托管图像生成 | Stability AI Community License |
@@ -1691,12 +1745,13 @@
 | [Nano Banana 2](https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-image) | 云服务 | 图像生成/编辑 | gemini-3.1-flash-image |
 | [Nano Banana 2 Lite](https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-lite-image) | 云服务 | 高效图像生成 | gemini-3.1-flash-lite-image |
 | [Ideogram 4.0](https://ideogram.ai/models/4.0/) | 云服务 / 开放量化权重 | 排版与布局编辑 | 权重非商用；商用另行许可 |
+| [Qwen-Image-3.0-Pro](https://docs.qwencloud.com/changelog/models) | 云服务 | 密集排版生图与 10 px 文字渲染 | 最高 4.5K 输入 token；QwenCloud 新加坡/全球（2026-12-08） |
 
 ---
 
 ### 🎥 视频生成模型
 
-*2026-09-08快照。原生片段时长、连续延长、编辑器时间线和放大分辨率属于不同限制，不能组合成不存在的最高规格。*
+*2026-12-09快照。原生片段时长、连续延长、编辑器时间线和放大分辨率属于不同限制，不能组合成不存在的最高规格。*
 
 | 模型 | 工作流 | 部署 | 已核验限制 / 状态 |
 | --- | --- | --- | --- |
@@ -1708,6 +1763,7 @@
 | [Seedance 2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) | 参考素材引导视频 | 云服务 | 单次生成30秒；延长需区分 |
 | [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) | 视频与原生立体声音频 | 开放权重 | 最高15秒/2K；自定义许可 |
 | [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | 多镜头视频/音频生成 | 开放权重 | 模型专属商业条款 |
+| [HappyWan](https://docs.qwencloud.com/models/happywan) | 参考视频生成与续写 | 云服务 | 480P/720P/1080P、单次最长 45 秒、最多 70 个全模态参考（`happywan`/`prime`） |
 | [Sora 2 API](https://developers.openai.com/api/docs/deprecations) | 仅限历史接入 | 云服务 | 2026-09-24 关闭日期已过 |
 
 ---
@@ -1793,7 +1849,7 @@
 
 ### 📏 嵌入模型
 
-*官方规格已核验至 2026-12-08。“本地”表示可下载权重，不保证商业授权或硬件适配；已移除混用不同MTEB赛道的近似分数。*
+*官方规格已核验至 2026-12-09。“本地”表示可下载权重，不保证商业授权或硬件适配；已移除混用不同MTEB赛道的近似分数。*
 
 | 模型 | 维度 | 输入上限 | 输入 | 部署 | 许可 |
 | --- | --- | --- | --- | --- | --- |
@@ -1811,6 +1867,7 @@
 | [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) | 32–1024 | 32K | 文本 | 开放权重 | Apache-2.0 |
 | [Qwen3-VL-Embedding-2B / 8B](https://huggingface.co/Qwen/Qwen3-VL-Embedding-8B) | 64–2048 / 4096 | 32K | 多模态 | 开放权重 | Apache-2.0 |
 | [Mistral Multimodal Embed (Clipstral)](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) | 1024 | — | 多模态 | 开放权重 | Apache-2.0 |
+| [Qwen3.7-Text-Embedding](https://docs.qwencloud.com/models/qwen3-7-text-embedding) | 256–2560 | — | 文本 | 云服务 | 供应商条款 |
 
 应按自己的检索评测选择维度、模态与分块长度。[Qwen3-VL-Reranker](https://huggingface.co/Qwen/Qwen3-VL-Reranker-8B) 用于召回后重排查询/文档对，不能替代向量索引。切换不兼容的向量空间时须重新编码已存文档。
 
@@ -1829,6 +1886,9 @@
 | [AWS Greenlight](https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents) | 在 Agent 框架外以自动推理强制执行策略 | AWS 预览（2026-12-01）；配合 Strands Box 使用 |
 | [AWS Continuum](https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents) | 供应链、MCP/技能、威胁与 Agent 治理 | AWS 托管安全套件（2026-12-01） |
 | [Devin Red Teaming](https://devin.ai/blog/red-teaming) | Agent 集群测试线上系统并提交修复 PR | 商业托管 GA 扩展（2026-12-07）；仅限授权目标 |
+| [Formal](https://www.formal.ai/) | 免凭据 VPC 反向代理与沙箱正向代理（DB/SSH/K8s/API/MCP） | 商业 SaaS/VPC（2026-12-08 A 轮 3,500 万美元） |
+| [Immuta Agentic Data Access](https://documentation.immuta.com/saas/agentic-access/introduction-1) | 面向 AI Agent/LLM 的临时委托授权与 MCP 服务 | 商业 SaaS 申请开通（2026-12-08） |
+| [AWS WAF AI Security](https://docs.aws.amazon.com/waf/latest/developerguide/waf-ai-security.html) | 检测 LLM、MCP 与 A2A 1.0 流量并联动 Bedrock Guardrails 的 WAF 规则组 | AWS GA（2026-11-23；CloudFront/ALB/API Gateway） |
 
 检测只是防御层，不能替代隔离边界，也不保证恶意指令无法执行。
 
@@ -1843,6 +1903,8 @@
 | [OSWorld](https://github.com/xlang-ai/OSWorld) | 计算机操作基准与执行环境 | 评估基础设施，非面向消费者的桌面智能体 |
 | [NeMo Agent Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | 智能体工作流分析、评估与集成 | 通用工具包，非桌面控制模型 |
 | [Screenpipe](https://github.com/screenpipe/screenpipe) | 本地屏幕录制与智能体上下文 | 录制与记忆层；需配置下游模型访问 |
+| [Open Vetta](https://github.com/openvetta/open-vetta) | 本地优先 Electron 桌面 + CLI + 插件/SSH/IM 智能体 | Apache-2.0（`lite` 源码本地运行；官方包可选 Vetta Serv） |
+| [LiveAgent](https://github.com/Stack-Cairn/LiveAgent) | 本地优先桌面 + WebUI 智能体，支持 Bash 与进程托管 | MIT（`v2.0.44`；MCP/Skills 与远程 Gateway） |
 
 ---
 
@@ -1864,7 +1926,7 @@
 
 ### 🇨🇳 中文大模型横向对比
 
-*已核验至 2026-12-08。此表比较功能与访问方式，不代表同条件中文基准排名；云端价格与区域条款取决于具体端点。*
+*已核验至 2026-12-09。此表比较功能与访问方式，不代表同条件中文基准排名；云端价格与区域条款取决于具体端点。*
 
 | 模型 | 供应商 | 任务 / 模态 | 权重可用性 | 许可 / 访问 |
 | --- | --- | --- | --- | --- |
@@ -1884,6 +1946,9 @@
 | [Seed 2.1](https://seed.bytedance.com/en/seed2_1) | ByteDance | 通用Agent/编程 | 云服务 | 供应商条款 |
 | [ERNIE 5.5 Flash Preview](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) | Baidu | 推理 / 编程 | ✅ | Apache-2.0 |
 | [ERNIE 5.1](https://ernie.baidu.com/blog/posts/ernie-5.1-0508-release/) | Baidu | 推理/生成 | 云服务 | 供应商条款 |
+| [Tencent Hy4](https://huggingface.co/tencent/Hy4) | Tencent | 多模态 / 推理（770B/49B，1M 上下文） | ✅ | Tencent Hy License |
+| [StepFun Step 5 Preview](https://huggingface.co/stepfun-ai/Step-5-Preview) | StepFun | 多模态 / 推理（604B，1M 上下文） | ✅ | StepFun 自定义许可 |
+| [InfiX-V1-base](https://huggingface.co/InfiX-ai/InfiX-V1-base) | InfiX | 纯文本基座检查点（209B/14B） | ✅ | MIT |
 | [Baichuan-M3-235B](https://huggingface.co/baichuan-inc/Baichuan-M3-235B) | Baichuan | 医疗领域文本 | ✅ | Apache-2.0 |
 
 ---
@@ -1963,7 +2028,7 @@
 → 将 **LangChain/Deep Agents**、限定权限的数据库连接器与沙箱代码执行组合；对照源数据核验生成的查询、计算和图表输入。
 
 **我想构建计算机操作或桌面自动化智能体**
-→ 可用 **Claude Computer Use** 配合应用提供的环境，或用 **UFO** 自动化 Windows；**Screenpipe** 提供录制上下文，不应视为完整桌面控制智能体。
+→ 可用 **Claude Computer Use** 配合应用提供的环境、用 **UFO** 自动化 Windows，或选用 **Open Vetta** / **PI-Desktop** 构建本地优先开源桌面工作流；**Screenpipe** 提供录制上下文，不应视为完整桌面控制智能体。
 
 **我想构建语音对话智能体**
 → 可用 **LiveKit Agents** 或 **Pipecat** 构建可编程语音流水线，并从音频模型表选择实时或 STT/LLM/TTS 模型；测量端到端延迟、打断处理和电话成本。
@@ -2026,7 +2091,7 @@
 → 按实际输出长度、缓存命中率和重试量评测 **GPT-6 Luna**、**Gemini 3.8 Flash**、**DeepSeek V4.1-Flash**。DeepSeek 的 **高峰**时段为UTC 01:00–04:00及06:00–10:00。
 
 **我需要中文 Agent**
-→ 可评测 **Qwen3.8**、**Kimi K3**、**DeepSeek V4**、**GLM-5.3 / GLM-5.3-Flash**、**Seed 2.1**，重点检查领域术语与工具schema。中文对比表已区分云服务、开放权重和自定义许可。
+→ 可评测 **Qwen3.8**、**Kimi K3**、**DeepSeek V4**、**GLM-5.3 / GLM-5.3-Flash**、**Seed 2.1**、**Tencent Hy4** 与 **StepFun Step 5 Preview**，重点检查领域术语与工具 schema。中文对比表已区分云服务、开放权重和自定义许可。
 
 **我的 GPU 显存约为16 GB**
 → 可从后端支持的 **Phi-4** 或 **Gemma 4 12B** 量化版本开始，再实测占用。35B MoE不能仅因激活3B就视为能放下，完整权重与KV缓存仍需存储。
@@ -2047,10 +2112,10 @@
 → 原生语音交互可评测 **GPT-Realtime-2.1**、**Gemini 4 Live**（2026-12-02 发布）或 **Gemini 3.1 Flash Live**。搭建流水线时，须分别选择STT（**Qwen3-ASR**、**Voxtral Realtime**、**Muse Voice Transcribe**）与TTS（**Qwen3-TTS**、**Kokoro**、**Eleven v3**）。
 
 **我需要图像生成或编辑**
-→ 用实际参考图与布局比较 **Nano Banana 3**、**gpt-image-2**、**Seedream 5.0 Pro**、**FLUX 3.1 / FLUX.2**。**Midjourney V8.2 Edit** 仍为 alpha；**Stable Diffusion 3.5** 的本地权重采用其社区许可。
+→ 用实际参考图与布局比较 **Nano Banana 3**、**GPT-Image-2.6**（替代已弃用的 `gpt-image-2`）、**Seedream 5.0 Pro**、**FLUX 3.1 / FLUX.2**。**Midjourney V8.2 Edit** 仍为 alpha；**Stable Diffusion 3.5** 的本地权重采用其社区许可。
 
 **我需要视频生成或编辑**
-→ 对话式编辑可从 **Gemini Omni 1.2 Flash**开始，帧控制/延长可评测 **Veo 3.1**，制作编辑可评测 **Runway Gen-4.5 / Aleph 2.0**。还可比较 **Seedance 2.5**、**MiniMax H3**、**LTX-2.5**，并区分原生片段与延长后的时间线。
+→ 对话式编辑可从 **Gemini Omni 1.2 Flash** 开始，帧控制/延长可评测 **Veo 3.1**，托管 45 秒参考视频可评测 **HappyWan**，制作编辑可评测 **Runway Gen-4.5 / Aleph 2.0**。还可比较 **Seedance 2.5**、**MiniMax H3**、**LTX-2.5**，并区分原生片段与延长后的时间线。
 
 **我需要MIT或Apache-2.0模型权重**
 → 可考虑 **Qwen3.8-27B**、**Gemma 4**、**Mistral Small 4**、**DeepSeek V4**、**GLM-5.3-Flash**和 **Inkling**。不能将其许可套用到条款不同的 **Qwen3.8-Flash-Next**、**GLM-5.3**、**Kimi K3**、**MiniMax M3**或 **Llama**。
@@ -2176,6 +2241,8 @@
 | 仅按价格选择快速模型 | 复杂且高风险的推理 | 通过任务评测及人工复核比较更强模型 | 厂商的档位名称不保证可靠性 |
 | 尚未发布的模型名称 | 生产依赖规划 | **你能获取权重或调用 API** 的模型 | 核实官方模型卡和实际访问权限 |
 | 单一排行榜分数 | 选择编程 Agent | 多个基准加**自有仓库评测** | 测试框架、任务分布和测试质量各不相同；[OpenRouter 2026 年度报告](https://openrouter.ai/state-of-ai/2026)（截至 2026-11-30）亦显示基准排名与真实 token 占比明显分化 |
+| 未打补丁的带浏览器 Agent 框架（如 Pydantic AI ≤2.79.0） | 打开不受信任或受攻击者影响的网页 | **Pydantic AI `v2.80.0+`** 配合网络层出站隔离 | 高危 [CVE-2026-148141](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) 允许 `PlaywrightBrowser`/`CDPBrowser` 借重定向、Worker 或 Speculation Rules 绕过出站策略访问回环/内网地址，网络层隔离仍不可省 |
+| SSD KV 缓存宣传降本幅度（如 MFlashKV「便宜 99.4%」） | 估算端到端推理总成本或通用本地部署 | **在目标硬件与推理栈上实测端到端成本** | 99.4% 仅比较每 GB NVMe SSD 与 HBM 存储介质单价；模型权重、实时计算与热缓存仍需 HBM，且强耦合企业级网卡与固态硬盘（[MFlashKV](https://github.com/MiniMax-AI/MFlashKV)） |
 
 ---
 
@@ -2479,6 +2546,7 @@
 | **2026-11-20** | [Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/) — Apache-2.0 笔记本级 26.4B/3.4B 循环 MoE Transformer。 | 发布 / 更新 |
 | **2026-11-20** | [Anthropic 完成纳斯达克 IPO](https://www.anthropic.com/news/ipo-close) — 以每股 $83.00 发行 11.27 亿股 A 类普通股（11 月 18 日定价）。 | 产业 |
 | **2026-11-21** | [FastMCP v4.2.4](https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.4) — 修复 OAuth 代理竞态：同一授权码或刷新令牌可能被并发兑换两次（GHSA-78c8-3jhx-5mg7）。 | 发布 / 更新 |
+| **2026-11-23** | [AWS WAF AI Security GA](https://docs.aws.amazon.com/waf/latest/developerguide/waf-ai-security.html)（`AWSManagedRulesAISecurityRuleSet`）与 [Claude Opus 4.5 弃用](https://platform.claude.com/docs/en/about-claude/model-deprecations)（计划 2027-01-22 退役）— WAF 检查 LLM、MCP 与 A2A 1.0 流量；Opus 4.5 进入弃用期。 | 安全 |
 | **2026-11-23** | [OpenAI Agents SDK v1.0.0-alpha.2](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2) — Agent 运行可在 Responses 或 Codex 上跨 worker 恢复会话与待批审批；新增工具执行钩子与可选的 Runner 文本脱敏。 | 发布 / 更新 |
 | **2026-11-24** | [OpenAI 医疗模型配置](https://developers.openai.com/api/docs/changelog) — Responses API 新增面向 GPT-6.2 Astra/Sol 与 GPT-6 Astra/6.1 Sol 的临床任务配置，网页搜索限定在专用医学来源索引；chat-latest 快照同步更新。 | 发布 / 更新 |
 | **2026-11-24** | [Skills over MCP 公测与 Tasks/Elicitation GA](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) 以及 [Sakana AI 应用研究实验室](https://sakana.ai/applied-research-lab/) — Anthropic 值 MCP 两周年推出经 MCP 交付可复用技能；Sakana 在东京设立应用研究实验室。 | 发布 / 更新 |
@@ -2486,21 +2554,31 @@
 | **2026-11-26** | [browser-use 1.0.9](https://github.com/browser-use/browser-use/releases/tag/1.0.9) — rotate_proxy() 可为云浏览器更换出口 IP 并保留标签页、Cookie 与登录状态；单国站点改用该国出口重试。 | 发布 / 更新 |
 | **2026-11-28** | [DeepSeek Harness dsh-v0.2.3-alpha.3](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3) — 预发布，新增实验性语音输入、朗读、Office 预览和 IM 插件。 | 发布 / 更新 |
 | **2026-11-30** | [Mistral Multimodal Embed (Clipstral)](https://mistral.ai/news/mistral-multimodal-embed/)、[Seed Audio 1.5](https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production)、[MolmoWeb2](https://huggingface.co/allenai/molmoweb2_9B) 与 [Amazon Chronos-3](https://huggingface.co/amazon/chronos-3-large)。 | 发布 / 更新 |
+| **2026-11-30** | [Claude Sonnet 4.5 退役与 Opus 4.8 Fast 模式移除](https://platform.claude.com/docs/en/release-notes/overview) — `claude-sonnet-4-5` 在 Anthropic 自营平台退役（合作云日期另定）；`claude-opus-4-8` 移除 `speed: "fast"`。 | 弃用 |
 | **2026-12-01** | [OpenAI Agents SDK v0.26.2](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2) — 稳定版；压缩包装器的存储应用上限时会清理会话窗口。 | 发布 / 更新 |
 | **2026-12-01** | [Gemini 4 Carbon $4/$20 与 Argon 弃用](https://aistudio.google.com/docs/changelog)（Argon 于 12 月 15 日转至 Carbon；2.5 Pro/Flash 开始自动转接）、[MedGemma 2 权重](https://huggingface.co/google/medgemma-2-26B-A4B-it)、[Amazon Bedrock 版 Claude Managed Agents（Beta）](https://platform.claude.com/docs/en/release-notes/overview)及 [gpt-live-1 弃用通知](https://developers.openai.com/api/docs/deprecations)（2027-06-01 下线）。 | 发布 / 更新 |
+| **2026-12-01** | [InfiX-V1-base](https://huggingface.co/InfiX-ai/InfiX-V1-base)（MIT 209B/14B 基座检查点）与 [RoboEscape](https://arxiv.org/abs/2612.02012)（Apache-2.0 100 关机器人密室逃脱评测）。 | 发布 / 更新 |
 | **2026-12-01** | AWS re:Invent 2026 发布潮：[Amazon Ergo](https://www.aboutamazon.com/amazon-ergo)（1.1T/55B 开放权重 MoE，Bedrock $1/$3）、[AWS Greenlight 预览](https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents)、[Strands Box](https://github.com/strands-agents/box)、[AWS Continuum](https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents)、[AWS Context GA](https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation) 与 [Bedrock Gateway 智能路由](https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs)；同日发布 [百度 Unlimited SVG](https://github.com/baidu/Unlimited-SVG) 与 [MSRA Freehand](https://github.com/microsoft/FreeHand)。 | 发布 / 更新 |
 | **2026-12-02** | [Gemini 4 Live / Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) — AI Studio 与 Gemini Live API 中的语音到语音，以及 70+ 语言实时翻译。 | 发布 / 更新 |
+| **2026-12-02** | [OpenAI Go SDK v4.0.0](https://github.com/openai/openai-go/releases/tag/v4.0.0)、[Codex 移出 GPT-5.6 Sol/Terra 选择器](https://developers.openai.com/codex/models.md)（2026-12-23 自动切换；非 API 关停）与 [EmbodiVerse](https://arxiv.org/abs/2612.04362)（1,000 任务 / 143 本体基准，学术专用许可）。 | 发布 / 更新 |
 | **2026-12-02** | [Molmo3-8B](https://allenai.org/blog/molmo3)、[browser-use 1.0.11](https://github.com/browser-use/browser-use/releases/tag/1.0.11) 与 [AWS AI Factories 本地部署 Claude/OpenAI](https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/) — Ai2 开源 3D/具身视觉语言模型、Browser Use 1.x CLI/MCP 更新，以及 Bedrock 本地数据中心前沿推理。 | 发布 / 更新 |
 | **2026-12-03** | [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)、[MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) 与 [Sarashina3.2v nano thinking](https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347) — 开放权重 MoE（35B/3B 与端侧 15B/2.5B）以及 SB Intuitions 日语多模态思考模型。 | 发布 / 更新 |
+| **2026-12-03** | [Hy-Embodied-Apexio-1.0](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) — 腾讯分层具身架构，Apache-2.0 代码/PerAction 权重与混合许可检查点。 | 发布 / 更新 |
 | **2026-12-03** | [FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1)、[Gemini Omni 1.2 Flash](https://aistudio.google.com/docs/omni)、[Gemini 对话中系统指令](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)、[17 个新增 Copilot MCP 连接器](https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/)与 [Anthropic Terraform Provider（Beta）](https://platform.claude.com/docs/en/release-notes/overview)。 | 发布 / 更新 |
 | **2026-12-04** | [FastMCP v4.2.7](https://github.com/PrefectHQ/fastmcp/releases/tag/v4.2.7)、[MCP C# SDK v2.4.1](https://github.com/modelcontextprotocol/csharp-sdk/releases/tag/v2.4.1) 与 [OpenAI Agents SDK v1.0.0-alpha.4](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4) — 事件流、.NET MCP 更新以及 JSON Schema 答案校验。 | 发布 / 更新 |
+| **2026-12-04** | [Ash (Multiverse Computing)](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — CompactifAI 压缩的 1.51B/1.46B 机器人权重（营收分级商业许可，仿真基准）。 | 发布 / 更新 |
 | **2026-12-04** | [MiniMax M4](https://www.minimax.io/blog/m4)、[Xing4.1-Preview](https://huggingface.co/XingChen-AGI/Xing4.1-Preview)、[Cohere Transcribe 2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0)、[Microsoft Sico / Sico-GUI](https://github.com/microsoft/Sico)、[FLUNG 8B](https://huggingface.co/black-forest-labs/flung-8b) 与 [Gemini 4 SSD 隐式缓存](https://aistudio.google.com/docs/changelog)。 | 发布 / 更新 |
 | **2026-12-05** | [DSH Quickfind v0.5.2](https://github.com/Herdeny/dsh-quickfind/releases/tag/v0.5.2) — DeepSeek Harness 的 MIT 本机聊天搜索插件。此处标为未验证：审阅时 1 star。 | 发布 / 更新 |
 | **2026-12-05** | [Anthropic–OpenAI 密码学联合声明](https://www.anthropic.com/news/joint-statement-cryptography) 与 [MCP Reference Servers v2.7.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0) — 前沿实验室披露非 PQC 密码学弱点（继 12 月 2 日 PQC 声明之后）；MCP 参考服务器修复 32 项安全公告（5 项严重）。 | 安全 |
+| **2026-12-06** | [OpenAI Java SDK v5.0.0](https://github.com/openai/openai-java/releases/tag/v5.0.0) — 破坏性主版本，要求 Kotlin 2.3+ 并移除已退役 Assistants/Threads/Videos/Evals 绑定。 | 发布 / 更新 |
+| **2026-12-07** | [MiniMax MFlashKV](https://github.com/MiniMax-AI/MFlashKV)（MIT SSD KV 缓存引擎）与 [HappyWan](https://docs.qwencloud.com/models/happywan) 登陆 QwenCloud API。 | 发布 / 更新 |
 | **2026-12-07** | [Cursor / Grok Build 多人协作 @Build Agent](https://cursor.com/changelog)、[Claude Code v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339)、[Gemini CLI v0.72.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1) 与 [OpenAI Agents SDK v1.0.0-alpha.5](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5)。 | 发布 / 更新 |
 | **2026-12-07** | [GitHub Copilot Fusion GA](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)、[Devin Red Teaming GA](https://devin.ai/blog/red-teaming)、[Interoperable Context 倡议](https://interoperable-context.org/letter)（OpenAI、Microsoft、NVIDIA、Notion）与 [DejaVuBench 预印本](https://arxiv.org/abs/2612.10884)。 | 发布 / 更新 |
 | **2026-12-08** | [Hermes Agent v1.0.0](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0)、[OpenClaw v2026.12.5](https://github.com/openclaw/openclaw/releases/tag/v2026.12.5)、[OpenHands v1.51.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0)、[OpenCode v2.4.6](https://github.com/anomalyco/opencode/releases/tag/v2.4.6)、[MCP TypeScript SDK v2.5.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0) 及 [Claude Sonnet 4.6 退出消费端模型选择器](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector)（紧接 [OpenAI 12 月 11 日 gpt-5/o3 API 下线](https://developers.openai.com/api/docs/deprecations)）。 | 发布 / 更新 |
 | **2026-12-08** | [Nano Banana 3 GA](https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3)（$0.0336/1K–$0.3402/8K）、[Claude 密码分析护栏](https://claude.com/changelog/cyber-safeguards-cryptanalysis)、[OpenRouter State of AI 2026](https://openrouter.ai/state-of-ai/2026)、[Niantic Spatial Vega](https://www.nianticspatial.com/blog/vega)、[NeurIPS 2026 最佳论文 Nemotron-Cascade](https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/)、[Microsoft Agent Framework Python 1.27.0](https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0) 与 [.NET A2A RC](https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate/)、[A2A Python SDK v1.4.1](https://github.com/a2aproject/a2a-python/releases/tag/v1.4.1)、[Claude Tag in Slack GA](https://claude.com/changelog/claude-tag-in-slack-is-generally-available)、[ChatGPT dots 邮件](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)与 [PLaMo 3 Translate 8B API](https://www.preferred.jp/ja/news/1858)。 | 发布 / 更新 |
+| **2026-12-08** | [Meta Muse Ember 1.1](https://dev.meta.ai/docs/muse-ember)（Meta API GA，12/8–12/15 免费，标准价 $0.07/$0.35；[Google Cloud](https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes) 预览）、[Workload Authorization Grant (WAG)](https://claude.com/resources/articles/workload-authorization-grant) 与 [Claude 集中管理 GA](https://platform.claude.com/docs/en/release-notes/overview)、[Canva Cora](https://www.canva.com/newsroom/news/cora-ai-creative-partner/)、[Claude 中的 QuickBooks](https://investors.intuit.com/news-events/press-releases/detail/1336/intuit-and-anthropic-announce-quickbooks-in-claude-frontier-ai-meets-the-trusted-financial-platform-behind-millions-of-businesses)、[Formal](https://www.formal.ai/)（A 轮 3,500 万美元）与 [Immuta Agentic Data Access](https://documentation.immuta.com/saas/agentic-access/introduction-1)。 | 发布 / 更新 |
+| **2026-12-08** | [Spirit v1.8](https://github.com/Spirit-AI-Tech/spirit-v1.8)、[HABIT](https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/)（NeurIPS 2026 亚军）、[Kaggle BenchCAD 2.1 Core](https://benchcad.com/blog/benchcad-2-1.html)、[Qwen-Audio-3.1 / Qwen-Image-3.0-Pro / Qwen3.7-Text-Embedding](https://docs.qwencloud.com/changelog/models)、[Lyria RealTime 弃用](https://ai.google.dev/gemini-api/docs/changelog)（2026-12-15 关闭）、[Claude Code v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)、[Gemini CLI v0.73.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0)、[LangGraph 1.3.0](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0)（停止支持 Python 3.10）、[CrewAI 1.15.51](https://github.com/crewAIInc/crewAI/releases/tag/1.15.51)、[Agno v3.3.2](https://github.com/agno-agi/agno/releases/tag/v3.3.2) 与 [Browser Use 1.0.12](https://github.com/browser-use/browser-use/releases/tag/1.0.12)。 | 发布 / 更新 |
+| **2026-12-09** | [Pydantic AI v2.80.0](https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0)（修复含高危 `CVE-2026-148141` 在内的 4 项安全公告）、[Codex CLI rust-v0.175.0](https://github.com/openai/codex/releases/tag/rust-v0.175.0)、[OpenCode v2.5.0](https://github.com/anomalyco/opencode/releases/tag/v2.5.0)、[OpenClaw v2026.12.6](https://github.com/openclaw/openclaw/releases/tag/v2026.12.6)、[OpenAI Agents SDK v1.0.0-alpha.6](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6)、[Sakana AI AutoSim](https://pub.sakana.ai/autosim/) 与 [Open Vetta v0.6.46](https://github.com/openvetta/open-vetta/releases/tag/v0.6.46)。 | 发布 / 更新 |
 | **2026-12-14（计划）** | [GitHub Copilot 弃用 6 款模型](https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/) — Claude Fable 5、Haiku 4.5（年付个人订阅除外）、Gemini 3.8 Flash、Gemini 4 Argon、Grok 4.6 与 Kimi K3 退出 Copilot 全系体验。 | 弃用 |
 | **2026-05** | [LangGraph v1.2](https://docs.langchain.com/oss/python/releases/changelog) — LangGraph 在发布历史中记录运行时和检查点改进。 | 历史 |
 | **2026-05** | [Grok 4.3 on Microsoft Foundry](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-grok-4-3-on-microsoft-foundry-latest-generation-agentic-capabilities/4517096) — Microsoft 发布 Grok 4.3 在 Foundry 上的提供公告。 | 历史 |
@@ -2523,4 +2601,4 @@ MIT © [Zijian Ni](https://github.com/Zijian-Ni)
 
 ---
 
-*最后更新：2026年12月8日。Made with ❤️ by [Zijian Ni](https://github.com/Zijian-Ni)。中文版本与英文版保持同步，发现不一致以英文为准。*
+*最后更新：2026年12月9日。Made with ❤️ by [Zijian Ni](https://github.com/Zijian-Ni)。中文版本与英文版保持同步，发现不一致以英文为准。*
