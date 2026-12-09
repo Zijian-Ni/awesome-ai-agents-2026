@@ -22,6 +22,7 @@ import threading
 from pathlib import Path
 
 PHONE = {"width": 380, "height": 760}
+NARROW = {"width": 320, "height": 800}
 DESKTOP = {"width": 1440, "height": 900}
 
 
@@ -66,13 +67,14 @@ class Smoke:
 
     def page(self, path: str, viewport: dict, dark: bool = False):
         ctx = self.browser.new_context(viewport=viewport, color_scheme="dark" if dark else "light",
-                                       is_mobile=viewport is PHONE, has_touch=viewport is PHONE)
+                                       is_mobile=viewport["width"] <= 380, has_touch=viewport["width"] <= 380)
         # live GitHub calls are decoration; keep the test hermetic
-        ctx.route("https://api.github.com/**", lambda r: r.fulfill(status=503, body=""))
+        ctx.route("https://api.github.com/**", lambda r: r.fulfill(json={}))
         ctx.route("https://fonts.googleapis.com/**", lambda r: r.fulfill(status=200, body="", content_type="text/css"))
         page = ctx.new_page()
         errors: list[str] = []
         page.on("pageerror", lambda e: errors.append(str(e)))
+        page.on("console", lambda msg: errors.append(msg.text) if msg.type == "error" else None)
         page.goto(self.root + path, wait_until="load")
         page.wait_for_timeout(250)
         return ctx, page, errors
@@ -103,6 +105,16 @@ class Smoke:
             with self.scenario(path, PHONE) as (page, errors):
                 self.no_overflow(f"phone {path}", page)
                 self.check(f"phone {path}: no JS errors", not errors, "; ".join(errors))
+
+        for path in ("en/", "ja/about/"):
+            with self.scenario(path, NARROW) as (page, _):
+                self.no_overflow(f"320px {path}", page)
+                self.check(f"320px {path}: legend fits its container", page.locator(".legend").evaluate(
+                    "e => e.scrollWidth <= e.clientWidth"))
+
+        with self.scenario("ja/", {"width": 561, "height": 800}) as (page, _):
+            self.check("Japanese masthead: tools fit when the brand name reappears",
+                       page.locator(".mast-tools").evaluate("e => e.getBoundingClientRect().right <= innerWidth"))
 
         # mobile menu: opens above content, closes on outside tap and Escape
         for home, dark in (("zh/", False), ("en/", True), ("ja/", False)):
@@ -186,7 +198,7 @@ class Smoke:
             self.check("filter: shows exactly the tagged entries", shown == tagged and shown > 0, f"{shown} vs {tagged}")
 
         # compare: up to five rows -> side-by-side sheet inside the viewport; a sixth is refused
-        for vp, label in ((PHONE, "phone"), (DESKTOP, "desktop")):
+        for vp, label in ((NARROW, "320px"), (DESKTOP, "desktop")):
             with self.scenario("en/compare/", vp) as (page, _):
                 boxes = page.locator("table.cmp").first.locator("input[type=checkbox]")
                 n = min(6, boxes.count())
@@ -204,12 +216,35 @@ class Smoke:
                 self.check(f"compare {label}: one column per item", cols == tray, f"{cols} vs {tray}")
                 sheet = page.locator("[data-cmp-sheet]").bounding_box()
                 self.check(f"compare {label}: sheet inside viewport", bool(sheet and sheet["x"] >= 0 and sheet["x"] + sheet["width"] <= vp["width"]), str(sheet))
+                self.check(f"compare {label}: labels stay in view at the last column", page.locator(".cx-wrap").evaluate(
+                    """e => { e.scrollLeft = e.scrollWidth;
+                        return Math.abs(e.querySelector('.corner').getBoundingClientRect().left - e.getBoundingClientRect().left) < 2; }"""))
                 before = page.evaluate("[...document.querySelectorAll('table.cx tbody tr')].filter(r => r.offsetParent).length")
                 page.check("[data-cmp-only]")
                 after = page.evaluate("[...document.querySelectorAll('table.cx tbody tr')].filter(r => r.offsetParent).length")
                 self.check(f"compare {label}: 'only differences' hides rows", 0 < after <= before, f"{before} -> {after}")
                 page.locator("table.cx [data-cmp-rm]").first.click()
                 self.check(f"compare {label}: remove from sheet", page.locator("table.cx thead th").count() == tray - 1)
+                self.check(f"compare {label}: removing a column keeps the filter and keyboard position",
+                           page.is_checked("[data-cmp-only]") and page.evaluate("document.activeElement.matches('.cx [data-cmp-rm]')"))
+                page.keyboard.press("Escape")
+                self.check(f"compare {label}: Escape closes sheet", not page.is_visible("[data-cmp-sheet]"))
+
+        with self.scenario("en/", NARROW, True) as (page, _):
+            page.keyboard.press("/")
+            page.fill("[data-pal-input]", "a" * 180)
+            page.wait_for_selector(".pal-empty")
+            help_btn = page.locator("[data-pal-help]")
+            self.check("palette: long query keeps help on screen", help_btn.evaluate(
+                "e => e.getBoundingClientRect().right <= document.documentElement.clientWidth"))
+            help_btn.click()
+            example = page.locator(".pal-help dt button").first
+            example.focus()
+            page.keyboard.press("Enter")
+            self.check("palette: keyboard activates syntax example",
+                       bool(page.input_value("[data-pal-input]")) and not page.is_visible("[data-pal-help-body]"))
+            page.click("[data-pal-close]")
+            self.check("palette: touch close", not page.is_visible("[data-palette]"))
 
         # the tray follows the reader: add from a chapter's drawer, still there on another page
         with self.scenario("en/c/coding-agents/", PHONE) as (page, errors):
@@ -264,6 +299,13 @@ class Smoke:
             self.check("chapter sort: most stars first", st == sorted(st, reverse=True), str(st[:8]))
         for path in ("en/decide/", "zh/timeline/", "ja/changelog/"):
             with self.scenario(path, PHONE) as (page, errors):
+                if path == "en/decide/":
+                    page.locator(".sg-chips a").last.click()
+                    page.wait_for_function("""() => location.hash &&
+                        document.getElementById(location.hash.slice(1)).getBoundingClientRect().top < innerHeight / 2""")
+                    self.check("decision desk: group heading clears the sticky filter", page.evaluate(
+                        """() => document.getElementById(location.hash.slice(1)).getBoundingClientRect().top >=
+                            document.querySelector('.scen-filter').getBoundingClientRect().bottom"""))
                 page.fill("input[data-find]", "zzzzqqqq")
                 page.wait_for_timeout(250)
                 sel = page.get_attribute("input[data-find]", "data-find")

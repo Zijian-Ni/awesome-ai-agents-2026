@@ -22,6 +22,9 @@
   function stripTags(h) { return String(h || "").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'"); }
   function toast(html, ms) {
     var el = $("[data-toast]"); if (!el) return;
+    // Keep feedback in the top layer when the action came from a modal.
+    var host = document.activeElement.closest("dialog[open]") || body;
+    if (el.parentNode !== host) host.appendChild(el);
     el.innerHTML = html; el.hidden = false;
     clearTimeout(toast._t);
     if (ms) toast._t = setTimeout(function () { el.hidden = true; }, ms);
@@ -392,7 +395,10 @@
     else if (b.dataset.step) step(+b.dataset.step);
     else if (b.hasAttribute("data-copy-link")) copy(location.origin + BASE + LANG + "/" + (current.num ? "c/" + current.chId + "/" : "timeline/") + "?item=" + current.id + "#" + current.id);
     else if (b.hasAttribute("data-copy-md")) copy("- [" + current.name + "](" + current.url + ") - " + current.plain);
-    else if (b.hasAttribute("data-cmp-add")) toggleTray({ k: "e:" + current.id, eid: current.id });
+    else if (b.hasAttribute("data-cmp-add")) {
+      trayOrigin = lastFocus;
+      toggleTray({ k: "e:" + current.id, eid: current.id });
+    }
     else if (b.tagName === "A" && b.getAttribute("href").indexOf(BASE + LANG + "/decide/") === 0 && body.dataset.page === "decide") {
       closeDrawer();
     }
@@ -442,7 +448,7 @@
   function closePalette() { if (pal && pal.open) pal.close(); }
   function setHelp(open) { if (!pHelp) return; pHelp.hidden = !open; pHelpBtn.setAttribute("aria-expanded", open ? "true" : "false"); }
   if (pal) {
-    pal.addEventListener("click", function (ev) { if (ev.target === pal) closePalette(); });
+    pal.addEventListener("click", function (ev) { if (ev.target === pal || ev.target.closest("[data-pal-close]")) closePalette(); });
     pIn.addEventListener("compositionstart", function () { composing = true; });
     pIn.addEventListener("compositionend", function () { composing = false; search(); });
     pIn.addEventListener("input", function () { if (!composing) search(); });
@@ -465,7 +471,7 @@
     });
     if (pHelpBtn) pHelpBtn.addEventListener("click", function () { setHelp(pHelp.hidden); });
     if (pHelp) pHelp.addEventListener("click", function (ev) {
-      var c = ev.target.closest("code"); if (!c) return;
+      var c = ev.target.closest("button"); if (!c) return;
       pIn.value = c.textContent.split(/\s{2,}| · /)[0]; setHelp(false); search(); pIn.focus();
     });
   }
@@ -753,10 +759,15 @@
   /* ---------------- compare tray (up to five, any page) ----------------
      An item is a catalogue entry ("e:<id>") or a table row without an entry ("t:<table>:<row>").
      The sheet shows the overview, GitHub data and every comparison table the items appear in. */
-  var MAXC = 5, bar = $("[data-cmp-bar]"), cmpSheet = $("[data-cmp-sheet]"), tray = [];
+  var MAXC = 5, bar = $("[data-cmp-bar]"), cmpSheet = $("[data-cmp-sheet]"), tray = [], trayOrigin = null;
   try { tray = JSON.parse(store.get("almanac-cmp") || "[]").filter(function (x) { return x && x.k; }).slice(0, MAXC); } catch (_) { tray = []; }
   function inTray(k) { return tray.some(function (x) { return x.k === k; }); }
   function saveTray() { store.set("almanac-cmp", JSON.stringify(tray)); syncTray(); }
+  function restoreTrayFocus() {
+    var target = $("[data-cmp-rm]", bar);
+    if (!target && trayOrigin && trayOrigin !== body && trayOrigin.getClientRects().length) target = trayOrigin;
+    (target || $(".mast [data-search]")).focus();
+  }
   function toggleTray(item, force) {
     var has = inTray(item.k);
     if (has && force !== true) tray = tray.filter(function (x) { return x.k !== item.k; });
@@ -803,7 +814,7 @@
     if (e) (d.rowsByEid[e.id] || []).forEach(function (p) { if (!(p[0] in rows)) rows[p[0]] = p[1]; });
     return { x: x, e: e, rows: rows, name: itemName(x, d) };
   }
-  function sheetHtml(d) {
+  function sheetHtml(d, highlight, onlyDiff) {
     var it = tray.map(function (x) { return resolve(x, d); }), n = it.length, groups = [];
     var row = function (label, vals) {
       var txt = vals.map(function (v) { return v == null || v === "" ? "" : norm(stripTags(String(v))).replace(/\s+/g, " ").trim(); });
@@ -855,33 +866,55 @@
         '<button type="button" class="mini" data-cmp-rm="' + esc(i.x.k) + '" aria-label="' + esc(T.cmp_remove + ": " + i.name) + '">' + esc(T.cmp_remove) + "</button></div></th>";
     }).join("");
     return '<div class="sheet-head"><h2 id="cmp-title">' + esc(T.compare_title) + " · " + n + "/" + MAXC + "</h2>" +
-      '<div class="sheet-tools"><label class="tgl"><input type="checkbox" data-cmp-hl checked> ' + esc(T.cmp_highlight) + "</label>" +
-      '<label class="tgl"><input type="checkbox" data-cmp-only> ' + esc(T.cmp_only_diff) + "</label>" +
+      '<div class="sheet-tools"><label class="tgl"><input type="checkbox" data-cmp-hl' + (highlight ? " checked" : "") + '> ' + esc(T.cmp_highlight) + "</label>" +
+      '<label class="tgl"><input type="checkbox" data-cmp-only' + (onlyDiff ? " checked" : "") + '> ' + esc(T.cmp_only_diff) + "</label>" +
       '<button type="button" class="btn ghost" data-cmp-link>' + esc(T.copy_link) + "</button>" +
       '<button class="icon-btn" type="button" data-sheet-close aria-label="' + esc(T.close) + '"><svg viewBox="0 0 20 20"><path d="M5 5l10 10M15 5 5 15"/></svg></button></div></div>' +
       (n < 2 ? '<p class="fine cx-need">' + esc(T.compare_need) + "</p>" : "") +
-      '<div class="cx-wrap"><table class="cx hl" style="--n:' + n + '"><thead><tr><td class="corner"></td>' + heads + "</tr></thead><tbody>" + groups.join("") + "</tbody></table></div>";
+      '<div class="cx-wrap"><table class="cx' + (highlight ? " hl" : "") + (onlyDiff ? " only-diff" : "") + '" style="--n:' + n + '"><thead><tr><td class="corner"></td>' + heads + "</tr></thead><tbody>" + groups.join("") + "</tbody></table></div>";
   }
-  function openSheet() {
+  function openSheet(focusColumn) {
     if (!cmpSheet || !tray.length) return;
     loadData().then(function (d) {
-      $("[data-cmp-body]", cmpSheet).innerHTML = sheetHtml(d);
+      var highlight = !cmpSheet.open || $("[data-cmp-hl]", cmpSheet).checked;
+      var onlyDiff = cmpSheet.open && $("[data-cmp-only]", cmpSheet).checked;
+      $("[data-cmp-body]", cmpSheet).innerHTML = sheetHtml(d, highlight, onlyDiff);
       if (!cmpSheet.open) cmpSheet.showModal();
+      else if (focusColumn != null) {
+        var buttons = $$("[data-cmp-rm]", cmpSheet);
+        buttons[Math.min(focusColumn, buttons.length - 1)].focus();
+      }
     }, function () {});
   }
   if (bar) {
+    if ("ResizeObserver" in window) new ResizeObserver(function () {
+      document.documentElement.style.setProperty("--tray-h", bar.offsetHeight + "px");
+    }).observe(bar);
     bar.addEventListener("click", function (ev) {
       var rm = ev.target.closest("[data-cmp-rm]");
-      if (rm) toggleTray({ k: rm.dataset.cmpRm }, false);
-      else if (ev.target.closest("[data-cmp-go]")) openSheet();
-      else if (ev.target.closest("[data-cmp-clear]")) { tray = []; saveTray(); }
+      if (rm) {
+        var index = $$("[data-cmp-rm]", bar).indexOf(rm);
+        toggleTray({ k: rm.dataset.cmpRm }, false);
+        var remaining = $$("[data-cmp-rm]", bar);
+        if (remaining.length) remaining[Math.min(index, remaining.length - 1)].focus();
+        else restoreTrayFocus();
+      } else if (ev.target.closest("[data-cmp-go]")) openSheet();
+      else if (ev.target.closest("[data-cmp-clear]")) { tray = []; saveTray(); restoreTrayFocus(); }
     });
   }
   if (cmpSheet) {
+    cmpSheet.addEventListener("close", function () {
+      if (document.activeElement === body) restoreTrayFocus();
+    });
     cmpSheet.addEventListener("click", function (ev) {
       if (ev.target === cmpSheet || ev.target.closest("[data-sheet-close]")) { cmpSheet.close(); return; }
       var rm = ev.target.closest("[data-cmp-rm]");
-      if (rm) { toggleTray({ k: rm.dataset.cmpRm }, false); if (tray.length) openSheet(); else cmpSheet.close(); return; }
+      if (rm) {
+        var column = $$("[data-cmp-rm]", cmpSheet).indexOf(rm);
+        toggleTray({ k: rm.dataset.cmpRm }, false);
+        if (tray.length) openSheet(column); else cmpSheet.close();
+        return;
+      }
       if (ev.target.closest("[data-cmp-link]")) copy(location.origin + BASE + LANG + "/compare/?cmp=" + encodeURIComponent(tray.map(function (x) { return x.k; }).join(",")));
     });
     cmpSheet.addEventListener("change", function (ev) {
@@ -892,6 +925,7 @@
   }
   document.addEventListener("change", function (ev) {
     if (!ev.target.matches("table.cmp input[type=checkbox]")) return;
+    trayOrigin = ev.target;
     var tr = ev.target.closest("tr"), item = rowItem(tr);
     if (!toggleTray(item, ev.target.checked)) ev.target.checked = false;
   });

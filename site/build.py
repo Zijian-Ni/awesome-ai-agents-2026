@@ -389,7 +389,7 @@ class Site:
             eid = self.entry_for(lang, row[0]) if selectable and row else ""
             h.append(f'<tr data-row="{r}"{f" data-eid={eid!r}" if eid else ""}>')
             if selectable:
-                h.append(f'<td class="pick"><input type="checkbox" aria-label="{e(plain(row[0]))}" value="{r}"></td>')
+                h.append(f'<td class="pick"><label><input type="checkbox" aria-label="{e(plain(row[0]))}" value="{r}"></label></td>')
             for i, c in enumerate(row):
                 cell = self._xref(lang, inline(c, link))
                 tag = "th scope=\"row\"" if i == 0 else "td"
@@ -553,12 +553,12 @@ class Site:
       <input type="search" data-pal-input autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false"
         aria-label="{e(t['search_hint'])}"
         aria-controls="pal-list" aria-autocomplete="list" placeholder="{e(t['search_placeholder'].format(n=self.n_listings()))}">
-      <kbd>Esc</kbd>
+      <button type="button" class="icon-btn" data-pal-close aria-label="{e(t['close'])}" title="{e(t['close'])} (Esc)"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15"/></svg></button>
     </div>
     <div class="pal-tabs" role="tablist" data-pal-tabs></div>
     <p class="pal-meta"><span data-pal-meta aria-live="polite">{e(t['search_tips'])}</span>
       <button type="button" class="pal-help-btn" data-pal-help aria-expanded="false">?<span class="vh"> {e(t['search_help'])}</span></button></p>
-    <div class="pal-help" data-pal-help-body hidden><h3>{e(t['search_help'])}</h3><dl>{"".join(f"<div><dt><code>{e(a)}</code></dt><dd>{e(b)}</dd></div>" for a, b in t['help_rows'])}</dl></div>
+    <div class="pal-help" data-pal-help-body hidden><h3>{e(t['search_help'])}</h3><dl>{"".join(f"<div><dt><button type='button'><code>{e(a)}</code></button></dt><dd>{e(b)}</dd></div>" for a, b in t['help_rows'])}</dl></div>
     <ul class="pal-list" id="pal-list" role="listbox" data-pal-list></ul>
   </div>
 </dialog>
@@ -810,7 +810,7 @@ class Site:
 </header>
 <div class="toolbar" data-toolbar>
   <div class="filter-row"><input type="search" class="find" data-find=".entry" data-find-group=".part" placeholder="{e(t['filter_chapter'].format(n=len(ents)))}" aria-label="{e(t['filter_chapter'].format(n=len(ents)))}"><span class="find-n" data-find-count aria-live="polite"></span>
-  <label class="sort"><span>{e(t['sort'])}</span><select data-sort-entries><option value="">{e(t['sort_default'])}</option><option value="new">{e(t['sort_new'])}</option><option value="stars">{e(t['sort_stars'])}</option><option value="name">{e(t['sort_name'])}</option></select></label></div>
+  <label class="sort"><span>{e(t['sort'])}</span><select data-sort-entries aria-label="{e(t['sort'])}"><option value="">{e(t['sort_default'])}</option><option value="new">{e(t['sort_new'])}</option><option value="stars">{e(t['sort_stars'])}</option><option value="name">{e(t['sort_name'])}</option></select></label></div>
   <div class="chips" role="group" aria-label="{e(t['filter_by_status'])}">{chips}</div>
   <div class="view" role="group" aria-label="View">
     <button type="button" data-view="ledger" aria-pressed="true">{e(t['view_compact'])}</button>
