@@ -94,8 +94,8 @@
 | [🇨🇳 中国 AI 生态](#-中国-ai-生态) | 中国团队的主要项目 | 40+ |
 | [📝 横向对比表](#-横向对比表) | 横向对比表 | — |
 | [🗺️ 场景指南 — 我应该用什么…](#️-场景指南--我应该用什么) | 场景到工具的精选映射 | 58 |
-| [📋 技术栈食谱 — 精选工具组合](#-技术栈食谱--精选工具组合) | 精选的多工具组合 | 8 |
-| [⚠️ 反推荐 — 不应该用在哪里…](#️-反推荐--不应该用在哪里) | 不该用什么，以及为什么 | 19 |
+| [📋 技术栈食谱 — 精选工具组合](#-技术栈食谱--精选工具组合) | 精选的多工具组合 | 23 |
+| [⚠️ 反推荐 — 不应该用在哪里…](#️-反推荐--不应该用在哪里) | 不该用什么，以及为什么 | 39 |
 
 ---
 
@@ -2596,18 +2596,33 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 
 ## 📋 技术栈食谱 — 精选工具组合
 
-*以下八种配置是实施起点；实际集成、许可证、数据流与运行质量需按部署方式验证。*
+*以下二十三种配置是实施起点；实际集成、许可证、数据流与运行质量需按部署方式验证。*
 
 | # | 配方名 | 技术栈 | 适合对象 |
 |---|------------|-------|----------|
-| 1 | **轻量编程 Agent** | Claude Code + E2B + Langfuse | 编程工作流，独立配置沙箱与追踪 |
-| 2 | **本地模型 SWE Agent** | OpenHands + Ollama + Qwen3.8-27B + Qdrant | 配置各服务端点后的本地模型编程 |
-| 3 | **企业级 RAG** | LlamaIndex + Qdrant + Qwen3-Embedding-8B + Langfuse + Claude Sonnet 5.5 | 内部文档检索与评估 |
-| 4 | **语音助手流水线** | LiveKit + Whisper (STT) + Claude Sonnet 5.5 + ElevenLabs v3 (TTS) | 自定义语音流水线，需测量端到端延迟 |
-| 5 | **浏览器自动化** | Browser Use + Stagehand + Claude Sonnet 5.5 + Langfuse | 配置重试与结果校验的浏览器任务 |
-| 6 | **本地隐私栈** | Ollama + Qwen3.8-27B + Open WebUI + Qdrant + n8n | 关闭远程连接器与遥测后的本地服务 |
-| 7 | **TypeScript Agent** | Mastra + Vercel AI SDK + Gemini 3.8 Flash + Qdrant + Langfuse | TypeScript 应用起点 |
-| 8 | **国内市场栈** | Qwen3.8 API + RAGFlow + Milvus + Langfuse | 中国区端点，需核查服务条款与数据流 |
+| 1 | **轻量编程 Agent** | Claude Code + E2B + Langfuse | 带隔离沙箱与追踪复核的专注编程循环 |
+| 2 | **本地模型 SWE Agent** | OpenHands + Ollama + Qwen4-35B-A3B + Qdrant | 代码与提示词必须留在本地硬件时的仓库任务 |
+| 3 | **企业级 RAG** | LlamaIndex + Qdrant + Qwen3-Embedding-8B + Langfuse + Claude Sonnet 5.5 | 内部文档检索，并分别评估检索与回答 |
+| 4 | **语音助手流水线** | LiveKit Agents + Deepgram Nova-3 + Claude Sonnet 5.5 + ElevenLabs Eleven v4 | 自定义 STT → LLM → TTS 助手，每一跳都可控 |
+| 5 | **浏览器自动化** | Browser Use + Stagehand + Claude Sonnet 5.5 + Langfuse | 带显式重试、校验与追踪的浏览器任务 |
+| 6 | **本地隐私栈** | Ollama + Qwen4-35B-A3B + Open WebUI + Qdrant + n8n | 关闭远程连接器与遥测后的离线可用助手 |
+| 7 | **TypeScript Agent** | Mastra + Vercel AI SDK + Gemini 4 Hydrogen + Qdrant + Langfuse | 采用快速低价模型档的 TypeScript 优先 Agent |
+| 8 | **国内市场栈** | Qwen4-Max API + RAGFlow + Milvus 3.0 + Langfuse | 中国区端点上的国产模型与检索栈 |
+| 9 | **自托管个人助手** | Hermes Agent + vLLM + Qwen4-35B-A3B + Mem0 | 具备持久记忆与本地推理的私有常驻助手 |
+| 10 | **文档密集型 RAG** | Docling + MinerU + LlamaIndex + Qdrant + Claude Haiku 5.5 | 扫描 PDF、表格与复杂版面等朴素切分易失效的场景 |
+| 11 | **Text-to-SQL 分析** | Wren AI + PostgreSQL + Claude Sonnet 5.5 + Langfuse | 在关系型数仓上进行受治理的自然语言分析 |
+| 12 | **客服 Agent** | Chatwoot + Dify + Qdrant + Claude Haiku 5.5 | 带人工转接路径的客服分流与回复 |
+| 13 | **SRE / 事故 Agent** | HolmesGPT + Prometheus + Kubernetes + Claude Sonnet 5.5 | 读取生产遥测并给出处置建议的事故分流 |
+| 14 | **联网研究 Agent** | Exa + Tavily + Firecrawl + LangGraph + Claude Sonnet 5.5 | 结合搜索、抓取与引用链的多源研究 |
+| 15 | **微调 / RL 流水线** | Unsloth + TRL + verl + Weights & Biases | 带实验追踪的领域适配与偏好/RL 训练 |
+| 16 | **带成本控制的 LLM 网关** | LiteLLM + Langfuse + PostgreSQL | 多供应商路由，按密钥预算并归集支出 |
+| 17 | **工作流自动化** | n8n + Dify + Qdrant + Claude Haiku 5.5 | 确定性步骤与小模型调用混合的业务流程 |
+| 18 | **日本市场栈** | PLaMo 3.0 Fin + Sarashina3.2 + LINE Messaging API + Dify | 通过 LINE 交付的日语与金融业务工作流 |
+| 19 | **端侧 / 移动端** | MLX + llama.cpp + Gemma 4 E4B + ExecuTorch | 不允许联网调用时的手机与笔记本本地推理 |
+| 20 | **实时语音 Agent** | OpenAI Realtime API + LiveKit Agents + Twilio | 支持打断的低延迟语音到语音 Agent |
+| 21 | **MCP + A2A 多 Agent** | Microsoft Agent Framework + MCP + A2A + GPT-6.2 Sol | 通过 A2A 互通并共享工具的跨框架 Agent |
+| 22 | **评测优先 Agent** | Langfuse + DeepEval + Promptfoo + LangGraph | 以追踪、数据集与回归套件作为发布门禁的团队 |
+| 23 | **低成本 API 栈** | DeepSeek V4.1-Flash + GPT-6 Luna + OpenRouter + LiteLLM | 需要供应商回退且追求最低 token 成本的高并发 Agent |
 
 ---
 
@@ -2629,13 +2644,33 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | 默认使用多 Agent 编排 | 简单的一次性任务 | **直接调用模型或工具** | 额外规划和交接可能增加成本与延迟 |
 | 非官方 Midjourney 封装 | 依赖受支持的生成 API | 厂商有文档的图像 API | 官方网页和 Discord 命令文档不能证明第三方 API 获得支持（[文档](https://docs.midjourney.com/)） |
 | 未经测量的通用视觉提示 | 高精度文档 OCR | 文档 OCR 流水线加代表性评测集 | 错误率和成本取决于语言、版面和扫描质量 |
-| 已退役的视频端点 | 新视频应用 | 当前可用的厂商视频 API | 集成前确认端点、区域和服务生命周期 |
+| 已退役的视频端点（如 Sora API） | 新视频应用 | 当前可用的厂商视频 API | Sora 网页与应用体验于 2026-04-26 结束，Sora API 于 2026-09-24 关闭（[OpenAI 说明](https://help.openai.com/en/articles/20001152-what-you-need-to-know-about-the-sora-app-discontinuation)） |
 | 没有检索评估的向量搜索 | 高精度 RAG | 在自有语料上评估混合搜索和重排 | 重排收益依赖数据集，没有通用召回率百分比 |
 | 仅按价格选择快速模型 | 复杂且高风险的推理 | 通过任务评测及人工复核比较更强模型 | 厂商的档位名称不保证可靠性 |
 | 尚未发布的模型名称 | 生产依赖规划 | **你能获取权重或调用 API** 的模型 | 核实官方模型卡和实际访问权限 |
 | 单一排行榜分数 | 选择编程 Agent | 多个基准加**自有仓库评测** | 测试框架、任务分布和测试质量各不相同；[OpenRouter 2026 年度报告](https://openrouter.ai/state-of-ai/2026)（截至 2026-11-30）亦显示基准排名与真实 token 占比明显分化 |
 | 未打补丁的带浏览器 Agent 框架（如 Pydantic AI ≤2.79.0） | 打开不受信任或受攻击者影响的网页 | **Pydantic AI `v2.80.0+`** 配合网络层出站隔离 | 高危 [CVE-2026-148141](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) 允许 `PlaywrightBrowser`/`CDPBrowser` 借重定向、Worker 或 Speculation Rules 绕过出站策略访问回环/内网地址，网络层隔离仍不可省 |
 | SSD KV 缓存宣传降本幅度（如 MFlashKV「便宜 99.4%」） | 估算端到端推理总成本或通用本地部署 | **在目标硬件与推理栈上实测端到端成本** | 99.4% 仅比较每 GB NVMe SSD 与 HBM 存储介质单价；模型权重、实时计算与热缓存仍需 HBM，且强耦合企业级网卡与固态硬盘（[MFlashKV](https://github.com/MiniMax-AI/MFlashKV)） |
+| OpenAI `gpt-5` / `gpt-5-mini` / `gpt-5-nano` / `gpt-5-pro` | 2026-12-11 之后的新 API 构建 | `gpt-6.2-sol` / `gpt-6.1-terra` / `gpt-6-luna` | 这些模型 ID 于 2026-12-11 在 API 上关闭；OpenAI 的弃用表给出了替代型号（[弃用表](https://developers.openai.com/api/docs/deprecations)） |
+| `o3` / `o3-pro` / `o4-mini` | 在其关闭日期之后继续发起推理调用 | 使用 `reasoning.mode: pro` 的 `gpt-6.2-sol` | `o4-mini` 于 2026-10-23 结束，`o3`/`o3-pro` 于 2026-12-11 结束（[弃用表](https://developers.openai.com/api/docs/deprecations)） |
+| `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | 新的 Claude 集成 | **Claude Sonnet 5.5**（`claude-sonnet-5-5`） | 该模型已于 2026-11-30 在 Anthropic 运营平台上退役，现在调用会报错（[退役通知](https://claude.com/changelog/claude-sonnet-4-5-retired)） |
+| `gemini-4-argon` | 新的 Gemini API 构建 | **Gemini 4 Carbon**（`gemini-4-carbon`）或 **Gemini 4 Neon** | Argon 已弃用；从 2026-12-15 起 AI Studio 不再提供，API 请求将按 Carbon 费率路由到 Carbon（[弃用说明](https://aistudio.google.com/docs/deprecations)） |
+| GitHub Copilot 中的 Gemini 3.8 Flash | 2026-12-14 之后的 Copilot Chat、编辑或 Agent 模式 | **Gemini 4 Hydrogen** | GitHub 于 2026-12-14 在所有 Copilot 界面停用 Gemini 3.8 Flash，并建议改用 Hydrogen（[更新日志](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)） |
+| Sora API | 新的视频生成功能 | 受支持的视频 API，如 **Kling 3.0** 或 **Veo 3.1** | Sora 网页与应用体验于 2026-04-26 结束，Sora API 于 2026-09-24 关闭（[OpenAI 说明](https://help.openai.com/en/articles/20001152-what-you-need-to-know-about-the-sora-app-discontinuation)） |
+| 「Llama 5」检查点 | 生产规划 | **Llama 4** 或 **Muse Spark** | Meta 的 `meta-llama` 组织中没有 Llama 5 权重；最新 Llama 上传是 Llama 4，Meta 2026 年产品线是 Muse Spark（[Llama 4 模型卡](https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct)） |
+| 假定存在的 `gemini-3.5-pro` 端点 | 新的 Google 构建 | **Gemini 3.1 Pro** 或 **Gemini 4 Carbon** | 公开 Gemini 模型目录中没有 `gemini-3.5-pro` 端点；已宣布的模型在 Google 正式发布前并不等于可用端点，接入前先核实型号 ID（[模型目录](https://ai.google.dev/gemini-api/docs/models)） |
+| 为新文本转 SQL 服务使用 Vanna | 生产分析 | **Wren AI** 或 **asksql** | Vanna 于 2026-03-29 归档，约有 227 个未解决 issue，社区续作为 asksql（[asksql](https://pypi.org/project/asksql/)） |
+| n8n 社区版 | 付费托管的自动化服务 | **Temporal** | n8n 的 Sustainable Use License 仅允许免费、非商业地分发，并限制将其作为服务托管（[许可证](https://docs.n8n.io/n8n-community-license)） |
+| 将 Dify 源码用于多租户 SaaS | 白标 Agent 平台 | Dify 商业许可证或宽松许可的运行时 | Dify 修改版 Apache 2.0 许可证禁止未经书面授权运营多租户环境，也禁止移除控制台 Logo（[LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)） |
+| Terraform（BUSL） | 构建竞争的托管 IaC 产品 | **OpenTofu**（MPL-2.0） | HashiCorp 的 Business Source License 限制将 Terraform 作为竞争的托管或管理产品提供（[BUSL](https://www.hashicorp.com/legal/business-source-license)） |
+| 默认使用 Redis 7.4+ / Redis 8 | 将缓存或 Agent 记忆嵌入转售服务 | **Valkey** 或 **PostgreSQL** | Redis 8 采用 RSALv2、SSPLv1 与 AGPLv3 三许可；AGPLv3 增加网络 copyleft 义务，8 之前条款限制托管服务（[许可证](https://redis.io/legal/licenses/)） |
+| 将 Ollama 绑定到 `0.0.0.0` 且无认证代理 | 共享或可公网访问的推理端点 | 仅绑定回环地址并前置认证反向代理 | Ollama 默认绑定 `127.0.0.1:11434`；把 `OLLAMA_HOST` 改为 `0.0.0.0` 会把 API 发布到回环之外（[FAQ](https://docs.ollama.com/faq)） |
+| ruflo < 3.16.3 | 暴露 MCP 桥的默认 Docker Compose 部署 | **ruflo 3.16.3+** 加网络隔离 | CVE-2026-59726 允许通过默认部署中的 MCP 桥进行未认证远程代码执行；修复版本为 3.16.3（[CVE](https://nvd.nist.gov/vuln/detail/CVE-2026-59726)） |
+| Langflow < 1.3.0 | 将可视化构建器暴露给不受信任网络 | **Langflow 1.3.0+** 并置于认证之后 | CVE-2025-3248 允许未认证攻击者通过 `/api/v1/validate/code` 执行任意代码；修复版本为 1.3.0（[公告](https://github.com/advisories/GHSA-rvqx-wpfh-mfx7)） |
+| 平台规模使用 Llama 4 社区许可证 | 月活超过 7 亿 | **Gemma 4** 或 **Qwen4-35B-A3B**（Apache-2.0） | Llama 4 社区许可证不是 OSI 开源许可，月活超过 7 亿需另行获得许可（[模型卡](https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct)） |
+| 将 Qwen3.8-Max 权重当作宽松开源 | 再分发或模型即服务产品 | **Qwen4-35B-A3B**（Apache-2.0）或 Qwen 商业许可证 | Qwen3.8-Max 使用带月活、营收及 MaaS 门槛的 Qwen 自定义许可，而 Qwen4-35B-A3B 是 Apache-2.0（[Qwen3.8-Max](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B)） |
+| 将 Voxtral TTS 用于商业语音产品 | 交付生成语音 | **ElevenLabs Eleven v4** 或 **Cartesia Sonic-3.6** | Voxtral TTS 已标记为弃用，其权重为 CC BY-NC 4.0，未授予商业使用许可（[模型卡](https://docs.mistral.ai/models/voxtral-tts-26-03)） |
+| 在欧盟上线未标识的 AI Agent | 2026-08-02 之后的消费级合成内容 | 披露、水印与内容凭证 | 《AI 法案》第 50 条透明度义务自 2026-08-02 起适用，涵盖 AI 生成内容与聊天机器人披露（[欧盟指南](https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems)） |
 
 ---
 
