@@ -635,7 +635,7 @@
 - [Lyria 3.5](https://ai.google.dev/gemini-api/docs/models/lyria-3.5) - Google の現行フル楽曲生成モデル（`lyria-3.5`）。⚠️ **2026年12月8日非推奨告知**：`lyria-realtime-exp`、Live Music API（`BidiGenerateMusic`）、GenAI SDK `live.music.connect` は非推奨化され **2026年12月15日** に自動転送なしで終了；非リアルタイム代替として `lyria-3.5` と `lyria-3-clip-preview` が案内されている（[変更履歴](https://ai.google.dev/gemini-api/docs/changelog)）。
 - [Qwen3-TTS](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice) - Apache-2.0 の多言語 TTS 系列；Base・CustomVoice・VoiceDesign が別チェックポイントとして用意され、ストリーミング生成に対応。
 - [Qwen3-ASR](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) - Apache-2.0 の音声認識系列；0.6B/1.7B、ストリーミング・オフライン推論、30言語と22の中国語方言に対応。
-- [ElevenLabs Eleven v3 + ElevenAgents](https://elevenlabs.io/agents) - 🆕 2026 年に "インターネットのオーディオレイヤー" を標榜——70+ 言語対応で感情 Audio Tag を備えた TTS と、AIUC-1 認証を取得した ElevenAgents 音声エージェントプラットフォーム（マルチモーダルメッセージ、会話トピック発見、ツール呼び出し前の音声制御）を提供。**2026 年 7 月アップデート**：Music Finetunes API（カスタムモデルのプログラム管理）、エージェント別センチメント分析、ネストされたエージェント転送、RAG ナレッジベースクエリ、自動翻訳トランスクリプト、長尺音声の音色一致性を改善しつつ生成速度を向上。
+- [ElevenLabs Eleven v4 + ElevenAgents](https://elevenlabs.io/agents) - 🆕 2026 年に "インターネットのオーディオレイヤー" を標榜——70+ 言語対応で感情 Audio Tag を備えた TTS と、AIUC-1 認証を取得した ElevenAgents 音声エージェントプラットフォーム（マルチモーダルメッセージ、会話トピック発見、ツール呼び出し前の音声制御）を提供。**2026 年 7 月アップデート**：Music Finetunes API（カスタムモデルのプログラム管理）、エージェント別センチメント分析、ネストされたエージェント転送、RAG ナレッジベースクエリ、自動翻訳トランスクリプト、長尺音声の音色一致性を改善しつつ生成速度を向上。**2026 年 9 月 28 日**：[Eleven v4 と Eleven v4 Turbo](https://elevenlabs.io/blog/eleven-v4)——新アーキテクチャで Audio Tag と演出プロンプトへの追従性が向上し、Professional Voice Clone に再対応。v4 Turbo はリアルタイム音声エージェント向けで、ElevenAgents で利用可能。
 - [ElevenLabs](https://elevenlabs.io/) - AI 音声合成・クローン・対話 AI のリーダー。**2026 年 7 月アップデート**：Music Finetunes API、エージェント別センチメント分析、ネストされたエージェント転送、RAG クエリ、自動翻訳、生成速度向上。
 - [Cartesia Sonic 3 / 3.5](https://cartesia.ai/blog/introducing-line-for-voice-agents) - **2026**。状態空間モデル系の TTS。first audio 到達まで約 40〜90ms（Sonic 3.5 は 2026 年 5 月 GA）。音声エージェント基盤 **Line** を支える（Line のエージェントは 2026 年 5 月以降、デフォルトで Sonic 3.5 TTS + Ink-2 STT 上で動作）。
 - [Deepgram Nova-3 + Aura-2 + Flux Multilingual](https://deepgram.com/learn/best-voice-ai-agents-2026-buyers-guide) - **2026 年 4 月**。45+ 言語の STT、200ms 未満の TTS、通話中に 10 言語を切り替えできる会話型 STT。
@@ -2151,7 +2151,7 @@ tok/s の値はハードウェア、量子化、バッチサイズ、コンテ�
 
 | モデル / API | タスク | デプロイ | ライセンス | ストリーミング | リアルタイム API | 備考 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Eleven v3](https://elevenlabs.io/docs/overview/models) | 音声生成 | ホスト | プロバイダ条件 | ✅ | ✅ ElevenAgents | 表現力の高い TTS |
+| [Eleven v4](https://elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4) | 音声生成 | ホスト | プロバイダ条件 | ✅ | ✅ ElevenAgents | 表現力の高い TTS |
 | [Whisper large-v3](https://github.com/openai/whisper) | 音声認識 | オープンウェイト | MIT | ⚠️ ラッパー経由 | ❌ | オフライン文字起こし |
 | [Deepgram Nova-3](https://developers.deepgram.com/docs/models-languages-overview) | 音声認識 | ホスト | プロバイダ条件 | ✅ | ✅ Voice Agent API | Aura は別系統の TTS |
 | [Gemini 4 Live](https://ai.google.dev/gemini-api/docs/live) | 音声間会話 | ホスト | プロバイダ条件 | ✅ | ✅ | ライブ翻訳 |
@@ -2869,10 +2869,10 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Gemini Spark** — 向いている：ブリーフがすでに Google Workspace にあり、マネージドエージェントがそこから下書きできるとき。注意点：開いてよい範囲は階層と管理者設定で決まる（[製品](https://gemini.google/overview/agent/spark/)）。
 
 **文書を音声のブリーフィングにしたい**
-→ 先に要約し、自分のマシンでは **Qwen3-TTS** か **Kokoro-82M** で読む。ホスト型の声でよければ **Eleven v3**（2026-12 確認）。
+→ 先に要約し、自分のマシンでは **Qwen3-TTS** か **Kokoro-82M** で読む。ホスト型の声でよければ **Eleven v4**（2026-12 確認）。
 - **Qwen3-TTS** — 向いている：声は自分で動かせる Apache-2.0 のチェックポイントであるとき。注意点：Base、CustomVoice、VoiceDesign は別のチェックポイントである（[重み](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice)）。
 - **Kokoro-82M** — 向いている：小さなローカル音声で、話者の種類が限られてもよいとき。注意点：音声を生成するだけで、要約が正しいかは確認しない（[重み](https://huggingface.co/hexgrad/Kokoro-82M)）。
-- **Eleven v3** — 向いている：表現力のあるホスト型音声が欲しく、テキストを ElevenLabs に送ってよいとき。注意点：テキストはマシンの外へ出る。音楽は別製品である（[モデル](https://elevenlabs.io/docs/overview/models)）。
+- **Eleven v4** — 向いている：表現力のあるホスト型音声が欲しく、テキストを ElevenLabs に送ってよいとき。注意点：テキストはマシンの外へ出る。音楽は別製品である（[モデル](https://elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4)）。
 - **Docling** — 向いている：文書が PDF で、ブリーフィングが見出しと表に沿う必要があるとき。注意点：パーサーはブリーフィングを書かない。モデルのために構造を残すだけである（[リポジトリ](https://github.com/docling-project/docling)）。
 
 ---

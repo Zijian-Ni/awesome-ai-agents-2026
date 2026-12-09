@@ -3,6 +3,25 @@
 All notable changes to **Awesome AI Agents 2026** are recorded here.
 Format: `YYYY-MM-DD  +Added  -Removed  ~Changed`.
 
+### 2026-12-09 (v2) — Almanac v2: 38 categories, 117-scenario Decision Desk, fuzzy search, 5-way compare, translated revisions (en/zh/ja)
+
+The catalogue now has 38 categories (up from 25) and 203 more entries in 13 new chapters. The Decision Desk, comparison tables and the website were reworked.
+
+**+Added**
+
+- **Six chapters after RAG** — model runtimes & inference servers (20), LLM gateways & routers (13), fine-tuning & post-training (19), prompt engineering & management (14), document AI & parsing (12), and web data for agents (12).
+- **Seven application chapters** after Enterprise Agent Platforms (113 entries) — agent hosting & deployment runtimes; workflow automation & agentic pipelines; data, analytics & text-to-SQL agents; customer service, sales & marketing agents; DevOps, SRE & SecOps agents; science, health & life-science agents; finance, legal & professional-services agents.
+- **Decision Desk** — the scenario guide grew from 58 to 117 scenarios in 12 groups. Every scenario now has a default pick plus 3–6 sourced options with "Pick if / Watch out" notes; for example, self-hosted personal assistants now cover Hermes Agent, OpenClaw, Khoj, Open WebUI, LibreChat and Jan. Stack Recipes grew from 8 to 23 and Anti-Picks from 19 to 39.
+- **Compare** — 38 decision matrices with deeper dimensions.
+- **Website** — fuzzy search everywhere (initials, abbreviations, typos and CJK, so `sd` finds Seedance), advanced operators (`is:` `in:` `stars:` `after:` `lang:` `license:` `type:` `sort:`, quoted phrases, `-exclude`, `a|b`) with a syntax-help panel; filter boxes and sorting on chapters, the Decision Desk, the chronicle, revisions and compare; a site-wide compare tray for up to five tools or table rows with a side-by-side sheet, "only differences" and shareable links; scenario option lists on the Decision Desk.
+- **Revisions in every language** — `CHANGELOG.zh-CN.md` and `CHANGELOG.ja.md`; the site shows each release in the reader's language and falls back to English, marked as such, only when a translation is missing.
+- **Automation** — a daily Grok audit of the Decision Desk, compare tables, recipes and anti-picks for accuracy and timeliness, alongside the twice-daily catalogue sync.
+
+**~Changed**
+
+- **Model refresh in recipes and picks** — Qwen4-35B-A3B, Gemini 4 Hydrogen, Deepgram Nova-3 and [Eleven v4](https://elevenlabs.io/blog/eleven-v4) (released 2026-09-28) replace older models; the ElevenLabs catalogue entry, the speech-model table and the read-aloud scenario now point to Eleven v4.
+- **Browser smoke test** — now covers every page in all three languages, plus search, filters, the compare tray and translated revisions.
+
 ### 2026-12-09 (AM) — Morning refresh: Meta Muse Ember 1.1 / Wonder, CN/JP models, security pins, robotics/benchmarks & PR #157 (en/zh/ja)
 
 The catalogue grew from 1,061 to 1,098 entries in each language (+37 entries across foundation models, multimodal, protocols, tool integration, security, coding agents, physical AI, benchmarks, desktop agents, enterprise, AI research tools and Chinese ecosystem), with matching updates across 9 comparison tables, the scenario guide, anti-picks (+2 rows), and the 2026 timeline.

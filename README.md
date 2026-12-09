@@ -636,7 +636,7 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 - [Lyria 3.5](https://ai.google.dev/gemini-api/docs/models/lyria-3.5) - Google's current full-song music-generation model (`lyria-3.5`). ⚠️ **December 8, 2026 deprecation**: `lyria-realtime-exp`, the Live Music API (`BidiGenerateMusic`) and GenAI SDK `live.music.connect` are deprecated and shut down **December 15, 2026** with no automatic reroute; Google names `lyria-3.5` and `lyria-3-clip-preview` as non-realtime alternatives ([changelog](https://ai.google.dev/gemini-api/docs/changelog)).
 - [Qwen3-TTS](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice) - Apache-2.0 multilingual TTS family with separate Base, CustomVoice and VoiceDesign checkpoints and streaming generation.
 - [Qwen3-ASR](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) - Apache-2.0 speech-recognition family with 0.6B/1.7B variants, streaming and offline inference, and 30 languages plus 22 Chinese dialects.
-- [ElevenLabs Eleven v3 + ElevenAgents](https://elevenlabs.io/agents) - 🆕 2026 "audio layer of the internet" — 70+ language TTS with emotional Audio Tags, plus the AIUC-1-certified ElevenAgents voice-agent platform with multimodal messages, conversation topic discovery, and pre-tool speech controls. **July 2026 update**: Music Finetunes API (programmatic custom model management), per-agent sentiment analysis, nested agent transfers, RAG knowledge-base queries, auto-translated transcripts, faster generation with improved tonal consistency for long audio.
+- [ElevenLabs Eleven v4 + ElevenAgents](https://elevenlabs.io/agents) - 🆕 2026 "audio layer of the internet" — 70+ language TTS with emotional Audio Tags, plus the AIUC-1-certified ElevenAgents voice-agent platform with multimodal messages, conversation topic discovery, and pre-tool speech controls. **July 2026 update**: Music Finetunes API (programmatic custom model management), per-agent sentiment analysis, nested agent transfers, RAG knowledge-base queries, auto-translated transcripts, faster generation with improved tonal consistency for long audio. **September 28, 2026**: [Eleven v4 and Eleven v4 Turbo](https://elevenlabs.io/blog/eleven-v4) — a new architecture that follows audio tags and direction prompts more closely and brings back Professional Voice Clones; v4 Turbo targets real-time voice agents and is available in ElevenAgents.
 - [Eleven Music + Scribe v2 Realtime](https://elevenlabs.io/) - ElevenLabs' music generation and live transcription stack.
 - [Cartesia Sonic 3 / 3.5](https://cartesia.ai/blog/introducing-line-for-voice-agents) - **2026**. State-space-model TTS hitting ~40-90ms time-to-first-audio (Sonic 3.5 GA May 2026); powers the **Line** voice-agent platform (Line agents run on Sonic 3.5 TTS + Ink-2 STT by default since May 2026).
 - [Deepgram Nova-3 + Aura-2 + Flux Multilingual](https://deepgram.com/learn/best-voice-ai-agents-2026-buyers-guide) - **April 2026**. Speech-to-text in 45+ languages, sub-200ms TTS, conversational STT with mid-call language switching across 10 languages.
@@ -2151,7 +2151,7 @@ Benchmark tok/s numbers depend on hardware, quantization, batch size and context
 
 | Model / API | Task | Deployment | License | Streaming | Realtime API | Note |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Eleven v3](https://elevenlabs.io/docs/overview/models) | Speech generation | Hosted | Provider terms | ✅ | ✅ ElevenAgents | Expressive TTS |
+| [Eleven v4](https://elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4) | Speech generation | Hosted | Provider terms | ✅ | ✅ ElevenAgents | Expressive TTS |
 | [Whisper large-v3](https://github.com/openai/whisper) | Speech recognition | Open weights | MIT | ⚠️ via wrappers | ❌ | Offline transcription |
 | [Deepgram Nova-3](https://developers.deepgram.com/docs/models-languages-overview) | Speech recognition | Hosted | Provider terms | ✅ | ✅ Voice Agent API | Aura is separate TTS |
 | [Gemini 4 Live](https://ai.google.dev/gemini-api/docs/live) | Speech-to-speech | Hosted | Provider terms | ✅ | ✅ | Live translation |
@@ -2869,10 +2869,10 @@ These picks are for making assets. A vendor demo is not a licence to use a real 
 - **Gemini Spark** — Pick if: the brief is already in Google Workspace and a managed agent may draft from it. Watch out: tier and admin settings decide what it may open ([product](https://gemini.google/overview/agent/spark/)).
 
 **I want a spoken briefing of a document**
-→ Summarize first, then speak with **Qwen3-TTS** or **Kokoro-82M** on your machine, or **Eleven v3** if a hosted voice is acceptable (checked 2026-12).
+→ Summarize first, then speak with **Qwen3-TTS** or **Kokoro-82M** on your machine, or **Eleven v4** if a hosted voice is acceptable (checked 2026-12).
 - **Qwen3-TTS** — Pick if: the voice must be an Apache-2.0 checkpoint you can run yourself. Watch out: Base, CustomVoice and VoiceDesign are different checkpoints ([weights](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice)).
 - **Kokoro-82M** — Pick if: you want a small local voice and can accept a limited speaker set. Watch out: it is speech generation, not a reader that checks the summary ([weights](https://huggingface.co/hexgrad/Kokoro-82M)).
-- **Eleven v3** — Pick if: you want hosted expressive speech and can send the text to ElevenLabs. Watch out: the text leaves your machine, and music is a separate product ([models](https://elevenlabs.io/docs/overview/models)).
+- **Eleven v4** — Pick if: you want hosted expressive speech and can send the text to ElevenLabs. Watch out: the text leaves your machine, and music is a separate product ([models](https://elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4)).
 - **Docling** — Pick if: the document is a PDF and the briefing must follow headings and tables. Watch out: a parser does not write the briefing; it only keeps the structure for the model ([repo](https://github.com/docling-project/docling)).
 
 ---

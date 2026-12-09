@@ -635,7 +635,7 @@
 - [Lyria 3.5](https://ai.google.dev/gemini-api/docs/models/lyria-3.5) - Google 当前完整歌曲生成模型（`lyria-3.5`）。⚠️ **2026-12-08 弃用公告**：`lyria-realtime-exp`、Live Music API（`BidiGenerateMusic`）及 GenAI SDK `live.music.connect` 已弃用，将于 **2026-12-15** 关闭且无自动转发；官方建议非实时替代为 `lyria-3.5` 与 `lyria-3-clip-preview`（[更新日志](https://ai.google.dev/gemini-api/docs/changelog)）。
 - [Qwen3-TTS](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice) - Apache-2.0 多语言 TTS 系列，提供独立的 Base、CustomVoice、VoiceDesign 检查点及流式生成。
 - [Qwen3-ASR](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) - Apache-2.0 语音识别系列，提供0.6B/1.7B变体、流式与离线推理，覆盖30种语言及22种中文方言。
-- [ElevenLabs Eleven v3 + ElevenAgents](https://elevenlabs.io/agents) - 🆕 2026 年定位为 "互联网的音频层"——支持 70+ 语言、带情绪 Audio Tag 的 TTS，加上首个通过 AIUC-1 认证的 ElevenAgents 语音 Agent 平台，含多模态消息、会话主题发现、工具调用前的语音控制。**2026 年 7 月更新**：Music Finetunes API（可编程管理自定义模型）、每个 Agent 独立的情绪分析、Agent 嵌套转移、RAG 知识库查询、自动翻译转录、更快的生成速度与长音频的音色一致性。
+- [ElevenLabs Eleven v4 + ElevenAgents](https://elevenlabs.io/agents) - 🆕 2026 年定位为 "互联网的音频层"——支持 70+ 语言、带情绪 Audio Tag 的 TTS，加上首个通过 AIUC-1 认证的 ElevenAgents 语音 Agent 平台，含多模态消息、会话主题发现、工具调用前的语音控制。**2026 年 7 月更新**：Music Finetunes API（可编程管理自定义模型）、每个 Agent 独立的情绪分析、Agent 嵌套转移、RAG 知识库查询、自动翻译转录、更快的生成速度与长音频的音色一致性。**2026 年 9 月 28 日**：[Eleven v4 与 Eleven v4 Turbo](https://elevenlabs.io/blog/eleven-v4)——新架构，更准确地遵循 Audio Tag 和指导提示，并重新支持专业声音克隆（Professional Voice Clone）；v4 Turbo 面向实时语音 Agent，已在 ElevenAgents 中可用。
 - [ElevenLabs](https://elevenlabs.io/) - AI 语音合成 + 克隆 + 对话 AI 头部。**2026 年 7 月更新**：Music Finetunes API、每 Agent 情绪分析、Agent 嵌套转移、RAG 查询、自动翻译转录、更快生成。
 - [Cartesia Sonic 3 / 3.5](https://cartesia.ai/blog/introducing-line-for-voice-agents) - **2026**。基于状态空间模型的 TTS，首音延迟约 40-90ms（Sonic 3.5 于 2026 年 5 月 GA）；驱动 **Line** 语音 Agent 平台（自 2026 年 5 月起 Line Agent 默认运行在 Sonic 3.5 TTS + Ink-2 STT 上）。
 - [Deepgram Nova-3 + Aura-2 + Flux Multilingual](https://deepgram.com/learn/best-voice-ai-agents-2026-buyers-guide) - **2026 年 4 月**。45+ 语言的 STT，TTS 延迟低于 200ms，会话式 STT 支持通话中 10 种语言的实时切换。
@@ -2149,7 +2149,7 @@ tok/s 基准取决于硬件、量化、批大小与上下文长度；请对确�
 
 | 模型 / API | 任务 | 部署 | 许可证 | 流式 | 实时 API | 备注 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Eleven v3](https://elevenlabs.io/docs/overview/models) | 语音生成 | 托管 | 供应商条款 | ✅ | ✅ ElevenAgents | 表现力强的 TTS |
+| [Eleven v4](https://elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4) | 语音生成 | 托管 | 供应商条款 | ✅ | ✅ ElevenAgents | 表现力强的 TTS |
 | [Whisper large-v3](https://github.com/openai/whisper) | 语音识别 | 开放权重 | MIT | ⚠️ 经封装 | ❌ | 离线转写 |
 | [Deepgram Nova-3](https://developers.deepgram.com/docs/models-languages-overview) | 语音识别 | 托管 | 供应商条款 | ✅ | ✅ Voice Agent API | Aura 是独立 TTS |
 | [Gemini 4 Live](https://ai.google.dev/gemini-api/docs/live) | 语音到语音 | 托管 | 供应商条款 | ✅ | ✅ | 实时翻译 |
@@ -2867,10 +2867,10 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **Gemini Spark** — 适合：简报已经在 Google Workspace 里，托管智能体可以从中起草。注意：它能打开什么取决于档位和管理员设置（[产品](https://gemini.google/overview/agent/spark/)）。
 
 **我想把一份文档听成口头简报**
-→ 先写摘要，再在本机用 **Qwen3-TTS** 或 **Kokoro-82M** 朗读；可以接受托管声音时用 **Eleven v3**（核对于 2026-12）。
+→ 先写摘要，再在本机用 **Qwen3-TTS** 或 **Kokoro-82M** 朗读；可以接受托管声音时用 **Eleven v4**（核对于 2026-12）。
 - **Qwen3-TTS** — 适合：声音必须是你可以自己运行的 Apache-2.0 权重。注意：Base、CustomVoice 和 VoiceDesign 是不同的检查点（[权重](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice)）。
 - **Kokoro-82M** — 适合：你想要一个小的本地声音，并能接受有限的说话人。注意：它只生成语音，不会核对摘要对不对（[权重](https://huggingface.co/hexgrad/Kokoro-82M)）。
-- **Eleven v3** — 适合：你想要托管的富有表现力的语音，并且可以把文本发给 ElevenLabs。注意：文本会离开你的机器，音乐是另一个产品（[模型](https://elevenlabs.io/docs/overview/models)）。
+- **Eleven v4** — 适合：你想要托管的富有表现力的语音，并且可以把文本发给 ElevenLabs。注意：文本会离开你的机器，音乐是另一个产品（[模型](https://elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4)）。
 - **Docling** — 适合：文档是 PDF，简报必须顺着标题和表格来。注意：解析器不写简报，它只为模型保留结构（[仓库](https://github.com/docling-project/docling)）。
 
 ---
