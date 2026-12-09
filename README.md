@@ -1525,203 +1525,306 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 
 ## 📝 Compare — Side-by-Side Tables
 
-*Quick decision matrices for the most common "which one do I pick?" questions in 2026.*
+*38 decision matrices for the most common "which one do I pick?" questions of 2026. Facts, prices and licences were checked against primary sources on 2026-12-09; a row is a starting point, not a benchmark verdict. ✅ supported · ⚠️ partial or paid add-on · ❌ not supported · — not verified.*
 
 ### 🏗️ Agent Frameworks
 
-| Tool | Language | Purpose | License / terms |
-| --- | --- | --- | --- |
-| [LangGraph](https://github.com/langchain-ai/langgraph) | Python / JS | Stateful graph orchestration, persistence, interrupts | MIT |
-| [CrewAI](https://github.com/crewAIInc/crewAI) | Python | Agent crews and event-driven Flows | MIT |
-| [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) | Python / .NET | Agents and graph-based workflows; successor path for Microsoft AutoGen | MIT |
-| [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | Python / TypeScript | Handoffs, guardrails, sessions, tracing | MIT |
-| [Mastra](https://github.com/mastra-ai/mastra) | TypeScript | Agents, workflows, memory, observability | Apache-2.0 core; enterprise exceptions |
-| [Google ADK](https://github.com/google/adk-python) | Python | Tools, workflows, multi-agent composition | Apache-2.0 |
-| [DSPy](https://github.com/stanfordnlp/dspy) | Python | Typed model programs and optimizers | MIT |
-| [Agno](https://github.com/agno-agi/agno) | Python | Agents, teams, workflows, knowledge | Apache-2.0 |
+| Framework | Language | Purpose | License | Multi-agent | State / persistence | Human-in-the-loop | MCP / A2A |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | Python / JS | Stateful graph orchestration | MIT | ✅ graphs & subgraphs | ✅ checkpointers | ✅ interrupts | ✅ MCP; A2A adapters |
+| [CrewAI](https://github.com/crewAIInc/crewAI) | Python | Crews + event-driven Flows | MIT | ✅ crews & flows | ⚠️ per-flow state | ✅ human input | ⚠️ MCP tools |
+| [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) | Python / .NET / Go | Agents and graph workflows | MIT | ✅ | ✅ checkpoint / resume | ✅ approvals | ✅ MCP + A2A |
+| [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | Python / TS | Handoffs, guardrails, tracing | MIT | ✅ handoffs | ✅ sessions | ✅ approvals | ✅ MCP; A2A adapters |
+| [Google ADK](https://github.com/google/adk-python) | Python | Tools, workflows, composition | Apache-2.0 | ✅ | ⚠️ session service | ✅ callbacks | ✅ MCP + A2A |
+| [Mastra](https://github.com/mastra-ai/mastra) | TypeScript | Agents, workflows, memory | Apache-2.0 core | ✅ | ✅ storage adapters | ✅ suspend / resume | ✅ MCP |
+| [Agno](https://github.com/agno-agi/agno) | Python | Agents, teams, knowledge | Apache-2.0 | ✅ teams | ✅ sessions | ✅ | ✅ MCP |
+| [Pydantic AI](https://github.com/pydantic/pydantic-ai) | Python | Typed agents + structured output | MIT | ✅ | ⚠️ message history | ✅ deferred tools | ✅ MCP |
+| [Strands Agents](https://github.com/strands-agents/harness-sdk) | Python / TS | Model-driven agents | Apache-2.0 | ✅ graph / swarm | ⚠️ session manager | ✅ | ✅ MCP + A2A |
+| [Semantic Kernel](https://github.com/microsoft/semantic-kernel) | C# / Python / Java | Enterprise agent integration | MIT | ✅ | ✅ | ⚠️ | ✅ MCP |
+| [Koog](https://github.com/JetBrains/koog) | Kotlin / Java | JVM agent framework | Apache-2.0 | ✅ | ✅ snapshots | ✅ | ✅ MCP |
+| [Embabel Agent](https://github.com/embabel/embabel-agent) | JVM (Kotlin / Java) | Type-safe JVM agents | Apache-2.0 | ✅ graph | ⚠️ | ✅ | ✅ MCP client |
+| [DSPy](https://github.com/stanfordnlp/dspy) | Python | Typed model programs + optimizers | MIT | ⚠️ modules compose | ❌ | ⚠️ | ⚠️ via tools |
+
+---
+
+### 📦 Agent Frameworks — TypeScript / JavaScript
+
+| Framework | Purpose | License | State / memory | MCP | Hosted option |
+| --- | --- | --- | --- | --- | --- |
+| [Mastra](https://github.com/mastra-ai/mastra) | Agents, workflows, memory | Apache-2.0 core | ✅ storage adapters | ✅ | ✅ Mastra Cloud |
+| [Vercel AI SDK](https://github.com/vercel/ai) | Model integrations, tool loops, UI streaming | Apache-2.0 | ⚠️ via stores | ✅ | ⚠️ via Vercel |
+| [Vercel Eve](https://github.com/vercel/eve) | Filesystem-first agent service | Apache-2.0 | ✅ durable state | ✅ | ✅ Vercel |
+| [LangChain.js](https://github.com/langchain-ai/langchainjs) | Model and retriever integrations | MIT | ⚠️ via LangGraph.js | ✅ | ✅ LangSmith |
+| [Genkit](https://github.com/genkit-ai/genkit) | Typed generation and agent flows | Apache-2.0 | ⚠️ | ✅ | ✅ Firebase / Cloud Run |
+| [OpenAI Agents SDK](https://github.com/openai/openai-agents-js) | Handoffs, guardrails, realtime | MIT | ✅ sessions | ✅ | ✅ OpenAI Responses |
+| [Rivet](https://github.com/Ironclad/rivet) | Visual graph-based builder | MIT | ⚠️ | ❌ | ⚠️ Rivet Cloud |
+| [VoltAgent](https://github.com/VoltAgent/voltagent) | Agent framework + console | MIT | ✅ memory adapters | ✅ | ✅ VoltAgent Cloud |
+
+---
+
+### 🔗 Agent Protocols — MCP, A2A & ACP
+
+| Protocol | Steward | Purpose | Transport | License | Adoption / status |
+| --- | --- | --- | --- | --- | --- |
+| [MCP](https://modelcontextprotocol.io/) | Agentic AI Foundation | Tools, resources, prompts for agents | stdio / streamable HTTP | MIT | ✅ de facto tool standard; 2026-07-28 spec |
+| [A2A](https://a2a-protocol.org/) | Linux Foundation | Agent-to-agent task delegation | HTTP + JSON-RPC | Apache-2.0 | ✅ cross-vendor; 1.x |
+| [ACP](https://github.com/agentclientprotocol/agent-client-protocol) | Zed Industries | Editor ↔ coding-agent protocol | JSON-RPC over stdio | Apache-2.0 | ⚠️ editor ecosystem |
+| [AGENTS.md](https://agents.md/) | Open convention | Repo-level agent instructions | Markdown file | Open convention | ✅ widely read by coding agents |
+| [AP2](https://ap2-protocol.org/) | Google + partners | Agent payments and mandates | HTTP + signed mandates | Apache-2.0 | 🧪 pilot |
+| [x402](https://github.com/coinbase/x402) | Coinbase | HTTP 402 machine payments | HTTP header | Apache-2.0 | ⚠️ agent-commerce niche |
+| [WebMCP](https://blog.cloudflare.com/agents-week-review-august-2026/) | W3C community | Expose site actions to browser agents | Browser API | W3C draft | 🧪 early draft |
+| [WAG](https://claude.com/resources/articles/workload-authorization-grant) | Anthropic + IETF draft | Scoped workload authorization | OAuth-based | IETF draft | 🧪 beta |
 
 ---
 
 ### 🧪 Sandboxes (running agent-generated code)
 
-| Tool | Purpose | Deployment / status | License / terms |
-| --- | --- | --- | --- |
-| [E2B](https://github.com/e2b-dev/E2B) | Code execution in sandbox environments | Managed cloud; infrastructure available separately | Apache-2.0 |
-| [Daytona](https://github.com/daytonaio/daytona) | Agent development and execution environments | Managed service; public core no longer maintained | Historical snapshot has separate license; current core private |
-| [Modal](https://modal.com/) | Serverless functions, GPUs, sandboxes | Managed cloud | Commercial service |
-| [Microsandbox](https://github.com/superradcompany/microsandbox) | Programmable local microVMs | Self-host | Apache-2.0 |
-| [SandboxFusion](https://github.com/bytedance/SandboxFusion) | Multi-language code evaluation | Self-host; configure isolation explicitly | Apache-2.0 |
-| [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | Sandbox APIs, SDKs, network controls | Docker / Kubernetes; selectable isolation runtime | Apache-2.0 |
-| [Strands Box (AWS)](https://github.com/strands-agents/box) | OS-level sandbox with Dogwood action policies | Self-host; developer preview (2026-12-01) | Apache-2.0 |
+| Tool | Purpose | Isolation | Snapshots / persistence | Deployment | License |
+| --- | --- | --- | --- | --- | --- |
+| [E2B](https://github.com/e2b-dev/E2B) | Code execution sandboxes | Firecracker microVM | ✅ filesystem snapshots | Managed or self-host | Apache-2.0 |
+| [Daytona](https://github.com/daytonaio/daytona) | Agent dev environments | Container / VM | ✅ workspace snapshots | Managed service | Historical snapshot has separate license; current core private |
+| [Modal](https://modal.com/) | Serverless GPU + sandboxes | gVisor-style isolation | ✅ volumes | Managed cloud | Commercial service |
+| [Microsandbox](https://github.com/superradcompany/microsandbox) | Local microVMs | microVM | ⚠️ | Self-host | Apache-2.0 |
+| [SandboxFusion](https://github.com/bytedance/SandboxFusion) | Multi-language evaluation | Container | ❌ | Self-host | Apache-2.0 |
+| [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | Sandbox APIs and network controls | Selectable runtime | ✅ | Docker / Kubernetes | Apache-2.0 |
+| [Strands Box](https://github.com/strands-agents/box) | OS-level sandbox with action policies | OS sandbox + policy | ⚠️ | Self-host (preview) | Apache-2.0 |
+| [Northflank](https://northflank.com/) | Build / deploy agent workloads | Container + VM | ✅ | Managed or BYOC | Commercial service |
+| [Firecracker](https://github.com/firecracker-microvm/firecracker) | MicroVM primitive | KVM microVM | ⚠️ bring your own | Self-host | Apache-2.0 |
 
-Cold-start figures are omitted: results depend on image, region, resources, and warm-cache state.
+Cold-start figures are omitted: results depend on image, region, resources and warm-cache state.
+
+---
+### ☁️ Agent Hosting Runtimes
+
+| Runtime | Purpose | Model access | Scaling | Deployment | License / terms |
+| --- | --- | --- | --- | --- | --- |
+| [Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore/) | Managed agent runtime and tooling | Bedrock + external models | ✅ session isolation, autoscale | AWS managed | Commercial |
+| [Vertex AI Agent Engine](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/overview) | Deploy and operate agents | Gemini + Model Garden | ✅ managed | Google Cloud | Commercial |
+| [Azure AI Foundry Agent Service](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview) | Hosted agents with enterprise controls | Azure OpenAI + catalog | ✅ managed | Azure | Commercial |
+| [Cloudflare Agents](https://github.com/cloudflare/agents) | Stateful agents on Workers | Workers AI + external APIs | ✅ Durable Objects | Cloudflare edge | MIT SDK; service terms |
+| [LangGraph Platform](https://docs.langchain.com/langgraph-platform) | Deploy LangGraph graphs | Any provider | ✅ queue / autoscale | Managed or self-host | Commercial |
+| [Vercel Eve](https://github.com/vercel/eve) | Compiles agent directories into services | Any model | ✅ serverless | Vercel | Apache-2.0 |
+| [E2B](https://github.com/e2b-dev/E2B) | Sandboxed execution hosts | Model-agnostic | ✅ per-sandbox | Managed or self-host | Apache-2.0 |
+| [Modal](https://modal.com/) | Serverless compute for agents | Model-agnostic | ✅ burst GPU / CPU | Managed cloud | Commercial |
+| [Fly Machines](https://fly.io/docs/machines/) | Fast-start microVMs | Model-agnostic | ✅ per-machine | Managed | Commercial |
 
 ---
 
 ### 🌐 Browser-Use Stacks
 
-| Tool | Purpose | Deployment / status | License / terms |
-| --- | --- | --- | --- |
-| [Browser Use](https://github.com/browser-use/browser-use) | Model-driven browser automation | Python library; cloud service optional | MIT |
-| [Stagehand](https://github.com/browserbase/stagehand) | act / extract / observe | Local browser or Browserbase | MIT |
-| [Steel Browser](https://github.com/steel-dev/steel-browser) | Browser sessions and automation API | Self-host or cloud | Apache-2.0 |
-| [Skyvern](https://github.com/Skyvern-AI/skyvern) | Vision-based browser workflows | Self-host or cloud | AGPL-3.0 |
-| [AgentQL](https://github.com/tinyfish-io/agentql) | Semantic web extraction and automation | SDK with hosted API | MIT SDK; service terms apply |
-| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Browser accessibility snapshots and actions over MCP | Local MCP server | Apache-2.0 |
-| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Live Chrome DevTools inspection and debugging over MCP | Local MCP server | Apache-2.0 |
-| [OpenCLI](https://github.com/jackwener/OpenCLI) | Website CLI and logged-in Chrome automation bridge | Local CLI / MCP bridge | Apache-2.0 |
-
----
-
-### 📊 Eval & Observability
-
-| Tool | Purpose | Deployment / status | License / terms |
-| --- | --- | --- | --- |
-| [Langfuse](https://github.com/langfuse/langfuse) | Tracing, evaluation, prompt management | Cloud / self-host | MIT core; enterprise exceptions |
-| [Helicone](https://github.com/Helicone/helicone) | LLM gateway and observability | Cloud / self-host | Apache-2.0 |
-| [Arize Phoenix](https://github.com/Arize-ai/phoenix) | OpenTelemetry/OpenInference tracing and evaluation | Self-host / managed option | Elastic-2.0 |
-| [LangSmith](https://docs.langchain.com/langsmith/self-hosted) | Tracing, evaluation, prompts, deployment | Cloud; self-host is Enterprise add-on | Commercial |
-| [Braintrust](https://www.braintrust.dev/docs/admin/self-hosting/architecture) | Experiments, datasets, traces, evaluation | Self-hostable data plane; SaaS control plane | Commercial platform |
-| [DeepEval](https://github.com/confident-ai/deepeval) | Test-driven LLM evaluation library | Local library; optional hosted platform | Apache-2.0 |
-| [Agenta](https://github.com/agenta-ai/agenta) | Prompt playground, evaluation, observability | Cloud / self-host | MIT core; enterprise exceptions |
-| [OpenLLMetry](https://github.com/traceloop/openllmetry) | OpenTelemetry instrumentation | Library; bring a telemetry backend | Apache-2.0 |
-| [Amazon CloudWatch Omni](https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-cloudwatch-omni-ai/) | OTLP AI-first tracing and multi-agent observability | Managed AWS service (GA) | Commercial |
-| [Datadog Online Experiments](https://www.datadoghq.com/blog/online-experiments-agent-observability/) | Production A/B testing of prompts, models and tools | Managed SaaS (GA in Agent Observability) | Commercial |
+| Tool | Purpose | MCP server | Hosted option | Isolation | License |
+| --- | --- | --- | --- | --- | --- |
+| [Browser Use](https://github.com/browser-use/browser-use) | Model-driven browser automation | ⚠️ community | ✅ Browser Use Cloud | Local or cloud browser | MIT |
+| [Stagehand](https://github.com/browserbase/stagehand) | act / extract / observe primitives | ⚠️ | ✅ Browserbase | Local or hosted | MIT |
+| [Steel Browser](https://github.com/steel-dev/steel-browser) | Browser sessions and automation API | ✅ | ✅ Steel Cloud | Self-host or cloud | Apache-2.0 |
+| [Skyvern](https://github.com/Skyvern-AI/skyvern) | Vision-based browser workflows | ⚠️ | ✅ Skyvern Cloud | Self-host or cloud | AGPL-3.0 |
+| [AgentQL](https://github.com/tinyfish-io/agentql) | Semantic extraction and automation | ✅ | ✅ TinyFish | Hosted API | MIT SDK; service terms |
+| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Accessibility snapshots + actions over MCP | ✅ native | ❌ | Local browser | Apache-2.0 |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | DevTools inspection and debugging over MCP | ✅ native | ❌ | Local Chrome | Apache-2.0 |
+| [OpenCLI](https://github.com/jackwener/OpenCLI) | Logged-in Chrome automation bridge | ✅ | ❌ | Local CLI / MCP | Apache-2.0 |
+| [Browserbase](https://www.browserbase.com/) | Headless browser infrastructure | ✅ | ✅ managed | Cloud browsers | Commercial service |
 
 ---
 
 ### 💻 Coding Agents — Headline Picks
 
-| Tool | Surface | Purpose | Cost model / availability |
-| --- | --- | --- | --- |
-| [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE | Repository exploration, editing, tools | Paid plan or API billing |
-| [Codex CLI](https://github.com/openai/codex) | CLI | OpenAI coding-agent runtime | Open-source client; model access billed separately |
-| [Cursor](https://www.cursor.com/) | IDE / CLI | Agent-assisted development | Proprietary; plan limits apply |
-| [Cline](https://github.com/cline/cline) | IDE | Tool-using coding agent with approvals | Open-source client; provider charges apply |
-| [Aider](https://github.com/Aider-AI/aider) | CLI | Git-aware pair programming | Open-source client; provider charges apply |
-| [Devin](https://devin.ai/) | Cloud / Desktop | Delegated software-engineering tasks | Commercial service |
-| [OpenHands](https://github.com/OpenHands/OpenHands) | Self-host / cloud | Software-engineering agent platform | Core available; compute/model costs separate |
-| [GitHub Copilot](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) | IDE / CLI / Cloud | Agent mode + Copilot Fusion multi-model router (GA 2026-12-07) | Paid plans; 30% Fusion promo through 2026-12-31 |
-
-Benchmark results require a named model, harness, dataset version, and evaluation date; they are not permanent properties of an editor or CLI.
-
----
-
-### 💰 Foundation Models — API Cost & Context
-
-*Official standard API rates checked through 2026-12-09. USD per million tokens, excluding tools, tax and cache writes. Context is not the maximum input allowance.*
-
-| Model | Provider | Context | Max output | Input $/1M | Output $/1M | Notes |
+| Agent | Surface | Ownership | Default models | Local models | MCP | Cost model |
 | --- | --- | --- | --- | --- | --- | --- |
-| [GPT-6 Astra](https://developers.openai.com/api/docs/models/gpt-6-astra) | OpenAI | 1.05M | 128K | $10.00 | $50.00 | Paid API tiers; Ultrafast tier on Pro 500/Enterprise |
-| [GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra) | OpenAI | 1.05M | 128K | $8.00 | $40.00 | Cached input $0.40; prompts above 272K double input/cache |
-| [GPT-6.2 Sol](https://developers.openai.com/api/docs/models/gpt-6.2-sol) | OpenAI | 1.05M | 128K | $2.00 | $10.00 | Cached input $0.10; same price as GPT-6.1 Sol |
-| [GPT-6.1 Sol](https://developers.openai.com/api/docs/models/gpt-6.1-sol) | OpenAI | 1.05M | 128K | $2.00 | $10.00 | General agentic work; cached input $0.10 |
-| [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra) | OpenAI | 1.05M | 128K | $1.00 | $5.00 | Up to 272K input; released 2026-10-26 |
-| [GPT-6 Luna](https://developers.openai.com/api/docs/models/gpt-6-luna) | OpenAI | 1.05M | 128K | $0.10 | $0.50 | Throughput and cost |
-| [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $8.00 | $40.00 | Always-on adaptive thinking; 30-day data retention |
-| [Claude Fable 5.1](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $10.00 | $50.00 | Cache reads $0.25/M |
-| [Claude Opus 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $4.00 | $20.00 | Thinking always on; Fast mode preview |
-| [Claude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $2.00 | $10.00 | Cache reads $0.10/M from Oct 7 |
-| [Claude Haiku 5.5](https://platform.claude.com/docs/en/models/overview) | Anthropic | 1M | 128K | $0.10 | $0.50 | Prompts ≤100K; $0.50/$2.50 above |
-| [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 1M | $3.00 | $15.00 | Cached input $0.15; long decode up to 1M |
-| [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | — | $1.50 | $7.50 | Flat rate across the context window |
-| [Gemini 4 Carbon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | — | $4.00 | $20.00 | Standard rate since 2026-12-01 (cached $0.20); `gemini-4-argon` routes here 2026-12-15 |
-| [Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0) | Mistral | 1M | — | $0.70 | $2.10 | Cached input $0.07; open weights 2026-10-29 |
-| [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1,048,576 | 65,536 | $0.75 | $3.75 | Intro price through 2026-12-31 |
-| [Gemini 3.1 Pro Preview](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 65,536 | $2.00 | $12.00 | Base rates for prompts ≤200K |
-| [DeepSeek V4-Pro](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $1.32 / $0.66 | $3.96 / $1.98 | Peak / off-peak; cache miss |
-| [DeepSeek V4.1-Flash](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $0.30 / $0.15 | $1.20 / $0.60 | Peak / off-peak; cache miss; `deepseek-flash` |
-| [GLM-5.4](https://docs.z.ai/guides/overview/pricing) | Z.ai | 1M | 128K | $1.40 | $4.40 | Cached input $0.26; docs checked 2026-12-05 |
-| [Grok 4.7](https://docs.grok.com/developers/release-notes) | SpaceXAI | 500K | — | $2.00 | $6.00 | >200K prompts $4/$12; Fast only via Cursor/Grok Build |
-| [Amazon Ergo](https://www.aboutamazon.com/amazon-ergo) | Amazon (Bedrock) | 1M | 128K | $1.00 | $3.00 | Cached input $0.03; 400+ tok/s on Trainium3, ZDR; also open weights |
-| [Muse Ember 1.1](https://dev.meta.ai/docs/muse-ember) | Meta | 1,048,576 | 524,288 | $0.07 | $0.35 | Cached $0.002; no long-context premium; free Dec 8–15 on Meta Model API; Preview on Google Cloud |
-| [Muse Wonder](https://dev.meta.ai/docs/pricing-rate-limits) | Meta | — | — | $4.00 | $20.00 | Cached $0.20; `muse-wonder-1.0` Standard mode; Active Memory & Focus |
+| [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE / desktop | Anthropic | Claude Opus 5.5 / Fable 5.2 | ❌ | ✅ | Plan or API usage |
+| [Codex CLI](https://github.com/openai/codex) | CLI / IDE / cloud | OpenAI | GPT-6.2 Sol / Astra | ⚠️ via providers | ✅ | Open client; model billed separately |
+| [Cursor](https://www.cursor.com/) | IDE / CLI / cloud | Anysphere | Multi-model router | ❌ | ✅ | Subscription + usage |
+| [Cline](https://github.com/cline/cline) | IDE | Open source | Any provider | ✅ | ✅ | Free client; provider charges |
+| [Aider](https://github.com/Aider-AI/aider) | CLI | Open source | Any provider | ✅ | ⚠️ | Free client; provider charges |
+| [Devin](https://devin.ai/) | Cloud / desktop | Cognition | Proprietary mix | ❌ | ✅ | Seat + usage |
+| [OpenHands](https://github.com/OpenHands/OpenHands) | Self-host / cloud | Open source | Any provider | ✅ | ✅ | Free core; compute and models separate |
+| [GitHub Copilot](https://github.com/features/copilot) | IDE / CLI / cloud | GitHub | Multi-model | ❌ | ✅ | Per-seat plans |
+| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | CLI | Google | Gemini 3.8 / 4 | ⚠️ | ✅ | Free tier + API |
+| [OpenCode](https://github.com/sst/opencode) | CLI | Open source | Any provider | ✅ | ✅ | Free client; provider charges |
 
-For the listed GPT-6 models, prompts above 272K use 2× input/cache and 1.5× output rates. Grok 4.7 bills the whole request at the higher rate once the prompt reaches 200K. Gemini 3.8 Flash becomes $1.50/$7.50 on 2027-01-01. DeepSeek V4.1-Pro had still not launched as of 2026-11-22. Recheck linked rates for caching, batch, region and service-tier modifiers.
+Benchmark results require a named model, harness, dataset version and evaluation date; they are not permanent properties of an editor or CLI.
 
 ---
 
-### 💻 Foundation Models — Local Deployment
+### 🧑‍💻 Coding Agents — In Depth
 
-*Licenses and availability checked through 2026-12-09. Storage is an arithmetic illustration: published total parameters × 0.5 bytes, in decimal GB; it is neither a tested Q4 build size nor a minimum GPU requirement.*
+| Agent | Type | Models | Local models | MCP | Background agents | Pricing | Open source |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE / desktop | Claude Opus 5.5, Fable 5.2, Sonnet 5.5 | ❌ | ✅ | ✅ cloud tasks | Pro / Max / API | ❌ |
+| [Codex CLI](https://github.com/openai/codex) | CLI / cloud | GPT-6.2 Sol, Astra, Terra | ⚠️ via gateways | ✅ | ✅ Codex cloud | ChatGPT plan / API | ✅ client |
+| [Cursor](https://www.cursor.com/) | IDE / CLI / cloud | Router across frontier models | ❌ | ✅ | ✅ cloud agents | Free / Pro / Teams | ❌ |
+| [Cline](https://github.com/cline/cline) | IDE (VS Code) | Any provider | ✅ | ✅ | ❌ | Free / usage | ✅ |
+| [Aider](https://github.com/Aider-AI/aider) | CLI | Any provider | ✅ | ⚠️ | ❌ | Free / usage | ✅ |
+| [OpenHands](https://github.com/OpenHands/OpenHands) | Cloud / self-host | Any provider | ✅ | ✅ | ✅ | Free / Cloud seats | ✅ |
+| [Devin](https://devin.ai/) | Cloud | Proprietary | ❌ | ✅ | ✅ parallel sessions | Seat + ACU usage | ❌ |
+| [GitHub Copilot](https://github.com/features/copilot) | IDE / CLI / cloud | Multi-model | ❌ | ✅ | ✅ coding agent | Per-seat plans | ❌ |
+| [Kiro](https://kiro.dev/) | IDE | Multi-model | ❌ | ✅ | ⚠️ | Per-seat plans | ❌ |
+| [Amp](https://ampcode.com/) | CLI / IDE | Multi-model | ❌ | ✅ | ⚠️ | Usage-based | ❌ |
+| [goose](https://github.com/aaif-goose/goose) | CLI / desktop | Any provider | ✅ | ✅ | ❌ | Free | ✅ |
+| [SWE-agent](https://github.com/SWE-agent/SWE-agent) | Autonomous | Any provider | ✅ | ⚠️ | ✅ batch runs | Free / usage | ✅ |
 
-| Model | Parameter scale | Ideal 4-bit weight storage | Official weights | License |
-| --- | --- | --- | --- | --- |
-| Gemma 4 E4B | ~8B stored | ~4 GB | [google/gemma-4-E4B-it](https://huggingface.co/google/gemma-4-E4B-it) | Apache-2.0 |
-| Gemma 4 12B | 12B | ~6 GB | [google/gemma-4-12B-it](https://huggingface.co/google/gemma-4-12B-it) | Apache-2.0 |
-| Phi-4 | 14B | ~7 GB | [microsoft/phi-4](https://huggingface.co/microsoft/phi-4) | MIT |
-| MiniCPM5-15B-A2.5B | 15B / 2.5B active | ~7.5 GB | [openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) | Apache-2.0 |
-| Gemma 4 26B A4B | 26B / 4B active | ~13 GB | [google/gemma-4-26B-A4B-it](https://huggingface.co/google/gemma-4-26B-A4B-it) | Apache-2.0 |
-| Inkling 2 Mini | 26.4B / 3.4B active (looped 3×) | ~13.2 GB | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | Apache-2.0 |
-| Qwen3.8-27B | 27B | ~13.5 GB | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Apache-2.0 |
-| Muse Glimmer 30B | 30B | ~15 GB | [meta-models/Muse-Glimmer-30B](https://huggingface.co/meta-models/Muse-Glimmer-30B) | Apache-2.0 |
-| Gemma 4 31B | 31B | ~15.5 GB | [google/gemma-4-31B-it](https://huggingface.co/google/gemma-4-31B-it) | Apache-2.0 |
-| Qwen3.6-35B-A3B | 35B / 3B active | ~17.5 GB | [Qwen/Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) | Apache-2.0 |
-| Qwen4-35B-A3B | 35B / 3B active (+20B n-gram, 2B MTP) | ~28.5 GB (57B total) | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Apache-2.0 |
-| Llama 3.3 70B | 70B | ~35 GB | [meta-llama/Llama-3.3-70B-Instruct](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) | Llama Community |
-| Mistral Small 4 | 119B / 6B active | ~59.5 GB | [mistralai/Mistral-Small-4-119B-2603](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603) | Apache-2.0 |
-| Qwen3.8-Flash-Next | 125B + 51B tables + 4B MTP | ~90 GB | [Qwen/Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | Qwen Community 1.0 |
-| Qwen3 235B A22B | 235B / 22B active | ~117.5 GB | [Qwen/Qwen3-235B-A22B](https://huggingface.co/Qwen/Qwen3-235B-A22B) | Apache-2.0 |
-| Inkling-Small | 276B / 12B active | ~138 GB | [thinkingmachines/Inkling-Small](https://huggingface.co/thinkingmachines/Inkling-Small) | Apache-2.0 |
-| ERNIE 5.5 Flash Preview | 280B / 14B active | ~140 GB | [baidu/ERNIE-5.5-Flash-Preview](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) | Apache-2.0 |
-| DeepSeek V4-Flash (superseded by V4.1-Flash) | 284B / 13B active | ~142 GB | [deepseek-ai/DeepSeek-V4-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash) | MIT |
-| GLM-5.3-Flash | 320B / 18B active | ~160 GB | [zai-org/GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) | MIT |
-| MiniMax-M3 | MoE | — | [MiniMaxAI/MiniMax-M3](https://huggingface.co/MiniMaxAI/MiniMax-M3) | MiniMax Community |
-| GLM-5.3 | MoE | — | [zai-org/GLM-5.3](https://huggingface.co/zai-org/GLM-5.3) | GLM-5.3 License |
-| DeepSeek V4.1-Flash | 552B backbone (763B in published tensors) / 8B prefill, 16B decode active | ~382 GB (763B basis) | [deepseek-ai/DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | MIT |
-| Inkling 2 Small | 594B / 17B active | ~297 GB | [thinkingmachines/Inkling-2-Small](https://huggingface.co/thinkingmachines/Inkling-2-Small) | Apache-2.0 |
-| Inkling | 975B / 41B active | ~487.5 GB | [thinkingmachines/Inkling](https://huggingface.co/thinkingmachines/Inkling) | Apache-2.0 |
-| Amazon Ergo | 1.1T / 55B active | ~550 GB | [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | Amazon Ergo Open-Weights License |
-| DeepSeek V4-Pro | 1.6T / 49B active | ~800 GB | [deepseek-ai/DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) | MIT |
-| Kimi K3 | 2.8T / 104B active | ~1,400 GB | [moonshotai/Kimi-K3](https://huggingface.co/moonshotai/Kimi-K3) | Kimi K3 License |
-| ELYZA-Thinking-1.0 (llm-jp-4) | 33B dense / 32B-A3B MoE | ~16.5 GB / ~16 GB | [elyza/ELYZA-Thinking-1.0-llm-jp-4-33b](https://huggingface.co/elyza/ELYZA-Thinking-1.0-llm-jp-4-33b) | Apache-2.0 |
-| InfiX-V1-base | 209B (210.6B tensors) / 14B active (base) | ~105 GB | [InfiX-ai/InfiX-V1-base](https://huggingface.co/InfiX-ai/InfiX-V1-base) | MIT |
-| StepFun Step 5 Preview | 604B (600B / 27B active) | ~302 GB (~650 GB HF) | [stepfun-ai/Step-5-Preview](https://huggingface.co/stepfun-ai/Step-5-Preview) | StepFun custom |
-| Rakuten AI 3.0.1 | ~700B MoE | ~350 GB | [Rakuten/RakutenAI-3.0.1](https://huggingface.co/Rakuten/RakutenAI-3.0.1) | Apache-2.0 (gated, EU disallowed) |
-| Tencent Hy4 | 770B / 49B active MoE | ~385 GB (~1.55 TB BF16) | [tencent/Hy4](https://huggingface.co/tencent/Hy4) | Tencent Hy License |
-| Kimi K3.1 Pro | 2.8T / 104B active | ~1,400 GB | [moonshotai/Kimi-K3.1-Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) | Kimi K3.1 Pro License |
+*Sources: [Claude Code plans](https://code.claude.com/docs/en/costs) · [Codex pricing](https://developers.openai.com/codex/pricing) · [Cursor pricing](https://cursor.com/pricing) · [Copilot plans](https://github.com/features/copilot/plans) · [Devin pricing](https://devin.ai/pricing).*
 
-Budget additional space for quantization scales, unquantized tensors, runtime buffers and KV cache. MoE active parameters describe compute, not total weight memory. CPU/offload strategies change GPU residency and throughput; benchmark the exact checkpoint, backend, quantization, context and concurrency. Read custom weight licenses separately from inference-code licenses.
+---
+
+### 📊 Eval & Observability
+
+| Tool | Purpose | Deployment | License | OpenTelemetry | Evaluation | Prompt management |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Langfuse](https://github.com/langfuse/langfuse) | Tracing, eval, prompt management | Cloud / self-host | MIT core | ✅ | ✅ | ✅ |
+| [LangSmith](https://docs.langchain.com/langsmith/home) | Tracing, eval, deployment | Cloud; self-host enterprise | Commercial | ✅ | ✅ | ✅ |
+| [Braintrust](https://www.braintrust.dev/) | Experiments, datasets, traces | SaaS; self-host data plane | Commercial | ✅ | ✅ | ⚠️ |
+| [Arize Phoenix](https://github.com/Arize-ai/phoenix) | OTel/OpenInference tracing | Self-host / managed | Elastic-2.0 | ✅ | ✅ | ⚠️ |
+| [Helicone](https://github.com/Helicone/helicone) | Gateway and observability | Cloud / self-host | Apache-2.0 | ⚠️ | ⚠️ | ⚠️ |
+| [DeepEval](https://github.com/confident-ai/deepeval) | Test-driven evaluation library | Local; hosted optional | Apache-2.0 | ❌ | ✅ | ❌ |
+| [Agenta](https://github.com/agenta-ai/agenta) | Prompt playground + eval | Cloud / self-host | MIT core | ⚠️ | ✅ | ✅ |
+| [OpenLLMetry](https://github.com/traceloop/openllmetry) | OTel instrumentation | Library | Apache-2.0 | ✅ | ❌ | ❌ |
+| [Weights & Biases Weave](https://wandb.ai/site/weave/) | Tracing and evaluation | SaaS / self-host | Commercial | ⚠️ | ✅ | ⚠️ |
+| [AgentOps](https://www.agentops.ai/) | Agent session analytics | SaaS / self-host | Commercial | ⚠️ | ✅ | ❌ |
+| [CloudWatch Omni](https://aws.amazon.com/cloudwatch/) | OTLP AI tracing and multi-agent observability | AWS managed | Commercial | ✅ | ⚠️ | ❌ |
 
 ---
 
 ### 🧠 Agent Memory Systems
 
-| Tool | Purpose | Deployment / status | License / terms |
-| --- | --- | --- | --- |
-| [Mem0](https://github.com/mem0ai/mem0) | Persistent memory with vector/graph integrations | Library / managed platform | Apache-2.0 |
-| [Basic Memory](https://github.com/basicmachines-co/basic-memory) | Markdown-based knowledge and MCP access | Local / self-host | AGPL-3.0 |
-| [Graphiti](https://github.com/getzep/graphiti) | Temporal knowledge graph | Self-host; backing databases required | Apache-2.0 |
-| [Zep](https://github.com/getzep/zep) | Managed agent context; repository contains SDKs/examples | Cloud; old Community Edition deprecated | Service and SDK terms differ |
-| [Memary](https://github.com/kingjulio8238/Memary) | Experimental agent memory | Stale; last repository push 2024-10 | MIT |
-| [Hindsight](https://github.com/vectorize-io/hindsight) | retain / recall / reflect | Self-hostable memory service | MIT |
-| [Letta](https://github.com/letta-ai/letta) | Stateful agent runtime with managed memory blocks | Self-host / cloud | Apache-2.0 |
+| Tool | Purpose | Deployment | License | Graph memory | MCP | Managed option |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Mem0](https://github.com/mem0ai/mem0) | Persistent memory with vector/graph stores | Library / managed | Apache-2.0 | ✅ | ✅ | ✅ |
+| [Letta](https://github.com/letta-ai/letta) | Stateful runtime with managed memory blocks | Self-host / cloud | Apache-2.0 | ⚠️ | ✅ | ✅ |
+| [Graphiti](https://github.com/getzep/graphiti) | Temporal knowledge graph | Self-host | Apache-2.0 | ✅ | ⚠️ | ⚠️ via Zep |
+| [Zep](https://github.com/getzep/zep) | Managed agent context | Cloud | Service terms | ✅ | ✅ | ✅ |
+| [Basic Memory](https://github.com/basicmachines-co/basic-memory) | Markdown-based knowledge + MCP | Local / self-host | AGPL-3.0 | ⚠️ | ✅ | ❌ |
+| [Hindsight](https://github.com/vectorize-io/hindsight) | retain / recall / reflect service | Self-host | MIT | ❌ | ✅ | ⚠️ |
+| [LangMem](https://github.com/langchain-ai/langmem) | Memory extraction for LangGraph | Library | MIT | ⚠️ | ❌ | ✅ LangSmith |
+| [Supermemory](https://supermemory.ai/) | Personal memory API | Cloud / self-host | Commercial | ⚠️ | ✅ | ✅ |
+| [Cognee](https://github.com/topoteretes/cognee) | Graph + vector knowledge memory | Self-host / cloud | Apache-2.0 | ✅ | ✅ | ⚠️ |
+
+---
+### 💰 Foundation Models — API Cost & Context
+
+*Official standard API rates checked through 2026-12-09. USD per million tokens, excluding tools, tax and cache writes. Context is not the maximum input allowance. The catalogue lists further models and regional endpoints.*
+
+| Model | Provider | Context | Max output | Input $/1M | Output $/1M | Modalities | Open weights | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra) | OpenAI | 1.05M | 128K | $8.00 | $40.00 | Text, image | ❌ | Cached input $0.40; prompts above 272K double input/cache |
+| [GPT-6.2 Sol](https://developers.openai.com/api/docs/models/gpt-6.2-sol) | OpenAI | 1.05M | 128K | $2.00 | $10.00 | Text, image | ❌ | Cached input $0.10 |
+| [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra) | OpenAI | 1.05M | 128K | $1.00 | $5.00 | Text, image | ❌ | Up to 272K input; released 2026-10-26 |
+| [GPT-6 Luna](https://developers.openai.com/api/docs/models/gpt-6-luna) | OpenAI | 1.05M | 128K | $0.10 | $0.50 | Text, image | ❌ | Throughput and cost tier |
+| [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $8.00 | $40.00 | Text, image | ❌ | Always-on adaptive thinking; 30-day retention |
+| [Claude Opus 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $4.00 | $20.00 | Text, image | ❌ | Thinking always on; Fast mode preview |
+| [Claude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $2.00 | $10.00 | Text, image | ❌ | Cache reads $0.10/M |
+| [Claude Haiku 5.5](https://platform.claude.com/docs/en/models/overview) | Anthropic | 1M | 128K | $0.10 | $0.50 | Text, image | ❌ | Prompts ≤100K; $0.50/$2.50 above |
+| [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 1M | $3.00 | $15.00 | Text, image, audio, video | ❌ | Cached input $0.15; long decode up to 1M |
+| [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | — | $1.50 | $7.50 | Text, image, audio, video | ❌ | Flat rate across the context window |
+| [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1.05M | 64K | $0.75 | $3.75 | Text, image, audio, video | ❌ | Intro price through 2026-12-31 |
+| [DeepSeek V4-Pro](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $1.32 / $0.66 | $3.96 / $1.98 | Text | ✅ | Peak / off-peak; cache miss |
+| [DeepSeek V4.1-Flash](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $0.30 / $0.15 | $1.20 / $0.60 | Text | ✅ | Peak / off-peak; `deepseek-flash` |
+| [GLM-5.4](https://docs.z.ai/guides/overview/pricing) | Z.ai | 1M | 128K | $1.40 | $4.40 | Text, image | ❌ | Cached input $0.26 |
+| [Amazon Ergo](https://www.aboutamazon.com/amazon-ergo) | Amazon Bedrock | 1M | 128K | $1.00 | $3.00 | Text | ✅ | Cached input $0.03; 400+ tok/s on Trainium3 |
+
+*Sources: [OpenAI pricing](https://developers.openai.com/api/docs/pricing) · [Anthropic pricing](https://platform.claude.com/docs/en/about-claude/pricing) · [Gemini pricing](https://ai.google.dev/gemini-api/docs/pricing) · [DeepSeek pricing](https://api-docs.deepseek.com/quick_start/pricing/) · [Z.ai pricing](https://docs.z.ai/guides/overview/pricing) · [AWS Ergo](https://www.aboutamazon.com/amazon-ergo). For the listed GPT-6 models, prompts above 272K use 2× input/cache and 1.5× output rates. Gemini 3.8 Flash becomes $1.50/$7.50 on 2027-01-01. Recheck linked rates for caching, batch, region and service-tier modifiers.*
 
 ---
 
+### 💻 Foundation Models — Local Deployment
+
+*Licences and availability checked through 2026-12-09. Storage is an arithmetic illustration: published total parameters × 0.5 bytes, in decimal GB; it is neither a tested Q4 build size nor a minimum GPU requirement.*
+
+| Model | Parameters | 4-bit storage | Context | Official weights | License | Modality |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Gemma 4 E4B** | ~8B stored | ~4 GB | — | [google/gemma-4-E4B-it](https://huggingface.co/google/gemma-4-E4B-it) | Apache-2.0 | Text, image |
+| **Gemma 4 12B** | 12B | ~6 GB | — | [google/gemma-4-12B-it](https://huggingface.co/google/gemma-4-12B-it) | Apache-2.0 | Text, image |
+| **Phi-4** | 14B | ~7 GB | — | [microsoft/phi-4](https://huggingface.co/microsoft/phi-4) | MIT | Text |
+| **MiniCPM5-15B-A2.5B** | 15B / 2.5B active | ~7.5 GB | — | [openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) | Apache-2.0 | Text, image |
+| **Gemma 4 26B A4B** | 26B / 4B active | ~13 GB | — | [google/gemma-4-26B-A4B-it](https://huggingface.co/google/gemma-4-26B-A4B-it) | Apache-2.0 | Text, image |
+| **Qwen3.8-27B** | 27B | ~13.5 GB | — | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Apache-2.0 | Text, image, video |
+| **Gemma 4 31B** | 31B | ~15.5 GB | — | [google/gemma-4-31B-it](https://huggingface.co/google/gemma-4-31B-it) | Apache-2.0 | Text, image |
+| **Qwen3.6-35B-A3B** | 35B / 3B active | ~17.5 GB | — | [Qwen/Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) | Apache-2.0 | Text, image |
+| **Qwen4-35B-A3B** | 35B / 3B active | ~28.5 GB (57B total) | — | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Apache-2.0 | Text, image |
+| **Llama 3.3 70B** | 70B | ~35 GB | 128K | [meta-llama/Llama-3.3-70B-Instruct](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) | Llama Community | Text |
+| **Mistral Small 4** | 119B / 6B active | ~59.5 GB | 256K | [mistralai/Mistral-Small-4-119B-2603](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603) | Apache-2.0 | Text, image |
+| **Qwen3.8-Flash-Next** | 125B + 51B tables + 4B MTP | ~90 GB | — | [Qwen/Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | Qwen Community 1.0 | Text, image |
+| **Qwen3 235B A22B** | 235B / 22B active | ~117.5 GB | 128K | [Qwen/Qwen3-235B-A22B](https://huggingface.co/Qwen/Qwen3-235B-A22B) | Apache-2.0 | Text |
+| **DeepSeek V4.1-Flash** | 552B backbone / 8B prefill, 16B decode active | ~382 GB | 1M | [deepseek-ai/DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | MIT | Text |
+| **Amazon Ergo** | 1.1T / 55B active | ~550 GB | 1M | [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | Amazon Ergo Open-Weights License | Text |
+
+Budget additional space for quantization scales, unquantized tensors, runtime buffers and KV cache. MoE active parameters describe compute, not total weight memory. Read custom weight licences separately from inference-code licences.
+
+---
+
+### ⚙️ Local Inference Runtimes
+
+| Runtime | Backends | Platforms | OpenAI-compatible API | Serving mode | License |
+| --- | --- | --- | --- | --- | --- |
+| [Ollama](https://github.com/ollama/ollama) | llama.cpp (GGUF) | macOS / Linux / Windows | ✅ | Single-user server | MIT |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | GGML / GGUF | CPU + CUDA / Metal / Vulkan | ✅ `llama-server` | Embeddable, batch | MIT |
+| [vLLM](https://github.com/vllm-project/vllm) | PagedAttention, CUDA / ROCm | Linux GPU | ✅ | High-throughput server | Apache-2.0 |
+| [SGLang](https://github.com/sgl-project/sglang) | RadixAttention | Linux GPU | ✅ | High-throughput server | Apache-2.0 |
+| [LM Studio](https://lmstudio.ai/) | llama.cpp / MLX | macOS / Windows / Linux | ✅ | Desktop + local server | Proprietary freeware |
+| [MLX](https://github.com/ml-explore/mlx) | Metal | Apple silicon | ⚠️ via wrappers | Library | MIT |
+| [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | TensorRT | NVIDIA GPU | ✅ | Compiled serving | Apache-2.0 |
+| [LocalAI](https://github.com/mudler/LocalAI) | llama.cpp, vLLM, others | CPU / GPU | ✅ | Self-host gateway | MIT |
+| [ExLlamaV2](https://github.com/turboderp-org/exllamav2) | EXL2 quantization | NVIDIA GPU | ⚠️ via wrappers | Library / server | MIT |
+| [KoboldCpp](https://github.com/LostRuins/koboldcpp) | llama.cpp fork | CPU / GPU | ✅ | Single-binary server | AGPL-3.0 |
+
+Benchmark tok/s numbers depend on hardware, quantization, batch size and context length; benchmark the exact build instead of trusting a headline figure.
+
+---
+
+### 🚀 Inference Clouds & Serverless GPUs
+
+| Provider | Focus | Billing | OpenAI-compatible | Dedicated GPUs | Terms |
+| --- | --- | --- | --- | --- | --- |
+| [Together AI](https://www.together.ai/) | Open-model inference | Per token / GPU-hour | ✅ | ✅ | Commercial |
+| [Fireworks AI](https://fireworks.ai/) | Fast open-model serving | Per token / GPU-hour | ✅ | ✅ | Commercial |
+| [Groq](https://groq.com/) | LPU low-latency inference | Per token | ✅ | ❌ | Commercial |
+| [Cerebras](https://www.cerebras.ai/) | Wafer-scale inference | Per token | ✅ | ❌ | Commercial |
+| [Replicate](https://replicate.com/) | Model hosting and fine-tunes | Per second | ⚠️ | ✅ | Commercial |
+| [Baseten](https://www.baseten.co/) | Production model serving | Per minute / token | ✅ | ✅ | Commercial |
+| [Modal](https://modal.com/) | Serverless GPU + sandboxes | Per second | ⚠️ | ✅ | Commercial |
+| [RunPod](https://www.runpod.io/) | GPU pods and serverless | Per second / hour | ⚠️ | ✅ | Commercial |
+| [Lambda](https://lambda.ai/) | GPU cloud | Per GPU-hour | ⚠️ | ✅ | Commercial |
+| [CoreWeave](https://www.coreweave.com/) | GPU infrastructure | Per GPU-hour | ⚠️ | ✅ | Commercial |
+| [Nebius](https://nebius.com/) | GPU cloud + AI studio | Per GPU-hour / token | ✅ | ✅ | Commercial |
+| [DeepInfra](https://deepinfra.com/) | Cheap open-model inference | Per token | ✅ | ⚠️ | Commercial |
+
+---
+
+### 🚪 LLM Gateways & Routers
+
+| Gateway | Routing / fallbacks | Caching | Observability | Deployment | License |
+| --- | --- | --- | --- | --- | --- |
+| [LiteLLM](https://github.com/BerriAI/litellm) | ✅ 100+ providers, retries | ✅ exact + semantic | ✅ hooks | Self-host / proxy | MIT core |
+| [OpenRouter](https://openrouter.ai/) | ✅ 400+ models, provider fallback | ⚠️ provider cache | ✅ activity | Hosted | Commercial |
+| [Portkey Gateway](https://github.com/Portkey-AI/gateway) | ✅ conditional routing | ✅ | ✅ | Self-host / cloud | Apache-2.0 |
+| [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | ✅ | ✅ | ✅ analytics | Cloudflare | Commercial |
+| [Kong AI Gateway](https://docs.konghq.com/gateway/latest/ai-gateway/) | ✅ | ✅ | ✅ | Self-host / Konnect | Apache-2.0 core |
+| [Helicone](https://github.com/Helicone/helicone) | ⚠️ proxy | ✅ | ✅ | Cloud / self-host | Apache-2.0 |
+| [Bifrost](https://github.com/maximhq/bifrost) | ✅ | ✅ | ✅ | Self-host | Apache-2.0 |
+| [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ smart routing | ✅ | ✅ | AWS managed | Commercial |
+| [Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway) | ✅ | ⚠️ | ✅ | Kubernetes | Apache-2.0 |
+| [Traefik AI Gateway](https://doc.traefik.io/traefik/) | ⚠️ | ❌ | ✅ | Self-host | MIT |
+
+---
 ### 🎙️ Voice & Audio Models
 
 *Capabilities checked through 2026-12-09. STT, TTS and speech-to-speech are different products; latency depends on endpointing, transport and workload, so no universal millisecond ranking is implied.*
 
-| Model / API | Task | Deployment | License / access | Integration note |
-| --- | --- | --- | --- | --- |
-| [Eleven v3](https://elevenlabs.io/docs/overview/models) | Speech generation | Hosted | Provider terms | Expressive TTS; evaluate streaming latency separately |
-| [Whisper large-v3](https://github.com/openai/whisper) | Speech recognition | Open weights | MIT | Offline transcription; streaming needs a wrapper |
-| [Deepgram Nova-3](https://developers.deepgram.com/docs/models-languages-overview) | Speech recognition | Hosted | Provider terms | STT; Aura is a separate TTS family |
-| [Gemini 4 Live](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) | Speech-to-speech / live translation | Hosted | Provider terms | Announced 2026-12-02; price not on the post |
-| [Gemini 3.1 Flash Live](https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-live-preview) | Speech-to-speech | Hosted | Provider terms | Live API preview |
-| [GPT-Realtime-2.1](https://developers.openai.com/api/docs/models/gpt-realtime-2.1) | Speech-to-speech | Hosted | Provider terms | Realtime API; separate text/audio billing |
-| [Qwen3-ASR](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) | Speech recognition | Open weights | Apache-2.0 | Streaming and offline |
-| [Qwen3-TTS](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice) | Speech generation | Open weights | Apache-2.0 | Choose Base, CustomVoice or VoiceDesign |
-| [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) | Speech generation | Open weights | Apache-2.0 | Compact local TTS |
-| [Voxtral Realtime](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602) | Speech recognition | Open weights | Apache-2.0 | Streaming transcription |
-| [Voxtral TTS](https://docs.mistral.ai/models/voxtral-tts-26-03) | Speech generation | Open weights | CC-BY-NC-4.0 | Commercial use needs separate permission |
-| [Muse Voice Transcribe](https://research.meta.ai/blog/introducing-muse-voice-transcribe) | Speech recognition | Hosted | Provider terms | Streaming ASR and diarization |
-| [MAI-Transcribe-2](https://microsoft.ai/news/mai-transcribe-2-is-the-fastest-most-accurate-and-cheapest-speech-recognition-model-in-the-world/) | Speech recognition | Hosted | Provider terms | Speaker labels and word timestamps |
-| [Cohere Transcribe 2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) | Speech recognition | Open weights | Apache-2.0 | 2B ASR for 14 languages with word timestamps |
-| [Zyphra ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini-hf) | Speech generation | Open weights | Apache-2.0 | Compact 43-language TTS (~800M / ~100M active) |
-| [Qwen-Audio-3.1-Understanding](https://docs.qwencloud.com/models/qwen-audio-3-1-understanding) | ASR / diarization / audio QA | Hosted | Provider terms | 64K max input; multilingual & Chinese dialects; distinct from open Qwen3-ASR/TTS |
+| Model / API | Task | Deployment | License | Streaming | Realtime API | Note |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Eleven v3](https://elevenlabs.io/docs/overview/models) | Speech generation | Hosted | Provider terms | ✅ | ✅ ElevenAgents | Expressive TTS |
+| [Whisper large-v3](https://github.com/openai/whisper) | Speech recognition | Open weights | MIT | ⚠️ via wrappers | ❌ | Offline transcription |
+| [Deepgram Nova-3](https://developers.deepgram.com/docs/models-languages-overview) | Speech recognition | Hosted | Provider terms | ✅ | ✅ Voice Agent API | Aura is separate TTS |
+| [Gemini 4 Live](https://ai.google.dev/gemini-api/docs/live) | Speech-to-speech | Hosted | Provider terms | ✅ | ✅ | Live translation |
+| [GPT-Realtime-2.1](https://developers.openai.com/api/docs/models/gpt-realtime-2.1) | Speech-to-speech | Hosted | Provider terms | ✅ | ✅ | Separate text/audio billing |
+| [Qwen3-ASR](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) | Speech recognition | Open weights | Apache-2.0 | ✅ | ⚠️ | Streaming and offline |
+| [Qwen3-TTS](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice) | Speech generation | Open weights | Apache-2.0 | ✅ | ⚠️ | Base, CustomVoice, VoiceDesign |
+| [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) | Speech generation | Open weights | Apache-2.0 | ⚠️ | ❌ | Compact local TTS |
+| [Voxtral Realtime](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602) | Speech recognition | Open weights | Apache-2.0 | ✅ | ✅ | Streaming transcription |
+| [Voxtral TTS](https://docs.mistral.ai/models/voxtral-tts-26-03) | Speech generation | Open weights | CC-BY-NC-4.0 | ✅ | ⚠️ | Commercial use needs permission |
+| [Cohere Transcribe 2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) | Speech recognition | Open weights | Apache-2.0 | ⚠️ | ❌ | 2B, 14 languages, timestamps |
+| [Zyphra ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini-hf) | Speech generation | Open weights | Apache-2.0 | ⚠️ | ❌ | 43-language compact TTS |
+
+Voice-agent frameworks such as LiveKit Agents, Pipecat, Vapi and Retell wrap these models; their latency comes from transport and orchestration as much as from the model.
 
 ---
 
@@ -1729,21 +1832,18 @@ Budget additional space for quantization scales, unquantized tensors, runtime bu
 
 *2026-12-09 snapshot. Compare the same task, size and quality setting; a flat per-image figure is misleading across different token billing and subscription plans.*
 
-| Model | Access | Main use | Important distinction |
-| --- | --- | --- | --- |
-| [Nano Banana 3](https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3) | Hosted | 1K–8K generation, alpha transparency, layer split | `gemini-nano-banana-3`; $0.0336/1K, $0.0504/2K, $0.113/4K, $0.3402/8K |
-| [Unlimited SVG](https://github.com/baidu/Unlimited-SVG) | Open weights | Image-to-editable-SVG vector redraw (~0.5B active) | MIT license |
-| [gpt-image-2](https://developers.openai.com/api/docs/models/gpt-image-2) | Hosted | Generation and editing | Deprecated 2026-11-05; shuts down 2027-02-10 → migrate to `gpt-image-2.6-sunburst`/`flare` |
-| [FLUX.2](https://docs.bfl.ai/quick_start/generating_images) | API / selected open weights | Image and reference editing | Pro/Flex/Dev/Klein have different terms |
-| [Midjourney V8.1 / V8.2 Edit](https://updates.midjourney.com/alpha-changelog-9-2-26/) | Web | Generation and editing | V8.2 Edit is alpha |
-| [Stable Diffusion 3.5](https://huggingface.co/stabilityai/stable-diffusion-3.5-large) | Open weights | Self-hosted image generation | Stability AI Community License |
-| [Seedream 5.0 Pro](https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro) | Hosted | Layouts and image/text design | ByteDance image family |
-| [Nano Banana Pro](https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-image) | Hosted | Image generation/editing | gemini-3-pro-image |
-| [Nano Banana 2.1](https://ai.google.dev/gemini-api/docs/changelog) | Hosted | Image generation/editing | gemini-nano-banana-2.1 |
-| [Nano Banana 2](https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-image) | Hosted | Image generation/editing | gemini-3.1-flash-image |
-| [Nano Banana 2 Lite](https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-lite-image) | Hosted | Efficient image generation | gemini-3.1-flash-lite-image |
-| [Ideogram 4.0](https://ideogram.ai/models/4.0/) | Hosted / open quantized weights | Typography and layout editing | Noncommercial weights; commercial license separate |
-| [Qwen-Image-3.0-Pro](https://docs.qwencloud.com/changelog/models) | Hosted | Dense-layout generation & 10 px text rendering | Up to 4.5K input tokens; QwenCloud Singapore/Global (2026-12-08) |
+| Model | Access | Main use | Price | License | Status |
+| --- | --- | --- | --- | --- | --- |
+| [Nano Banana 3](https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3) | Hosted | 1K–8K generation, transparency, layer split | $0.0336 / 1K; $0.3402 / 8K | Provider terms | ✅ current |
+| [Nano Banana Pro](https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-image) | Hosted | Image generation / editing | — | Provider terms | ✅ current |
+| [gpt-image-2.6](https://developers.openai.com/api/docs/guides/image-generation) | Hosted | Generation and editing | — | Provider terms | ✅ current; `gpt-image-2` deprecated |
+| [Seedream 5.0 Pro](https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro) | Hosted | Layouts and design | — | Provider terms | ✅ current |
+| [FLUX 3.1 Image](https://bfl.ai/blog/flux-3) | API / open weights | Generation and reference editing | $0.015–$0.030 / MP | Pro / Dev / Klein differ | ✅ current |
+| [Midjourney V8.1](https://updates.midjourney.com/alpha-changelog-9-2-26/) | Web | Generation and editing | Subscription | Provider terms | ⚠️ V8.2 Edit is alpha |
+| [Ideogram 4.0](https://ideogram.ai/models/4.0/) | Hosted / quantized weights | Typography and layout | — | Noncommercial weights | ✅ current |
+| [Stable Diffusion 3.5](https://huggingface.co/stabilityai/stable-diffusion-3.5-large) | Open weights | Self-hosted generation | Hardware | Stability AI Community | ⚠️ older |
+| [Qwen-Image-3.0-Pro](https://docs.qwencloud.com/changelog/models) | Hosted | Dense layouts, small text | — | Provider terms | ✅ current |
+| [Unlimited SVG](https://github.com/baidu/Unlimited-SVG) | Open weights | Image-to-editable-SVG | Hardware | MIT | ✅ current |
 
 ---
 
@@ -1751,142 +1851,278 @@ Budget additional space for quantization scales, unquantized tensors, runtime bu
 
 *2026-12-09 snapshot. Native clip duration, extension chains, editor timelines and upscaled resolution are different limits; the table does not combine them into a fictional maximum.*
 
-| Model | Workflow | Deployment | Verified limit / status |
-| --- | --- | --- | --- |
-| [Gemini Omni 1.2 Flash](https://aistudio.google.com/docs/omni) | Generation and multi-turn editing | Hosted | Default since 2026-12-03 (`1.1-flash` auto-routes here); up to 15s synced video+audio |
-| [Veo 3.1 / Fast / Lite](https://ai.google.dev/gemini-api/docs/veo) | Video with audio, frame control | Hosted | Preview; 4/6/8s per generation, distinct extension limits |
-| [Runway Gen-4.5](https://docs.dev.runwayml.com/guides/models/) | Text/image-to-video | Hosted | API model: gen4.5 |
-| [Runway Aleph 2.0](https://docs.dev.runwayml.com/guides/models/) | Video editing | Hosted | API model: aleph2 |
-| [Kling VIDEO 3.0](https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be/) | Video generation with audio | Hosted | Consult exact model/mode; no 3-minute native-clip claim |
-| [Seedance 2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) | Reference-guided video | Hosted | 30s one-shot generation; extension is separate |
-| [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) | Video and native stereo audio | Open weights | Up to 15s/2K; custom license |
-| [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | Multishot video/audio generation | Open weights | Model-specific commercial terms |
-| [HappyWan](https://docs.qwencloud.com/models/happywan) | Reference video generation & extension | Hosted | 480P/720P/1080P, up to 45 s single-shot, up to 70 omni-modal refs (`happywan`/`prime`) |
-| [Sora 2 API](https://developers.openai.com/api/docs/deprecations) | Do not use | Hosted | Shutdown date 2026-09-24 has passed |
+| Model | Workflow | Deployment | Native audio | Max clip | License / status |
+| --- | --- | --- | --- | --- | --- |
+| [Gemini Omni 1.2 Flash](https://aistudio.google.com/docs/omni) | Generation + editing | Hosted | ✅ | 15s | ✅ default since 2026-12-03 |
+| [Veo 3.1](https://ai.google.dev/gemini-api/docs/veo) | Video with audio | Hosted | ✅ | 4 / 6 / 8s | ⚠️ preview; extension limits differ |
+| [Runway Gen-4.5](https://docs.dev.runwayml.com/guides/models/) | Text / image-to-video | Hosted | ⚠️ | — | ✅ `gen4.5` |
+| [Runway Aleph 2.0](https://docs.dev.runwayml.com/guides/models/) | Video editing | Hosted | ⚠️ | — | ✅ `aleph2` |
+| [Kling VIDEO 3.0](https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be/) | Generation with audio | Hosted | ✅ | — | ✅ consult mode limits |
+| [Seedance 2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) | Reference-guided video | Hosted | ⚠️ | 30s one-shot | ✅ extension is separate |
+| [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) | Video + stereo audio | Open weights | ✅ | 15s / 2K | ⚠️ custom license |
+| [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | Multishot video/audio | Open weights | ✅ | — | ⚠️ custom commercial terms |
+| [HappyWan](https://docs.qwencloud.com/models/happywan) | Reference video + extension | Hosted | ⚠️ | 45s single-shot | ✅ 480P–1080P |
 
 ---
 
 ### 🔍 RAG Frameworks
 
-| Tool | Purpose | License / terms |
-| --- | --- | --- |
-| [LlamaIndex](https://github.com/run-llama/llama_index) | Document ingestion, indexing, retrieval, agent workflows | MIT |
-| [Haystack](https://github.com/deepset-ai/haystack) | Composable search and RAG pipelines | Apache-2.0 |
-| [LangChain](https://github.com/langchain-ai/langchain) | Model, document-loader, and retriever integrations | MIT |
-| [RAGFlow](https://github.com/infiniflow/ragflow) | Document parsing and retrieval application platform | Apache-2.0 |
-| [Cognee](https://github.com/topoteretes/cognee) | Graph and vector knowledge retrieval | Apache-2.0 |
-| [txtai](https://github.com/neuml/txtai) | Embedding search and workflow pipelines | Apache-2.0 |
-| [Verba](https://github.com/weaviate/Verba) | 📦 Archived Weaviate RAG chatbot; historical reference | BSD-3-Clause |
+| Framework | Purpose | Parsing | Vector store | Agentic | License |
+| --- | --- | --- | --- | --- | --- |
+| [LlamaIndex](https://github.com/run-llama/llama_index) | Ingestion, indexing, retrieval, agents | ✅ LlamaParse | ✅ many | ✅ | MIT |
+| [LangChain](https://github.com/langchain-ai/langchain) | Model, loader and retriever integrations | ⚠️ via loaders | ✅ many | ✅ | MIT |
+| [Haystack](https://github.com/deepset-ai/haystack) | Composable search and RAG pipelines | ⚠️ via converters | ✅ many | ✅ | Apache-2.0 |
+| [RAGFlow](https://github.com/infiniflow/ragflow) | Document parsing + retrieval platform | ✅ deep OCR | ✅ built-in | ✅ | Apache-2.0 |
+| [Cognee](https://github.com/topoteretes/cognee) | Graph + vector knowledge | ⚠️ | ✅ graph | ✅ | Apache-2.0 |
+| [txtai](https://github.com/neuml/txtai) | Embedding search and workflows | ⚠️ | ✅ built-in | ⚠️ | Apache-2.0 |
+| [LightRAG](https://github.com/HKUDS/LightRAG) | Graph-based retrieval | ❌ | ✅ graph | ⚠️ | MIT |
+| [R2R](https://github.com/SciPhi-AI/R2R) | Production RAG API | ✅ | ✅ | ✅ | Apache-2.0 |
 
 ---
 
 ### 🗄️ Vector Databases
 
-| Tool | Purpose | License / terms |
-| --- | --- | --- |
-| [Qdrant](https://github.com/qdrant/qdrant) | Vector database with filtering and hybrid retrieval | Apache-2.0 |
-| [Weaviate](https://github.com/weaviate/weaviate) | Vector database with keyword/vector search | BSD-3-Clause |
-| [Pinecone](https://www.pinecone.io/) | Managed vector database service | Commercial service |
-| [Chroma](https://github.com/chroma-core/chroma) | Embedding database with local/server modes and a cloud service | Apache-2.0 |
-| [Milvus](https://github.com/milvus-io/milvus) | Distributed vector database; 3.x and 2.6.x are separate release lines | Apache-2.0 |
-| [pgvector](https://github.com/pgvector/pgvector) | Vector similarity search extension for PostgreSQL | PostgreSQL |
-| [FAISS](https://github.com/facebookresearch/faiss) | Similarity-search library; persistence and serving must be integrated separately | MIT |
+| Database | Purpose | Hybrid search | Deployment | Managed cloud | License |
+| --- | --- | --- | --- | --- | --- |
+| [Qdrant](https://github.com/qdrant/qdrant) | Filtering and hybrid retrieval | ✅ | Self-host / cloud | ✅ | Apache-2.0 |
+| [Weaviate](https://github.com/weaviate/weaviate) | Keyword + vector search | ✅ | Self-host / cloud | ✅ | BSD-3-Clause |
+| [Pinecone](https://www.pinecone.io/) | Managed vector database | ✅ | Managed | ✅ | Commercial service |
+| [Chroma](https://github.com/chroma-core/chroma) | Embedding database | ⚠️ | Local / server / cloud | ✅ | Apache-2.0 |
+| [Milvus](https://github.com/milvus-io/milvus) | Distributed vector database | ✅ | Self-host / cloud | ✅ Zilliz | Apache-2.0 |
+| [pgvector](https://github.com/pgvector/pgvector) | Postgres vector extension | ⚠️ via Postgres FTS | Postgres | ✅ many | PostgreSQL |
+| [FAISS](https://github.com/facebookresearch/faiss) | Similarity-search library | ❌ | Embedded | ❌ | MIT |
+| [LanceDB](https://github.com/lancedb/lancedb) | Embedded multimodal vector store | ✅ | Embedded / cloud | ✅ | Apache-2.0 |
 
 ---
 
+### 📄 Document Parsing & OCR
+
+| Tool | Input | Output | Tables / layout | Deployment | License |
+| --- | --- | --- | --- | --- | --- |
+| [Docling](https://github.com/docling-project/docling) | PDF, DOCX, PPTX, HTML | Markdown / JSON | ✅ | Local / library | MIT |
+| [Unstructured](https://github.com/Unstructured-IO/unstructured) | PDF, HTML, Office | Elements / JSON | ✅ | Local / API | Apache-2.0 |
+| [Mistral OCR 4.1](https://docs.mistral.ai/models/ocr-4-1) | PDF, images | Markdown + boxes | ✅ | Hosted API | Provider terms |
+| [LlamaParse](https://www.llamaindex.ai/llamaparse) | PDF, Office, images | Markdown / JSON | ✅ | Hosted API | Commercial |
+| [Marker](https://github.com/datalab-to/marker) | PDF, images | Markdown / JSON | ✅ | Local / API | GPL-3.0; commercial licence available |
+| [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | Images, PDF | Text + boxes | ⚠️ | Local | Apache-2.0 |
+| [Tesseract](https://github.com/tesseract-ocr/tesseract) | Images, PDF | Text | ❌ | Local | Apache-2.0 |
+| [Azure AI Document Intelligence](https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence) | PDF, images | Fields / Markdown | ✅ | Azure | Commercial |
+| [Amazon Textract](https://aws.amazon.com/textract/) | PDF, images | Text / forms / tables | ✅ | AWS | Commercial |
+| [Reducto](https://reducto.ai/) | PDF, complex layouts | Structured JSON | ✅ | Hosted API | Commercial |
+
+---
+
+### 🔎 Web Search & Crawl APIs
+
+| API / Tool | Capability | Output | Deployment | Pricing | License |
+| --- | --- | --- | --- | --- | --- |
+| [Firecrawl](https://github.com/firecrawl/firecrawl) | Crawl, scrape, extract | Markdown / JSON | Self-host / cloud | Free tier + usage | AGPL-3.0 core; MIT SDKs |
+| [Crawl4AI](https://github.com/unclecode/crawl4ai) | LLM-friendly crawling | Markdown | Self-host | Free | Apache-2.0 |
+| [Tavily](https://tavily.com/) | Agent-optimised search | JSON answers / results | Hosted | Usage-based | Commercial |
+| [Brave Search API](https://brave.com/search/api/) | Independent web index | JSON | Hosted | Usage-based | Commercial |
+| [Exa](https://exa.ai/) | Neural search + contents | JSON / text | Hosted | Usage-based | Commercial |
+| [Jina Reader](https://jina.ai/reader/) | URL-to-Markdown reader | Markdown | Hosted | Free tier + usage | Commercial |
+| [SerpAPI](https://serpapi.com/) | Search-engine result pages | JSON | Hosted | Usage-based | Commercial |
+| [Perplexity API](https://docs.perplexity.ai/) | Search-grounded answers | Text + citations | Hosted | Per token / request | Commercial |
+| [Playwright](https://github.com/microsoft/playwright) | Scripted browser fetching | DOM / screenshots | Self-host | Free | Apache-2.0 |
+| [Browserbase](https://www.browserbase.com/) | Headless browser sessions | DOM / screenshots | Hosted | Usage-based | Commercial |
+
+---
+### 🧾 Structured Output Libraries
+
+| Library | Approach | Schema source | Providers | Streaming | License |
+| --- | --- | --- | --- | --- | --- |
+| [Outlines](https://github.com/dottxt-ai/outlines) | Constrained decoding | JSON Schema / regex / CFG | Local + OpenAI | ✅ | Apache-2.0 |
+| [Instructor](https://github.com/567-labs/instructor) | Validation + retries | Pydantic / Zod models | 15+ providers | ✅ | MIT |
+| [Pydantic AI](https://github.com/pydantic/pydantic-ai) | Typed agent framework | Pydantic models | Multi-provider | ✅ | MIT |
+| [Guidance](https://github.com/guidance-ai/guidance) | Templated generation | Regex / grammar / JSON | Local + API | ✅ | MIT |
+| [BAML](https://github.com/BoundaryML/baml) | Schema-first DSL | BAML schema | Multi-provider | ✅ | Apache-2.0 |
+| [LMQL](https://github.com/eth-sri/lmql) | Query language | Constraints | Local + API | ✅ | Apache-2.0 |
+| [TypeChat](https://github.com/microsoft/TypeChat) | TypeScript types | TS interfaces | OpenAI + others | ⚠️ | MIT |
+| [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) | Native JSON schema mode | JSON Schema | OpenAI | ✅ | Provider terms |
+
+Constrained decoding guarantees syntax, not truth: validate semantics and business rules separately.
+
+---
+
+### 🎛️ Fine-Tuning & RL Frameworks
+
+| Framework | Methods | Distributed | Preference / RL | Local | License | Note |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Unsloth](https://github.com/unslothai/unsloth) | LoRA / QLoRA, SFT, RL | ⚠️ multi-GPU | ✅ GRPO / DPO | ✅ | Apache-2.0 | Fast single-GPU fine-tuning |
+| [TRL](https://github.com/huggingface/trl) | SFT, DPO, GRPO, PPO | ✅ Accelerate / FSDP | ✅ | ✅ | Apache-2.0 | Hugging Face reference stack |
+| [PEFT](https://github.com/huggingface/peft) | LoRA, IA3, adapters | ✅ | ❌ | ✅ | Apache-2.0 | Adapter library |
+| [Axolotl](https://github.com/axolotl-ai-cloud/axolotl) | SFT, DPO, GRPO, QLoRA | ✅ FSDP / DeepSpeed | ✅ | ✅ | Apache-2.0 | YAML-driven configs |
+| [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory) | SFT, DPO, KTO, ORPO | ✅ | ✅ | ✅ | Apache-2.0 | Broad model support |
+| [verl](https://github.com/volcengine/verl) | PPO, GRPO, DAPO | ✅ Ray / FSDP / Megatron | ✅ | ✅ | Apache-2.0 | Agentic RL at scale |
+| [OpenRLHF](https://github.com/OpenRLHF/OpenRLHF) | PPO, GRPO, REINFORCE++ | ✅ Ray / vLLM | ✅ | ✅ | Apache-2.0 | RLHF pipeline |
+| [NVIDIA Molt](https://github.com/NVIDIA-NeMo/labs-molt) | GRPO, RLOO, GAE | ✅ Ray / vLLM | ✅ | ✅ | Apache-2.0 | PyTorch-native agentic RL |
+| [Ray RLlib](https://github.com/ray-project/ray) | PPO, IMPALA, custom | ✅ Ray | ✅ | ✅ | Apache-2.0 | General RL library |
+| [torchtune](https://github.com/meta-pytorch/torchtune) | SFT, DPO, LoRA | ✅ FSDP | ✅ DPO | ✅ | BSD-3-Clause | PyTorch-native recipes |
+
+Fine-tuning a frontier model is usually not the cheapest way to add knowledge; try retrieval and prompting first, and evaluate catastrophic forgetting.
+
+---
+
+### 🔁 Workflow Automation
+
+| Tool | Model | Agent nodes | Self-host | Integrations | License |
+| --- | --- | --- | --- | --- | --- |
+| [n8n](https://github.com/n8n-io/n8n) | Visual DAG with code nodes | ✅ AI Agent node | ✅ | 400+ | Fair-code (Sustainable Use) |
+| [Zapier](https://zapier.com/) | Trigger-action Zaps | ✅ Agents | ❌ | 7,000+ | Commercial |
+| [Make](https://www.make.com/) | Visual scenarios | ✅ AI agents | ❌ | 2,000+ | Commercial |
+| [Activepieces](https://github.com/activepieces/activepieces) | Open-source automation | ✅ | ✅ | 500+ | MIT core |
+| [Dify](https://github.com/langgenius/dify) | LLM app + agent workflows | ✅ | ✅ | ✅ | Dify Open Source License |
+| [Coze Studio](https://github.com/coze-dev/coze-studio) | Visual agent builder | ✅ | ✅ | ✅ | Apache-2.0 |
+| [Windmill](https://github.com/windmill-labs/windmill) | Script-backed workflows | ✅ | ✅ | ✅ | AGPL-3.0 |
+| [Node-RED](https://github.com/node-red/node-red) | Flow-based programming | ⚠️ | ✅ | ✅ | Apache-2.0 |
+| [Temporal](https://github.com/temporalio/temporal) | Durable execution | ⚠️ code-first | ✅ | ✅ via SDKs | MIT |
+| [Pipedream](https://pipedream.com/) | Code-first workflows | ✅ | ⚠️ | 2,000+ | Commercial |
+
+---
+
+### 🧮 Text-to-SQL & Analytics Agents
+
+| Tool | Approach | Warehouses | Self-host | Deployment | License |
+| --- | --- | --- | --- | --- | --- |
+| [Wren AI](https://github.com/Canner/WrenAI) | Semantic layer + SQL generation | Postgres, BigQuery, Snowflake, others | ✅ | Cloud / self-host | AGPL-3.0 |
+| [DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | Agentic data app framework | Many via connectors | ✅ | Self-host | MIT |
+| [Dataherald](https://github.com/Dataherald/dataherald) | Enterprise NL-to-SQL | Postgres, Snowflake, BigQuery | ✅ | Self-host / cloud | Apache-2.0 |
+| [SQLGlot](https://github.com/tobymao/sqlglot) | SQL parsing and transpilation | 20+ dialects | ✅ | Library | MIT |
+| [Snowflake Cortex Analyst](https://www.snowflake.com/en/product/features/cortex/) | Managed text-to-SQL | Snowflake | ❌ | Managed | Commercial |
+| [Databricks Genie](https://www.databricks.com/product/genie) | Conversational analytics | Databricks | ❌ | Managed | Commercial |
+| [BigQuery data agents](https://cloud.google.com/bigquery/docs) | Managed NL analytics | BigQuery | ❌ | Managed | Commercial |
+| [Databricks Genie One](https://www.databricks.com/blog/introducing-genie-one-genie-ontology-and-genie-agents) | Enterprise analytics agents | Databricks | ❌ | Managed | Commercial |
+
+Text-to-SQL quality depends more on schema documentation, curated metrics and test queries than on the model alone.
+
+---
+
+### ☎️ Customer-Service Agents
+
+| Platform | Agent type | Channels | Human handoff | Deployment | License |
+| --- | --- | --- | --- | --- | --- |
+| [Intercom Fin](https://www.intercom.com/fin) | Support resolution agent | Chat, email, messenger | ✅ | SaaS | Commercial |
+| [Zendesk AI](https://www.zendesk.com/service/ai/) | Support + triage agents | Chat, email, voice | ✅ | SaaS | Commercial |
+| [Salesforce Agentforce](https://www.salesforce.com/agentforce/) | Service and sales agents | Omnichannel | ✅ | SaaS | Commercial |
+| [Sierra](https://sierra.ai/) | Brand support agents | Chat, voice | ✅ | SaaS | Commercial |
+| [Decagon](https://decagon.ai/) | Support automation | Chat, email | ✅ | SaaS | Commercial |
+| [Ada](https://www.ada.cx/) | Automated support | Chat, voice, email | ✅ | SaaS | Commercial |
+| [Cognigy](https://www.cognigy.com/) | Contact-centre agents | Voice, chat | ✅ | SaaS / on-prem | Commercial |
+| [Chatwoot](https://github.com/chatwoot/chatwoot) | Inbox + AI assisted replies | Chat, email, social | ✅ | Self-host / cloud | MIT |
+| [Kore.ai Artemis](https://www.kore.ai/) | Enterprise service agents | Voice, chat, email | ✅ | SaaS / on-prem | Commercial |
+
+---
 ### 📱 Personal AI Assistants (2026)
 
-| Tool | Purpose | Hosting / model access |
-| --- | --- | --- |
-| [OpenClaw](https://github.com/openclaw/openclaw) | Messaging channels, skills, memory, scheduled tasks | Self-hosted runtime; local or hosted models |
-| [Khoj](https://github.com/khoj-ai/khoj) | Personal knowledge search and research | Self-host / managed option |
-| [Jan](https://github.com/janhq/jan) | Desktop model chat client | Local models and remote-provider integrations |
-| [LM Studio](https://lmstudio.ai/) | Local model management, chat, API server | Desktop application; hardware/model dependent |
-| [Perplexity](https://www.perplexity.ai/) | Search-backed answers and research | Managed service |
-| [Claude](https://claude.ai/) | Chat, projects, and connected tools | Managed service; features vary by plan |
-| [Zo Computer](https://zo.computer/) | Personal cloud computer with agent assistance | Managed cloud computer |
-| [Linger](https://github.com/simplexai-labs/linger) | Local-first PC personal agent (`desktop-v0.2.3` beta) | Local PC (8 GB GPU / Mac beta); source-available license |
-| [Nova Personal Agent](https://github.com/deepnovacore/NovaPersonalAgent) | Voice-first local personal agent + NearSide mobile app | On-device phone/PC with optional cloud; GPL-3.0 |
-| [GuaDa AI](https://gitee.com/zhendongdong/guada_ai) | Local ReAct AI workstation (RAG, memory, MCP, IM front ends) | Self-hosted desktop/Web/IM; Gitee-hosted, MIT |
+| Assistant | Purpose | Hosting | Channels | Local models | License |
+| --- | --- | --- | --- | --- | --- |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Messaging, skills, memory, schedules | Self-hosted runtime | ✅ many IM channels | ✅ | Source-available; check repo |
+| [Khoj](https://github.com/khoj-ai/khoj) | Personal knowledge search and research | Self-host / managed | Web, desktop, chat apps | ✅ | AGPL-3.0 |
+| [Jan](https://github.com/janhq/jan) | Desktop model chat client | Local desktop | Desktop UI | ✅ | Apache-2.0 |
+| [LM Studio](https://lmstudio.ai/) | Local model management and chat | Local desktop | Desktop + local API | ✅ | Proprietary freeware |
+| [Perplexity](https://www.perplexity.ai/) | Search-backed answers and research | Managed | Web, mobile | ❌ | Commercial |
+| [Claude](https://claude.ai/) | Chat, projects, connected tools | Managed | Web, desktop, mobile | ❌ | Commercial |
+| [Zo Computer](https://zo.computer/) | Personal cloud computer with agents | Managed cloud | Web | ❌ | Commercial |
+| [Linger](https://github.com/simplexai-labs/linger) | Local-first PC personal agent | Local PC | Desktop | ✅ | Source-available |
+| [Nova Personal Agent](https://github.com/deepnovacore/NovaPersonalAgent) | Voice-first local agent | On-device PC / phone | Voice, mobile | ✅ | GPL-3.0 |
+| [GuaDa AI](https://gitee.com/zhendongdong/guada_ai) | Local ReAct workstation with RAG and MCP | Self-hosted | Desktop, Web, IM | ✅ | MIT |
+
+---
+
+### 🏠 Self-Hosted Personal Assistants
+
+| Assistant | Purpose | UI | Local models | MCP | License |
+| --- | --- | --- | --- | --- | --- |
+| [Open WebUI](https://github.com/open-webui/open-webui) | Self-hosted chat over Ollama and APIs | Web | ✅ | ✅ | Open WebUI License (BSD-3 + branding clause) |
+| [LibreChat](https://github.com/danny-avila/LibreChat) | Multi-provider chat with agents | Web | ✅ | ✅ | MIT |
+| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | Workspace chat + documents + agents | Desktop / web | ✅ | ✅ | MIT |
+| [LobeChat](https://github.com/lobehub/lobe-chat) | Chat UI with plugins and agents | Web / desktop | ✅ | ✅ | Apache-2.0 |
+| [Jan](https://github.com/janhq/jan) | Offline desktop assistant | Desktop | ✅ | ⚠️ | Apache-2.0 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Personal agent runtime with skills | CLI + IM | ✅ | ✅ | Source-available; check repo |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Agent harness with tools and memory | CLI + messaging | ✅ | ⚠️ | Check repo |
+| [Khoj](https://github.com/khoj-ai/khoj) | Second brain over your documents | Web / desktop | ✅ | ⚠️ | AGPL-3.0 |
+| [Chatbox](https://github.com/chatboxai/chatbox) | Desktop multi-provider client | Desktop | ✅ | ⚠️ | GPL-3.0 |
+| [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | Desktop multi-provider client | Desktop | ✅ | ✅ | Apache-2.0 |
+
+Self-hosting removes per-seat SaaS fees but moves model, security and update costs in-house; budget for both.
 
 ---
 
 ### 🔌 MCP Servers — Top Integrations
 
-| Tool | Purpose | Authentication / status |
-| --- | --- | --- |
-| [GitHub MCP](https://github.com/github/github-mcp-server) | Repositories, issues, PRs, Actions | Official remote server or local server; scoped credentials |
-| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Browser automation | Local process; browser sessions carry permissions |
-| [Filesystem MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) | Local filesystem access | Reference implementation; restrict allowed directories |
-| [Brave Search MCP](https://github.com/brave/brave-search-mcp-server) | Web, image, video, news search | Official Brave server; API key |
-| [Notion MCP](https://developers.notion.com/guides/mcp/overview) | Notion workspace access | Official remote server; OAuth; preferred over legacy local repo |
-| [Slack reference](https://github.com/modelcontextprotocol/servers-archived) | Historical Slack example | 📦 Archived; no maintenance |
-| [PostgreSQL reference](https://github.com/modelcontextprotocol/servers-archived) | Historical PostgreSQL example | 📦 Archived; not a production recommendation |
-| [Google Maps reference](https://github.com/modelcontextprotocol/servers-archived) | Historical Maps example | 📦 Archived; no maintenance |
+| Server | Purpose | Transport | Auth | Official | Status |
+| --- | --- | --- | --- | --- | --- |
+| [GitHub MCP](https://github.com/github/github-mcp-server) | Repositories, issues, PRs, Actions | stdio / remote HTTP | OAuth / PAT | ✅ GitHub | ✅ maintained |
+| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Browser automation | stdio | Local process | ✅ Microsoft | ✅ maintained |
+| [Filesystem MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) | Local filesystem access | stdio | Allowed directories | ✅ reference | ✅ maintained |
+| [Brave Search MCP](https://github.com/brave/brave-search-mcp-server) | Web, image, video, news search | stdio | API key | ✅ Brave | ✅ maintained |
+| [Notion MCP](https://developers.notion.com/guides/mcp/overview) | Notion workspace access | Remote HTTP | OAuth | ✅ Notion | ✅ maintained |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | DevTools inspection and debugging | stdio | Local browser | ✅ Chrome team | ✅ maintained |
+| [AWS MCP Server](https://github.com/awslabs/mcp) | AWS service operations | stdio / remote | IAM / SigV4 | ✅ AWS | ✅ maintained |
+| [Composio MCP](https://github.com/ComposioHQ/composio) | Managed toolkits and auth | Remote HTTP | OAuth | ✅ Composio | ✅ maintained |
 
-Official ownership does not imply an independent security audit; review permissions, provenance, maintenance, and network access for each server.
+Official ownership does not imply an independent security audit; review permissions, provenance, maintenance and network access for each server.
 
 ---
 
 ### 🏢 Enterprise AI Agent Platforms
 
-| Tool | Purpose | Deployment considerations |
-| --- | --- | --- |
-| [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) | Python/.NET agents and workflows | MIT library; infrastructure is chosen separately |
-| [Salesforce Agentforce](https://www.salesforce.com/agentforce/) | Agents for Salesforce business workflows | Confirm product entitlements and data scopes |
-| [SAP Joule](https://www.sap.com/products/artificial-intelligence/ai-assistant.html) | Role- and process-aware assistants for SAP workflows | Confirm supported SAP applications and regions |
-| [Google Gemini Enterprise](https://cloud.google.com/gemini-enterprise) | Enterprise agents and connected business data | Google Cloud product; check connector permissions |
-| [IBM watsonx](https://www.ibm.com/products/watsonx) | AI development, orchestration, and governance products | Deployment options depend on the selected product |
-| [ServiceNow AI Agents](https://www.servicenow.com/products/ai-agents.html) | Agents integrated with ServiceNow data and workflows | Agent Studio, Agent Fabric, and Control Tower have distinct roles |
-| [Dify](https://github.com/langgenius/dify) | Visual LLM application and agent workflow platform | Self-hostable; Dify Open Source License includes additional conditions |
-| [Alibaba Cloud AgentCore](https://www.alibabacloud.com/en/product/agentcore) | Unified enterprise agent building, governance and execution | Managed Alibaba Cloud platform; verify regional terms |
+| Platform | Purpose | Agent builder | Governance | Deployment | License / terms |
+| --- | --- | --- | --- | --- | --- |
+| [Microsoft Foundry Agent Service](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview) | Build, deploy, govern agents | ✅ portal + SDK | ✅ Entra, content safety | Azure | Commercial |
+| [Salesforce Agentforce 360](https://www.salesforce.com/agentforce/) | Agents for CRM workflows | ✅ Agent Builder | ✅ Trust Layer | SaaS | Commercial |
+| [SAP Joule](https://www.sap.com/products/artificial-intelligence/ai-assistant.html) | Role- and process-aware assistants | ✅ Joule Studio | ✅ | SAP BTP / cloud | Commercial |
+| [Google Gemini Enterprise](https://cloud.google.com/gemini-enterprise) | Enterprise agents over business data | ✅ Agent Builder | ✅ IAM, DLP | Google Cloud | Commercial |
+| [IBM watsonx Orchestrate](https://www.ibm.com/products/watsonx/orchestrate) | Multi-agent orchestration and governance | ✅ low-code | ✅ | SaaS / on-prem | Commercial |
+| [ServiceNow AI Agents](https://www.servicenow.com/products/ai-agents.html) | Agents on ServiceNow workflows | ✅ AI Agent Studio | ✅ AI Control Tower | SaaS | Commercial |
+| [Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore/) | Managed agent runtime and gateway | ✅ | ✅ IAM, guardrails | AWS | Commercial |
+| [Alibaba Cloud AgentCore](https://www.alibabacloud.com/en/product/agentcore) | Enterprise agent building and execution | ✅ | ✅ | Alibaba Cloud | Commercial |
+| [Dify](https://github.com/langgenius/dify) | Visual LLM app and agent platform | ✅ | ⚠️ | Self-host / cloud | Dify Open Source License |
+| [Kore.ai Artemis](https://www.kore.ai/) | Enterprise agent platform | ✅ ABL | ✅ | SaaS / on-prem | Commercial |
 
-Product names and framework licenses do not establish compliance: verify the chosen service, region, contract, controls, and data flows.
+Product names and framework licences do not establish compliance: verify the chosen service, region, contract, controls and data flows.
 
 ---
-
 ### 📏 Embedding Models
 
 *Official specifications checked through 2026-12-09. “Local” means downloadable weights, not a guarantee of commercial permission or hardware fit. Approximate MTEB scores from incompatible tracks have been removed.*
 
-| Model | Dimensions | Input limit | Input | Deployment | License |
-| --- | --- | --- | --- | --- | --- |
-| [text-embedding-3-large / small](https://developers.openai.com/api/docs/guides/embeddings) | 3072 / 1536 | 8192 | Text | Hosted | Provider terms |
-| [Cohere Embed v4](https://docs.cohere.com/docs/cohere-embed) | 256–1536 | 128K | Multimodal | Hosted | Provider terms |
-| [Gemini Embedding 2](https://ai.google.dev/gemini-api/docs/embeddings) | 128–3072 | 8192 | Multimodal | Hosted | Provider terms |
-| [BGE-M3](https://huggingface.co/BAAI/bge-m3) | 1024 | 8192 | Text | Open weights | MIT |
-| [Jina Embeddings v4](https://huggingface.co/jinaai/jina-embeddings-v4) | 128–2048 | 32768 | Multimodal | Open weights | Qwen Research License |
-| [Nomic Embed Text v2 MoE](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe) | 256–768 | 512 | Text | Open weights | Apache-2.0 |
-| [Voyage 4 / large / lite](https://docs.voyageai.com/docs/embeddings) | 256 / 512 / 1024 / 2048 | 32000 | Text | Hosted | Provider terms |
-| [Voyage Code 4](https://docs.voyageai.com/docs/embeddings) | 256 / 512 / 1024 / 2048 | 32000 | Code/text | Hosted | Provider terms |
-| [Voyage 4 Nano](https://huggingface.co/voyageai/voyage-4-nano) | 256 / 512 / 1024 / 2048 | 32000 | Text | Open weights | Apache-2.0 |
-| [Qwen3-Embedding-8B](https://huggingface.co/Qwen/Qwen3-Embedding-8B) | 32–4096 | 32K | Text | Open weights | Apache-2.0 |
-| [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) | 32–2560 | 32K | Text | Open weights | Apache-2.0 |
-| [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) | 32–1024 | 32K | Text | Open weights | Apache-2.0 |
-| [Qwen3-VL-Embedding-2B / 8B](https://huggingface.co/Qwen/Qwen3-VL-Embedding-8B) | 64–2048 / 4096 | 32K | Multimodal | Open weights | Apache-2.0 |
-| [Mistral Multimodal Embed (Clipstral)](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) | 1024 | — | Multimodal | Open weights | Apache-2.0 |
-| [Qwen3.7-Text-Embedding](https://docs.qwencloud.com/models/qwen3-7-text-embedding) | 256–2560 | — | Text | Hosted | Provider terms |
+| Model | Dimensions | Input limit | Input | Deployment | Matryoshka | License |
+| --- | --- | --- | --- | --- | --- | --- |
+| [text-embedding-3-large / small](https://developers.openai.com/api/docs/guides/embeddings) | 3072 / 1536 | 8192 | Text | Hosted | ✅ | Provider terms |
+| [Cohere Embed v4](https://docs.cohere.com/docs/cohere-embed) | 256–1536 | 128K | Multimodal | Hosted | ✅ | Provider terms |
+| [Gemini Embedding 2](https://ai.google.dev/gemini-api/docs/embeddings) | 128–3072 | 8192 | Multimodal | Hosted | ✅ | Provider terms |
+| [BGE-M3](https://huggingface.co/BAAI/bge-m3) | 1024 | 8192 | Text | Open weights | ❌ | MIT |
+| [Jina Embeddings v4](https://huggingface.co/jinaai/jina-embeddings-v4) | 128–2048 | 32768 | Multimodal | Open weights | ✅ | Qwen Research License |
+| [Nomic Embed Text v2 MoE](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe) | 256–768 | 512 | Text | Open weights | ✅ | Apache-2.0 |
+| [Voyage 4 / large / lite](https://docs.voyageai.com/docs/embeddings) | 256–2048 | 32000 | Text | Hosted | ✅ | Provider terms |
+| [Voyage 4 Nano](https://huggingface.co/voyageai/voyage-4-nano) | 256–2048 | 32000 | Text | Open weights | ✅ | Apache-2.0 |
+| [Qwen3-Embedding-8B](https://huggingface.co/Qwen/Qwen3-Embedding-8B) | 32–4096 | 32K | Text | Open weights | ✅ | Apache-2.0 |
+| [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) | 32–2560 | 32K | Text | Open weights | ✅ | Apache-2.0 |
+| [Qwen3-VL-Embedding 2B / 8B](https://huggingface.co/Qwen/Qwen3-VL-Embedding-8B) | 64–2048 / 4096 | 32K | Multimodal | Open weights | ✅ | Apache-2.0 |
+| [Mistral Multimodal Embed](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) | 1024 | — | Multimodal | Open weights | ❌ | Apache-2.0 |
 
-Choose dimensions, modality and chunk length using your retrieval evaluation. [Qwen3-VL-Reranker](https://huggingface.co/Qwen/Qwen3-VL-Reranker-8B) reranks query/document pairs after retrieval; it does not replace an embedding index. Re-embed stored documents when changing to an incompatible vector space.
+Choose dimensions, modality and chunk length using your retrieval evaluation. [Qwen3-VL-Reranker](https://huggingface.co/Qwen/Qwen3-VL-Reranker-8B) reranks query/document pairs after retrieval; it does not replace an embedding index.
 
 ---
 
 ### 🛡️ Agent Security Tools
 
-| Tool | Purpose | Deployment / status |
-| --- | --- | --- |
-| [Snyk Agent Scan (formerly mcp-scan)](https://github.com/snyk/agent-scan) | Discover and scan agents, MCP servers, and skills | CLI; output schema experimental |
-| [Lakera Guard](https://www.lakera.ai/) | Prompt-injection detection service | Commercial service |
-| [Zenity](https://www.zenity.io/) | Enterprise agent security and governance | Commercial platform |
-| [Prompt Armor](https://promptarmor.com/) | Prompt-injection detection | Commercial service |
-| [Azure Prompt Shields](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection) | Detect direct and indirect prompt attacks | Azure AI Content Safety |
-| [Rebuff](https://github.com/protectai/rebuff) | Historical prompt-injection detector | 📦 Archived; no longer maintained |
-| [AWS Greenlight](https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents) | Automated-reasoning policy enforcement outside the harness | AWS preview (2026-12-01); pairs with Strands Box |
-| [AWS Continuum](https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents) | Supply-chain, MCP/skill, threat and agent governance | AWS managed security suite (2026-12-01) |
-| [Devin Red Teaming](https://devin.ai/blog/red-teaming) | Agent swarm testing live systems and opening fix PRs | Commercial GA add-on (2026-12-07); authorized targets |
-| [Formal](https://www.formal.ai/) | Credential-free VPC reverse proxy & sandbox forward proxy (DB/SSH/K8s/APIs/MCP) | Commercial SaaS/VPC ($35M Series A, 2026-12-08) |
-| [Immuta Agentic Data Access](https://documentation.immuta.com/saas/agentic-access/introduction-1) | Ephemeral delegated authorization for AI agents/LLMs + MCP server | Commercial SaaS opt-in (2026-12-08) |
-| [AWS WAF AI Security](https://docs.aws.amazon.com/waf/latest/developerguide/waf-ai-security.html) | Managed WAF rule group inspecting LLM, MCP & A2A 1.0 traffic + Bedrock Guardrails | AWS GA (2026-11-23; CloudFront/ALB/API Gateway) |
+| Tool | Purpose | Layer | Deployment | License | Status |
+| --- | --- | --- | --- | --- | --- |
+| [Snyk Agent Scan](https://github.com/snyk/agent-scan) | Discover and scan agents, MCP servers, skills | Discovery / scanning | CLI | Proprietary | ✅ current |
+| [LLM Guard](https://github.com/protectai/llm-guard) | Input/output sanitization | Prompt firewall | Self-host | MIT | ✅ |
+| [Guardrails AI](https://github.com/guardrails-ai/guardrails) | Validators and structured safety checks | Output validation | Library / server | Apache-2.0 | ✅ |
+| [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | Programmable dialogue guardrails | Conversation policy | Self-host | Apache-2.0 | ✅ |
+| [Lakera Guard](https://www.lakera.ai/) | Prompt-injection detection | Prompt firewall | SaaS | Commercial | ✅ |
+| [Prompt Armor](https://promptarmor.com/) | Prompt-injection detection | Prompt firewall | SaaS | Commercial | ✅ |
+| [Microsoft Prompt Shields](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection) | Jailbreak and indirect attack detection | Content safety | Azure | Commercial | ✅ |
+| [AWS Greenlight](https://aws.amazon.com/) | Automated-reasoning policy enforcement | Policy engine | AWS preview | Commercial | 🧪 preview |
+| [AWS Continuum](https://aws.amazon.com/) | Supply-chain, MCP, threat governance | Platform | AWS managed | Commercial | ✅ |
+| [Garak](https://github.com/NVIDIA/garak) | LLM vulnerability scanning | Red teaming | CLI | Apache-2.0 | ✅ |
+| [PyRIT](https://github.com/Azure/PyRIT) | Risk identification toolkit | Red teaming | Library | MIT | ✅ |
+| [AgentDojo](https://github.com/ethz-spylab/agentdojo) | Prompt-injection benchmark for agents | Evaluation | Library | MIT | ✅ |
 
 Detection is a defense layer, not an isolation boundary or a guarantee that malicious instructions cannot execute.
 
@@ -1894,102 +2130,88 @@ Detection is a defense layer, not an isolation boundary or a guarantee that mali
 
 ### 🖥️ Computer Use & Desktop Agents
 
-| Tool | Purpose | Deployment / boundary |
-| --- | --- | --- |
-| [Claude Computer Use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) | Model-driven screenshot, mouse, and keyboard actions | API; application supplies the computer environment |
-| [UFO](https://github.com/microsoft/UFO) | Windows application automation agents | Windows; model backends configurable |
-| [OSWorld](https://github.com/xlang-ai/OSWorld) | Computer-use benchmark and execution environment | Evaluation infrastructure; not a consumer desktop agent |
-| [NeMo Agent Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | Agent workflow profiling, evaluation, and integrations | General toolkit; not a desktop-control model |
-| [Screenpipe](https://github.com/screenpipe/screenpipe) | Local screen recording and context for agents | Recording/memory layer; configure downstream model access |
-| [Open Vetta](https://github.com/openvetta/open-vetta) | Local-first Electron desktop + CLI + plugin/SSH/IM agent | Apache-2.0 (`lite` build local; optional Vetta Serv in official builds) |
-| [LiveAgent](https://github.com/Stack-Cairn/LiveAgent) | Local-first desktop + WebUI agent with Bash & process supervision | MIT (`v2.0.44`; MCP/Skills & remote Gateway) |
+| Tool | Purpose | Control surface | Deployment | License | Boundary |
+| --- | --- | --- | --- | --- | --- |
+| [Claude Computer Use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) | Screenshot, mouse, keyboard actions | Model tool | API | Provider terms | App supplies the VM |
+| [Open Vetta](https://github.com/openvetta/open-vetta) | Desktop + CLI + IM agent | Native apps | Local | Apache-2.0 | `lite` build is local |
+| [LiveAgent](https://github.com/Stack-Cairn/LiveAgent) | Desktop + WebUI agent | Shell + native apps | Local | MIT | Process supervision |
+| [ChatGPT Agent](https://openai.com/) | Hosted browsing and computer tasks | Virtual browser | Hosted | Commercial | Cloud VM |
+| [Manus AI](https://manus.im/) | General task agent | Virtual computer | Hosted | Commercial | Cloud sandbox |
+| [Open Interpreter](https://github.com/openinterpreter/open-interpreter) | Natural-language computer control | Shell + code | Local | AGPL-3.0 | Runs with user privileges |
+| [UFO](https://github.com/microsoft/UFO) | Windows app automation | Windows UI Automation | Local | MIT | Windows only |
+| [Screenpipe](https://github.com/screenpipe/screenpipe) | Screen recording and context | Screen capture | Local | MIT | Recording layer only |
+| [Microsoft Sico](https://www.microsoft.com/) | GUI grounding model | Model | Local / API | Check model card | Research preview |
+
+Grants of desktop control should be scoped per task; a screenshot-and-click loop can read anything the user can see.
 
 ---
 
 ### 🤖 Physical AI Platforms
 
-| Platform | Scope | Code / weights | Interface | Simulation / evaluation |
-|---|---|---|---|---|
-| [NVIDIA Isaac GR00T N1.7](https://github.com/NVIDIA/Isaac-GR00T) | Humanoid VLA | Apache-2.0 | Policy API / fine-tuning | Isaac / LIBERO |
-| [ROS 2 Lyrical Luth](https://docs.ros.org/en/rolling/Get-Started/Releases/Release-Lyrical-Luth.html) | Robot middleware; LTS to May 2031 | Open source; package-specific licenses | C++ / Python | Gazebo |
-| [Gemini Robotics ER 2](https://ai.google.dev/gemini-api/docs/robotics-overview) | Embodied reasoning | Proprietary / preview | Gemini API / Live API | Bring your robot tools |
-| [Niantic Spatial Vega](https://www.nianticspatial.com/blog/vega) | 3D reconstruction & localization | Proprietary / enterprise rollout | Commercial platform | Metric 3D / real-to-sim training |
-| [Unitree SDK2](https://github.com/unitreerobotics/unitree_sdk2) | Robot control | BSD-3-Clause | C++ / DDS | Model-specific integrations |
-| [Boston Dynamics Spot SDK](https://dev.bostondynamics.com/) | Spot applications | SDK source available; hardware proprietary | Python / gRPC | Hardware / payload integration |
-| [Genesis](https://github.com/Genesis-Embodied-AI/genesis-world) | Robot physics | Apache-2.0 | Python | Native simulation |
-| [Newton](https://github.com/newton-physics/newton) | Differentiable robot physics | Apache-2.0 | Python / Warp | Native simulation |
-| [LeRobot](https://github.com/huggingface/lerobot) | Robot learning | Apache-2.0 code; model-specific weights | Python | Policy / dataset evaluation |
+| Platform | Scope | Code / weights | Interface | Simulation | Hardware |
+| --- | --- | --- | --- | --- | --- |
+| [NVIDIA Isaac GR00T N1.7](https://github.com/NVIDIA/Isaac-GR00T) | Humanoid VLA | Apache-2.0 | Policy API / fine-tuning | Isaac / LIBERO | NVIDIA GPUs |
+| [ROS 2 Lyrical Luth](https://docs.ros.org/en/rolling/Get-Started/Releases/Release-Lyrical-Luth.html) | Robot middleware | Open source; package licences vary | C++ / Python | Gazebo | Vendor robots |
+| [Gemini Robotics ER 2](https://ai.google.dev/gemini-api/docs/robotics-overview) | Embodied reasoning | Proprietary / preview | Gemini API / Live API | Bring your own | Partner robots |
+| [Niantic Spatial Vega](https://www.nianticspatial.com/blog/vega) | 3D reconstruction and localization | Proprietary | Commercial platform | Real-to-sim | Camera rigs |
+| [Unitree SDK2](https://github.com/unitreerobotics/unitree_sdk2) | Robot control | BSD-3-Clause | C++ / DDS | Model-specific | Unitree robots |
+| [Boston Dynamics Spot SDK](https://dev.bostondynamics.com/) | Spot applications | SDK source; hardware proprietary | Python / gRPC | Hardware / payload | Spot |
+| [Genesis](https://github.com/Genesis-Embodied-AI/genesis-world) | Robot physics | Apache-2.0 | Python | Native simulation | GPU |
+| [Newton](https://github.com/newton-physics/newton) | Differentiable robot physics | Apache-2.0 | Python / Warp | Native simulation | NVIDIA GPUs |
+| [LeRobot](https://github.com/huggingface/lerobot) | Robot learning | Apache-2.0 code; weights vary | Python | Policy / dataset eval | SO-100 / vendor arms |
+| [Physical Intelligence openpi](https://github.com/Physical-Intelligence/openpi) | Robot policies (π0 family) | Apache-2.0 code; weights vary | Python | Policy evaluation | Vendor arms |
 
 ---
 
 ### 🇨🇳 Chinese AI Models — Head-to-Head
 
-*Checked through 2026-12-09. These are capability/access comparisons, not a common Chinese-language benchmark ranking. Hosted price and regional terms vary by exact endpoint.*
+*Checked through 2026-12-09. These are capability and access comparisons, not a common Chinese-language benchmark ranking. Hosted price and regional terms vary by exact endpoint.*
 
-| Model | Provider | Task / modality | Weight availability | License / access |
-| --- | --- | --- | --- | --- |
-| [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Alibaba | Multimodal | ✅ | Apache-2.0 |
-| [Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | Alibaba | Multimodal | ✅ | Qwen Community 1.0 |
-| [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Alibaba | Multimodal | ✅ | Apache-2.0 |
-| [DeepSeek V4.1-Flash / V4-Pro](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | Text reasoning / coding | ✅ | MIT |
-| [Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) | Moonshot AI | Multimodal | ✅ | Kimi K3 License |
-| [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) | Moonshot AI | Multimodal / coding | ✅ | Kimi K3.1 Pro License |
-| [GLM-5.4](https://docs.z.ai/guides/llm/glm-5.4) | Z.ai | Multimodal / coding | Hosted; weights not found 2026-12-05 | Provider terms |
-| [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3) | Z.ai | Text reasoning / coding | ✅ | GLM-5.3 License |
-| [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) | Z.ai | Multimodal | ✅ | MIT |
-| [MiniMax M4](https://www.minimax.io/blog/m4) | MiniMax | Multimodal / coding | Hosted at launch (2026-12-04) | Provider terms |
-| [MiniMax M3](https://huggingface.co/MiniMaxAI/MiniMax-M3) | MiniMax | Multimodal | ✅ | MiniMax Community |
-| [Hunyuan Hy3](https://huggingface.co/tencent/Hy3) | Tencent | Reasoning / tool use | ✅ | Apache-2.0 |
-| [Step 3.7 Flash](https://huggingface.co/stepfun-ai/Step-3.7-Flash) | StepFun | Multimodal | ✅ | Apache-2.0 |
-| [Seed 2.1](https://seed.bytedance.com/en/seed2_1) | ByteDance | General agents / coding | Hosted | Provider terms |
-| [ERNIE 5.5 Flash Preview](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) | Baidu | Reasoning / coding | ✅ | Apache-2.0 |
-| [ERNIE 5.1](https://ernie.baidu.com/blog/posts/ernie-5.1-0508-release/) | Baidu | Reasoning / generation | Hosted | Provider terms |
-| [Tencent Hy4](https://huggingface.co/tencent/Hy4) | Tencent | Multimodal / reasoning (770B/49B, 1M ctx) | ✅ | Tencent Hy License |
-| [StepFun Step 5 Preview](https://huggingface.co/stepfun-ai/Step-5-Preview) | StepFun | Multimodal / reasoning (604B, 1M ctx) | ✅ | StepFun custom license |
-| [InfiX-V1-base](https://huggingface.co/InfiX-ai/InfiX-V1-base) | InfiX | Text base checkpoint only (209B/14B) | ✅ | MIT |
-| [Baichuan-M3-235B](https://huggingface.co/baichuan-inc/Baichuan-M3-235B) | Baichuan | Medical-domain text | ✅ | Apache-2.0 |
-
----
-
-### 📦 Agent Frameworks — TypeScript / JavaScript
-
-| Tool | Purpose | License / terms |
-| --- | --- | --- |
-| [Mastra](https://github.com/mastra-ai/mastra) | Agents, workflows, memory, MCP | Apache-2.0 core; enterprise exceptions |
-| [Vercel AI SDK](https://github.com/vercel/ai) | Model integrations, generation, tool loops, UI streaming | Apache-2.0 |
-| [LangChain.js](https://github.com/langchain-ai/langchainjs) | Agent and model integration libraries | MIT |
-| [Genkit](https://github.com/genkit-ai/genkit) | Typed generation and agent flows | Apache-2.0 |
-| [OpenAI Agents SDK](https://github.com/openai/openai-agents-js) | Handoffs, guardrails, tools, realtime agents | MIT |
-| [Rivet](https://github.com/Ironclad/rivet) | Visual graph-based AI application builder | MIT |
-| [Flowise](https://github.com/FlowiseAI/Flowise) | 📦 Archived visual workflow builder; historical reference | Apache-2.0 |
+| Model | Provider | Task / modality | Context | Weights | License | Hosted API |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Alibaba | Multimodal | — | ✅ | Apache-2.0 | ✅ |
+| [Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | Alibaba | Multimodal | — | ✅ | Qwen Community 1.0 | ✅ |
+| [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Alibaba | Multimodal | — | ✅ | Apache-2.0 | ✅ |
+| [DeepSeek V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) | DeepSeek | Text reasoning / coding | 1M | ✅ | MIT | ✅ |
+| [DeepSeek V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | DeepSeek | Text reasoning / coding | 1M | ✅ | MIT | ✅ |
+| [Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) | Moonshot AI | Multimodal | — | ✅ | Kimi K3 License | ✅ |
+| [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) | Moonshot AI | Multimodal / coding | — | ✅ | Kimi K3.1 Pro License | ✅ |
+| [GLM-5.4](https://docs.z.ai/guides/llm/glm-5.4) | Z.ai | Multimodal / coding | 1M | ❌ | Provider terms | ✅ |
+| [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) | Z.ai | Multimodal | — | ✅ | MIT | ✅ |
+| [MiniMax M4](https://www.minimax.io/blog/m4) | MiniMax | Multimodal / coding | — | ⚠️ launch | Provider terms | ✅ |
+| [Hunyuan Hy3](https://huggingface.co/tencent/Hy3) | Tencent | Reasoning / tool use | — | ✅ | Apache-2.0 | ✅ |
+| [Tencent Hy4](https://huggingface.co/tencent/Hy4) | Tencent | Multimodal / reasoning | 1M | ✅ | Tencent Hy License | ✅ |
+| [StepFun Step 5 Preview](https://huggingface.co/stepfun-ai/Step-5-Preview) | StepFun | Multimodal / reasoning | 1M | ✅ | StepFun custom | ✅ |
+| [ERNIE 5.5 Flash Preview](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) | Baidu | Reasoning / coding | — | ✅ | Apache-2.0 | ✅ |
+| [Baichuan-M3-235B](https://huggingface.co/baichuan-inc/Baichuan-M3-235B) | Baichuan | Medical-domain text | — | ✅ | Apache-2.0 | ✅ |
 
 ---
 
 ### 📊 Meta-Comparison — Orchestration vs Framework vs IDE
 
-| Category | Example Tools | Best For | Abstraction Level | Flexibility |
-|---------|--------------|----------|--------------------|-------------|
-| **Orchestration Platform** | Dify, n8n, Langflow | Non-engineers, fast deployment | Very high | Low-medium |
-| **Agent Framework** | LangGraph, CrewAI, Mastra, OpenAI Agents SDK | Engineers building custom agents | Medium | High |
-| **Agent IDE / Coding Agent** | Claude Code, Cursor, Cline, Devin | Developers pair-programming | Low | Very high |
-| **Low-code Builder** | Voiceflow, Botpress, Microsoft Copilot Studio | Business / product teams | Very high | Low |
-| **AI-native App Platform** | Vertex AI Agent Builder, Azure AI Foundry | Enterprise with managed infra | High | Medium |
+| Category | Example tools | Best for | Abstraction level | Flexibility | Ops burden |
+| --- | --- | --- | --- | --- | --- |
+| **Orchestration platform** | Dify, n8n, Langflow | Non-engineers, fast deployment | Very high | Low–medium | Low |
+| **Agent framework** | LangGraph, CrewAI, Mastra, OpenAI Agents SDK | Engineers building custom agents | Medium | High | Medium |
+| **Agent IDE / coding agent** | Claude Code, Cursor, Cline, Devin | Developers pair-programming | Low | Very high | Low–medium |
+| **Low-code builder** | Voiceflow, Botpress, Microsoft Copilot Studio | Business and product teams | Very high | Low | Low |
+| **AI-native app platform** | Vertex AI Agent Builder, Azure AI Foundry | Enterprises with managed infrastructure | High | Medium | Medium |
+| **Personal agent runtime** | OpenClaw, Letta, Hermes Agent | Individuals wanting a persistent assistant | Medium | Medium | Medium |
 
 ---
 
 ### 📱 Mobile AI Frameworks
 
-| Tool | Purpose | Boundary |
-| --- | --- | --- |
-| [MLX](https://github.com/ml-explore/mlx) | Array framework for Apple silicon | Device/OS support depends on the relevant bindings |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp) | C/C++ model inference with quantized model support | Mobile integration requires device-specific build and memory sizing |
-| [MediaPipe](https://github.com/google-ai-edge/mediapipe) | Cross-platform ML tasks and pipelines | Supported models and tasks vary by platform |
-| [Core ML](https://developer.apple.com/documentation/coreml) | Model inference in Apple applications | Convert and test models for supported Apple hardware |
-| [Google AI Edge](https://developers.google.com/edge) | On-device AI deployment tooling | Choose the appropriate runtime and supported model |
-| [Ollama (mobile client)](https://ollama.com/) | Mobile app accesses an Ollama server API | Inference runs on the server; not automatically on the phone |
-| [Qualcomm AI Hub](https://aihub.qualcomm.com/) | Model optimization and deployment for supported devices | Check target chipset and model compatibility |
-
----
+| Framework | Purpose | On-device inference | Platforms | License | Boundary |
+| --- | --- | --- | --- | --- | --- |
+| [MLX](https://github.com/ml-explore/mlx) | Array framework for Apple silicon | ✅ | Apple silicon | MIT | Device / OS support depends on bindings |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | Quantized C/C++ inference | ✅ | iOS / Android via builds | MIT | Device-specific build and memory sizing |
+| [MediaPipe](https://github.com/google-ai-edge/mediapipe) | Cross-platform ML tasks | ✅ | Android / iOS / web | Apache-2.0 | Supported tasks vary by platform |
+| [Core ML](https://developer.apple.com/documentation/coreml) | Model inference on Apple platforms | ✅ | Apple platforms | Proprietary SDK | Convert and test per device |
+| [Google AI Edge](https://developers.google.com/edge) | On-device deployment tooling | ✅ | Android / iOS / web | Apache-2.0 | Choose a supported runtime |
+| [Ollama mobile client](https://ollama.com/) | Mobile app talks to an Ollama server | ❌ server-side | iOS / Android | MIT | Inference runs on the server |
+| [Qualcomm AI Hub](https://aihub.qualcomm.com/) | Model optimization for Snapdragon | ✅ | Snapdragon devices | Commercial terms | Check chipset compatibility |
+| [ExecuTorch](https://github.com/pytorch/executorch) | PyTorch on-device runtime | ✅ | Android / iOS | BSD-3-Clause | Operator and model coverage varies |
 
 ## 🗺️ Scenario Guide — What Should I Use For…
 
