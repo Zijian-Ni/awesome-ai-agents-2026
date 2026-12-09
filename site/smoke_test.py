@@ -179,7 +179,7 @@ class Smoke:
             chip = page.locator("[data-filter]:not([data-filter=''])").first
             key = chip.get_attribute("data-filter")
             chip.click()
-            shown = page.evaluate("[...document.querySelectorAll('.entry')].filter(e => !e.hidden).length")
+            shown = page.evaluate("[...document.querySelectorAll('.entry')].filter(e => e.offsetParent !== null).length")
             tagged = page.evaluate("k => [...document.querySelectorAll('.entry')].filter(e => (' '+e.dataset.tags+' ').includes(' '+k+' ')).length", key)
             self.check("filter: shows exactly the tagged entries", shown == tagged and shown > 0, f"{shown} vs {tagged}")
 

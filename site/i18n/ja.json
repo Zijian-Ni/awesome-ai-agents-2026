@@ -33,7 +33,7 @@
   "tape_title": "2026 年テープ",
   "tape_desc": "月ごとの日付付きリリースと出来事。月をクリックすると年代記を開きます。",
   "atlas_title": "章の一覧",
-  "atlas_desc": "ハンドブックのように番号を振った 25 章。バーは各章の掲載数を示します。",
+  "atlas_desc": "ハンドブックのように番号を振った {n} 章。バーは各章の掲載数を示します。",
   "recipes_title": "スタック構成例",
   "antipicks_title": "アンチピック",
   "antipicks_desc": "選ぶ前に知っておきたいエンジニアリング上のトレードオフ。",
@@ -61,18 +61,18 @@
   "mentioned_in": "言及箇所",
   "no_results": "「{q}」に一致するものはありません。ベンダー名、機能、または tag:new のようなタグを試してください。",
   "results": "{n} 件",
-  "search_tips": "ヒント: tag:new · tag:unverified · cat:coding · -tag:archived",
+  "search_tips": "あいまい検索：sd → Seedance · cluade → Claude · ? で構文を表示",
   "kind_entry": "掲載",
   "kind_scenario": "シナリオ",
   "kind_event": "出来事",
   "kind_chapter": "章",
   "decide_title": "選定デスク",
   "decide_lede": "作りたいものから始めましょう。各回答は具体的なツールと、導入前に確認すべき点を示します。",
-  "scenario_filter": "{n} のシナリオを絞り込む…",
+  "scenario_filter": "{n} 件のシナリオを絞り込む — 例: rag、音声、セルフホスト",
   "start_here": "ここから始める",
   "compare_title": "比較",
-  "compare_lede": "並べて比べる判断マトリクス。列で並べ替え、2 行にチェックを入れると項目ごとに対照できます。",
-  "compare_pick": "2 行にチェックして対照",
+  "compare_lede": "並べて比べる判断マトリクス。列で並べ替え、最大 5 行にチェックを入れて項目ごとに対照できます。GitHub データと、その製品が載っているすべての比較表も表示します。",
+  "compare_pick": "2〜5 行にチェックして対照",
   "compare_selected": "対照する",
   "clear": "クリア",
   "timeline_title": "2026 年代記",
@@ -81,7 +81,6 @@
   "category": "カテゴリ",
   "changelog_title": "改訂履歴",
   "changelog_lede": "すべてのメンテナンス作業——確認した情報源とレビューした PR。",
-  "english_only": "改訂履歴は英語の原文で管理されています。",
   "about_title": "この年鑑について",
   "about_lede": "このサイトは Awesome AI Agents 2026 リポジトリから自動生成されています。手書きの内容はなく、README を編集するとサイトが再構築されます。",
   "about_how": "最新の状態を保つ仕組み",
@@ -100,12 +99,125 @@
   "footer_note": "Awesome AI Agents 2026 のメンテナーによる編集 · MIT ライセンス · リポジトリから自動生成。",
   "notfound_title": "このページは年鑑にありません",
   "notfound_body": "章の再編成で移動した可能性があります。検索するか、言語を選んでください：",
+  "original_english": "英語原文",
+  "changelog_untranslated": "古い改訂 {n} 件は未翻訳のため、英語原文で表示しています。",
+  "filter_changelog": "改訂履歴を絞り込む — 例: 2026-11、Gemini、PR #150",
+  "filter_chapter": "{n} 件を絞り込む — あいまい検索: sd、cluade、stars:>1k、is:new",
+  "filter_timeline": "出来事を絞り込む — 例: openai、2026-11、ロボット",
+  "filter_compare": "比較表や製品を探す — 例: vllm、ベクトル、コーディング",
+  "n_shown": "{n} 件表示",
+  "sort": "並び替え",
+  "sort_default": "掲載順",
+  "sort_new": "新しい順",
+  "sort_stars": "スター数",
+  "sort_name": "名前順",
+  "kind_all": "すべて",
+  "kind_table": "比較表",
+  "search_help": "検索構文",
+  "help_rows": [
+    [
+      "sd · cluade · gpt5",
+      "あいまい：頭文字・略語・タイプミスにも対応"
+    ],
+    [
+      "\"computer use\"",
+      "完全一致のフレーズ"
+    ],
+    [
+      "-crypto",
+      "語を除外"
+    ],
+    [
+      "音声|voice",
+      "いずれかの語"
+    ],
+    [
+      "is:new  is:hot  -is:archived",
+      "ステータス"
+    ],
+    [
+      "in:coding  cat:memory",
+      "章を指定"
+    ],
+    [
+      "stars:>5k  stars:1k..10k",
+      "GitHub スター数"
+    ],
+    [
+      "after:2026-10  year:2026",
+      "掲載日付"
+    ],
+    [
+      "lang:rust  license:apache",
+      "リポジトリの言語 / ライセンス"
+    ],
+    [
+      "type:scenario  type:table",
+      "結果の種類を限定"
+    ],
+    [
+      "sort:stars  sort:new",
+      "並び順"
+    ]
+  ],
+  "jump_group": "グループへ移動",
+  "add_compare": "比較に追加",
+  "in_compare": "比較に追加済み ✓",
+  "compare_n": "比較 · {n}/5",
+  "compare_need": "2 件以上選んでください（最大 5 件）。",
+  "compare_full": "比較は最大 5 件です。先に 1 件外してください。",
+  "cmp_overview": "概要",
+  "cmp_category": "章",
+  "cmp_status": "ステータス",
+  "cmp_date": "日付",
+  "cmp_summary": "概要説明",
+  "cmp_archived": "アーカイブ済み",
+  "cmp_only_diff": "差分のみ",
+  "cmp_highlight": "差分を強調",
+  "cmp_remove": "削除",
+  "cmp_open": "詳細を開く",
+  "yes": "はい",
+  "no": "いいえ",
+  "cmp_from_tables": "比較表から",
   "tags": {
-    "new": "新着", "hot": "注目", "updated": "更新", "unverified": "未検証",
-    "experimental": "実験的", "freemium": "フリーミアム", "audited": "監査済み",
-    "cn": "中国", "stale": "停滞", "archived": "アーカイブ"
+    "new": "新着",
+    "hot": "注目",
+    "updated": "更新",
+    "unverified": "未検証",
+    "experimental": "実験的",
+    "freemium": "フリーミアム",
+    "audited": "監査済み",
+    "cn": "中国",
+    "stale": "停滞",
+    "archived": "アーカイブ"
   },
-  "months": ["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"],
-  "months_long": ["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"],
+  "months": [
+    "1月",
+    "2月",
+    "3月",
+    "4月",
+    "5月",
+    "6月",
+    "7月",
+    "8月",
+    "9月",
+    "10月",
+    "11月",
+    "12月"
+  ],
+  "months_long": [
+    "1月",
+    "2月",
+    "3月",
+    "4月",
+    "5月",
+    "6月",
+    "7月",
+    "8月",
+    "9月",
+    "10月",
+    "11月",
+    "12月"
+  ],
   "undated": "日付なし"
 }

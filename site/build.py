@@ -26,8 +26,8 @@ from xml.sax.saxutils import escape as xml_escape
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from parse import (  # noqa: E402
-    REPO, REPO_URL, ROOT, TAGS, Block, Catalogue, Chapter, Linker, build_catalogue,
-    inline, parse_changelog, parse_en_date, plain, slugify,
+    REPO, REPO_URL, ROOT, TAGS, Block, Catalogue, Chapter, Linker, Release, build_catalogue,
+    inline, norm_url, parse_changelog, parse_en_date, plain, slugify,
 )
 
 SITE_DIR = ROOT / "site"
@@ -38,7 +38,30 @@ CHAPTER_FMT = {"en": "Chapter {n}", "zh": "第 {n} 章", "ja": "第 {n} 章"}
 SERIF_CJK = {"zh": "Noto+Serif+SC:wght@600;700", "ja": "Noto+Serif+JP:wght@600;700"}
 ASK = ["open-source self-hosted coding agent", "voice / conversational agent",
        "build a RAG application", "multi-agent orchestration"]
+CHANGELOG_FILES = {"en": "CHANGELOG.md", "zh": "CHANGELOG.zh-CN.md", "ja": "CHANGELOG.ja.md"}
 e = html.escape
+
+
+def align_releases(en: list[Release], tr: list[Release]) -> list[tuple[Release, bool]]:
+    """Pair each English release with its translation (same date, same order within that date).
+
+    The English anchor is kept so links are identical in every language; a release
+    without a translation falls back to the English original."""
+    pool: dict[str, list[Release]] = {}
+    for r in tr:
+        pool.setdefault(r.date, []).append(r)
+    seen: dict[str, int] = {}
+    out = []
+    for r in en:
+        k = seen.get(r.date, 0)
+        seen[r.date] = k + 1
+        cands = pool.get(r.date, [])
+        if k < len(cands) and cands[k].blocks:
+            t = cands[k]
+            out.append((Release(r.date, t.title or r.title, r.anchor, t.blocks, t.added), True))
+        else:
+            out.append((r, False))
+    return out
 
 
 def load_i18n() -> dict[str, dict]:
@@ -109,6 +132,10 @@ class Site:
         if self.cat.problems:
             raise SystemExit("Translation drift detected:\n  " + "\n  ".join(self.cat.problems))
         self.releases = parse_changelog()
+        self.rel: dict[str, list[tuple[Release, bool]]] = {"en": [(r, True) for r in self.releases]}
+        for lang in ("zh", "ja"):
+            path = ROOT / CHANGELOG_FILES[lang]
+            self.rel[lang] = align_releases(self.releases, parse_changelog(path) if path.exists() else [])
         self.sha = os.environ.get("GITHUB_SHA") or git("rev-parse", "HEAD") or "local"
         self.sha7 = self.sha[:7]
         self.built = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
@@ -120,6 +147,8 @@ class Site:
         self.events: dict[str, list[dict]] = {}
         self.refs: dict[str, dict[str, list[str]]] = {}
         self.names: dict[str, dict[str, str]] = {}
+        self.url_ids: dict[str, dict[str, str]] = {}
+        self.tables: dict[str, list] = {}
         self.pages: list[tuple[str, str]] = []   # (lang, route) for the sitemap
         for lang in LANGS:
             self._prepare(lang)
@@ -167,6 +196,10 @@ class Site:
                     if len(k) >= 2 and k not in names:
                         names[k] = x.id
         self.names[lang] = names
+        self.url_ids[lang] = {}
+        for x in self.cat.entries[lang]:
+            if not x.chapter.startswith("notable"):
+                self.url_ids[lang].setdefault(norm_url(x.url), x.id)
         self.refs[lang] = {}
         self.scen[lang] = self._scenarios(lang)
         self.events[lang] = self._events(lang)
@@ -194,7 +227,28 @@ class Site:
 
         return re.sub(r"<strong>(.+?)</strong>", repl, frag)
 
+    def entry_for(self, lang: str, md: str) -> str:
+        """Catalogue entry id for a table cell / product name, or ''."""
+        for u in re.findall(r"\]\((https?://[^)\s]+)\)", md):
+            eid = self.url_ids[lang].get(norm_url(u))
+            if eid:
+                return eid
+        txt = plain(md).lower().strip()
+        names = self.names[lang]
+        cands = [txt, re.sub(r"\s*\(.*?\)\s*", " ", txt).strip(), re.sub(r"[*_`]", "", txt)]
+        cands += [v.strip() for v in re.split(r"\s+/\s+|\s*,\s*", txt)]
+        for v in cands:
+            if v and v in names:
+                return names[v]
+        return ""
+
     def _scenarios(self, lang: str) -> list[dict]:
+        """Bold question + '→' answer, optionally followed by a list of options.
+
+        **I want …**
+        → Default pick in one sentence.
+        - **Product** — Pick if …. Watch out ….
+        """
         ch = self.chapter(lang, "scenarios")
         ch_en = self.chapter("en", "scenarios")
         out: list[dict] = []
@@ -207,8 +261,13 @@ class Site:
                     en_prompts += [l for l in b.lines if re.fullmatch(r"\*\*.+\*\*", l)]
         k = 0
         for p in ch.parts:
+            last = None
             for b in p.blocks:
+                if b.kind in ("list", "olist") and last is not None:
+                    last["opts"] += b.lines
+                    continue
                 if b.kind != "p":
+                    last = None
                     continue
                 prompt, ans = None, []
                 for line in b.lines + ["**"]:
@@ -216,15 +275,20 @@ class Site:
                         if prompt:
                             en_p = en_prompts[k] if k < len(en_prompts) else prompt
                             sid = "q-" + slugify(en_p.strip("*"))
-                            out.append({"id": sid, "group": p.id, "prompt": prompt.strip("*"),
-                                        "answer": " ".join(ans), "en": en_p.strip("*")})
+                            last = {"id": sid, "group": p.id, "prompt": prompt.strip("*"),
+                                    "answer": " ".join(ans), "en": en_p.strip("*"), "opts": []}
+                            out.append(last)
                             k += 1
                         prompt, ans = (line if line != "**" else None), []
                     elif prompt:
                         ans.append(line)
+                if prompt is None and not any(re.fullmatch(r"\*\*.+\*\*", l) for l in b.lines):
+                    last = None   # a plain note paragraph ends the previous scenario
+        link = self.linkers[lang]
         for s in out:
-            s["html"] = self._xref(lang, inline(re.sub(r"^→\s*", "", s["answer"]), self.linkers[lang]),
-                                   s["id"], s["prompt"])
+            s["html"] = self._xref(lang, inline(re.sub(r"^→\s*", "", s["answer"]), link), s["id"], s["prompt"])
+            s["opts_html"] = [self._xref(lang, inline(o, link), s["id"], s["prompt"]) for o in s["opts"]]
+            s["text"] = plain(re.sub(r"^→\s*", "", s["answer"])) + " " + " ".join(plain(o) for o in s["opts"])
         return out
 
     def _events(self, lang: str) -> list[dict]:
@@ -276,7 +340,8 @@ class Site:
         label = inline(x.label, self.linkers[lang])
         num = f"{x.num:04d}" if x.num else "✦"
         return (
-            f'<li class="entry" id="{x.id}" data-id="{x.id}" data-tags="{" ".join(tags)}">'
+            f'<li class="entry" id="{x.id}" data-id="{x.id}" data-tags="{" ".join(tags)}"'
+            f' data-date="{x.date or ""}" data-stars="{m.get("stars") or 0}">'
             f'<span class="e-acc" aria-hidden="true">{num}</span>'
             f'<div class="e-main"><div class="e-head">'
             f'<a class="e-name" href="{e(x.url)}" target="_blank" rel="noopener">{label}</a>'
@@ -298,7 +363,8 @@ class Site:
             h.append(f'<th scope="col"{" data-sort" if selectable else ""}>{inline(c, link)}</th>')
         h.append("</tr></thead><tbody>")
         for r, row in enumerate(body):
-            h.append(f'<tr data-row="{r}">')
+            eid = self.entry_for(lang, row[0]) if selectable and row else ""
+            h.append(f'<tr data-row="{r}"{f" data-eid={eid!r}" if eid else ""}>')
             if selectable:
                 h.append(f'<td class="pick"><input type="checkbox" aria-label="{e(plain(row[0]))}" value="{r}"></td>')
             for i, c in enumerate(row):
@@ -451,6 +517,11 @@ class Site:
   </div>
 </footer>
 <div class="toast" data-toast role="status" aria-live="polite" hidden></div>
+<div class="cmp-bar" data-cmp-bar hidden><ul class="cmp-tray" data-cmp-tray></ul>
+<span class="cmp-count" data-cmp-count></span>
+<button type="button" class="btn" data-cmp-go>{e(t['compare_selected'])}</button>
+<button type="button" class="btn ghost" data-cmp-clear>{e(t['clear'])}</button></div>
+<dialog class="sheet" data-cmp-sheet aria-labelledby="cmp-title"><div data-cmp-body></div></dialog>
 <dialog class="drawer" data-drawer aria-labelledby="drawer-title"><div class="drawer-in" data-drawer-body></div></dialog>
 <dialog class="palette" data-palette aria-label="{e(t['search_hint'])}">
   <div class="pal-in">
@@ -461,7 +532,10 @@ class Site:
         aria-controls="pal-list" aria-autocomplete="list" placeholder="{e(t['search_placeholder'].format(n=self.n_listings()))}">
       <kbd>Esc</kbd>
     </div>
-    <p class="pal-meta" data-pal-meta aria-live="polite">{e(t['search_tips'])}</p>
+    <div class="pal-tabs" role="tablist" data-pal-tabs></div>
+    <p class="pal-meta"><span data-pal-meta aria-live="polite">{e(t['search_tips'])}</span>
+      <button type="button" class="pal-help-btn" data-pal-help aria-expanded="false">?<span class="vh"> {e(t['search_help'])}</span></button></p>
+    <div class="pal-help" data-pal-help-body hidden><h3>{e(t['search_help'])}</h3><dl>{"".join(f"<div><dt><code>{e(a)}</code></dt><dd>{e(b)}</dd></div>" for a, b in t['help_rows'])}</dl></div>
     <ul class="pal-list" id="pal-list" role="listbox" data-pal-list></ul>
   </div>
 </dialog>
@@ -475,7 +549,11 @@ class Site:
         keys = ["open_note", "visit", "copy_link", "copy_md", "copied", "close", "prev", "next", "stars",
                 "license", "last_push", "language", "repo_archived", "mentioned_in", "no_results",
                 "results", "search_tips", "kind_entry", "kind_scenario", "kind_event", "kind_chapter",
-                "new_edition", "reload", "compare_pick", "compare_selected", "clear", "chapter"]
+                "new_edition", "reload", "compare_pick", "compare_selected", "clear", "chapter",
+                "n_shown", "kind_all", "kind_table", "search_help", "help_rows", "add_compare", "in_compare",
+                "compare_n", "compare_need", "compare_full", "cmp_overview", "cmp_category", "cmp_status",
+                "cmp_date", "cmp_summary", "cmp_archived", "cmp_only_diff", "cmp_highlight", "cmp_remove",
+                "cmp_open", "yes", "no", "cmp_from_tables", "compare_title"]
         return {"t": {k: t[k] for k in keys}, "tags": t["tags"], "chapterFmt": CHAPTER_FMT[lang]}
 
     def n_listings(self) -> int:
@@ -510,7 +588,7 @@ class Site:
             for i, s in enumerate(asks, 1))
         dispatch = "".join(
             f'<li><a href="{self.url(lang, "changelog/")}#{r.anchor}"><time datetime="{r.date}">{r.date}</time>'
-            f'<span>{e(plain(r.title))}</span></a></li>' for r in self.releases[:3])
+            f'<span>{e(plain(r.title))}</span></a></li>' for r, _ in self.rel[lang][:3])
         n_tables = sum(1 for p in self.chapter(lang, "compare").parts for b in p.blocks if b.kind == "table")
         stats = [(n, t["stat_listings"]), (len(self.ch_ids), t["stat_chapters"]),
                  (len(scen), t["stat_scenarios"]), (n_tables, t["stat_tables"])]
@@ -606,7 +684,7 @@ class Site:
 </section>
 
 <section class="band" id="atlas" aria-labelledby="atlas-h">
-  <div class="band-head"><h2 id="atlas-h" class="band-title">{e(t['atlas_title'])}</h2><p>{e(t['atlas_desc'])}</p></div>
+  <div class="band-head"><h2 id="atlas-h" class="band-title">{e(t['atlas_title'])}</h2><p>{e(t['atlas_desc'].format(n=len(self.ch_ids)))}</p></div>
   <ol class="atlas">{''.join(atlas)}</ol>
 </section>
 
@@ -708,6 +786,8 @@ class Site:
   <div class="ch-lead">{lead_html}</div>
 </header>
 <div class="toolbar" data-toolbar>
+  <div class="filter-row"><input type="search" class="find" data-find=".entry" data-find-group=".part" placeholder="{e(t['filter_chapter'].format(n=len(ents)))}" aria-label="{e(t['filter_chapter'].format(n=len(ents)))}"><span class="find-n" data-find-count aria-live="polite"></span>
+  <label class="sort"><span>{e(t['sort'])}</span><select data-sort-entries><option value="">{e(t['sort_default'])}</option><option value="new">{e(t['sort_new'])}</option><option value="stars">{e(t['sort_stars'])}</option><option value="name">{e(t['sort_name'])}</option></select></label></div>
   <div class="chips" role="group" aria-label="{e(t['filter_by_status'])}">{chips}</div>
   <div class="view" role="group" aria-label="View">
     <button type="button" data-view="ledger" aria-pressed="true">{e(t['view_compact'])}</button>
@@ -774,9 +854,13 @@ class Site:
                 qs.append(f'<details class="scen" id="{s["id"]}" data-scen><summary><span class="q-n">Q.{k:02d}</span>'
                           f'<span class="q-t">{e(s["prompt"])}</span><span class="q-x" aria-hidden="true"></span></summary>'
                           f'<div class="scen-a"><p>{s["html"]}</p>'
+                          + (f'<ul class="scen-opts">{"".join(f"<li>{o}</li>" for o in s["opts_html"])}</ul>' if s["opts_html"] else "") +
                           f'<a class="scen-link" href="#{s["id"]}" aria-label="{e(t["copy_link"])}">#</a></div></details>')
             groups.append(f'<section class="sgroup" id="{p.id}"><h3 class="sg-title">{e(p.emoji + " " if p.emoji else "")}{e(p.title)}</h3>'
                           f'{notes_html}{"".join(qs)}</section>')
+        group_chips = "".join(
+            f'<a href="#{p.id}">{e(p.emoji + " " if p.emoji else "")}{e(p.title)}<span>{len(by_group.get(p.id, []))}</span></a>'
+            for p in scen_ch.parts if by_group.get(p.id))
         anti = self.antipicks(lang)
         recipes = self.recipes(lang)
         start_html = self.blocks_html(lang, start.lead.blocks) if start else ""
@@ -793,7 +877,8 @@ class Site:
 <div class="decide-grid">
   <aside class="start" id="start"><h2 class="eyebrow">{e(t['start_here'])}</h2>{start_html}</aside>
   <div class="scenarios" id="scenarios">
-    <div class="scen-filter"><input type="search" data-scen-filter placeholder="{e(t['scenario_filter'].format(n=len(self.scen[lang])))}" aria-label="{e(t['scenario_filter'].format(n=len(self.scen[lang])))}"></div>
+    <div class="scen-filter filter-row"><input type="search" class="find" data-find=".scen" data-find-group=".sgroup" data-find-open placeholder="{e(t['scenario_filter'].format(n=len(self.scen[lang])))}" aria-label="{e(t['scenario_filter'].format(n=len(self.scen[lang])))}"><span class="find-n" data-find-count aria-live="polite"></span></div>
+    <nav class="toc-chips sg-chips" aria-label="{e(t['jump_group'])}">{group_chips}</nav>
     {''.join(groups)}
   </div>
 </div>
@@ -815,17 +900,14 @@ class Site:
                         f'{self.blocks_html(lang, p.blocks, tid_prefix=p.id + "-", selectable=True)}</section>')
         body = f"""
 <header class="page-head">
-  <p class="kicker"><span class="rule" aria-hidden="true"></span>{len(ch.parts)} · {e(t['compare_pick'])}</p>
+  <p class="kicker"><span class="rule" aria-hidden="true"></span>{sum(1 for p in ch.parts for b in p.blocks if b.kind == "table")} · {e(t['compare_pick'])}</p>
   <h1 class="page-title">{e(t['compare_title'])}</h1>
   <p class="lede">{e(t['compare_lede'])}</p>
   <div class="intro">{intro}</div>
 </header>
+<div class="filter-row"><input type="search" class="find" data-find=".cmp-sec" data-find-rows="tbody tr" placeholder="{e(t['filter_compare'])}" aria-label="{e(t['filter_compare'])}"><span class="find-n" data-find-count aria-live="polite"></span></div>
 <nav class="toc-chips" aria-label="{e(t['in_this_chapter'])}">{''.join(toc)}</nav>
-{''.join(secs)}
-<div class="cmp-bar" data-cmp-bar hidden><span data-cmp-count></span>
-<button type="button" class="btn" data-cmp-go>{e(t['compare_selected'])}</button>
-<button type="button" class="btn ghost" data-cmp-clear>{e(t['clear'])}</button></div>
-<dialog class="sheet" data-cmp-sheet aria-label="{e(t['compare_selected'])}"><div data-cmp-body></div></dialog>"""
+{''.join(secs)}"""
         self.page(lang, "compare/", "compare", t["compare_title"], t["compare_lede"], body)
 
     # ------------------------------------------------------------ timeline
@@ -866,6 +948,7 @@ class Site:
   <p class="lede">{e(t['timeline_lede'])}</p>
 </header>
 <nav class="scrubber" aria-label="{e(t['tape_title'])}"><div class="scrub-in">{''.join(scrub)}</div></nav>
+<div class="filter-row"><input type="search" class="find" data-find=".chron li" data-find-group=".month" placeholder="{e(t['filter_timeline'])}" aria-label="{e(t['filter_timeline'])}"><span class="find-n" data-find-count aria-live="polite"></span></div>
 <div class="chips tl-chips" role="group" aria-label="{e(t['category'])}">{chips}</div>
 <div class="chronicle">{''.join(secs)}</div>
 <section class="band" id="notable"><div class="band-head"><h2 class="band-title">{e(t['notable_title'])}</h2></div>
@@ -875,20 +958,25 @@ class Site:
     # ----------------------------------------------------------- changelog
     def changelog(self, lang: str) -> None:
         t = self.t[lang]
-        en_link = self.linkers["en"]
         secs = []
-        for r in self.releases:
-            secs.append(f'<article class="release" id="{r.anchor}"><header><time datetime="{r.date}">{r.date}</time>'
-                        f'<h2>{inline(r.title, en_link)}</h2></header>'
-                        f'<div class="prose">{self.blocks_html("en", r.blocks)}</div></article>')
-        note = f'<p class="note-en">{e(t["english_only"])}</p>' if t["english_only"] else ""
+        missing = 0
+        for r, translated in self.rel[lang]:
+            src = lang if translated else "en"
+            missing += not translated
+            badge = "" if translated else f'<span class="orig-en">{e(t["original_english"])}</span>'
+            secs.append(f'<article class="release" id="{r.anchor}"{"" if translated or lang == "en" else " lang=en"}>'
+                        f'<header><time datetime="{r.date}">{r.date}</time>{badge}'
+                        f'<h2>{inline(r.title, self.linkers[src])}</h2></header>'
+                        f'<div class="prose">{self.blocks_html(src, r.blocks)}</div></article>')
+        note = f'<p class="note-en">{e(t["changelog_untranslated"].format(n=missing))}</p>' if missing and lang != "en" else ""
         body = f"""
 <header class="page-head">
   <p class="kicker"><span class="rule" aria-hidden="true"></span>{len(self.releases)}</p>
   <h1 class="page-title">{e(t['changelog_title'])}</h1>
   <p class="lede">{e(t['changelog_lede'])}</p>{note}
 </header>
-<div class="releases" lang="en">{''.join(secs)}</div>"""
+<div class="filter-row"><input type="search" class="find" data-find=".release" placeholder="{e(t['filter_changelog'])}" aria-label="{e(t['filter_changelog'])}"><span class="find-n" data-find-count></span></div>
+<div class="releases">{''.join(secs)}</div>"""
         self.page(lang, "changelog/", "changelog", t["changelog_title"], t["changelog_lede"], body)
 
     # --------------------------------------------------------------- about
@@ -949,11 +1037,31 @@ class Site:
         refs = {k: [[sid, title] for sid, title in v] for k, v in self.refs[lang].items()}
         return {
             "v": self.sha7, "chapters": chapters, "entries": entries,
-            "scenarios": [[s["id"], s["prompt"], plain(s["answer"].lstrip("→ "))] for s in self.scen[lang]],
+            "scenarios": [[s["id"], s["prompt"], s["text"], s["group"]] for s in self.scen[lang]],
             "events": [[ev["month"], ev["label"], plain(re.sub(r"<[^>]+>", "", ev["html"])), ev["cat"]]
                        for ev in self.events[lang]],
             "refs": refs,
+            "tables": self.compare_tables(lang),
         }
+
+    def compare_tables(self, lang: str) -> list:
+        """[tid, title, emoji, headers, [[entry_id, [cell html...]], ...]] — ids match the Compare page."""
+        if lang in self.tables:
+            return self.tables[lang]
+        out = []
+        ch = self.chapter(lang, "compare")
+        link = self.linkers[lang]
+        for p in ch.parts if ch else []:
+            n = 0
+            for b in p.blocks:
+                if b.kind != "table" or not b.rows:
+                    continue
+                n += 1
+                head, *body = b.rows
+                rows = [[self.entry_for(lang, r[0]) if r else "", [self._xref(lang, inline(c, link)) for c in r]] for r in body]
+                out.append([f"{p.id}-{n}", p.title, p.emoji, [plain(c) for c in head], rows])
+        self.tables[lang] = out
+        return out
 
     def write_json(self, rel: str, obj) -> None:
         p = self.out / rel

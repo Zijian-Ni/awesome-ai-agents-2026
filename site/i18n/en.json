@@ -33,7 +33,7 @@
   "tape_title": "The 2026 tape",
   "tape_desc": "Dated releases and events per month. Click a month to open the Chronicle.",
   "atlas_title": "The chapters",
-  "atlas_desc": "Twenty-five chapters, numbered like a handbook. Bars show listings per chapter.",
+  "atlas_desc": "{n} chapters, numbered like a handbook. Bars show listings per chapter.",
   "recipes_title": "Stack recipes",
   "antipicks_title": "Anti-picks",
   "antipicks_desc": "Engineering trade-offs worth knowing before you choose.",
@@ -61,18 +61,18 @@
   "mentioned_in": "Mentioned in",
   "no_results": "Nothing matches “{q}”. Try a vendor, a capability or a tag such as tag:new.",
   "results": "{n} results",
-  "search_tips": "Tips: tag:new · tag:unverified · cat:coding · -tag:archived",
+  "search_tips": "Fuzzy: sd → Seedance · cluade → Claude · press ? for syntax",
   "kind_entry": "Listing",
   "kind_scenario": "Scenario",
   "kind_event": "Event",
   "kind_chapter": "Chapter",
   "decide_title": "Decision Desk",
   "decide_lede": "Start from what you want to build. Each answer names concrete tools and the checks to run before you commit.",
-  "scenario_filter": "Filter {n} scenarios…",
+  "scenario_filter": "Filter {n} scenarios — fuzzy, e.g. rag, voice, self-host",
   "start_here": "Start here",
   "compare_title": "Compare",
-  "compare_lede": "Side-by-side decision matrices. Sort any column, or tick two rows to read them against each other.",
-  "compare_pick": "Tick two rows to compare",
+  "compare_lede": "Side-by-side decision matrices. Sort any column, or tick up to five rows to read them against each other — with GitHub data and every table they appear in.",
+  "compare_pick": "Tick 2–5 rows to compare",
   "compare_selected": "Compare",
   "clear": "Clear",
   "timeline_title": "The 2026 Chronicle",
@@ -81,7 +81,6 @@
   "category": "Category",
   "changelog_title": "Revisions",
   "changelog_lede": "Every maintenance pass, with sources checked and pull requests reviewed.",
-  "english_only": "",
   "about_title": "About this almanac",
   "about_lede": "This site is generated from the Awesome AI Agents 2026 repository. Nothing here is written by hand: edit the README and the site rebuilds.",
   "about_how": "How it stays current",
@@ -100,12 +99,125 @@
   "footer_note": "Curated by the maintainers of Awesome AI Agents 2026 · MIT License · Generated from the repository.",
   "notfound_title": "This page is not in the almanac",
   "notfound_body": "It may have moved when a chapter was reorganised. Try searching, or pick a language:",
+  "original_english": "Original English",
+  "changelog_untranslated": "{n} older revisions are not translated yet and are shown in the original English.",
+  "filter_changelog": "Filter revisions — e.g. 2026-11, Gemini, PR #150",
+  "filter_chapter": "Filter {n} listings — fuzzy: sd, cluade, stars:>1k, is:new",
+  "filter_timeline": "Filter events — fuzzy, e.g. openai, 2026-11, robot",
+  "filter_compare": "Find a table or product — e.g. vllm, vector, coding",
+  "n_shown": "{n} shown",
+  "sort": "Sort",
+  "sort_default": "Catalogue order",
+  "sort_new": "Newest",
+  "sort_stars": "Most stars",
+  "sort_name": "A–Z",
+  "kind_all": "All",
+  "kind_table": "Table",
+  "search_help": "Search syntax",
+  "help_rows": [
+    [
+      "sd · cluade · gpt5",
+      "Fuzzy: initials, abbreviations and typos"
+    ],
+    [
+      "\"computer use\"",
+      "Exact phrase"
+    ],
+    [
+      "-crypto",
+      "Exclude a word"
+    ],
+    [
+      "voice|speech",
+      "Either word"
+    ],
+    [
+      "is:new  is:hot  -is:archived",
+      "Status stamps"
+    ],
+    [
+      "in:coding  cat:memory",
+      "Chapter"
+    ],
+    [
+      "stars:>5k  stars:1k..10k",
+      "GitHub stars"
+    ],
+    [
+      "after:2026-10  year:2026",
+      "Date of the listing"
+    ],
+    [
+      "lang:rust  license:apache",
+      "Repository language / licence"
+    ],
+    [
+      "type:scenario  type:table",
+      "Only one kind of result"
+    ],
+    [
+      "sort:stars  sort:new",
+      "Order results"
+    ]
+  ],
+  "jump_group": "Jump to a group",
+  "add_compare": "Add to compare",
+  "in_compare": "In compare ✓",
+  "compare_n": "Compare · {n}/5",
+  "compare_need": "Pick at least two (up to five).",
+  "compare_full": "Compare holds five items. Remove one first.",
+  "cmp_overview": "Overview",
+  "cmp_category": "Chapter",
+  "cmp_status": "Status",
+  "cmp_date": "Date",
+  "cmp_summary": "Summary",
+  "cmp_archived": "Archived",
+  "cmp_only_diff": "Only differences",
+  "cmp_highlight": "Highlight differences",
+  "cmp_remove": "Remove",
+  "cmp_open": "Open note",
+  "yes": "Yes",
+  "no": "No",
+  "cmp_from_tables": "From the comparison tables",
   "tags": {
-    "new": "New", "hot": "Hot", "updated": "Updated", "unverified": "Unverified",
-    "experimental": "Experimental", "freemium": "Freemium", "audited": "Audited",
-    "cn": "China", "stale": "Stale", "archived": "Archived"
+    "new": "New",
+    "hot": "Hot",
+    "updated": "Updated",
+    "unverified": "Unverified",
+    "experimental": "Experimental",
+    "freemium": "Freemium",
+    "audited": "Audited",
+    "cn": "China",
+    "stale": "Stale",
+    "archived": "Archived"
   },
-  "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
-  "months_long": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+  "months": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+  ],
+  "months_long": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+  ],
   "undated": "Undated"
 }
