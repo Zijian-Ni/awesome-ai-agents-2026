@@ -1,6 +1,6 @@
 # awesome-ai-agents-2026 — Maintenance Guide
 
-Maintainer: **[Zijian Ni](https://github.com/Zijian-Ni)**. Last workflow revision: **2026-11-01**.
+Maintainer: **[Zijian Ni](https://github.com/Zijian-Ni)**. Last workflow revision: **2026-12-09**.
 Repository: `Zijian-Ni/awesome-ai-agents-2026`; default branch: `main`.
 
 This guide describes the full maintenance cycle. Query GitHub for current PRs,
@@ -39,7 +39,7 @@ code or use admin overrides to bypass required checks.
 
 ## 3. Refresh every category using primary sources
 
-Cover all 25 catalogue categories and the comparison tables, scenario guide,
+Cover all 38 catalogue categories and the comparison tables, scenario guide,
 stack recipes, anti-picks, notable projects and timeline. Search for material
 omissions and changed facts, including text/reasoning/coding, vision, image,
 video, audio, embeddings/rerankers, open weights and embodied models.
@@ -110,15 +110,24 @@ entry counts, additions/corrections, PR decisions, tests and remaining limits.
 
 ## Automation
 
-- **Structure Check** runs all structural/freshness/count guards and maintenance
-  regression tests for relevant README, script and workflow changes.
+- **Structure Check** runs all structural/freshness/count guards, site build and
+  smoke tests, and maintenance regression tests across all 38 categories for
+  relevant README, script, site and workflow changes.
+- **Deploy Agent Almanac (GitHub Pages)** builds and publishes the trilingual
+  static site (`en`, `zh`, `ja`) from the READMEs and translated `CHANGELOG*.md`
+  files on `main` pushes.
 - **Link Check** runs weekly and on relevant main-branch changes. It retains the
   full report and opens or updates one issue for confirmed broken links. Access
   blocks and connection errors remain visible in its summary and artifact.
-- **PR Spam Guard** surfaces recent submission activity for maintainer review.
+- **PR Spam Guard** surfaces recent submission activity for maintainer review
+  (requires enabling `pull_request_target` in repository Actions policy; until
+  enabled, maintainers run the equivalent `gh search issues author:<user>` check
+  manually).
 - **Refresh Repository Status** runs monthly: it flags confirmed archived list
   entries across all languages and opens a PR. It does **not** advance content
   verification dates merely because a new month started.
+- **Scheduled Maintenance** runs twice-daily catalogue syncs alongside a daily
+  audit of the Decision Desk, comparison tables, stack recipes and anti-picks.
 
 ## Lessons from prior maintenance
 
