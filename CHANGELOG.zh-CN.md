@@ -3,6 +3,24 @@
 **Awesome AI Agents 2026** 的所有重要变更都记录于此。
 格式：`YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2026-12-09 (PM) — 晚间更新：Workspace Gemini Agent 与 Minis、Claude Security Center 与异步工具、UK AISI 靶场评测、语音/具身/科研新品、安全版本锁定与 OpenAI 2027 API 下线时间表（en/zh/ja）
+
+目录在每种语言中从 1,300 条增至 1,323 条（基础模型、工具集成、沙箱、安全、LLM 网关、编程 Agent、Physical AI、环境仿真、基准测试、浏览器 Agent、语音 Agent、移动端 Agent、企业平台与 AI 研究工具共 +23 条），并同步更新对比表、场景指南、2026 时间线、修复 `README.ja.md` 8 处历史字符缺陷、更新 `MAINTENANCE_BRIEF.md`（25 → 38 个分类）与 `.github/workflows/pr-spam-guard.yml`。
+
+**+新增**
+
+- **企业平台、网关与工具** — **Google Workspace Gemini Agent 与 Minis**（2026-12-09 GA；Personal Minis 陆续推出，带 `@agents` 账号的 Team Minis 预览）、**Gemini Managed Agents 控制台**（2026-12-08，Google AI Studio `Observe > Agents`）、**Concept (`Operator`)**（2026-12-08，a16z 领投 1,800 万美元种子轮）、**NEC cotomi Gateway**（2026-11-05 GA，机密信息脱敏 + 本地路由 + 成本优化）、**`gemini-api-cli`**（`v0.7.0`，2026-12-09，Decisions API 与默认 `gemini-nano-banana-3`）以及 **AgentPhone**（2026-12-09 GA，450 万美元种子轮，统一语音/短信 Webhook 与 MCP）。
+- **模型、安全与编程** — **PLaMo 3.1 Prime**（2026-10-27 GA，云端与本地/封闭网络实时联网搜索与自主 Deep Research）、**GLM-5.3-FlashX 与 GLM-5.3-FlashX-Legal**（Z.ai API 价目表 `$0.37 / $0.075 / $1.25`）、**Claude Security Center 与企业安全管控**（2026-12-09 GA + IP 白名单 Admin API Beta + Managed Agents 自定义工具权限策略）、**UK AISI 网络靶场评测**（2026-12-08 政府评测，对比 Kimi K3.1 Pro 与 Claude Mythos 5 在 Doing Life / Doing Life Advanced / Zero Energy 上的表现）、**AWS Project Code Confidence (Project C2)**（re:Invent 2026 受邀预览，LLM + Lean/有界模型检验）以及 **Context Mode**（`v2.2.11`，Elastic License 2.0 ELv2 非 OSI 源码可用许可，35K+ stars）。
+- **语音、移动端、浏览器、具身智能、仿真、科研与基准** — **Sophon-Realtime v2 (29B)**（`v2.0.0`，Apache-2.0 开放权重，2026-12-08）、**AmphionLive**（Apache-2.0 代码 + 0.6B–9B 模型与实时 Harness，`arXiv:2612.13684`）、**Qwen Audio Agent**（🇨🇳 Apache-2.0，`v2.2.0`，3.3K+ stars，`arXiv:2609.25195`）、**Phone Harness**（MIT，7.1K+ stars，含 `phone-harness/mcp`，美国组织）、**Dew Browser**（2026-12-03 GA，macOS 15+ Chromium/WebKit Agent 浏览器）、**SenseNova-RoboRSI**（🇨🇳 Apache-2.0 框架、RoboDojo 与 9B/27B 权重，1.4K+ stars）、**ELYZA Robotics**（2026-10-27 KDDI 集团 Physical AI 合资公司，300 亿日元研发投入）、**EdenLive**（Apache-2.0 24+ fps 世界模型实时生成渲染器，`arXiv:2612.11880`）、**Theta (Weight Space Labs)**（MIT 3B/1B/200M 权重空间基础模型）、**AI4Sci-Bench**（`arXiv:2612.13502`，CC BY-NC-SA 4.0）以及 **RSI-Exam 1.0**（MIT，`arXiv:2612.12838`）。
+
+**~变更**
+
+- **版本与安全锁定** — **Claude Code** `v2.1.340` → **`v2.1.341`**（2026-12-09，沙箱命令默认不再读取已保存的 SSH/云凭据 + `CLAUDE_CODE_GOOGLE_CREDENTIAL_HOSTS` + `sandbox.failIfUnavailable`）、**Claude Agent SDK TypeScript** `v0.3.340` → **`v0.3.341`**、**OpenAI Agents SDK** 稳定版 `v0.26.2` → **`v0.27.0`**（`v1.0.0-alpha.6` 保持预发布）、**OpenCode** `v2.5.0` → **`v2.5.1`**、**Microsoft Copilot SDK** **`v2.0.11`**（优先选用 GPT-6.2 Sol 而非 GPT-6.1 Sol）、**FastMCP** `v4.2.7` → **`v4.2.8`**（“You Shall Not Passthrough” 代理 Bearer Token 安全修复）、**Google ADK Python** `v2.16.0` → **`v2.16.1`**（Gemini 4+ Live 与 401 时重载 mTLS 证书）、**Mastra** `@mastra/core@1.87.0` → **`@mastra/core@1.88.0`**（`@mastra/platform-workspace@2.0.0` 移除 Railway 沙箱并统一至 E2B）以及 **Vercel AI SDK** **`ai@7.1.4`**。
+- **平台、定价、链接与运行时更新** — 合并收录 **Claude Platform 2026-12-09** 更新（Messages API 与 Managed Agents 异步工具、自托管暂停 Agent 与 WAG Beta、Compliance API 连接器读取与 Microsoft Purview MIP 标签 Beta、Microsoft 365 写入工具 `Always ask` GA、Claude Explore Beta）；更新 **Hindsight** 仓库与徽章链接 `vectorize-io/hindsight` → **`hindsightai/hindsight`**（68K+ stars）；在目录与对比表补全 **GLM-5.3-Flash** API 定价（`$0.15 / $0.03 / $0.50`）；补充 **Qwen-Audio-3.1-TTS-Flash** 欧盟（德国法兰克福）部署范围；补充 **vLLM** 2026-12-07 同机 RL GPU 休眠模式工程说明，并将 AI 研究工具与场景指南中过时的 `v0.28.0` 刷新至 `v0.35.0`。
+- **弃用与生命周期** — 记录 OpenAI 2027 API 下线时间表（[弃用列表](https://developers.openai.com/api/docs/deprecations)）：TTS（`tts-1`、`tts-1-hd`、`gpt-4o-mini-tts*`）**2027-01-06**，欧盟 GPT-5.2/5.4/5.4-mini `fast`/`priority` 层 **2027-01-11**，**GPT-4o / GPT-4.1** API **2027-01-14**，旧版 realtime/audio 快照 **2027-01-20**，`gpt-5.5-cyber-preview` **2027-02-01**，`whisper-1` API 与 `gpt-4o-transcribe*` **2027-02-26**，`gpt-5.3-codex`/`gpt-5.4-nano`/`gpt-5.1` **2027-04-01**，`gpt-realtime-2` **2027-06-01**；校准 `gpt-image-2` 弃用通知日期为 **2026-11-10**（关停仍为 2027-02-10）；补充独立版 **Claude Design**（`claude.ai/design`，**2026-12-14** 关闭）与 **Claude Science** 应用（**2026-12-16** 关闭，企业版 **2027-01-08**）下线安排。
+- **仓库维护与 Issue 处理** — 修复 `README.ja.md` 8 处历史字符/乱码缺陷，将 `MAINTENANCE_BRIEF.md` 从 25 分类更新至 38 分类，为 `.github/workflows/pr-spam-guard.yml` 补全 `issues: write` 权限（并定位 `startup_failure` 根因为 GitHub 默认公开仓库 `pull_request_target` 策略限制），并关闭已修复的死链 Issue **#159**。
+- **未收录 / 暂缓** — `SkyworkAI/SkyAudio-V1`（缺少可识别许可证）、`global.fujitsu` Kozuchi PHOTON 35B A3B（HTTP 429）、Meta Muse 登陆 Messenger（尚无 `about.fb.com`/`ai.meta.com` 官方发布页）、Nori SuperNori（403）、信通院“方升”评测（无原始 PDF）、`bytedance/UI-TARS` / `UI-TARS-desktop`（已归档）、Grok Bot 1.10.0（官方更新日志止步 1.9.0）及 A2A 规范变更（官网仍为 v1.0）。
+
 ### 2026-12-09 (v2) — Almanac v2：38 个分类、117 个场景的选型台、模糊搜索、5 项对比、修订记录多语言化（en/zh/ja）
 
 目录从 25 个分类增至 38 个，新增 13 章共 203 个条目；选型台、对比表与网站全面改版。
