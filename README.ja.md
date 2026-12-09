@@ -1529,471 +1529,693 @@
 
 ## 📝 比較 — サイドバイサイド表
 
-*2026 年に最もよく出てくる「どれを選ぶ？」の判断マトリクス。*
+*2026 年で最も多い「どれを選ぶか」という問いに向けた 38 枚の判断マトリクス。事実・価格・ライセンスは 2026-12-09 に一次情報と照合済み。各行は出発点であり、ベンチマークの判定ではありません。✅ 対応 · ⚠️ 部分対応または有料アドオン · ❌ 非対応 · — 未確認。*
 
 ### 🏗️ エージェントフレームワーク
 
-| ツール | 言語 | 用途 | ライセンス / 条件 |
-| --- | --- | --- | --- |
-| [LangGraph](https://github.com/langchain-ai/langgraph) | Python / JS | 状態付きグラフ、永続化、中断 | MIT |
-| [CrewAI](https://github.com/crewAIInc/crewAI) | Python | エージェントチームとイベント駆動 Flows | MIT |
-| [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) | Python / .NET | エージェントとグラフワークフロー。Microsoft AutoGen の後継開発先 | MIT |
-| [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | Python / TypeScript | 引き継ぎ、ガードレール、セッション、トレース | MIT |
-| [Mastra](https://github.com/mastra-ai/mastra) | TypeScript | エージェント、ワークフロー、メモリ、可観測性 | コア Apache-2.0、企業向け例外あり |
-| [Google ADK](https://github.com/google/adk-python) | Python | ツール、ワークフロー、マルチエージェント構成 | Apache-2.0 |
-| [DSPy](https://github.com/stanfordnlp/dspy) | Python | 型付きモデルプログラムと最適化 | MIT |
-| [Agno](https://github.com/agno-agi/agno) | Python | エージェント、チーム、ワークフロー、ナレッジ | Apache-2.0 |
-
----
-
-### 🧪 サンドボックス（エージェント生成コードを実行）
-
-| ツール | 用途 | 配置 / 状態 | ライセンス / 条件 |
-| --- | --- | --- | --- |
-| [E2B](https://github.com/e2b-dev/E2B) | サンドボックス内コード実行 | マネージドクラウド。基盤コードは別途提供 | Apache-2.0 |
-| [Daytona](https://github.com/daytonaio/daytona) | エージェント開発・実行環境 | マネージドサービス。公開コアは保守終了 | 過去スナップショットの利用条件を確認。現行コアは非公開 |
-| [Modal](https://modal.com/) | サーバーレス関数、GPU、サンドボックス | マネージドクラウド | 商用サービス |
-| [Microsandbox](https://github.com/superradcompany/microsandbox) | プログラム可能なローカル microVM | セルフホスト | Apache-2.0 |
-| [SandboxFusion](https://github.com/bytedance/SandboxFusion) | 多言語コード評価 | セルフホスト。隔離を明示設定 | Apache-2.0 |
-| [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | サンドボックス API、SDK、ネットワーク制御 | Docker / Kubernetes。隔離ランタイムを選択 | Apache-2.0 |
-| [Strands Box (AWS)](https://github.com/strands-agents/box) | OS レベル隔離と Dogwood アクションポリシー | セルフホスト；開発者プレビュー（2026-12-01） | Apache-2.0 |
-
-コールドスタートの一律数値は掲載しない。イメージ、リージョン、リソース、キャッシュ状態で変わる。
-
----
-
-### 🌐 ブラウザエージェントスタック
-
-| ツール | 用途 | 配置 / 状態 | ライセンス / 条件 |
-| --- | --- | --- | --- |
-| [Browser Use](https://github.com/browser-use/browser-use) | モデル駆動のブラウザー自動化 | Python ライブラリ。クラウドは任意 | MIT |
-| [Stagehand](https://github.com/browserbase/stagehand) | act / extract / observe | ローカルブラウザーまたは Browserbase | MIT |
-| [Steel Browser](https://github.com/steel-dev/steel-browser) | ブラウザーセッションと自動化 API | セルフホストまたはクラウド | Apache-2.0 |
-| [Skyvern](https://github.com/Skyvern-AI/skyvern) | 視覚ベースのブラウザーワークフロー | セルフホストまたはクラウド | AGPL-3.0 |
-| [AgentQL](https://github.com/tinyfish-io/agentql) | 意味ベースの Web 抽出・自動化 | SDK とホスト API | SDK は MIT。サービスは別条件 |
-| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP 経由のアクセシビリティスナップショットと操作 | ローカル MCP サーバー | Apache-2.0 |
-| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | MCP 経由のライブ Chrome DevTools 検査・デバッグ | ローカル MCP サーバー | Apache-2.0 |
-| [OpenCLI](https://github.com/jackwener/OpenCLI) | Web サイト CLI 化とログイン済み Chrome 自動化ブリッジ | ローカル CLI / MCP ブリッジ | Apache-2.0 |
-
----
-
-### 📊 評価とオブザーバビリティ
-
-| ツール | 用途 | 配置 / 状態 | ライセンス / 条件 |
-| --- | --- | --- | --- |
-| [Langfuse](https://github.com/langfuse/langfuse) | トレース、評価、プロンプト管理 | クラウド / セルフホスト | コア MIT、企業向け例外あり |
-| [Helicone](https://github.com/Helicone/helicone) | LLM ゲートウェイと可観測性 | クラウド / セルフホスト | Apache-2.0 |
-| [Arize Phoenix](https://github.com/Arize-ai/phoenix) | OpenTelemetry/OpenInference トレースと評価 | セルフホスト / マネージド提供 | Elastic-2.0 |
-| [LangSmith](https://docs.langchain.com/langsmith/self-hosted) | トレース、評価、プロンプト、デプロイ | クラウド。セルフホストは Enterprise 追加契約 | 商用 |
-| [Braintrust](https://www.braintrust.dev/docs/admin/self-hosting/architecture) | 実験、データセット、トレース、評価 | データプレーンはセルフホスト可。制御面は SaaS | 商用プラットフォーム |
-| [DeepEval](https://github.com/confident-ai/deepeval) | テスト駆動 LLM 評価ライブラリ | ローカルライブラリ。ホスト型基盤は任意 | Apache-2.0 |
-| [Agenta](https://github.com/agenta-ai/agenta) | プロンプト実験、評価、可観測性 | クラウド / セルフホスト | コア MIT、企業向け例外あり |
-| [OpenLLMetry](https://github.com/traceloop/openllmetry) | OpenTelemetry 計装 | ライブラリ。テレメトリ基盤を別途用意 | Apache-2.0 |
-| [Amazon CloudWatch Omni](https://aws.amazon.com/about-aws/whats-new/2026/09/amazon-cloudwatch-omni-ai/) | OTLP ベースの AI ファーストトレース・マルチエージェント可観測性 | AWS マネージドサービス（GA） | 商用 |
-| [Datadog Online Experiments](https://www.datadoghq.com/blog/online-experiments-agent-observability/) | 本番トラフィックでのプロンプト・モデル・ツール A/B テスト | マネージド SaaS（Agent Observability GA） | 商用 |
-
----
-
-### 💻 コーディングエージェント——ヘッドライン選択
-
-| ツール | インターフェース | 用途 | 費用形態 / 提供形態 |
-| --- | --- | --- | --- |
-| [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE | リポジトリ調査、編集、ツール操作 | 有料プランまたは API 課金 |
-| [Codex CLI](https://github.com/openai/codex) | CLI | OpenAI コーディングエージェント | クライアントは OSS。モデル利用料金は別 |
-| [Cursor](https://www.cursor.com/) | IDE / CLI | エージェント支援開発 | プロプライエタリ。プラン上限あり |
-| [Cline](https://github.com/cline/cline) | IDE | 承認付きツール利用型コーディングエージェント | クライアントは OSS。プロバイダー料金は別 |
-| [Aider](https://github.com/Aider-AI/aider) | CLI | Git 対応ペアプログラミング | クライアントは OSS。プロバイダー料金は別 |
-| [Devin](https://devin.ai/) | Cloud / Desktop | ソフトウェア開発タスクの委任 | 商用サービス |
-| [OpenHands](https://github.com/OpenHands/OpenHands) | セルフホスト / クラウド | ソフトウェアエージェント基盤 | コア公開。計算資源とモデル費用は別 |
-| [GitHub Copilot](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) | IDE / CLI / クラウド | エージェントモード＋Copilot Fusion マルチモデルルーター（2026-12-07 GA） | 有料プラン；2026-12-31 まで Fusion 30% 割引 |
-
-ベンチマークにはモデル、ハーネス、データセット版、評価日が必要。エディターや CLI の固定性能ではない。
-
----
-
-### 💰 基盤モデル — API コスト & コンテキスト
-
-*公式標準 API 料金を 2026-12-09 まで確認。100万 token 当たり USD、ツール・税・キャッシュ書込は別。文脈長と最大入力上限は異なる。*
-
-| モデル | 提供元 | コンテキスト | 最大出力 | 入力 $/1M | 出力 $/1M | 注記 |
-| --- | --- | --- | --- | --- | --- | --- |
-| [GPT-6 Astra](https://developers.openai.com/api/docs/models/gpt-6-astra) | OpenAI | 1.05M | 128K | $10.00 | $50.00 | 有料 API ティア；Ultrafast は Pro 500/Enterprise |
-| [GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra) | OpenAI | 1.05M | 128K | $8.00 | $40.00 | キャッシュ入力 $0.40；272K 超の入力で入力/キャッシュが倍 |
-| [GPT-6.2 Sol](https://developers.openai.com/api/docs/models/gpt-6.2-sol) | OpenAI | 1.05M | 128K | $2.00 | $10.00 | キャッシュ入力 $0.10；GPT-6.1 Sol と同価格 |
-| [GPT-6.1 Sol](https://developers.openai.com/api/docs/models/gpt-6.1-sol) | OpenAI | 1.05M | 128K | $2.00 | $10.00 | 汎用 Agent 作業；キャッシュ入力 $0.10 |
-| [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra) | OpenAI | 1.05M | 128K | $1.00 | $5.00 | 272K 入力まで；2026-10-26 |
-| [GPT-6 Luna](https://developers.openai.com/api/docs/models/gpt-6-luna) | OpenAI | 1.05M | 128K | $0.10 | $0.50 | スループット・コスト重視 |
-| [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $8.00 | $40.00 | 適応型思考は常時オン；30日間のデータ保持が必要 |
-| [Claude Fable 5.1](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $10.00 | $50.00 | キャッシュ読み取り $0.25/M |
-| [Claude Opus 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $4.00 | $20.00 | 思考は常時オン；Fast モードはプレビュー |
-| [Claude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $2.00 | $10.00 | 10月7日からキャッシュ読み取り $0.10/M |
-| [Claude Haiku 5.5](https://platform.claude.com/docs/en/models/overview) | Anthropic | 1M | 128K | $0.10 | $0.50 | 入力≤100K；超過時 $0.50/$2.50 |
-| [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 1M | $3.00 | $15.00 | キャッシュ入力 $0.15；最大 1M ロングデコード |
-| [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | — | $1.50 | $7.50 | コンテキスト窓全体で均一価格 |
-| [Gemini 4 Carbon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | — | $4.00 | $20.00 | 2026-12-01 から標準料金（キャッシュ $0.20）；`gemini-4-argon` は 2026-12-15 に転送 |
-| [Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0) | Mistral | 1M | — | $0.70 | $2.10 | キャッシュ入力 $0.07；2026-10-29 重み公開 |
-| [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1,048,576 | 65,536 | $0.75 | $3.75 | 導入料金は2026-12-31まで |
-| [Gemini 3.1 Pro Preview](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 65,536 | $2.00 | $12.00 | 入力≤200Kの基本料金 |
-| [DeepSeek V4-Pro](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $1.32 / $0.66 | $3.96 / $1.98 | ピーク/オフピーク；キャッシュ未命中 |
-| [DeepSeek V4.1-Flash](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $0.30 / $0.15 | $1.20 / $0.60 | ピーク/オフピーク；キャッシュ未命中；`deepseek-flash` |
-| [GLM-5.4](https://docs.z.ai/guides/overview/pricing) | Z.ai | 1M | 128K | $1.40 | $4.40 | キャッシュ入力 $0.26；2026-12-05 に文書を確認 |
-| [Grok 4.7](https://docs.grok.com/developers/release-notes) | SpaceXAI | 500K | — | $2.00 | $6.00 | 200K超は$4/$12；Fast は Cursor/Grok Build のみ |
-| [Amazon Ergo](https://www.aboutamazon.com/amazon-ergo) | Amazon (Bedrock) | 1M | 128K | $1.00 | $3.00 | キャッシュ入力 $0.03；Trainium3 400+ tok/s・ZDR；公開重みあり |
-| [Muse Ember 1.1](https://dev.meta.ai/docs/muse-ember) | Meta | 1,048,576 | 524,288 | $0.07 | $0.35 | キャッシュ $0.002；長文割増なし；Meta API 12/8〜12/15 無料；Google Cloud プレビュー |
-| [Muse Wonder](https://dev.meta.ai/docs/pricing-rate-limits) | Meta | — | — | $4.00 | $20.00 | キャッシュ $0.20；`muse-wonder-1.0` 標準モード；Active Memory & Focus |
-
-表中の OpenAI モデルは272K超の入力で入力・キャッシュ2倍、出力1.5倍；Astraの入力上限は922K。Gemini Proは200K超で別料金。Gemini 3.8 Flashは2027-01-01から$1.50/$7.50。DeepSeekピークはUTC 01:00–04:00と06:00–10:00。キャッシュ・バッチ・地域・サービス階層の加算は公式料金を再確認。
-
----
-
-### 💻 基盤モデル — ローカルデプロイ
-
-*ライセンスと重み公開を 2026-12-09 まで確認。容量は公称総パラメーター数×0.5 byte、十進GBの計算例であり、実測Q4サイズや最低GPU要件ではない。*
-
-| モデル | パラメーター規模 | 理想4-bit重み容量 | 公式重み | ライセンス |
-| --- | --- | --- | --- | --- |
-| Gemma 4 E4B | ~8B stored | ~4 GB | [google/gemma-4-E4B-it](https://huggingface.co/google/gemma-4-E4B-it) | Apache-2.0 |
-| Gemma 4 12B | 12B | ~6 GB | [google/gemma-4-12B-it](https://huggingface.co/google/gemma-4-12B-it) | Apache-2.0 |
-| Phi-4 | 14B | ~7 GB | [microsoft/phi-4](https://huggingface.co/microsoft/phi-4) | MIT |
-| MiniCPM5-15B-A2.5B | 15B / 稼働 2.5B | ~7.5 GB | [openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) | Apache-2.0 |
-| Gemma 4 26B A4B | 26B / 4B active | ~13 GB | [google/gemma-4-26B-A4B-it](https://huggingface.co/google/gemma-4-26B-A4B-it) | Apache-2.0 |
-| Inkling 2 Mini | 26.4B / 3.4B active (looped 3×) | ~13.2 GB | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | Apache-2.0 |
-| Qwen3.8-27B | 27B | ~13.5 GB | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Apache-2.0 |
-| Muse Glimmer 30B | 30B | ~15 GB | [meta-models/Muse-Glimmer-30B](https://huggingface.co/meta-models/Muse-Glimmer-30B) | Apache-2.0 |
-| Gemma 4 31B | 31B | ~15.5 GB | [google/gemma-4-31B-it](https://huggingface.co/google/gemma-4-31B-it) | Apache-2.0 |
-| Qwen3.6-35B-A3B | 35B / 3B active | ~17.5 GB | [Qwen/Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) | Apache-2.0 |
-| Qwen4-35B-A3B | 35B / 3B active (+20B n-gram, 2B MTP) | ~28.5 GB (57B total) | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Apache-2.0 |
-| Llama 3.3 70B | 70B | ~35 GB | [meta-llama/Llama-3.3-70B-Instruct](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) | Llama Community |
-| Mistral Small 4 | 119B / 6B active | ~59.5 GB | [mistralai/Mistral-Small-4-119B-2603](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603) | Apache-2.0 |
-| Qwen3.8-Flash-Next | 125B + 51B tables + 4B MTP | ~90 GB | [Qwen/Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | Qwen Community 1.0 |
-| Qwen3 235B A22B | 235B / 22B active | ~117.5 GB | [Qwen/Qwen3-235B-A22B](https://huggingface.co/Qwen/Qwen3-235B-A22B) | Apache-2.0 |
-| Inkling-Small | 276B / 12B active | ~138 GB | [thinkingmachines/Inkling-Small](https://huggingface.co/thinkingmachines/Inkling-Small) | Apache-2.0 |
-| ERNIE 5.5 Flash Preview | 280B / 14B active | ~140 GB | [baidu/ERNIE-5.5-Flash-Preview](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) | Apache-2.0 |
-| DeepSeek V4-Flash (superseded by V4.1-Flash) | 284B / 13B active | ~142 GB | [deepseek-ai/DeepSeek-V4-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash) | MIT |
-| GLM-5.3-Flash | 320B / 18B active | ~160 GB | [zai-org/GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) | MIT |
-| MiniMax-M3 | MoE | — | [MiniMaxAI/MiniMax-M3](https://huggingface.co/MiniMaxAI/MiniMax-M3) | MiniMax Community |
-| GLM-5.3 | MoE | — | [zai-org/GLM-5.3](https://huggingface.co/zai-org/GLM-5.3) | GLM-5.3 License |
-| DeepSeek V4.1-Flash | 552B backbone (763B in published tensors) / 8B prefill, 16B decode active | ~382 GB (763B basis) | [deepseek-ai/DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | MIT |
-| Inkling 2 Small | 594B / 17B active | ~297 GB | [thinkingmachines/Inkling-2-Small](https://huggingface.co/thinkingmachines/Inkling-2-Small) | Apache-2.0 |
-| Inkling | 975B / 41B active | ~487.5 GB | [thinkingmachines/Inkling](https://huggingface.co/thinkingmachines/Inkling) | Apache-2.0 |
-| Amazon Ergo | 1.1T / 稼働 55B | ~550 GB | [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | Amazon Ergo Open-Weights License |
-| DeepSeek V4-Pro | 1.6T / 49B active | ~800 GB | [deepseek-ai/DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) | MIT |
-| Kimi K3 | 2.8T / 104B active | ~1,400 GB | [moonshotai/Kimi-K3](https://huggingface.co/moonshotai/Kimi-K3) | Kimi K3 License |
-| ELYZA-Thinking-1.0 (llm-jp-4) | 33B 密 / 32B-A3B MoE | ~16.5 GB / ~16 GB | [elyza/ELYZA-Thinking-1.0-llm-jp-4-33b](https://huggingface.co/elyza/ELYZA-Thinking-1.0-llm-jp-4-33b) | Apache-2.0 |
-| InfiX-V1-base | 209B（210.6B テンソル）/ 稼働 14B（ベース） | ~105 GB | [InfiX-ai/InfiX-V1-base](https://huggingface.co/InfiX-ai/InfiX-V1-base) | MIT |
-| StepFun Step 5 Preview | 604B（600B / 稼働 27B） | ~302 GB（HF 約 650 GB） | [stepfun-ai/Step-5-Preview](https://huggingface.co/stepfun-ai/Step-5-Preview) | StepFun 独自 |
-| Rakuten AI 3.0.1 | ~700B MoE | ~350 GB | [Rakuten/RakutenAI-3.0.1](https://huggingface.co/Rakuten/RakutenAI-3.0.1) | Apache-2.0（申請制・EU 制限） |
-| Tencent Hy4 | 770B / 稼働 49B MoE | ~385 GB（BF16 約 1.55 TB） | [tencent/Hy4](https://huggingface.co/tencent/Hy4) | Tencent Hy License |
-| Kimi K3.1 Pro | 2.8T / 104B active | ~1,400 GB | [moonshotai/Kimi-K3.1-Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) | Kimi K3.1 Pro License |
-
-量子化スケール、非量子化テンソル、実行バッファ、KVキャッシュ分を追加確保。MoEの稼働パラメーター数は計算量であり全重み容量ではない。CPUオフロードでGPU常駐量と速度が変わるため、実際の重み・バックエンド・量子化・文脈・同時実行数で測定。重みと推論コードのライセンスは別々に確認。
-
----
-
-### 🧠 エージェントメモリシステム
-
-| ツール | 用途 | 配置 / 状態 | ライセンス / 条件 |
-| --- | --- | --- | --- |
-| [Mem0](https://github.com/mem0ai/mem0) | ベクトル・グラフ連携付き永続メモリ | ライブラリ / マネージド基盤 | Apache-2.0 |
-| [Basic Memory](https://github.com/basicmachines-co/basic-memory) | Markdown ナレッジと MCP アクセス | ローカル / セルフホスト | AGPL-3.0 |
-| [Graphiti](https://github.com/getzep/graphiti) | 時間付きナレッジグラフ | セルフホスト。基盤 DB が必要 | Apache-2.0 |
-| [Zep](https://github.com/getzep/zep) | マネージドのエージェントコンテキスト。リポジトリは SDK とサンプル | クラウド。旧 Community Edition は非推奨 | サービスと SDK の条件は別 |
-| [Memary](https://github.com/kingjulio8238/Memary) | 実験的エージェントメモリ | 更新停滞。最終 push は 2024-10 | MIT |
-| [Hindsight](https://github.com/vectorize-io/hindsight) | retain / recall / reflect | セルフホスト可能なメモリサービス | MIT |
-| [Letta](https://github.com/letta-ai/letta) | メモリブロックを管理する状態付きエージェントランタイム | セルフホスト / クラウド | Apache-2.0 |
-
----
-
-### 🎙️ 音声・オーディオモデル
-
-*2026-12-09 まで確認。認識・TTS・音声対話は異なる製品。遅延は発話終端検出・通信・負荷に依存し、共通条件なしのミリ秒順位は示さない。*
-
-| モデル / API | 用途 | 導入 | ライセンス / アクセス | 実装上の注記 |
-| --- | --- | --- | --- | --- |
-| [Eleven v3](https://elevenlabs.io/docs/overview/models) | 音声生成 | ホスト型 | 提供元の規約 | 表現力重視TTS；ストリーミング遅延は別途測定 |
-| [Whisper large-v3](https://github.com/openai/whisper) | 音声認識 | 公開重み | MIT | オフライン転記；ストリーミングは別実装 |
-| [Deepgram Nova-3](https://developers.deepgram.com/docs/models-languages-overview) | 音声認識 | ホスト型 | 提供元の規約 | 音声認識；Auraは別TTS系列 |
-| [Gemini 4 Live](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) | 音声対話 / リアルタイム翻訳 | ホスト型 | 提供元の規約 | 2026-12-02 公開；告知に価格なし |
-| [Gemini 3.1 Flash Live](https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-live-preview) | 音声対話 | ホスト型 | 提供元の規約 | Live APIプレビュー |
-| [GPT-Realtime-2.1](https://developers.openai.com/api/docs/models/gpt-realtime-2.1) | 音声対話 | ホスト型 | 提供元の規約 | Realtime API；テキストと音声は別料金 |
-| [Qwen3-ASR](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) | 音声認識 | 公開重み | Apache-2.0 | ストリーミング・オフライン |
-| [Qwen3-TTS](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice) | 音声生成 | 公開重み | Apache-2.0 | Base・CustomVoice・VoiceDesignを用途で選択 |
-| [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) | 音声生成 | 公開重み | Apache-2.0 | 小型ローカルTTS |
-| [Voxtral Realtime](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602) | 音声認識 | 公開重み | Apache-2.0 | ストリーミング転記 |
-| [Voxtral TTS](https://docs.mistral.ai/models/voxtral-tts-26-03) | 音声生成 | 公開重み | CC-BY-NC-4.0 | 商用利用は別途許諾 |
-| [Muse Voice Transcribe](https://research.meta.ai/blog/introducing-muse-voice-transcribe) | 音声認識 | ホスト型 | 提供元の規約 | ストリーミング認識・話者分離 |
-| [MAI-Transcribe-2](https://microsoft.ai/news/mai-transcribe-2-is-the-fastest-most-accurate-and-cheapest-speech-recognition-model-in-the-world/) | 音声認識 | ホスト型 | 提供元の規約 | 話者ラベル・単語タイムスタンプ |
-| [Cohere Transcribe 2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) | 音声認識 | 公開重み | Apache-2.0 | 14 言語対応 2B ASR・単語タイムスタンプ |
-| [Zyphra ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini-hf) | 音声生成 | 公開重み | Apache-2.0 | 43 言語対応の軽量 TTS（約 800M / 稼働 100M） |
-| [Qwen-Audio-3.1-Understanding](https://docs.qwencloud.com/models/qwen-audio-3-1-understanding) | ASR / 話者分離 / 音声理解 | ホスト型 | 提供元の規約 | 最大 64K 入力；多言語・中国語方言；公開重み Qwen3-ASR/TTS とは別 |
-
----
-
-### 🎨 画像生成モデル
-
-*2026-12-09 時点。同じタスク・サイズ・品質で比較し、token 課金とサブスクリプション間で固定の 1 枚料金を流用しない。*
-
-| モデル | アクセス | 主用途 | 区別すべき点 |
-| --- | --- | --- | --- |
-| [Nano Banana 3](https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3) | ホスト型 | 1K–8K 生成、透過アルファ、レイヤー分解 | `gemini-nano-banana-3`；$0.0336/1K・$0.0504/2K・$0.113/4K・$0.3402/8K |
-| [Unlimited SVG](https://github.com/baidu/Unlimited-SVG) | 公開重み | 画像から編集可能 SVG への再描画（約 0.5B 稼働） | MIT ライセンス |
-| [gpt-image-2](https://developers.openai.com/api/docs/models/gpt-image-2) | ホスト型 | 生成・編集 | 2026-11-05 非推奨化；2027-02-10 停止 → `gpt-image-2.6-sunburst`/`flare` へ移行 |
-| [FLUX.2](https://docs.bfl.ai/quick_start/generating_images) | API / 一部公開重み | 画像生成・参照編集 | Pro/Flex/Dev/Kleinで条件が異なる |
-| [Midjourney V8.1 / V8.2 Edit](https://updates.midjourney.com/alpha-changelog-9-2-26/) | Web | 生成・編集 | V8.2 Editはalpha |
-| [Stable Diffusion 3.5](https://huggingface.co/stabilityai/stable-diffusion-3.5-large) | 公開重み | セルフホスト画像生成 | Stability AI Community License |
-| [Seedream 5.0 Pro](https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro) | ホスト型 | レイアウト・図文デザイン | ByteDanceの画像系列 |
-| [Nano Banana Pro](https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-image) | ホスト型 | 画像生成・編集 | gemini-3-pro-image |
-| [Nano Banana 2.1](https://ai.google.dev/gemini-api/docs/changelog) | ホスト型 | 画像生成・編集 | gemini-nano-banana-2.1 |
-| [Nano Banana 2](https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-image) | ホスト型 | 画像生成・編集 | gemini-3.1-flash-image |
-| [Nano Banana 2 Lite](https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-lite-image) | ホスト型 | 効率重視の画像生成 | gemini-3.1-flash-lite-image |
-| [Ideogram 4.0](https://ideogram.ai/models/4.0/) | クラウド / 公開量子化重み | 文字描画・レイアウト編集 | 非商用重み；商用ライセンス別途 |
-| [Qwen-Image-3.0-Pro](https://docs.qwencloud.com/changelog/models) | ホスト型 | 高密度レイアウト生成・10 px 文字描画 | 最大 4.5K 入力トークン；QwenCloud シンガポール／グローバル（2026-12-08） |
-
----
-
-### 🎥 動画生成モデル
-
-*2026-12-09時点。標準クリップ長、連続延長、編集タイムライン、アップスケール解像度は別の制限であり、架空の最大仕様に合算しない。*
-
-| モデル | ワークフロー | 導入 | 確認済み制限 / 状況 |
-| --- | --- | --- | --- |
-| [Gemini Omni 1.2 Flash](https://aistudio.google.com/docs/omni) | 生成・複数ターン編集 | ホスト型 | 2026-12-03 から既定（`1.1-flash` も自動転送）；最大 15 秒の同期映像・音声 |
-| [Veo 3.1 / Fast / Lite](https://ai.google.dev/gemini-api/docs/veo) | 音声付き動画・フレーム制御 | ホスト型 | プレビュー；1回4/6/8秒、延長は別制限 |
-| [Runway Gen-4.5](https://docs.dev.runwayml.com/guides/models/) | テキスト・画像から動画 | ホスト型 | APIモデル：gen4.5 |
-| [Runway Aleph 2.0](https://docs.dev.runwayml.com/guides/models/) | 動画編集 | ホスト型 | APIモデル：aleph2 |
-| [Kling VIDEO 3.0](https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be/) | 音声付き動画生成 | ホスト型 | モデル・モードを確認；標準3分生成とはしない |
-| [Seedance 2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) | 参照素材を使う動画 | ホスト型 | 1回30秒生成；延長は別機能 |
-| [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) | 動画・ネイティブステレオ音声 | 公開重み | 最大15秒/2K；独自ライセンス |
-| [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | 複数ショット動画・音声生成 | 公開重み | モデル固有の商用条件 |
-| [HappyWan](https://docs.qwencloud.com/models/happywan) | 参照動画生成・延長 | ホスト型 | 480P/720P/1080P・1 回最大 45 秒・最大 70 件のオムニモーダル参照（`happywan`/`prime`） |
-| [Sora 2 API](https://developers.openai.com/api/docs/deprecations) | 既存連携のみ | ホスト型 | 2026-09-24 終了日は経過 |
-
----
-
-### 🔍 RAG フレームワーク
-
-| ツール | 用途 | ライセンス / 条件 |
-| --- | --- | --- |
-| [LlamaIndex](https://github.com/run-llama/llama_index) | 文書取り込み、索引、検索、エージェントワークフロー | MIT |
-| [Haystack](https://github.com/deepset-ai/haystack) | 合成可能な検索・RAG パイプライン | Apache-2.0 |
-| [LangChain](https://github.com/langchain-ai/langchain) | モデル、文書ローダー、検索器の連携 | MIT |
-| [RAGFlow](https://github.com/infiniflow/ragflow) | 文書解析・検索アプリ基盤 | Apache-2.0 |
-| [Cognee](https://github.com/topoteretes/cognee) | グラフ・ベクトルによるナレッジ検索 | Apache-2.0 |
-| [txtai](https://github.com/neuml/txtai) | 埋め込み検索・ワークフローパイプライン | Apache-2.0 |
-| [Verba](https://github.com/weaviate/Verba) | 📦 アーカイブ済み Weaviate RAG チャット。歴史的参照用 | BSD-3-Clause |
-
----
-
-### 🗄️ ベクターデータベース
-
-| ツール | 用途 | ライセンス / 条件 |
-| --- | --- | --- |
-| [Qdrant](https://github.com/qdrant/qdrant) | フィルター・ハイブリッド検索対応のベクトル DB | Apache-2.0 |
-| [Weaviate](https://github.com/weaviate/weaviate) | キーワード・ベクトル検索対応 DB | BSD-3-Clause |
-| [Pinecone](https://www.pinecone.io/) | マネージドのベクトル DB サービス | 商用サービス |
-| [Chroma](https://github.com/chroma-core/chroma) | ローカル／サーバーモードとクラウド提供を持つ埋め込み DB | Apache-2.0 |
-| [Milvus](https://github.com/milvus-io/milvus) | 分散ベクトル DB。3.x と 2.6.x は別リリース系 | Apache-2.0 |
-| [pgvector](https://github.com/pgvector/pgvector) | PostgreSQL のベクトル類似検索拡張 | PostgreSQL |
-| [FAISS](https://github.com/facebookresearch/faiss) | 類似検索ライブラリ。永続化とサーバー機能は別途統合 | MIT |
-
----
-
-### 📱 パーソナル AI アシスタント（2026）
-
-| ツール | 用途 | ホスト / モデルアクセス |
-| --- | --- | --- |
-| [OpenClaw](https://github.com/openclaw/openclaw) | メッセージチャネル、スキル、メモリ、定期タスク | セルフホストのランタイム。ローカル／ホストモデル |
-| [Khoj](https://github.com/khoj-ai/khoj) | 個人ナレッジ検索とリサーチ | セルフホスト / マネージド提供 |
-| [Jan](https://github.com/janhq/jan) | デスクトップのモデルチャット | ローカルモデルと外部プロバイダー連携 |
-| [LM Studio](https://lmstudio.ai/) | ローカルモデル管理、チャット、API サーバー | デスクトップアプリ。ハードウェアとモデルに依存 |
-| [Perplexity](https://www.perplexity.ai/) | 検索付き回答とリサーチ | マネージドサービス |
-| [Claude](https://claude.ai/) | チャット、プロジェクト、接続ツール | マネージドサービス。機能はプラン別 |
-| [Zo Computer](https://zo.computer/) | エージェント支援付き個人クラウドコンピューター | マネージドのクラウドコンピューター |
-| [Linger](https://github.com/simplexai-labs/linger) | ローカルファースト PC 個人エージェント（`desktop-v0.2.3` ベータ） | ローカル PC（8 GB GPU / Mac ベータ）；ソースアベイラブル |
-| [Nova Personal Agent](https://github.com/deepnovacore/NovaPersonalAgent) | 音声ファースト個人エージェント＋NearSide モバイルアプリ | 端末実行・クラウド任意；GPL-3.0 |
-| [GuaDa AI](https://gitee.com/zhendongdong/guada_ai) | ローカル ReAct AI ワークステーション（RAG・記憶・MCP・IM 連携） | セルフホスト デスクトップ/Web/IM；Gitee、MIT |
-
----
-
-### 🔌 MCP サーバー — 主要インテグレーション
-
-| ツール | 用途 | 認証 / 状態 |
-| --- | --- | --- |
-| [GitHub MCP](https://github.com/github/github-mcp-server) | リポジトリ、Issue、PR、Actions | 公式のリモート／ローカルサーバー。権限を限定 |
-| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | ブラウザー自動化 | ローカルプロセス。ブラウザーセッションの権限に注意 |
-| [Filesystem MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) | ローカルファイルアクセス | リファレンス実装。許可ディレクトリを限定 |
-| [Brave Search MCP](https://github.com/brave/brave-search-mcp-server) | Web、画像、動画、ニュース検索 | Brave 公式サーバー。API キー |
-| [Notion MCP](https://developers.notion.com/guides/mcp/overview) | Notion ワークスペースへのアクセス | 公式リモートサーバー、OAuth。旧ローカル版より推奨 |
-| [Slack reference](https://github.com/modelcontextprotocol/servers-archived) | 旧 Slack サンプル | 📦 アーカイブ済み、保守なし |
-| [PostgreSQL reference](https://github.com/modelcontextprotocol/servers-archived) | 旧 PostgreSQL サンプル | 📦 アーカイブ済み、本番向け推奨ではない |
-| [Google Maps reference](https://github.com/modelcontextprotocol/servers-archived) | 旧 Maps サンプル | 📦 アーカイブ済み、保守なし |
-
-公式管理でも独立したセキュリティ監査済みとは限らない。権限、出所、保守状況、ネットワークアクセスを個別に確認する。
-
----
-
-### 🏢 エンタープライズ AI エージェントプラットフォーム
-
-| ツール | 用途 | 導入上の確認事項 |
-| --- | --- | --- |
-| [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) | Python/.NET エージェントとワークフロー | MIT ライブラリ。基盤は別途選択 |
-| [Salesforce Agentforce](https://www.salesforce.com/agentforce/) | Salesforce 業務フロー向けエージェント | 製品契約とデータ範囲を確認 |
-| [SAP Joule](https://www.sap.com/products/artificial-intelligence/ai-assistant.html) | 役割・業務文脈を使う SAP ワークフロー支援 | 対応 SAP アプリとリージョンを確認 |
-| [Google Gemini Enterprise](https://cloud.google.com/gemini-enterprise) | 企業エージェントと業務データ連携 | Google Cloud 製品。コネクター権限を確認 |
-| [IBM watsonx](https://www.ibm.com/products/watsonx) | AI 開発・オーケストレーション・ガバナンス製品 | 配置方式は選択製品による |
-| [ServiceNow AI Agents](https://www.servicenow.com/products/ai-agents.html) | ServiceNow データ・ワークフロー統合エージェント | Agent Studio、Agent Fabric、Control Tower は役割が異なる |
-| [Dify](https://github.com/langgenius/dify) | 視覚的 LLM アプリ・エージェントワークフロー基盤 | セルフホスト可能。Dify Open Source License に追加条件あり |
-| [Alibaba Cloud AgentCore](https://www.alibabacloud.com/en/product/agentcore) | 統合エンタープライズエージェント構築・ガバナンス・実行基盤 | Alibaba Cloud マネージド基盤；地域条件を確認 |
-
-製品名やフレームワークのライセンスはコンプライアンスの証明にならない。サービス、地域、契約、制御、データ経路を確認する。
-
----
-
-### 📏 埋め込みモデル
-
-*公式仕様を 2026-12-09 まで確認。「ローカル」は重みが取得可能という意味で、商用許可やハードウェア適合を保証しない。異なるMTEB設定を混在させた概算スコアは削除。*
-
-| モデル | 次元 | 入力上限 | 入力 | 導入 | ライセンス |
-| --- | --- | --- | --- | --- | --- |
-| [text-embedding-3-large / small](https://developers.openai.com/api/docs/guides/embeddings) | 3072 / 1536 | 8192 | テキスト | ホスト型 | 提供元の規約 |
-| [Cohere Embed v4](https://docs.cohere.com/docs/cohere-embed) | 256–1536 | 128K | マルチモーダル | ホスト型 | 提供元の規約 |
-| [Gemini Embedding 2](https://ai.google.dev/gemini-api/docs/embeddings) | 128–3072 | 8192 | マルチモーダル | ホスト型 | 提供元の規約 |
-| [BGE-M3](https://huggingface.co/BAAI/bge-m3) | 1024 | 8192 | テキスト | 公開重み | MIT |
-| [Jina Embeddings v4](https://huggingface.co/jinaai/jina-embeddings-v4) | 128–2048 | 32768 | マルチモーダル | 公開重み | Qwen Research License |
-| [Nomic Embed Text v2 MoE](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe) | 256–768 | 512 | テキスト | 公開重み | Apache-2.0 |
-| [Voyage 4 / large / lite](https://docs.voyageai.com/docs/embeddings) | 256 / 512 / 1024 / 2048 | 32000 | テキスト | ホスト型 | 提供元の規約 |
-| [Voyage Code 4](https://docs.voyageai.com/docs/embeddings) | 256 / 512 / 1024 / 2048 | 32000 | コード・テキスト | ホスト型 | 提供元の規約 |
-| [Voyage 4 Nano](https://huggingface.co/voyageai/voyage-4-nano) | 256 / 512 / 1024 / 2048 | 32000 | テキスト | 公開重み | Apache-2.0 |
-| [Qwen3-Embedding-8B](https://huggingface.co/Qwen/Qwen3-Embedding-8B) | 32–4096 | 32K | テキスト | 公開重み | Apache-2.0 |
-| [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) | 32–2560 | 32K | テキスト | 公開重み | Apache-2.0 |
-| [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) | 32–1024 | 32K | テキスト | 公開重み | Apache-2.0 |
-| [Qwen3-VL-Embedding-2B / 8B](https://huggingface.co/Qwen/Qwen3-VL-Embedding-8B) | 64–2048 / 4096 | 32K | マルチモーダル | 公開重み | Apache-2.0 |
-| [Mistral Multimodal Embed (Clipstral)](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) | 1024 | — | マルチモーダル | 公開重み | Apache-2.0 |
-| [Qwen3.7-Text-Embedding](https://docs.qwencloud.com/models/qwen3-7-text-embedding) | 256–2560 | — | テキスト | ホスト型 | 提供元の規約 |
-
-検索評価に基づいて次元・モダリティ・チャンク長を選ぶ。[Qwen3-VL-Reranker](https://huggingface.co/Qwen/Qwen3-VL-Reranker-8B) は検索後のクエリ・文書ペアを再順位付けし、埋め込み索引の代わりにはならない。互換性のないベクトル空間へ変更する場合は文書を再埋め込みする。
-
----
-
-### 🛡️ エージェントセキュリティツール
-
-| ツール | 用途 | 配置 / 状態 |
-| --- | --- | --- |
-| [Snyk Agent Scan (formerly mcp-scan)](https://github.com/snyk/agent-scan) | エージェント、MCP サーバー、スキルを検出・検査 | CLI。出力スキーマは実験段階 |
-| [Lakera Guard](https://www.lakera.ai/) | プロンプトインジェクション検知 | 商用サービス |
-| [Zenity](https://www.zenity.io/) | 企業向けエージェントセキュリティ・ガバナンス | 商用プラットフォーム |
-| [Prompt Armor](https://promptarmor.com/) | プロンプトインジェクション検知 | 商用サービス |
-| [Azure Prompt Shields](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection) | 直接・間接プロンプト攻撃を検知 | Azure AI Content Safety |
-| [Rebuff](https://github.com/protectai/rebuff) | 旧プロンプトインジェクション検知ツール | 📦 アーカイブ済み、保守終了 |
-| [AWS Greenlight](https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents) | ハーネス外で自動推論によるポリシー強制を実行 | AWS プレビュー（2026-12-01）；Strands Box と連携 |
-| [AWS Continuum](https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents) | サプライチェーン・MCP/スキル・脅威・エージェント統制 | AWS マネージドセキュリティスイート（2026-12-01） |
-| [Devin Red Teaming](https://devin.ai/blog/red-teaming) | 稼働システムを検証し修正 PR を作成するエージェント群 | 商用 GA 拡張（2026-12-07）；認可済み対象のみ |
-| [Formal](https://www.formal.ai/) | 認証情報非保持の VPC リバースプロキシ・サンドボックス向けプロキシ（DB/SSH/K8s/API/MCP） | 商用 SaaS/VPC（2026-12-08 シリーズ A 3,500 万ドル） |
-| [Immuta Agentic Data Access](https://documentation.immuta.com/saas/agentic-access/introduction-1) | AI エージェント・LLM 向け一時委任認可と MCP サーバー | 商用 SaaS 申請有効化（2026-12-08） |
-| [AWS WAF AI Security](https://docs.aws.amazon.com/waf/latest/developerguide/waf-ai-security.html) | LLM・MCP・A2A 1.0 トラフィック検査＋Bedrock Guardrails 連携 WAF ルール | AWS GA（2026-11-23；CloudFront/ALB/API Gateway） |
-
-検知は防御の一層であり、隔離境界や悪意ある指示が実行されない保証ではない。
-
----
-
-### 🖥️ コンピュータ使用 & デスクトップエージェント
-
-| ツール | 用途 | 配置 / 適用範囲 |
-| --- | --- | --- |
-| [Claude Computer Use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) | モデルによる画面、マウス、キーボード操作 | API。実行環境はアプリ側が提供 |
-| [UFO](https://github.com/microsoft/UFO) | Windows アプリ自動化エージェント | Windows。モデルバックエンドを設定 |
-| [OSWorld](https://github.com/xlang-ai/OSWorld) | コンピューター操作ベンチマークと実行環境 | 評価基盤。一般利用者向けデスクトップエージェントではない |
-| [NeMo Agent Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) | エージェントワークフローの分析・評価・連携 | 汎用ツールキット。デスクトップ操作モデルではない |
-| [Screenpipe](https://github.com/screenpipe/screenpipe) | ローカル画面記録とエージェント用コンテキスト | 記録・メモリ層。下流モデルへのアクセスは別設定 |
-| [Open Vetta](https://github.com/openvetta/open-vetta) | ローカル優先 Electron デスクトップ＋CLI＋プラグイン/SSH/IM エージェント | Apache-2.0（`lite` ビルドはローカル完結；公式版は任意で Vetta Serv） |
-| [LiveAgent](https://github.com/Stack-Cairn/LiveAgent) | Bash と長期プロセス監視を備えるローカル優先デスクトップ＋WebUI エージェント | MIT（`v2.0.44`；MCP/Skills・リモート Gateway） |
-
----
-
-### 🤖 Physical AI プラットフォーム
-
-| プラットフォーム | 用途 | コード / 重み | インターフェース | シミュレーション / 評価 |
-|---|---|---|---|---|
-| [NVIDIA Isaac GR00T N1.7](https://github.com/NVIDIA/Isaac-GR00T) | 人型 VLA | Apache-2.0 | Policy API / 微調整 | Isaac / LIBERO |
-| [ROS 2 Lyrical Luth](https://docs.ros.org/en/rolling/Get-Started/Releases/Release-Lyrical-Luth.html) | ロボット基盤、LTS は 2031 年 5 月まで | オープンソース、ライセンスはパッケージ別 | C++ / Python | Gazebo |
-| [Gemini Robotics ER 2](https://ai.google.dev/gemini-api/docs/robotics-overview) | 具身推論 | 独自 / プレビュー | Gemini API / Live API | 自分のロボットツールを接続 |
-| [Niantic Spatial Vega](https://www.nianticspatial.com/blog/vega) | 3D 再構築・自己位置推定 | 独自 / 企業向け展開 | 商用プラットフォーム | 実寸 3D / real-to-sim 学習 |
-| [Unitree SDK2](https://github.com/unitreerobotics/unitree_sdk2) | ロボット制御 | BSD-3-Clause | C++ / DDS | 機種別統合 |
-| [Boston Dynamics Spot SDK](https://dev.bostondynamics.com/) | Spot アプリ | SDK ソース公開、ハードは独自 | Python / gRPC | ハード / ペイロード統合 |
-| [Genesis](https://github.com/Genesis-Embodied-AI/genesis-world) | ロボット物理 | Apache-2.0 | Python | 標準シミュレーション |
-| [Newton](https://github.com/newton-physics/newton) | 微分可能ロボット物理 | Apache-2.0 | Python / Warp | 標準シミュレーション |
-| [LeRobot](https://github.com/huggingface/lerobot) | ロボット学習 | コード Apache-2.0、重みはモデル別 | Python | 方策 / データ評価 |
-
----
-
-### 🇨🇳 中国語 AI モデル — ヘッドトゥヘッド
-
-*2026-12-09 まで確認。機能とアクセスの比較であり、共通の中国語ベンチマーク順位ではない。料金と地域条件はエンドポイント別に確認。*
-
-| モデル | 提供元 | 用途 / モダリティ | 重み公開 | ライセンス / アクセス |
-| --- | --- | --- | --- | --- |
-| [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Alibaba | マルチモーダル | ✅ | Apache-2.0 |
-| [Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | Alibaba | マルチモーダル | ✅ | Qwen Community 1.0 |
-| [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Alibaba | マルチモーダル | ✅ | Apache-2.0 |
-| [DeepSeek V4.1-Flash / V4-Pro](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | テキスト推論・コーディング | ✅ | MIT |
-| [Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) | Moonshot AI | マルチモーダル | ✅ | Kimi K3 License |
-| [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) | Moonshot AI | マルチモーダル / コーディング | ✅ | Kimi K3.1 Pro License |
-| [GLM-5.4](https://docs.z.ai/guides/llm/glm-5.4) | Z.ai | マルチモーダル / コーディング | ホスト型；2026-12-05 時点で重み未確認 | 提供元の規約 |
-| [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3) | Z.ai | テキスト推論・コーディング | ✅ | GLM-5.3 License |
-| [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) | Z.ai | マルチモーダル | ✅ | MIT |
-| [MiniMax M4](https://www.minimax.io/blog/m4) | MiniMax | マルチモーダル / コーディング | 公開時はホスト型（2026-12-04） | 提供元の規約 |
-| [MiniMax M3](https://huggingface.co/MiniMaxAI/MiniMax-M3) | MiniMax | マルチモーダル | ✅ | MiniMax Community |
-| [Hunyuan Hy3](https://huggingface.co/tencent/Hy3) | Tencent | 推論・ツール利用 | ✅ | Apache-2.0 |
-| [Step 3.7 Flash](https://huggingface.co/stepfun-ai/Step-3.7-Flash) | StepFun | マルチモーダル | ✅ | Apache-2.0 |
-| [Seed 2.1](https://seed.bytedance.com/en/seed2_1) | ByteDance | 汎用Agent・コーディング | ホスト型 | 提供元の規約 |
-| [ERNIE 5.5 Flash Preview](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) | Baidu | 推論・コーディング | ✅ | Apache-2.0 |
-| [ERNIE 5.1](https://ernie.baidu.com/blog/posts/ernie-5.1-0508-release/) | Baidu | 推論・生成 | ホスト型 | 提供元の規約 |
-| [Tencent Hy4](https://huggingface.co/tencent/Hy4) | Tencent | マルチモーダル / 推論（770B/49B、1M 文脈） | ✅ | Tencent Hy License |
-| [StepFun Step 5 Preview](https://huggingface.co/stepfun-ai/Step-5-Preview) | StepFun | マルチモーダル / 推論（604B、1M 文脈） | ✅ | StepFun 独自ライセンス |
-| [InfiX-V1-base](https://huggingface.co/InfiX-ai/InfiX-V1-base) | InfiX | テキスト専用ベースチェックポイント（209B/14B） | ✅ | MIT |
-| [Baichuan-M3-235B](https://huggingface.co/baichuan-inc/Baichuan-M3-235B) | Baichuan | 医療分野テキスト | ✅ | Apache-2.0 |
+| フレームワーク | 言語 | 用途 | ライセンス | マルチエージェント | 状態 / 永続化 | ヒューマン・イン・ザ・ループ | MCP / A2A |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | Python / JS | ステートフルなグラフ編成 | MIT | ✅ グラフとサブグラフ | ✅ チェックポインタ | ✅ 割り込み | ✅ MCP；A2A アダプタ |
+| [CrewAI](https://github.com/crewAIInc/crewAI) | Python | クルー + イベント駆動 Flow | MIT | ✅ クルーと Flow | ⚠️ Flow 単位の状態 | ✅ 人手入力 | ⚠️ MCP ツール |
+| [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) | Python / .NET / Go | エージェントとグラフ型ワークフロー | MIT | ✅ | ✅ チェックポイント / 再開 | ✅ 承認 | ✅ MCP + A2A |
+| [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | Python / TS | ハンドオフ、ガードレール、トレース | MIT | ✅ ハンドオフ | ✅ セッション | ✅ 承認 | ✅ MCP；A2A アダプタ |
+| [Google ADK](https://github.com/google/adk-python) | Python | ツール、ワークフロー、合成 | Apache-2.0 | ✅ | ⚠️ セッションサービス | ✅ コールバック | ✅ MCP + A2A |
+| [Mastra](https://github.com/mastra-ai/mastra) | TypeScript | エージェント、ワークフロー、メモリ | Apache-2.0 コア | ✅ | ✅ ストレージアダプタ | ✅ 中断 / 再開 | ✅ MCP |
+| [Agno](https://github.com/agno-agi/agno) | Python | エージェント、チーム、知識 | Apache-2.0 | ✅ チーム | ✅ セッション | ✅ | ✅ MCP |
+| [Pydantic AI](https://github.com/pydantic/pydantic-ai) | Python | 型付きエージェント + 構造化出力 | MIT | ✅ | ⚠️ メッセージ履歴 | ✅ 遅延ツール | ✅ MCP |
+| [Strands Agents](https://github.com/strands-agents/harness-sdk) | Python / TS | モデル駆動エージェント | Apache-2.0 | ✅ グラフ / スウォーム | ⚠️ セッションマネージャ | ✅ | ✅ MCP + A2A |
+| [Semantic Kernel](https://github.com/microsoft/semantic-kernel) | C# / Python / Java | エンタープライズ統合 | MIT | ✅ | ✅ | ⚠️ | ✅ MCP |
+| [Koog](https://github.com/JetBrains/koog) | Kotlin / Java | JVM エージェント | Apache-2.0 | ✅ | ✅ スナップショット | ✅ | ✅ MCP |
+| [Embabel Agent](https://github.com/embabel/embabel-agent) | JVM（Kotlin / Java） | 型安全な JVM エージェント | Apache-2.0 | ✅ グラフ | ⚠️ | ✅ | ✅ MCP クライアント |
+| [DSPy](https://github.com/stanfordnlp/dspy) | Python | 型付きモデルプログラム + 最適化 | MIT | ⚠️ モジュール合成 | ❌ | ⚠️ | ⚠️ ツール経由 |
 
 ---
 
 ### 📦 エージェントフレームワーク — TypeScript / JavaScript
 
-| ツール | 用途 | ライセンス / 条件 |
-| --- | --- | --- |
-| [Mastra](https://github.com/mastra-ai/mastra) | エージェント、ワークフロー、メモリ、MCP | コア Apache-2.0、企業向け例外あり |
-| [Vercel AI SDK](https://github.com/vercel/ai) | モデル連携、生成、ツールループ、UI ストリーミング | Apache-2.0 |
-| [LangChain.js](https://github.com/langchain-ai/langchainjs) | エージェント・モデル連携ライブラリ | MIT |
-| [Genkit](https://github.com/genkit-ai/genkit) | 型付き生成とエージェントフロー | Apache-2.0 |
-| [OpenAI Agents SDK](https://github.com/openai/openai-agents-js) | 引き継ぎ、ガードレール、ツール、リアルタイムエージェント | MIT |
-| [Rivet](https://github.com/Ironclad/rivet) | 視覚的なグラフ型 AI アプリビルダー | MIT |
-| [Flowise](https://github.com/FlowiseAI/Flowise) | 📦 アーカイブ済みの視覚的ワークフロービルダー。歴史的参照用 | Apache-2.0 |
+| フレームワーク | 用途 | ライセンス | 状態 / メモリ | MCP | ホスト型オプション |
+| --- | --- | --- | --- | --- | --- |
+| [Mastra](https://github.com/mastra-ai/mastra) | エージェント、ワークフロー、メモリ | Apache-2.0 コア | ✅ ストレージアダプタ | ✅ | ✅ Mastra Cloud |
+| [Vercel AI SDK](https://github.com/vercel/ai) | モデル統合、ツールループ、UI ストリーミング | Apache-2.0 | ⚠️ ストア経由 | ✅ | ⚠️ Vercel 経由 |
+| [Vercel Eve](https://github.com/vercel/eve) | ファイルシステム優先のエージェントサービス | Apache-2.0 | ✅ 永続状態 | ✅ | ✅ Vercel |
+| [LangChain.js](https://github.com/langchain-ai/langchainjs) | モデルと検索器の統合 | MIT | ⚠️ LangGraph.js 経由 | ✅ | ✅ LangSmith |
+| [Genkit](https://github.com/genkit-ai/genkit) | 型付き生成とエージェントフロー | Apache-2.0 | ⚠️ | ✅ | ✅ Firebase / Cloud Run |
+| [OpenAI Agents SDK](https://github.com/openai/openai-agents-js) | ハンドオフ、ガードレール、リアルタイム | MIT | ✅ セッション | ✅ | ✅ OpenAI Responses |
+| [Rivet](https://github.com/Ironclad/rivet) | ビジュアルグラフビルダー | MIT | ⚠️ | ❌ | ⚠️ Rivet Cloud |
+| [VoltAgent](https://github.com/VoltAgent/voltagent) | エージェントフレームワーク + コンソール | MIT | ✅ メモリアダプタ | ✅ | ✅ VoltAgent Cloud |
+
+---
+
+### 🔗 エージェントプロトコル — MCP・A2A・ACP
+
+| プロトコル | 管理主体 | 用途 | トランスポート | ライセンス | 採用 / 状態 |
+| --- | --- | --- | --- | --- | --- |
+| [MCP](https://modelcontextprotocol.io/) | Agentic AI Foundation | エージェント向けツール・リソース・プロンプト | stdio / ストリーム可能 HTTP | MIT | ✅ 事実上のツール標準；2026-07-28 仕様 |
+| [A2A](https://a2a-protocol.org/) | Linux Foundation | エージェント間のタスク委譲 | HTTP + JSON-RPC | Apache-2.0 | ✅ ベンダー横断；1.x |
+| [ACP](https://github.com/agentclientprotocol/agent-client-protocol) | Zed Industries | エディタ ↔ コーディングエージェント | JSON-RPC over stdio | Apache-2.0 | ⚠️ エディタ生態系 |
+| [AGENTS.md](https://agents.md/) | オープンな慣習 | リポジトリ単位のエージェント指示 | Markdown ファイル | オープンな慣習 | ✅ コーディングエージェントが広く読む |
+| [AP2](https://ap2-protocol.org/) | Google + パートナー | エージェント決済と委任 | HTTP + 署名付き委任 | Apache-2.0 | 🧪 パイロット |
+| [x402](https://github.com/coinbase/x402) | Coinbase | HTTP 402 機械決済 | HTTP ヘッダ | Apache-2.0 | ⚠️ エージェント商取引のニッチ |
+| [WebMCP](https://blog.cloudflare.com/agents-week-review-august-2026/) | W3C コミュニティ | サイト操作をブラウザエージェントへ公開 | ブラウザ API | W3C ドラフト | 🧪 初期ドラフト |
+| [WAG](https://claude.com/resources/articles/workload-authorization-grant) | Anthropic + IETF ドラフト | 範囲限定のワークロード認可 | OAuth ベース | IETF ドラフト | 🧪 beta |
+
+---
+
+### 🧪 サンドボックス（エージェント生成コードを実行）
+
+| ツール | 用途 | 分離 | スナップショット / 永続化 | デプロイ | ライセンス |
+| --- | --- | --- | --- | --- | --- |
+| [E2B](https://github.com/e2b-dev/E2B) | コード実行サンドボックス | Firecracker マイクロ VM | ✅ ファイルシステムスナップショット | マネージドまたは自前 | Apache-2.0 |
+| [Daytona](https://github.com/daytonaio/daytona) | エージェント開発環境 | コンテナ / VM | ✅ ワークスペーススナップショット | マネージド | 旧スナップショットは別ライセンス；現行コアは非公開 |
+| [Modal](https://modal.com/) | サーバーレス GPU + サンドボックス | gVisor 型分離 | ✅ ボリューム | マネージドクラウド | 商用サービス |
+| [Microsandbox](https://github.com/superradcompany/microsandbox) | ローカルマイクロ VM | マイクロ VM | ⚠️ | 自前 | Apache-2.0 |
+| [SandboxFusion](https://github.com/bytedance/SandboxFusion) | 多言語評価 | コンテナ | ❌ | 自前 | Apache-2.0 |
+| [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | サンドボックス API とネットワーク制御 | 選択可能なランタイム | ✅ | Docker / Kubernetes | Apache-2.0 |
+| [Strands Box](https://github.com/strands-agents/box) | アクションポリシー付き OS サンドボックス | OS サンドボックス + ポリシー | ⚠️ | 自前（プレビュー） | Apache-2.0 |
+| [Northflank](https://northflank.com/) | エージェント負荷のビルド / デプロイ | コンテナ + VM | ✅ | マネージドまたは BYOC | 商用サービス |
+| [Firecracker](https://github.com/firecracker-microvm/firecracker) | マイクロ VM プリミティブ | KVM マイクロ VM | ⚠️ 自前管理 | 自前 | Apache-2.0 |
+
+コールドスタート値は省略：結果はイメージ、リージョン、リソース、ウォームキャッシュ状態に依存します。
+
+---
+### ☁️ エージェントホスティングランタイム
+
+| ランタイム | 用途 | モデル接続 | スケーリング | デプロイ | ライセンス / 条件 |
+| --- | --- | --- | --- | --- | --- |
+| [Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore/) | マネージドなエージェント実行基盤とツール | Bedrock + 外部モデル | ✅ セッション分離、自動スケール | AWS マネージド | 商用 |
+| [Vertex AI Agent Engine](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/overview) | エージェントのデプロイと運用 | Gemini + Model Garden | ✅ マネージド | Google Cloud | 商用 |
+| [Azure AI Foundry Agent Service](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview) | 企業統制付きホスト型エージェント | Azure OpenAI + カタログ | ✅ マネージド | Azure | 商用 |
+| [Cloudflare Agents](https://github.com/cloudflare/agents) | Workers 上のステートフルエージェント | Workers AI + 外部 API | ✅ Durable Objects | Cloudflare エッジ | MIT SDK；サービス条件 |
+| [LangGraph Platform](https://docs.langchain.com/langgraph-platform) | LangGraph グラフのデプロイ | 任意のプロバイダ | ✅ キュー / 自動スケール | マネージドまたは自前 | 商用 |
+| [Vercel Eve](https://github.com/vercel/eve) | エージェントディレクトリをサービス化 | 任意のモデル | ✅ サーバーレス | Vercel | Apache-2.0 |
+| [E2B](https://github.com/e2b-dev/E2B) | サンドボックス実行ホスト | モデル非依存 | ✅ サンドボックス単位 | マネージドまたは自前 | Apache-2.0 |
+| [Modal](https://modal.com/) | エージェント向けサーバーレス計算 | モデル非依存 | ✅ GPU / CPU バースト | マネージドクラウド | 商用 |
+| [Fly Machines](https://fly.io/docs/machines/) | 高速起動マイクロ VM | モデル非依存 | ✅ マシン単位 | マネージド | 商用 |
+
+---
+
+### 🌐 ブラウザエージェントスタック
+
+| ツール | 用途 | MCP サーバー | ホスト型 | 分離 | ライセンス |
+| --- | --- | --- | --- | --- | --- |
+| [Browser Use](https://github.com/browser-use/browser-use) | モデル駆動のブラウザ自動化 | ⚠️ コミュニティ | ✅ Browser Use Cloud | ローカルまたはクラウド | MIT |
+| [Stagehand](https://github.com/browserbase/stagehand) | act / extract / observe プリミティブ | ⚠️ | ✅ Browserbase | ローカルまたはホスト | MIT |
+| [Steel Browser](https://github.com/steel-dev/steel-browser) | ブラウザセッションと自動化 API | ✅ | ✅ Steel Cloud | 自前またはクラウド | Apache-2.0 |
+| [Skyvern](https://github.com/Skyvern-AI/skyvern) | 視覚ベースのブラウザワークフロー | ⚠️ | ✅ Skyvern Cloud | 自前またはクラウド | AGPL-3.0 |
+| [AgentQL](https://github.com/tinyfish-io/agentql) | セマンティック抽出と自動化 | ✅ | ✅ TinyFish | ホスト API | MIT SDK；サービス条件 |
+| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP 経由のアクセシビリティスナップショットと操作 | ✅ ネイティブ | ❌ | ローカルブラウザ | Apache-2.0 |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | MCP 経由の DevTools 検査とデバッグ | ✅ ネイティブ | ❌ | ローカル Chrome | Apache-2.0 |
+| [OpenCLI](https://github.com/jackwener/OpenCLI) | ログイン済み Chrome の自動化ブリッジ | ✅ | ❌ | ローカル CLI / MCP | Apache-2.0 |
+| [Browserbase](https://www.browserbase.com/) | ヘッドレスブラウザ基盤 | ✅ | ✅ マネージド | クラウドブラウザ | 商用サービス |
+
+---
+
+### 💻 コーディングエージェント——ヘッドライン選択
+
+| エージェント | 提供面 | 提供元 | 既定モデル | ローカルモデル | MCP | 課金モデル |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE / デスクトップ | Anthropic | Claude Opus 5.5 / Fable 5.2 | ❌ | ✅ | プランまたは API 従量 |
+| [Codex CLI](https://github.com/openai/codex) | CLI / IDE / クラウド | OpenAI | GPT-6.2 Sol / Astra | ⚠️ プロバイダ経由 | ✅ | クライアントは OSS；モデルは別課金 |
+| [Cursor](https://www.cursor.com/) | IDE / CLI / クラウド | Anysphere | マルチモデルルータ | ❌ | ✅ | サブスク + 従量 |
+| [Cline](https://github.com/cline/cline) | IDE | オープンソース | 任意のプロバイダ | ✅ | ✅ | クライアント無料；プロバイダ課金 |
+| [Aider](https://github.com/Aider-AI/aider) | CLI | オープンソース | 任意のプロバイダ | ✅ | ⚠️ | クライアント無料；プロバイダ課金 |
+| [Devin](https://devin.ai/) | クラウド / デスクトップ | Cognition | 独自の組み合わせ | ❌ | ✅ | シート + 従量 |
+| [OpenHands](https://github.com/OpenHands/OpenHands) | 自前 / クラウド | オープンソース | 任意のプロバイダ | ✅ | ✅ | コア無料；計算とモデルは別 |
+| [GitHub Copilot](https://github.com/features/copilot) | IDE / CLI / クラウド | GitHub | マルチモデル | ❌ | ✅ | シート単位プラン |
+| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | CLI | Google | Gemini 3.8 / 4 | ⚠️ | ✅ | 無料枠 + API |
+| [OpenCode](https://github.com/sst/opencode) | CLI | オープンソース | 任意のプロバイダ | ✅ | ✅ | クライアント無料；プロバイダ課金 |
+
+ベンチマーク結果にはモデル名、ハーネス、データセット版、評価日が必要で、エディタや CLI の恒久的な性質ではありません。
+
+---
+
+### 🧑‍💻 コーディングエージェント——詳細比較
+
+| エージェント | 種別 | モデル | ローカルモデル | MCP | バックグラウンド | 価格 | オープンソース |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE / デスクトップ | Claude Opus 5.5、Fable 5.2、Sonnet 5.5 | ❌ | ✅ | ✅ クラウドタスク | Pro / Max / API | ❌ |
+| [Codex CLI](https://github.com/openai/codex) | CLI / クラウド | GPT-6.2 Sol、Astra、Terra | ⚠️ ゲートウェイ経由 | ✅ | ✅ Codex クラウド | ChatGPT プラン / API | ✅ クライアント |
+| [Cursor](https://www.cursor.com/) | IDE / CLI / クラウド | フロンティアモデルのルータ | ❌ | ✅ | ✅ クラウドエージェント | 無料 / Pro / チーム | ❌ |
+| [Cline](https://github.com/cline/cline) | IDE（VS Code） | 任意のプロバイダ | ✅ | ✅ | ❌ | 無料 / 従量 | ✅ |
+| [Aider](https://github.com/Aider-AI/aider) | CLI | 任意のプロバイダ | ✅ | ⚠️ | ❌ | 無料 / 従量 | ✅ |
+| [OpenHands](https://github.com/OpenHands/OpenHands) | クラウド / 自前 | 任意のプロバイダ | ✅ | ✅ | ✅ | 無料 / クラウドシート | ✅ |
+| [Devin](https://devin.ai/) | クラウド | 独自 | ❌ | ✅ | ✅ 並列セッション | シート + ACU 従量 | ❌ |
+| [GitHub Copilot](https://github.com/features/copilot) | IDE / CLI / クラウド | マルチモデル | ❌ | ✅ | ✅ コーディングエージェント | シート単位プラン | ❌ |
+| [Kiro](https://kiro.dev/) | IDE | マルチモデル | ❌ | ✅ | ⚠️ | シート単位プラン | ❌ |
+| [Amp](https://ampcode.com/) | CLI / IDE | マルチモデル | ❌ | ✅ | ⚠️ | 従量制 | ❌ |
+| [goose](https://github.com/aaif-goose/goose) | CLI / デスクトップ | 任意のプロバイダ | ✅ | ✅ | ❌ | 無料 | ✅ |
+| [SWE-agent](https://github.com/SWE-agent/SWE-agent) | 自律 | 任意のプロバイダ | ✅ | ⚠️ | ✅ バッチ実行 | 無料 / 従量 | ✅ |
+
+*出典：[Claude Code プラン](https://code.claude.com/docs/en/costs) · [Codex 価格](https://developers.openai.com/codex/pricing) · [Cursor 価格](https://cursor.com/pricing) · [Copilot プラン](https://github.com/features/copilot/plans) · [Devin 価格](https://devin.ai/pricing)。*
+
+---
+
+### 📊 評価とオブザーバビリティ
+
+| ツール | 用途 | デプロイ | ライセンス | OpenTelemetry | 評価 | プロンプト管理 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Langfuse](https://github.com/langfuse/langfuse) | トレース、評価、プロンプト管理 | クラウド / 自前 | MIT コア | ✅ | ✅ | ✅ |
+| [LangSmith](https://docs.langchain.com/langsmith/home) | トレース、評価、デプロイ | クラウド；企業版は自前可 | 商用 | ✅ | ✅ | ✅ |
+| [Braintrust](https://www.braintrust.dev/) | 実験、データセット、トレース | SaaS；データプレーン自前可 | 商用 | ✅ | ✅ | ⚠️ |
+| [Arize Phoenix](https://github.com/Arize-ai/phoenix) | OTel/OpenInference トレース | 自前 / マネージド | Elastic-2.0 | ✅ | ✅ | ⚠️ |
+| [Helicone](https://github.com/Helicone/helicone) | ゲートウェイと可観測性 | クラウド / 自前 | Apache-2.0 | ⚠️ | ⚠️ | ⚠️ |
+| [DeepEval](https://github.com/confident-ai/deepeval) | テスト駆動評価ライブラリ | ローカル；ホスト可 | Apache-2.0 | ❌ | ✅ | ❌ |
+| [Agenta](https://github.com/agenta-ai/agenta) | プロンプト実験場 + 評価 | クラウド / 自前 | MIT コア | ⚠️ | ✅ | ✅ |
+| [OpenLLMetry](https://github.com/traceloop/openllmetry) | OTel 計装 | ライブラリ | Apache-2.0 | ✅ | ❌ | ❌ |
+| [Weights & Biases Weave](https://wandb.ai/site/weave/) | トレースと評価 | SaaS / 自前 | 商用 | ⚠️ | ✅ | ⚠️ |
+| [AgentOps](https://www.agentops.ai/) | エージェントセッション分析 | SaaS / 自前 | 商用 | ⚠️ | ✅ | ❌ |
+| [CloudWatch Omni](https://aws.amazon.com/cloudwatch/) | OTLP AI トレースとマルチエージェント可観測性 | AWS マネージド | 商用 | ✅ | ⚠️ | ❌ |
+
+---
+
+### 🧠 エージェントメモリシステム
+
+| ツール | 用途 | デプロイ | ライセンス | グラフメモリ | MCP | マネージド |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Mem0](https://github.com/mem0ai/mem0) | ベクター / グラフ保存の永続メモリ | ライブラリ / マネージド | Apache-2.0 | ✅ | ✅ | ✅ |
+| [Letta](https://github.com/letta-ai/letta) | 管理されたメモリブロック付きのステートフル実行基盤 | 自前 / クラウド | Apache-2.0 | ⚠️ | ✅ | ✅ |
+| [Graphiti](https://github.com/getzep/graphiti) | 時系列ナレッジグラフ | 自前 | Apache-2.0 | ✅ | ⚠️ | ⚠️ Zep 経由 |
+| [Zep](https://github.com/getzep/zep) | マネージドなエージェントコンテキスト | クラウド | サービス条件 | ✅ | ✅ | ✅ |
+| [Basic Memory](https://github.com/basicmachines-co/basic-memory) | Markdown ベースの知識 + MCP | ローカル / 自前 | AGPL-3.0 | ⚠️ | ✅ | ❌ |
+| [Hindsight](https://github.com/vectorize-io/hindsight) | retain / recall / reflect サービス | 自前 | MIT | ❌ | ✅ | ⚠️ |
+| [LangMem](https://github.com/langchain-ai/langmem) | LangGraph 向けメモリ抽出 | ライブラリ | MIT | ⚠️ | ❌ | ✅ LangSmith |
+| [Supermemory](https://supermemory.ai/) | パーソナルメモリ API | クラウド / 自前 | 商用 | ⚠️ | ✅ | ✅ |
+| [Cognee](https://github.com/topoteretes/cognee) | グラフ + ベクター知識メモリ | 自前 / クラウド | Apache-2.0 | ✅ | ✅ | ⚠️ |
+
+---
+### 💰 基盤モデル — API コスト & コンテキスト
+
+*公式の標準 API 料率を 2026-12-09 まで確認。100 万トークンあたりの米ドルで、ツール・税・キャッシュ書き込みは除く。コンテキストは最大入力許容量ではありません。その他のモデルと地域エンドポイントはカタログ参照。*
+
+| モデル | プロバイダ | コンテキスト | 最大出力 | 入力 $/1M | 出力 $/1M | モダリティ | オープンウェイト | 備考 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra) | OpenAI | 1.05M | 128K | $8.00 | $40.00 | テキスト、画像 | ❌ | キャッシュ入力 $0.40；272K 超のプロンプトは入力/キャッシュ 2 倍 |
+| [GPT-6.2 Sol](https://developers.openai.com/api/docs/models/gpt-6.2-sol) | OpenAI | 1.05M | 128K | $2.00 | $10.00 | テキスト、画像 | ❌ | キャッシュ入力 $0.10 |
+| [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra) | OpenAI | 1.05M | 128K | $1.00 | $5.00 | テキスト、画像 | ❌ | 入力上限 272K；2026-10-26 公開 |
+| [GPT-6 Luna](https://developers.openai.com/api/docs/models/gpt-6-luna) | OpenAI | 1.05M | 128K | $0.10 | $0.50 | テキスト、画像 | ❌ | スループットとコストの階層 |
+| [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $8.00 | $40.00 | テキスト、画像 | ❌ | 常時適応型思考；30 日保持 |
+| [Claude Opus 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $4.00 | $20.00 | テキスト、画像 | ❌ | 思考は常時有効；Fast モードはプレビュー |
+| [Claude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $2.00 | $10.00 | テキスト、画像 | ❌ | キャッシュ読み取り $0.10/M |
+| [Claude Haiku 5.5](https://platform.claude.com/docs/en/models/overview) | Anthropic | 1M | 128K | $0.10 | $0.50 | テキスト、画像 | ❌ | プロンプト ≤100K；超過時 $0.50/$2.50 |
+| [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 1M | $3.00 | $15.00 | テキスト、画像、音声、動画 | ❌ | キャッシュ入力 $0.15；最大 1M デコード |
+| [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | — | $1.50 | $7.50 | テキスト、画像、音声、動画 | ❌ | コンテキスト全体で均一料金 |
+| [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1.05M | 64K | $0.75 | $3.75 | テキスト、画像、音声、動画 | ❌ | 2026-12-31 までの導入価格 |
+| [DeepSeek V4-Pro](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $1.32 / $0.66 | $3.96 / $1.98 | テキスト | ✅ | ピーク / オフピーク；キャッシュミス |
+| [DeepSeek V4.1-Flash](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $0.30 / $0.15 | $1.20 / $0.60 | テキスト | ✅ | ピーク / オフピーク；`deepseek-flash` |
+| [GLM-5.4](https://docs.z.ai/guides/overview/pricing) | Z.ai | 1M | 128K | $1.40 | $4.40 | テキスト、画像 | ❌ | キャッシュ入力 $0.26 |
+| [Amazon Ergo](https://www.aboutamazon.com/amazon-ergo) | Amazon Bedrock | 1M | 128K | $1.00 | $3.00 | テキスト | ✅ | キャッシュ入力 $0.03；Trainium3 で 400+ tok/s |
+
+*出典：[OpenAI 価格](https://developers.openai.com/api/docs/pricing) · [Anthropic 価格](https://platform.claude.com/docs/en/about-claude/pricing) · [Gemini 価格](https://ai.google.dev/gemini-api/docs/pricing) · [DeepSeek 価格](https://api-docs.deepseek.com/quick_start/pricing/) · [Z.ai 価格](https://docs.z.ai/guides/overview/pricing) · [AWS Ergo](https://www.aboutamazon.com/amazon-ergo)。表中の GPT-6 系は 272K 超で入力/キャッシュ 2 倍、出力 1.5 倍。Gemini 3.8 Flash は 2027-01-01 に $1.50/$7.50 へ。キャッシュ・バッチ・地域・サービス階層の差異はリンク先で再確認してください。*
+
+---
+
+### 💻 基盤モデル — ローカルデプロイ
+
+*ライセンスと入手性を 2026-12-09 まで確認。ストレージは算術的な目安：公開総パラメータ × 0.5 バイト、10 進 GB。実測の Q4 ビルドサイズでも最低 GPU 要件でもありません。*
+
+| モデル | パラメータ | 4-bit ストレージ | コンテキスト | 公式ウェイト | ライセンス | モダリティ |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Gemma 4 E4B** | 約 8B 保存 | 約 4 GB | — | [google/gemma-4-E4B-it](https://huggingface.co/google/gemma-4-E4B-it) | Apache-2.0 | テキスト、画像 |
+| **Gemma 4 12B** | 12B | 約 6 GB | — | [google/gemma-4-12B-it](https://huggingface.co/google/gemma-4-12B-it) | Apache-2.0 | テキスト、画像 |
+| **Phi-4** | 14B | 約 7 GB | — | [microsoft/phi-4](https://huggingface.co/microsoft/phi-4) | MIT | テキスト |
+| **MiniCPM5-15B-A2.5B** | 15B / アクティブ 2.5B | 約 7.5 GB | — | [openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) | Apache-2.0 | テキスト、画像 |
+| **Gemma 4 26B A4B** | 26B / アクティブ 4B | 約 13 GB | — | [google/gemma-4-26B-A4B-it](https://huggingface.co/google/gemma-4-26B-A4B-it) | Apache-2.0 | テキスト、画像 |
+| **Qwen3.8-27B** | 27B | 約 13.5 GB | — | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Apache-2.0 | テキスト、画像、動画 |
+| **Gemma 4 31B** | 31B | 約 15.5 GB | — | [google/gemma-4-31B-it](https://huggingface.co/google/gemma-4-31B-it) | Apache-2.0 | テキスト、画像 |
+| **Qwen3.6-35B-A3B** | 35B / アクティブ 3B | 約 17.5 GB | — | [Qwen/Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) | Apache-2.0 | テキスト、画像 |
+| **Qwen4-35B-A3B** | 35B / アクティブ 3B | 約 28.5 GB（計 57B） | — | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Apache-2.0 | テキスト、画像 |
+| **Llama 3.3 70B** | 70B | 約 35 GB | 128K | [meta-llama/Llama-3.3-70B-Instruct](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) | Llama Community | テキスト |
+| **Mistral Small 4** | 119B / アクティブ 6B | 約 59.5 GB | 256K | [mistralai/Mistral-Small-4-119B-2603](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603) | Apache-2.0 | テキスト、画像 |
+| **Qwen3.8-Flash-Next** | 125B + 51B テーブル + 4B MTP | 約 90 GB | — | [Qwen/Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | Qwen Community 1.0 | テキスト、画像 |
+| **Qwen3 235B A22B** | 235B / アクティブ 22B | 約 117.5 GB | 128K | [Qwen/Qwen3-235B-A22B](https://huggingface.co/Qwen/Qwen3-235B-A22B) | Apache-2.0 | テキスト |
+| **DeepSeek V4.1-Flash** | 552B バックボーン / プリフィル 8B、デコード 16B アクティブ | 約 382 GB | 1M | [deepseek-ai/DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | MIT | テキスト |
+| **Amazon Ergo** | 1.1T / アクティブ 55B | 約 550 GB | 1M | [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | Amazon Ergo Open-Weights License | テキスト |
+
+量子化スケール、未量子化テンソル、ランタイムバッファ、KV キャッシュ用の追加領域を見込んでください。MoE のアクティブパラメータは計算量を示し、総重みメモリではありません。独自ウェイトのライセンスは推論コードのライセンスと別に確認してください。
+
+---
+
+### ⚙️ ローカル推論ランタイム
+
+| ランタイム | バックエンド | プラットフォーム | OpenAI 互換 API | 提供形態 | ライセンス |
+| --- | --- | --- | --- | --- | --- |
+| [Ollama](https://github.com/ollama/ollama) | llama.cpp（GGUF） | macOS / Linux / Windows | ✅ | 単一ユーザーサーバー | MIT |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | GGML / GGUF | CPU + CUDA / Metal / Vulkan | ✅ `llama-server` | 組み込み・バッチ | MIT |
+| [vLLM](https://github.com/vllm-project/vllm) | PagedAttention、CUDA / ROCm | Linux GPU | ✅ | 高スループットサーバー | Apache-2.0 |
+| [SGLang](https://github.com/sgl-project/sglang) | RadixAttention | Linux GPU | ✅ | 高スループットサーバー | Apache-2.0 |
+| [LM Studio](https://lmstudio.ai/) | llama.cpp / MLX | macOS / Windows / Linux | ✅ | デスクトップ + ローカルサーバー | プロプライエタリ無償 |
+| [MLX](https://github.com/ml-explore/mlx) | Metal | Apple シリコン | ⚠️ ラッパー経由 | ライブラリ | MIT |
+| [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | TensorRT | NVIDIA GPU | ✅ | コンパイル型配信 | Apache-2.0 |
+| [LocalAI](https://github.com/mudler/LocalAI) | llama.cpp、vLLM ほか | CPU / GPU | ✅ | 自前ゲートウェイ | MIT |
+| [ExLlamaV2](https://github.com/turboderp-org/exllamav2) | EXL2 量子化 | NVIDIA GPU | ⚠️ ラッパー経由 | ライブラリ / サーバー | MIT |
+| [KoboldCpp](https://github.com/LostRuins/koboldcpp) | llama.cpp フォーク | CPU / GPU | ✅ | 単一バイナリサーバー | AGPL-3.0 |
+
+tok/s の値はハードウェア、量子化、バッチサイズ、コンテキスト長に依存します。宣伝値ではなく実際のビルドで測定してください。
+
+---
+
+### 🚀 推論クラウド & サーバーレス GPU
+
+| プロバイダ | 重点 | 課金 | OpenAI 互換 | 専用 GPU | 条件 |
+| --- | --- | --- | --- | --- | --- |
+| [Together AI](https://www.together.ai/) | オープンモデル推論 | トークン / GPU 時間 | ✅ | ✅ | 商用 |
+| [Fireworks AI](https://fireworks.ai/) | 高速オープンモデル配信 | トークン / GPU 時間 | ✅ | ✅ | 商用 |
+| [Groq](https://groq.com/) | LPU 低遅延推論 | トークン | ✅ | ❌ | 商用 |
+| [Cerebras](https://www.cerebras.ai/) | ウェハースケール推論 | トークン | ✅ | ❌ | 商用 |
+| [Replicate](https://replicate.com/) | モデルホスティングと微調整 | 秒単位 | ⚠️ | ✅ | 商用 |
+| [Baseten](https://www.baseten.co/) | 本番モデル配信 | 分 / トークン | ✅ | ✅ | 商用 |
+| [Modal](https://modal.com/) | サーバーレス GPU + サンドボックス | 秒単位 | ⚠️ | ✅ | 商用 |
+| [RunPod](https://www.runpod.io/) | GPU ポッドとサーバーレス | 秒 / 時間 | ⚠️ | ✅ | 商用 |
+| [Lambda](https://lambda.ai/) | GPU クラウド | GPU 時間 | ⚠️ | ✅ | 商用 |
+| [CoreWeave](https://www.coreweave.com/) | GPU 基盤 | GPU 時間 | ⚠️ | ✅ | 商用 |
+| [Nebius](https://nebius.com/) | GPU クラウド + AI Studio | GPU 時間 / トークン | ✅ | ✅ | 商用 |
+| [DeepInfra](https://deepinfra.com/) | 低価格オープンモデル推論 | トークン | ✅ | ⚠️ | 商用 |
+
+---
+
+### 🚪 LLM ゲートウェイ & ルータ
+
+| ゲートウェイ | ルーティング / フォールバック | キャッシュ | 可観測性 | デプロイ | ライセンス |
+| --- | --- | --- | --- | --- | --- |
+| [LiteLLM](https://github.com/BerriAI/litellm) | ✅ 100+ プロバイダ、再試行 | ✅ 完全一致 + セマンティック | ✅ フック | 自前 / プロキシ | MIT コア |
+| [OpenRouter](https://openrouter.ai/) | ✅ 400+ モデル、プロバイダフォールバック | ⚠️ プロバイダキャッシュ | ✅ アクティビティ | ホスト | 商用 |
+| [Portkey Gateway](https://github.com/Portkey-AI/gateway) | ✅ 条件付きルーティング | ✅ | ✅ | 自前 / クラウド | Apache-2.0 |
+| [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | ✅ | ✅ | ✅ 分析 | Cloudflare | 商用 |
+| [Kong AI Gateway](https://docs.konghq.com/gateway/latest/ai-gateway/) | ✅ | ✅ | ✅ | 自前 / Konnect | Apache-2.0 コア |
+| [Helicone](https://github.com/Helicone/helicone) | ⚠️ プロキシ | ✅ | ✅ | クラウド / 自前 | Apache-2.0 |
+| [Bifrost](https://github.com/maximhq/bifrost) | ✅ | ✅ | ✅ | 自前 | Apache-2.0 |
+| [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ スマートルーティング | ✅ | ✅ | AWS マネージド | 商用 |
+| [Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway) | ✅ | ⚠️ | ✅ | Kubernetes | Apache-2.0 |
+| [Traefik AI Gateway](https://doc.traefik.io/traefik/) | ⚠️ | ❌ | ✅ | 自前 | MIT |
+
+---
+### 🎙️ 音声・オーディオモデル
+
+*機能を 2026-12-09 まで確認。STT、TTS、音声間会話は別製品であり、遅延はエンドポインティング、伝送、負荷に依存するため一律のミリ秒ランキングは示しません。*
+
+| モデル / API | タスク | デプロイ | ライセンス | ストリーミング | リアルタイム API | 備考 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Eleven v3](https://elevenlabs.io/docs/overview/models) | 音声生成 | ホスト | プロバイダ条件 | ✅ | ✅ ElevenAgents | 表現力の高い TTS |
+| [Whisper large-v3](https://github.com/openai/whisper) | 音声認識 | オープンウェイト | MIT | ⚠️ ラッパー経由 | ❌ | オフライン文字起こし |
+| [Deepgram Nova-3](https://developers.deepgram.com/docs/models-languages-overview) | 音声認識 | ホスト | プロバイダ条件 | ✅ | ✅ Voice Agent API | Aura は別系統の TTS |
+| [Gemini 4 Live](https://ai.google.dev/gemini-api/docs/live) | 音声間会話 | ホスト | プロバイダ条件 | ✅ | ✅ | ライブ翻訳 |
+| [GPT-Realtime-2.1](https://developers.openai.com/api/docs/models/gpt-realtime-2.1) | 音声間会話 | ホスト | プロバイダ条件 | ✅ | ✅ | テキスト/音声は別課金 |
+| [Qwen3-ASR](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) | 音声認識 | オープンウェイト | Apache-2.0 | ✅ | ⚠️ | ストリーミングとオフライン |
+| [Qwen3-TTS](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice) | 音声生成 | オープンウェイト | Apache-2.0 | ✅ | ⚠️ | Base、CustomVoice、VoiceDesign |
+| [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) | 音声生成 | オープンウェイト | Apache-2.0 | ⚠️ | ❌ | コンパクトなローカル TTS |
+| [Voxtral Realtime](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602) | 音声認識 | オープンウェイト | Apache-2.0 | ✅ | ✅ | ストリーミング文字起こし |
+| [Voxtral TTS](https://docs.mistral.ai/models/voxtral-tts-26-03) | 音声生成 | オープンウェイト | CC-BY-NC-4.0 | ✅ | ⚠️ | 商用利用は別途許諾 |
+| [Cohere Transcribe 2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) | 音声認識 | オープンウェイト | Apache-2.0 | ⚠️ | ❌ | 2B、14 言語、タイムスタンプ |
+| [Zyphra ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini-hf) | 音声生成 | オープンウェイト | Apache-2.0 | ⚠️ | ❌ | 43 言語のコンパクト TTS |
+
+LiveKit Agents、Pipecat、Vapi、Retell などの音声エージェント基盤はこれらのモデルを包みます。遅延はモデルだけでなく伝送と編成にも由来します。
+
+---
+
+### 🎨 画像生成モデル
+
+*2026-12-09 時点。同じタスク・サイズ・品質設定で比較してください。1 枚あたりの一律価格はトークン課金やサブスクリプション間で比較できません。*
+
+| モデル | アクセス | 主な用途 | 価格 | ライセンス | 状態 |
+| --- | --- | --- | --- | --- | --- |
+| [Nano Banana 3](https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3) | ホスト | 1K–8K 生成、透過、レイヤー分割 | $0.0336 / 1K；$0.3402 / 8K | プロバイダ条件 | ✅ 現行 |
+| [Nano Banana Pro](https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-image) | ホスト | 画像生成 / 編集 | — | プロバイダ条件 | ✅ 現行 |
+| [gpt-image-2.6](https://developers.openai.com/api/docs/guides/image-generation) | ホスト | 生成と編集 | — | プロバイダ条件 | ✅ 現行；`gpt-image-2` は非推奨 |
+| [Seedream 5.0 Pro](https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro) | ホスト | レイアウトとデザイン | — | プロバイダ条件 | ✅ 現行 |
+| [FLUX 3.1 Image](https://bfl.ai/blog/flux-3) | API / オープンウェイト | 生成と参照編集 | $0.015–$0.030 / MP | Pro / Dev / Klein で異なる | ✅ 現行 |
+| [Midjourney V8.1](https://updates.midjourney.com/alpha-changelog-9-2-26/) | Web | 生成と編集 | サブスク | プロバイダ条件 | ⚠️ V8.2 Edit は alpha |
+| [Ideogram 4.0](https://ideogram.ai/models/4.0/) | ホスト / 量子化ウェイト | タイポグラフィとレイアウト | — | 非商用ウェイト | ✅ 現行 |
+| [Stable Diffusion 3.5](https://huggingface.co/stabilityai/stable-diffusion-3.5-large) | オープンウェイト | セルフホスト生成 | ハードウェア | Stability AI Community | ⚠️ やや旧 |
+| [Qwen-Image-3.0-Pro](https://docs.qwencloud.com/changelog/models) | ホスト | 高密度レイアウト、小さい文字 | — | プロバイダ条件 | ✅ 現行 |
+| [Unlimited SVG](https://github.com/baidu/Unlimited-SVG) | オープンウェイト | 画像から編集可能 SVG へ | ハードウェア | MIT | ✅ 現行 |
+
+---
+
+### 🎥 動画生成モデル
+
+*2026-12-09 時点。ネイティブのクリップ長、延長チェーン、編集タイムライン、アップスケール解像度は別々の制限であり、本表はそれらを架空の最大値に合成しません。*
+
+| モデル | ワークフロー | デプロイ | ネイティブ音声 | 最大クリップ | ライセンス / 状態 |
+| --- | --- | --- | --- | --- | --- |
+| [Gemini Omni 1.2 Flash](https://aistudio.google.com/docs/omni) | 生成 + 編集 | ホスト | ✅ | 15s | ✅ 2026-12-03 から既定 |
+| [Veo 3.1](https://ai.google.dev/gemini-api/docs/veo) | 音声付き動画 | ホスト | ✅ | 4 / 6 / 8s | ⚠️ プレビュー；延長制限は別 |
+| [Runway Gen-4.5](https://docs.dev.runwayml.com/guides/models/) | テキスト / 画像から動画 | ホスト | ⚠️ | — | ✅ `gen4.5` |
+| [Runway Aleph 2.0](https://docs.dev.runwayml.com/guides/models/) | 動画編集 | ホスト | ⚠️ | — | ✅ `aleph2` |
+| [Kling VIDEO 3.0](https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be/) | 音声付き生成 | ホスト | ✅ | — | ✅ モード別上限を確認 |
+| [Seedance 2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) | 参照ガイド動画 | ホスト | ⚠️ | 30s ワンショット | ✅ 延長は別機能 |
+| [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) | 動画 + ステレオ音声 | オープンウェイト | ✅ | 15s / 2K | ⚠️ 独自ライセンス |
+| [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | マルチショット動画/音声 | オープンウェイト | ✅ | — | ⚠️ 独自の商用条件 |
+| [HappyWan](https://docs.qwencloud.com/models/happywan) | 参照動画 + 延長 | ホスト | ⚠️ | 45s ワンショット | ✅ 480P–1080P |
+
+---
+
+### 🔍 RAG フレームワーク
+
+| フレームワーク | 用途 | パース | ベクターストア | エージェント化 | ライセンス |
+| --- | --- | --- | --- | --- | --- |
+| [LlamaIndex](https://github.com/run-llama/llama_index) | 取り込み、索引、検索、エージェント | ✅ LlamaParse | ✅ 多数 | ✅ | MIT |
+| [LangChain](https://github.com/langchain-ai/langchain) | モデル・ローダー・検索器の統合 | ⚠️ ローダー経由 | ✅ 多数 | ✅ | MIT |
+| [Haystack](https://github.com/deepset-ai/haystack) | 合成可能な検索と RAG パイプライン | ⚠️ コンバータ経由 | ✅ 多数 | ✅ | Apache-2.0 |
+| [RAGFlow](https://github.com/infiniflow/ragflow) | 文書パース + 検索基盤 | ✅ 高度な OCR | ✅ 内蔵 | ✅ | Apache-2.0 |
+| [Cognee](https://github.com/topoteretes/cognee) | グラフ + ベクター知識 | ⚠️ | ✅ グラフ | ✅ | Apache-2.0 |
+| [txtai](https://github.com/neuml/txtai) | 埋め込み検索とワークフロー | ⚠️ | ✅ 内蔵 | ⚠️ | Apache-2.0 |
+| [LightRAG](https://github.com/HKUDS/LightRAG) | グラフベース検索 | ❌ | ✅ グラフ | ⚠️ | MIT |
+| [R2R](https://github.com/SciPhi-AI/R2R) | 本番向け RAG API | ✅ | ✅ | ✅ | Apache-2.0 |
+
+---
+
+### 🗄️ ベクターデータベース
+
+| データベース | 用途 | ハイブリッド検索 | デプロイ | マネージドクラウド | ライセンス |
+| --- | --- | --- | --- | --- | --- |
+| [Qdrant](https://github.com/qdrant/qdrant) | フィルタとハイブリッド検索 | ✅ | 自前 / クラウド | ✅ | Apache-2.0 |
+| [Weaviate](https://github.com/weaviate/weaviate) | キーワード + ベクター検索 | ✅ | 自前 / クラウド | ✅ | BSD-3-Clause |
+| [Pinecone](https://www.pinecone.io/) | マネージドベクター DB | ✅ | マネージド | ✅ | 商用サービス |
+| [Chroma](https://github.com/chroma-core/chroma) | 埋め込みデータベース | ⚠️ | ローカル / サーバー / クラウド | ✅ | Apache-2.0 |
+| [Milvus](https://github.com/milvus-io/milvus) | 分散ベクター DB | ✅ | 自前 / クラウド | ✅ Zilliz | Apache-2.0 |
+| [pgvector](https://github.com/pgvector/pgvector) | Postgres ベクター拡張 | ⚠️ Postgres FTS 経由 | Postgres | ✅ 多数 | PostgreSQL |
+| [FAISS](https://github.com/facebookresearch/faiss) | 類似検索ライブラリ | ❌ | 組み込み | ❌ | MIT |
+| [LanceDB](https://github.com/lancedb/lancedb) | 組み込みマルチモーダルベクターストア | ✅ | 組み込み / クラウド | ✅ | Apache-2.0 |
+
+---
+
+### 📄 文書パース & OCR
+
+| ツール | 入力 | 出力 | 表 / レイアウト | デプロイ | ライセンス |
+| --- | --- | --- | --- | --- | --- |
+| [Docling](https://github.com/docling-project/docling) | PDF、DOCX、PPTX、HTML | Markdown / JSON | ✅ | ローカル / ライブラリ | MIT |
+| [Unstructured](https://github.com/Unstructured-IO/unstructured) | PDF、HTML、Office | 要素 / JSON | ✅ | ローカル / API | Apache-2.0 |
+| [Mistral OCR 4.1](https://docs.mistral.ai/models/ocr-4-1) | PDF、画像 | Markdown + 座標 | ✅ | ホスト API | プロバイダ条件 |
+| [LlamaParse](https://www.llamaindex.ai/llamaparse) | PDF、Office、画像 | Markdown / JSON | ✅ | ホスト API | 商用 |
+| [Marker](https://github.com/datalab-to/marker) | PDF、画像 | Markdown / JSON | ✅ | ローカル / API | GPL-3.0；商用ライセンスあり |
+| [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 画像、PDF | テキスト + 座標 | ⚠️ | ローカル | Apache-2.0 |
+| [Tesseract](https://github.com/tesseract-ocr/tesseract) | 画像、PDF | テキスト | ❌ | ローカル | Apache-2.0 |
+| [Azure AI Document Intelligence](https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence) | PDF、画像 | フィールド / Markdown | ✅ | Azure | 商用 |
+| [Amazon Textract](https://aws.amazon.com/textract/) | PDF、画像 | テキスト / フォーム / 表 | ✅ | AWS | 商用 |
+| [Reducto](https://reducto.ai/) | PDF、複雑なレイアウト | 構造化 JSON | ✅ | ホスト API | 商用 |
+
+---
+
+### 🔎 Web 検索 & クロール API
+
+| API / ツール | 機能 | 出力 | デプロイ | 価格 | ライセンス |
+| --- | --- | --- | --- | --- | --- |
+| [Firecrawl](https://github.com/firecrawl/firecrawl) | クロール、スクレイプ、抽出 | Markdown / JSON | 自前 / クラウド | 無料枠 + 従量 | AGPL-3.0 コア；MIT SDK |
+| [Crawl4AI](https://github.com/unclecode/crawl4ai) | LLM 向けクロール | Markdown | 自前 | 無料 | Apache-2.0 |
+| [Tavily](https://tavily.com/) | エージェント向け検索 | JSON 回答 / 結果 | ホスト | 従量制 | 商用 |
+| [Brave Search API](https://brave.com/search/api/) | 独立系 Web インデックス | JSON | ホスト | 従量制 | 商用 |
+| [Exa](https://exa.ai/) | ニューラル検索 + コンテンツ | JSON / テキスト | ホスト | 従量制 | 商用 |
+| [Jina Reader](https://jina.ai/reader/) | URL から Markdown | Markdown | ホスト | 無料枠 + 従量 | 商用 |
+| [SerpAPI](https://serpapi.com/) | 検索エンジン結果ページ | JSON | ホスト | 従量制 | 商用 |
+| [Perplexity API](https://docs.perplexity.ai/) | 検索根拠付き回答 | テキスト + 引用 | ホスト | トークン / リクエスト | 商用 |
+| [Playwright](https://github.com/microsoft/playwright) | スクリプト型ブラウザ取得 | DOM / スクリーンショット | 自前 | 無料 | Apache-2.0 |
+| [Browserbase](https://www.browserbase.com/) | ヘッドレスブラウザセッション | DOM / スクリーンショット | ホスト | 従量制 | 商用 |
+
+---
+### 🧾 構造化出力ライブラリ
+
+| ライブラリ | 方式 | スキーマ源 | プロバイダ | ストリーミング | ライセンス |
+| --- | --- | --- | --- | --- | --- |
+| [Outlines](https://github.com/dottxt-ai/outlines) | 制約付きデコーディング | JSON Schema / 正規表現 / CFG | ローカル + OpenAI | ✅ | Apache-2.0 |
+| [Instructor](https://github.com/567-labs/instructor) | 検証 + 再試行 | Pydantic / Zod モデル | 15+ プロバイダ | ✅ | MIT |
+| [Pydantic AI](https://github.com/pydantic/pydantic-ai) | 型付きエージェント基盤 | Pydantic モデル | マルチプロバイダ | ✅ | MIT |
+| [Guidance](https://github.com/guidance-ai/guidance) | テンプレート生成 | 正規表現 / 文法 / JSON | ローカル + API | ✅ | MIT |
+| [BAML](https://github.com/BoundaryML/baml) | スキーマ優先 DSL | BAML スキーマ | マルチプロバイダ | ✅ | Apache-2.0 |
+| [LMQL](https://github.com/eth-sri/lmql) | クエリ言語 | 制約 | ローカル + API | ✅ | Apache-2.0 |
+| [TypeChat](https://github.com/microsoft/TypeChat) | TypeScript 型 | TS インターフェース | OpenAI + ほか | ⚠️ | MIT |
+| [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) | ネイティブ JSON schema モード | JSON Schema | OpenAI | ✅ | プロバイダ条件 |
+
+制約付きデコーディングが保証するのは構文であり、真実性ではありません。意味と業務ルールは別途検証してください。
+
+---
+
+### 🎛️ ファインチューニング & RL フレームワーク
+
+| フレームワーク | 手法 | 分散 | 選好 / RL | ローカル | ライセンス | 備考 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Unsloth](https://github.com/unslothai/unsloth) | LoRA / QLoRA、SFT、RL | ⚠️ マルチ GPU | ✅ GRPO / DPO | ✅ | Apache-2.0 | 単一 GPU の高速微調整 |
+| [TRL](https://github.com/huggingface/trl) | SFT、DPO、GRPO、PPO | ✅ Accelerate / FSDP | ✅ | ✅ | Apache-2.0 | Hugging Face の参照スタック |
+| [PEFT](https://github.com/huggingface/peft) | LoRA、IA3、アダプタ | ✅ | ❌ | ✅ | Apache-2.0 | アダプタライブラリ |
+| [Axolotl](https://github.com/axolotl-ai-cloud/axolotl) | SFT、DPO、GRPO、QLoRA | ✅ FSDP / DeepSpeed | ✅ | ✅ | Apache-2.0 | YAML 設定駆動 |
+| [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory) | SFT、DPO、KTO、ORPO | ✅ | ✅ | ✅ | Apache-2.0 | 幅広いモデル対応 |
+| [verl](https://github.com/volcengine/verl) | PPO、GRPO、DAPO | ✅ Ray / FSDP / Megatron | ✅ | ✅ | Apache-2.0 | 大規模エージェント RL |
+| [OpenRLHF](https://github.com/OpenRLHF/OpenRLHF) | PPO、GRPO、REINFORCE++ | ✅ Ray / vLLM | ✅ | ✅ | Apache-2.0 | RLHF パイプライン |
+| [NVIDIA Molt](https://github.com/NVIDIA-NeMo/labs-molt) | GRPO、RLOO、GAE | ✅ Ray / vLLM | ✅ | ✅ | Apache-2.0 | PyTorch ネイティブのエージェント RL |
+| [Ray RLlib](https://github.com/ray-project/ray) | PPO、IMPALA、カスタム | ✅ Ray | ✅ | ✅ | Apache-2.0 | 汎用 RL ライブラリ |
+| [torchtune](https://github.com/meta-pytorch/torchtune) | SFT、DPO、LoRA | ✅ FSDP | ✅ DPO | ✅ | BSD-3-Clause | PyTorch ネイティブのレシピ |
+
+フロンティアモデルの微調整は知識追加の最も安価な手段とは限りません。まず検索とプロンプティングを試し、破滅的忘却を評価してください。
+
+---
+
+### 🔁 ワークフロー自動化
+
+| ツール | モデル | エージェントノード | 自前 | 連携数 | ライセンス |
+| --- | --- | --- | --- | --- | --- |
+| [n8n](https://github.com/n8n-io/n8n) | コードノード付きビジュアル DAG | ✅ AI Agent ノード | ✅ | 400+ | Fair-code（Sustainable Use） |
+| [Zapier](https://zapier.com/) | トリガー-アクション Zap | ✅ Agents | ❌ | 7,000+ | 商用 |
+| [Make](https://www.make.com/) | ビジュアルシナリオ | ✅ AI エージェント | ❌ | 2,000+ | 商用 |
+| [Activepieces](https://github.com/activepieces/activepieces) | オープンソース自動化 | ✅ | ✅ | 500+ | MIT コア |
+| [Dify](https://github.com/langgenius/dify) | LLM アプリ + エージェントワークフロー | ✅ | ✅ | ✅ | Dify Open Source License |
+| [Coze Studio](https://github.com/coze-dev/coze-studio) | ビジュアルエージェントビルダー | ✅ | ✅ | ✅ | Apache-2.0 |
+| [Windmill](https://github.com/windmill-labs/windmill) | スクリプト駆動ワークフロー | ✅ | ✅ | ✅ | AGPL-3.0 |
+| [Node-RED](https://github.com/node-red/node-red) | フロー型プログラミング | ⚠️ | ✅ | ✅ | Apache-2.0 |
+| [Temporal](https://github.com/temporalio/temporal) | 耐久性のある実行 | ⚠️ コード優先 | ✅ | ✅ SDK 経由 | MIT |
+| [Pipedream](https://pipedream.com/) | コード優先ワークフロー | ✅ | ⚠️ | 2,000+ | 商用 |
+
+---
+
+### 🧮 Text-to-SQL & 分析エージェント
+
+| ツール | 方式 | ウェアハウス | 自前 | デプロイ | ライセンス |
+| --- | --- | --- | --- | --- | --- |
+| [Wren AI](https://github.com/Canner/WrenAI) | セマンティックレイヤー + SQL 生成 | Postgres、BigQuery、Snowflake ほか | ✅ | クラウド / 自前 | AGPL-3.0 |
+| [DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | エージェント型データアプリ基盤 | コネクタ経由で多数 | ✅ | 自前 | MIT |
+| [Dataherald](https://github.com/Dataherald/dataherald) | 企業向け自然言語→SQL | Postgres、Snowflake、BigQuery | ✅ | 自前 / クラウド | Apache-2.0 |
+| [SQLGlot](https://github.com/tobymao/sqlglot) | SQL 解析と変換 | 20+ 方言 | ✅ | ライブラリ | MIT |
+| [Snowflake Cortex Analyst](https://www.snowflake.com/en/product/features/cortex/) | マネージド text-to-SQL | Snowflake | ❌ | マネージド | 商用 |
+| [Databricks Genie](https://www.databricks.com/product/genie) | 対話型分析 | Databricks | ❌ | マネージド | 商用 |
+| [BigQuery data agents](https://cloud.google.com/bigquery/docs) | マネージド自然言語分析 | BigQuery | ❌ | マネージド | 商用 |
+| [Databricks Genie One](https://www.databricks.com/blog/introducing-genie-one-genie-ontology-and-genie-agents) | 企業分析エージェント | Databricks | ❌ | マネージド | 商用 |
+
+Text-to-SQL の品質はモデルよりも、スキーマ文書、統制された指標、テストクエリに左右されます。
+
+---
+
+### ☎️ カスタマーサービスエージェント
+
+| プラットフォーム | エージェント種別 | チャネル | 有人引き継ぎ | デプロイ | ライセンス |
+| --- | --- | --- | --- | --- | --- |
+| [Intercom Fin](https://www.intercom.com/fin) | 問い合わせ解決エージェント | チャット、メール、メッセンジャー | ✅ | SaaS | 商用 |
+| [Zendesk AI](https://www.zendesk.com/service/ai/) | サポート + トリアージ | チャット、メール、音声 | ✅ | SaaS | 商用 |
+| [Salesforce Agentforce](https://www.salesforce.com/agentforce/) | サービス / セールスエージェント | オムニチャネル | ✅ | SaaS | 商用 |
+| [Sierra](https://sierra.ai/) | ブランドサポートエージェント | チャット、音声 | ✅ | SaaS | 商用 |
+| [Decagon](https://decagon.ai/) | サポート自動化 | チャット、メール | ✅ | SaaS | 商用 |
+| [Ada](https://www.ada.cx/) | 自動サポート | チャット、音声、メール | ✅ | SaaS | 商用 |
+| [Cognigy](https://www.cognigy.com/) | コンタクトセンターエージェント | 音声、チャット | ✅ | SaaS / オンプレ | 商用 |
+| [Chatwoot](https://github.com/chatwoot/chatwoot) | 受信箱 + AI 支援返信 | チャット、メール、SNS | ✅ | 自前 / クラウド | MIT |
+| [Kore.ai Artemis](https://www.kore.ai/) | 企業サービスエージェント | 音声、チャット、メール | ✅ | SaaS / オンプレ | 商用 |
+
+---
+### 📱 パーソナル AI アシスタント（2026）
+
+| アシスタント | 用途 | ホスティング | チャネル | ローカルモデル | ライセンス |
+| --- | --- | --- | --- | --- | --- |
+| [OpenClaw](https://github.com/openclaw/openclaw) | メッセージ、スキル、メモリ、定期タスク | 自前ランタイム | ✅ 多数の IM | ✅ | ソース公開；リポジトリ参照 |
+| [Khoj](https://github.com/khoj-ai/khoj) | 個人知識の検索と調査 | 自前 / マネージド | Web、デスクトップ、チャット | ✅ | AGPL-3.0 |
+| [Jan](https://github.com/janhq/jan) | デスクトップモデルチャット | ローカルデスクトップ | デスクトップ UI | ✅ | Apache-2.0 |
+| [LM Studio](https://lmstudio.ai/) | ローカルモデル管理とチャット | ローカルデスクトップ | デスクトップ + ローカル API | ✅ | プロプライエタリ無償 |
+| [Perplexity](https://www.perplexity.ai/) | 検索根拠付き回答と調査 | マネージド | Web、モバイル | ❌ | 商用 |
+| [Claude](https://claude.ai/) | チャット、プロジェクト、接続ツール | マネージド | Web、デスクトップ、モバイル | ❌ | 商用 |
+| [Zo Computer](https://zo.computer/) | エージェント付き個人クラウド PC | マネージドクラウド | Web | ❌ | 商用 |
+| [Linger](https://github.com/simplexai-labs/linger) | ローカル優先の PC パーソナルエージェント | ローカル PC | デスクトップ | ✅ | ソース公開 |
+| [Nova Personal Agent](https://github.com/deepnovacore/NovaPersonalAgent) | 音声優先のローカルエージェント | 端末上の PC / スマホ | 音声、モバイル | ✅ | GPL-3.0 |
+| [GuaDa AI](https://gitee.com/zhendongdong/guada_ai) | RAG と MCP を備えたローカル ReAct ワークステーション | 自前 | デスクトップ、Web、IM | ✅ | MIT |
+
+---
+
+### 🏠 セルフホスト型パーソナルアシスタント
+
+| アシスタント | 用途 | UI | ローカルモデル | MCP | ライセンス |
+| --- | --- | --- | --- | --- | --- |
+| [Open WebUI](https://github.com/open-webui/open-webui) | Ollama と API 上の自前チャット | Web | ✅ | ✅ | Open WebUI License（BSD-3 + ブランド条項） |
+| [LibreChat](https://github.com/danny-avila/LibreChat) | マルチプロバイダのチャットとエージェント | Web | ✅ | ✅ | MIT |
+| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | ワークスペースチャット + 文書 + エージェント | デスクトップ / Web | ✅ | ✅ | MIT |
+| [LobeChat](https://github.com/lobehub/lobe-chat) | プラグインとエージェント付きチャット UI | Web / デスクトップ | ✅ | ✅ | Apache-2.0 |
+| [Jan](https://github.com/janhq/jan) | オフラインのデスクトップアシスタント | デスクトップ | ✅ | ⚠️ | Apache-2.0 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | スキル付き個人エージェントランタイム | CLI + IM | ✅ | ✅ | ソース公開；リポジトリ参照 |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | ツールとメモリを備えたエージェント基盤 | CLI + メッセージ | ✅ | ⚠️ | リポジトリ参照 |
+| [Khoj](https://github.com/khoj-ai/khoj) | 自分の文書に対するセカンドブレイン | Web / デスクトップ | ✅ | ⚠️ | AGPL-3.0 |
+| [Chatbox](https://github.com/chatboxai/chatbox) | デスクトップのマルチプロバイダクライアント | デスクトップ | ✅ | ⚠️ | GPL-3.0 |
+| [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | デスクトップのマルチプロバイダクライアント | デスクトップ | ✅ | ✅ | Apache-2.0 |
+
+セルフホストはシート課金を減らしますが、モデル・セキュリティ・更新のコストを内製化します。両方を予算に入れてください。
+
+---
+
+### 🔌 MCP サーバー — 主要インテグレーション
+
+| サーバー | 用途 | トランスポート | 認証 | 公式 | 状態 |
+| --- | --- | --- | --- | --- | --- |
+| [GitHub MCP](https://github.com/github/github-mcp-server) | リポジトリ、Issue、PR、Actions | stdio / リモート HTTP | OAuth / PAT | ✅ GitHub | ✅ 保守中 |
+| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | ブラウザ自動化 | stdio | ローカルプロセス | ✅ Microsoft | ✅ 保守中 |
+| [Filesystem MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) | ローカルファイルアクセス | stdio | 許可ディレクトリ | ✅ リファレンス | ✅ 保守中 |
+| [Brave Search MCP](https://github.com/brave/brave-search-mcp-server) | Web、画像、動画、ニュース検索 | stdio | API キー | ✅ Brave | ✅ 保守中 |
+| [Notion MCP](https://developers.notion.com/guides/mcp/overview) | Notion ワークスペースアクセス | リモート HTTP | OAuth | ✅ Notion | ✅ 保守中 |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | DevTools の検査とデバッグ | stdio | ローカルブラウザ | ✅ Chrome チーム | ✅ 保守中 |
+| [AWS MCP Server](https://github.com/awslabs/mcp) | AWS サービス操作 | stdio / リモート | IAM / SigV4 | ✅ AWS | ✅ 保守中 |
+| [Composio MCP](https://github.com/ComposioHQ/composio) | マネージドツールキットと認証 | リモート HTTP | OAuth | ✅ Composio | ✅ 保守中 |
+
+公式提供は独立したセキュリティ監査を意味しません。各サーバーの権限、由来、保守状況、ネットワークアクセスを確認してください。
+
+---
+
+### 🏢 エンタープライズ AI エージェントプラットフォーム
+
+| プラットフォーム | 用途 | エージェントビルダー | ガバナンス | デプロイ | ライセンス / 条件 |
+| --- | --- | --- | --- | --- | --- |
+| [Microsoft Foundry Agent Service](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview) | エージェントの構築・配備・統制 | ✅ ポータル + SDK | ✅ Entra、コンテンツ安全 | Azure | 商用 |
+| [Salesforce Agentforce 360](https://www.salesforce.com/agentforce/) | CRM ワークフローのエージェント | ✅ Agent Builder | ✅ Trust Layer | SaaS | 商用 |
+| [SAP Joule](https://www.sap.com/products/artificial-intelligence/ai-assistant.html) | 役割とプロセスを理解するアシスタント | ✅ Joule Studio | ✅ | SAP BTP / クラウド | 商用 |
+| [Google Gemini Enterprise](https://cloud.google.com/gemini-enterprise) | 業務データ上の企業エージェント | ✅ Agent Builder | ✅ IAM、DLP | Google Cloud | 商用 |
+| [IBM watsonx Orchestrate](https://www.ibm.com/products/watsonx/orchestrate) | マルチエージェント編成と統制 | ✅ ローコード | ✅ | SaaS / オンプレ | 商用 |
+| [ServiceNow AI Agents](https://www.servicenow.com/products/ai-agents.html) | ServiceNow ワークフロー上のエージェント | ✅ AI Agent Studio | ✅ AI Control Tower | SaaS | 商用 |
+| [Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore/) | マネージドなエージェント実行基盤とゲートウェイ | ✅ | ✅ IAM、ガードレール | AWS | 商用 |
+| [Alibaba Cloud AgentCore](https://www.alibabacloud.com/en/product/agentcore) | 企業エージェントの構築と実行 | ✅ | ✅ | Alibaba Cloud | 商用 |
+| [Dify](https://github.com/langgenius/dify) | ビジュアル LLM アプリとエージェント基盤 | ✅ | ⚠️ | 自前 / クラウド | Dify Open Source License |
+| [Kore.ai Artemis](https://www.kore.ai/) | 企業エージェント基盤 | ✅ ABL | ✅ | SaaS / オンプレ | 商用 |
+
+製品名やフレームワークのライセンスはコンプライアンスを意味しません。選択したサービス、地域、契約、統制、データフローを確認してください。
+
+---
+
+### 📏 埋め込みモデル
+
+*公式仕様を 2026-12-09 まで確認。「ローカル」はダウンロード可能なウェイトを指し、商用可否やハードウェア適合を保証しません。比較不能なトラックの近似 MTEB スコアは削除しました。*
+
+| モデル | 次元 | 入力上限 | 入力 | デプロイ | Matryoshka | ライセンス |
+| --- | --- | --- | --- | --- | --- | --- |
+| [text-embedding-3-large / small](https://developers.openai.com/api/docs/guides/embeddings) | 3072 / 1536 | 8192 | テキスト | ホスト | ✅ | プロバイダ条件 |
+| [Cohere Embed v4](https://docs.cohere.com/docs/cohere-embed) | 256–1536 | 128K | マルチモーダル | ホスト | ✅ | プロバイダ条件 |
+| [Gemini Embedding 2](https://ai.google.dev/gemini-api/docs/embeddings) | 128–3072 | 8192 | マルチモーダル | ホスト | ✅ | プロバイダ条件 |
+| [BGE-M3](https://huggingface.co/BAAI/bge-m3) | 1024 | 8192 | テキスト | オープンウェイト | ❌ | MIT |
+| [Jina Embeddings v4](https://huggingface.co/jinaai/jina-embeddings-v4) | 128–2048 | 32768 | マルチモーダル | オープンウェイト | ✅ | Qwen Research License |
+| [Nomic Embed Text v2 MoE](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe) | 256–768 | 512 | テキスト | オープンウェイト | ✅ | Apache-2.0 |
+| [Voyage 4 / large / lite](https://docs.voyageai.com/docs/embeddings) | 256–2048 | 32000 | テキスト | ホスト | ✅ | プロバイダ条件 |
+| [Voyage 4 Nano](https://huggingface.co/voyageai/voyage-4-nano) | 256–2048 | 32000 | テキスト | オープンウェイト | ✅ | Apache-2.0 |
+| [Qwen3-Embedding-8B](https://huggingface.co/Qwen/Qwen3-Embedding-8B) | 32–4096 | 32K | テキスト | オープンウェイト | ✅ | Apache-2.0 |
+| [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) | 32–2560 | 32K | テキスト | オープンウェイト | ✅ | Apache-2.0 |
+| [Qwen3-VL-Embedding 2B / 8B](https://huggingface.co/Qwen/Qwen3-VL-Embedding-8B) | 64–2048 / 4096 | 32K | マルチモーダル | オープンウェイト | ✅ | Apache-2.0 |
+| [Mistral Multimodal Embed](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) | 1024 | — | マルチモーダル | オープンウェイト | ❌ | Apache-2.0 |
+
+次元、モダリティ、チャンク長は検索評価に基づいて選んでください。[Qwen3-VL-Reranker](https://huggingface.co/Qwen/Qwen3-VL-Reranker-8B) は検索後のクエリ/文書ペアを再順位付けするもので、埋め込み索引の代替ではありません。
+
+---
+### 🛡️ エージェントセキュリティツール
+
+| ツール | 用途 | レイヤー | デプロイ | ライセンス | 状態 |
+| --- | --- | --- | --- | --- | --- |
+| [Snyk Agent Scan](https://github.com/snyk/agent-scan) | エージェント、MCP サーバー、スキルの検出とスキャン | 検出 / スキャン | CLI | プロプライエタリ | ✅ 現行 |
+| [LLM Guard](https://github.com/protectai/llm-guard) | 入力/出力のサニタイズ | プロンプトファイアウォール | 自前 | MIT | ✅ |
+| [Guardrails AI](https://github.com/guardrails-ai/guardrails) | バリデータと構造化安全検査 | 出力検証 | ライブラリ / サーバー | Apache-2.0 | ✅ |
+| [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | プログラマブルな対話ガードレール | 対話ポリシー | 自前 | Apache-2.0 | ✅ |
+| [Lakera Guard](https://www.lakera.ai/) | プロンプトインジェクション検出 | プロンプトファイアウォール | SaaS | 商用 | ✅ |
+| [Prompt Armor](https://promptarmor.com/) | プロンプトインジェクション検出 | プロンプトファイアウォール | SaaS | 商用 | ✅ |
+| [Microsoft Prompt Shields](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection) | ジェイルブレイクと間接攻撃の検出 | コンテンツ安全 | Azure | 商用 | ✅ |
+| [AWS Greenlight](https://aws.amazon.com/) | 自動推論によるポリシー執行 | ポリシーエンジン | AWS プレビュー | 商用 | 🧪 プレビュー |
+| [AWS Continuum](https://aws.amazon.com/) | サプライチェーン、MCP、脅威の統制 | プラットフォーム | AWS マネージド | 商用 | ✅ |
+| [Garak](https://github.com/NVIDIA/garak) | LLM 脆弱性スキャン | レッドチーミング | CLI | Apache-2.0 | ✅ |
+| [PyRIT](https://github.com/Azure/PyRIT) | リスク特定ツールキット | レッドチーミング | ライブラリ | MIT | ✅ |
+| [AgentDojo](https://github.com/ethz-spylab/agentdojo) | エージェント向けプロンプトインジェクション基準 | 評価 | ライブラリ | MIT | ✅ |
+
+検出は防御の一層であり、分離境界でも、悪意ある指示の実行を防ぐ保証でもありません。
+
+---
+
+### 🖥️ コンピュータ使用 & デスクトップエージェント
+
+| ツール | 用途 | 制御面 | デプロイ | ライセンス | 境界 |
+| --- | --- | --- | --- | --- | --- |
+| [Claude Computer Use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) | スクリーンショット、マウス、キーボード操作 | モデルツール | API | プロバイダ条件 | VM はアプリ側が用意 |
+| [Open Vetta](https://github.com/openvetta/open-vetta) | デスクトップ + CLI + IM エージェント | ネイティブアプリ | ローカル | Apache-2.0 | `lite` ビルドはローカル |
+| [LiveAgent](https://github.com/Stack-Cairn/LiveAgent) | デスクトップ + WebUI エージェント | シェル + ネイティブアプリ | ローカル | MIT | プロセス監督 |
+| [ChatGPT Agent](https://openai.com/) | ホスト型ブラウジングと PC タスク | 仮想ブラウザ | ホスト | 商用 | クラウド VM |
+| [Manus AI](https://manus.im/) | 汎用タスクエージェント | 仮想コンピュータ | ホスト | 商用 | クラウドサンドボックス |
+| [Open Interpreter](https://github.com/openinterpreter/open-interpreter) | 自然言語による PC 制御 | シェル + コード | ローカル | AGPL-3.0 | ユーザー権限で実行 |
+| [UFO](https://github.com/microsoft/UFO) | Windows アプリ自動化 | Windows UI Automation | ローカル | MIT | Windows のみ |
+| [Screenpipe](https://github.com/screenpipe/screenpipe) | 画面録画とコンテキスト | 画面キャプチャ | ローカル | MIT | 録画レイヤーのみ |
+| [Microsoft Sico](https://www.microsoft.com/) | GUI グラウンディングモデル | モデル | ローカル / API | モデルカード参照 | 研究プレビュー |
+
+デスクトップ制御はタスク単位で範囲を限定してください。スクリーンショットとクリックのループは、ユーザーが見えるものをすべて読み取れます。
+
+---
+
+### 🤖 Physical AI プラットフォーム
+
+| プラットフォーム | 範囲 | コード / ウェイト | インターフェース | シミュレーション | ハードウェア |
+| --- | --- | --- | --- | --- | --- |
+| [NVIDIA Isaac GR00T N1.7](https://github.com/NVIDIA/Isaac-GR00T) | ヒューマノイド VLA | Apache-2.0 | ポリシー API / 微調整 | Isaac / LIBERO | NVIDIA GPU |
+| [ROS 2 Lyrical Luth](https://docs.ros.org/en/rolling/Get-Started/Releases/Release-Lyrical-Luth.html) | ロボットミドルウェア | オープンソース；パッケージ毎に異なる | C++ / Python | Gazebo | ベンダーロボット |
+| [Gemini Robotics ER 2](https://ai.google.dev/gemini-api/docs/robotics-overview) | 身体性推論 | プロプライエタリ / プレビュー | Gemini API / Live API | 自前環境 | パートナーロボット |
+| [Niantic Spatial Vega](https://www.nianticspatial.com/blog/vega) | 3D 再構成と位置推定 | プロプライエタリ | 商用基盤 | 実環境からシミュレーション | カメラリグ |
+| [Unitree SDK2](https://github.com/unitreerobotics/unitree_sdk2) | ロボット制御 | BSD-3-Clause | C++ / DDS | モデル依存 | Unitree ロボット |
+| [Boston Dynamics Spot SDK](https://dev.bostondynamics.com/) | Spot アプリ | SDK ソース；ハードはプロプライエタリ | Python / gRPC | ハード / ペイロード | Spot |
+| [Genesis](https://github.com/Genesis-Embodied-AI/genesis-world) | ロボット物理 | Apache-2.0 | Python | ネイティブシミュレーション | GPU |
+| [Newton](https://github.com/newton-physics/newton) | 微分可能ロボット物理 | Apache-2.0 | Python / Warp | ネイティブシミュレーション | NVIDIA GPU |
+| [LeRobot](https://github.com/huggingface/lerobot) | ロボット学習 | Apache-2.0 コード；ウェイトは様々 | Python | ポリシー / データセット評価 | SO-100 / ベンダーアーム |
+| [Physical Intelligence openpi](https://github.com/Physical-Intelligence/openpi) | ロボットポリシー（π0 系） | Apache-2.0 コード；ウェイトは様々 | Python | ポリシー評価 | ベンダーアーム |
+
+---
+
+### 🇨🇳 中国語 AI モデル — ヘッドトゥヘッド
+
+*2026-12-09 まで確認。能力とアクセスの比較であり、共通の中国語ベンチマーク順位ではありません。ホスト価格と地域条件はエンドポイント毎に異なります。*
+
+| モデル | プロバイダ | タスク / モダリティ | コンテキスト | ウェイト | ライセンス | ホスト API |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Alibaba | マルチモーダル | — | ✅ | Apache-2.0 | ✅ |
+| [Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | Alibaba | マルチモーダル | — | ✅ | Qwen Community 1.0 | ✅ |
+| [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Alibaba | マルチモーダル | — | ✅ | Apache-2.0 | ✅ |
+| [DeepSeek V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) | DeepSeek | テキスト推論 / コーディング | 1M | ✅ | MIT | ✅ |
+| [DeepSeek V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | DeepSeek | テキスト推論 / コーディング | 1M | ✅ | MIT | ✅ |
+| [Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) | Moonshot AI | マルチモーダル | — | ✅ | Kimi K3 License | ✅ |
+| [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) | Moonshot AI | マルチモーダル / コーディング | — | ✅ | Kimi K3.1 Pro License | ✅ |
+| [GLM-5.4](https://docs.z.ai/guides/llm/glm-5.4) | Z.ai | マルチモーダル / コーディング | 1M | ❌ | プロバイダ条件 | ✅ |
+| [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) | Z.ai | マルチモーダル | — | ✅ | MIT | ✅ |
+| [MiniMax M4](https://www.minimax.io/blog/m4) | MiniMax | マルチモーダル / コーディング | — | ⚠️ 公開時 | プロバイダ条件 | ✅ |
+| [Hunyuan Hy3](https://huggingface.co/tencent/Hy3) | Tencent | 推論 / ツール使用 | — | ✅ | Apache-2.0 | ✅ |
+| [Tencent Hy4](https://huggingface.co/tencent/Hy4) | Tencent | マルチモーダル / 推論 | 1M | ✅ | Tencent Hy License | ✅ |
+| [StepFun Step 5 Preview](https://huggingface.co/stepfun-ai/Step-5-Preview) | StepFun | マルチモーダル / 推論 | 1M | ✅ | StepFun 独自 | ✅ |
+| [ERNIE 5.5 Flash Preview](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) | Baidu | 推論 / コーディング | — | ✅ | Apache-2.0 | ✅ |
+| [Baichuan-M3-235B](https://huggingface.co/baichuan-inc/Baichuan-M3-235B) | Baichuan | 医療領域テキスト | — | ✅ | Apache-2.0 | ✅ |
 
 ---
 
 ### 📊 メタ比較 — オーケストレーション vs フレームワーク vs IDE
 
-| カテゴリ | 代表ツール | 最適対象 | 抽象レベル | 柔軟性 |
-|---------|--------------|----------|--------------------|-------------|
-| オーケストレーションプラットフォーム | Dify, n8n, Flowise | 非エンジニア・高速展開 | 非常に高い | 低〜中 |
-| エージェントフレームワーク | LangGraph, CrewAI, Mastra | エンジニアカスタム | 中程度 | 高い |
-| エージェント IDE | Claude Code, Cursor, Cline | 開発者ペアプロ | 低い | 非常に高い |
-| ローコードビルダー | Voiceflow, Botpress | ビジネス/プロダクト | 非常に高い | 低い |
-| AI ネイティブプラットフォーム | Vertex AI Agent Builder | エンタープライズ管理 | 高い | 中程度 |
+| カテゴリ | 代表ツール | 向いている用途 | 抽象度 | 柔軟性 | 運用負荷 |
+| --- | --- | --- | --- | --- | --- |
+| **オーケストレーション基盤** | Dify、n8n、Langflow | 非エンジニア、迅速な配備 | 非常に高い | 低〜中 | 低 |
+| **エージェントフレームワーク** | LangGraph、CrewAI、Mastra、OpenAI Agents SDK | 独自エージェントを作るエンジニア | 中 | 高 | 中 |
+| **エージェント IDE / コーディングエージェント** | Claude Code、Cursor、Cline、Devin | ペアプログラミングする開発者 | 低 | 非常に高い | 低〜中 |
+| **ローコードビルダー** | Voiceflow、Botpress、Microsoft Copilot Studio | 事業・プロダクトチーム | 非常に高い | 低 | 低 |
+| **AI ネイティブアプリ基盤** | Vertex AI Agent Builder、Azure AI Foundry | マネージド基盤を持つ企業 | 高 | 中 | 中 |
+| **パーソナルエージェントランタイム** | OpenClaw、Letta、Hermes Agent | 常駐アシスタントを求める個人 | 中 | 中 | 中 |
 
 ---
 
 ### 📱 モバイル AI フレームワーク
 
-| ツール | 用途 | 適用範囲 |
-| --- | --- | --- |
-| [MLX](https://github.com/ml-explore/mlx) | Apple シリコン向け配列計算フレームワーク | デバイス・OS 対応はバインディングによる |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp) | 量子化対応 C/C++ モデル推論 | モバイルでは機種別ビルドとメモリ設計が必要 |
-| [MediaPipe](https://github.com/google-ai-edge/mediapipe) | クロスプラットフォーム ML タスク・パイプライン | 対応モデル・タスクはプラットフォーム別 |
-| [Core ML](https://developer.apple.com/documentation/coreml) | Apple アプリ内モデル推論 | モデルを変換し対応 Apple ハードウェアで検証 |
-| [Google AI Edge](https://developers.google.com/edge) | オンデバイス AI 導入ツール | 適切なランタイムと対応モデルを選択 |
-| [Ollama (mobile client)](https://ollama.com/) | モバイルアプリから Ollama サーバー API を利用 | 推論はサーバー側。自動的に端末内推論にはならない |
-| [Qualcomm AI Hub](https://aihub.qualcomm.com/) | 対応デバイス向けモデル最適化・導入 | 対象チップとモデル互換性を確認 |
-
----
+| フレームワーク | 用途 | オンデバイス推論 | プラットフォーム | ライセンス | 境界 |
+| --- | --- | --- | --- | --- | --- |
+| [MLX](https://github.com/ml-explore/mlx) | Apple シリコン向け配列フレームワーク | ✅ | Apple シリコン | MIT | デバイス / OS 対応はバインディング次第 |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | 量子化 C/C++ 推論 | ✅ | iOS / Android（ビルド経由） | MIT | デバイス毎のビルドとメモリ設計が必要 |
+| [MediaPipe](https://github.com/google-ai-edge/mediapipe) | クロスプラットフォーム ML タスク | ✅ | Android / iOS / Web | Apache-2.0 | 対応タスクはプラットフォーム毎に異なる |
+| [Core ML](https://developer.apple.com/documentation/coreml) | Apple プラットフォームの推論 | ✅ | Apple プラットフォーム | プロプライエタリ SDK | デバイス毎に変換とテスト |
+| [Google AI Edge](https://developers.google.com/edge) | オンデバイス配備ツール | ✅ | Android / iOS / Web | Apache-2.0 | 対応ランタイムを選択 |
+| [Ollama モバイルクライアント](https://ollama.com/) | モバイルアプリが Ollama サーバーへ接続 | ❌ サーバー側 | iOS / Android | MIT | 推論はサーバーで実行 |
+| [Qualcomm AI Hub](https://aihub.qualcomm.com/) | Snapdragon 向けモデル最適化 | ✅ | Snapdragon 端末 | 商用条件 | チップセット互換性を確認 |
+| [ExecuTorch](https://github.com/pytorch/executorch) | PyTorch オンデバイスランタイム | ✅ | Android / iOS | BSD-3-Clause | 演算子とモデル対応は版により異なる |
 
 ## 🗺️ シナリオガイド — 何に何を使うべきか
 
