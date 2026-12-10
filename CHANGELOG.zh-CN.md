@@ -3,6 +3,16 @@
 **Awesome AI Agents 2026** 的所有重要变更都记录于此。
 格式：`YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2026-12-10 (Desk audit) — 当前模型默认、DeepSeek 视觉与高峰时段、Qwen4、Gemini 4 Carbon、反选替代
+
+**~变更**
+
+- **场景指南** — 复杂推理改为比较 **GPT-6.2 Astra**、**Claude Fable 5.2**、**Claude Opus 5.5**、**GPT-6.2 Sol** 和 **Gemini 4 Carbon**。编程基线为 **GPT-6.2 Sol**，更难的任务交给 **GPT-6.2 Astra** 或 **Claude Fable 5.2**。OpenAI 生态默认改为 **GPT-6.2 Sol** 与 **GPT-6.2 Astra**。Anthropic 写明 **Claude Fable 5.2**（`claude-fable-5-2`）。Gemini 生态默认改为 **Gemini 4 Hydrogen**、**Gemini 4 Neon** 和 **Gemini 4 Carbon**（[最新模型](https://developers.openai.com/api/docs/guides/latest-model)、[GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra)、[Fable 5.2](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)、[Fast 模式](https://platform.claude.com/docs/en/build-with-claude/fast-mode)、[选型指南](https://aistudio.google.com/docs/choosing-a-model)；核对于 2026-12-10）。
+- **DeepSeek 高峰时段** — 低成本推理、最便宜的工具调用，以及压低 API 成本这三处，高峰改为 UTC 01:00–04:00 与 06:00–10:00，限于周一至周五，不含中国法定节假日。周末和这些节假日全天为低谷（[价格](https://api-docs.deepseek.com/quick_start/pricing/)；核对于 2026-12-10）。
+- **Qwen4** — 中文 Agent 与中国市场的默认改为 **Qwen4-Max**（`qwen4-max`）。MIT/Apache 与自托管宽松许可场景加入 **Qwen4-35B-A3B**（Apache-2.0；模型卡在 35B 之外还存储 20B n-gram 嵌入和 2B MTP）（[文本生成](https://www.alibabacloud.com/help/en/model-studio/text-generation-model/)、[权重](https://huggingface.co/Qwen/Qwen4-35B-A3B)；核对于 2026-12-10）。
+- **对比表** — 新增 **Gemini 4 Carbon** API 行（$4.00 / $20.00，缓存输入 $0.20，不在免费档）。GPT-6.1 Terra 备注改为缓存输入 $0.05，以及超过 272K 时输入/缓存 2 倍、输出 1.5 倍。DeepSeek V4.1-Flash 在 API、本地和中文表中的模态改为文本与图像。本地 Qwen4 模态加入视频。GLM-5.4 加入视频与文件。GLM-5.3-Flash 的上下文改为 1M。Veo 3.1 写明 Gemini API 预览已于 2026-10-22 关闭。图像行名称改为 `gpt-image-2.6-sunburst` / `gpt-image-2.6-flare`（[Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon)、[OpenAI 价格](https://developers.openai.com/api/docs/pricing)、[DeepSeek 价格](https://api-docs.deepseek.com/quick_start/pricing/)、[Qwen4](https://huggingface.co/Qwen/Qwen4-35B-A3B)、[Z.ai 价格](https://docs.z.ai/guides/overview/pricing)、[GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash)、[Veo](https://ai.google.dev/gemini-api/docs/veo)、[图像生成](https://developers.openai.com/api/docs/guides/image-generation)；核对于 2026-12-10）。
+- **反选** — `o3` 对应 `gpt-6.2-sol`，`o3-pro` 对应带 `reasoning.mode: pro` 的 `gpt-6.2-sol`，`o4-mini` 对应 `gpt-5.6-terra`。`gpt-5` 家族分别对应 `gpt-6.2-sol`、`gpt-6.1-terra`、`gpt-6-luna`，以及带 `reasoning.mode: pro` 的 `gpt-6.2-sol`。Sonnet 4.5 已于 2026-11-30 在 Anthropic 运营平台退役，在 Amazon Bedrock（`bedrock-runtime`）上仍作为已弃用模型提供（[OpenAI 弃用表](https://developers.openai.com/api/docs/deprecations)、[Anthropic 弃用说明](https://platform.claude.com/docs/en/about-claude/model-deprecations)；核对于 2026-12-10）。
+
 ### 2026-12-10 (AM) — 晨间更新：Google AI Ultra 编程 Agent 试点、FLUX 3.1 Video、Ideogram 4.6 Dev、Magenta RealTime 3、SPECTER3、中日模型、本地运行时与 12 月 11 日 ChatGPT 退役（en/zh/ja）
 
 目录在每种语言中从 1,323 条增至 1,354 条（基础模型、多模态、协议、IDE、工具、安全、本地运行时、网页数据、编程 Agent、Physical AI、仿真、基准测试、浏览器 Agent、个人 Agent、企业平台、AI 研究工具与论文共 +31 条），并同步更新嵌入模型对比表、2026 时间线、修复 `README.ja.md` 语法与徽章一致性及三语更新日志。

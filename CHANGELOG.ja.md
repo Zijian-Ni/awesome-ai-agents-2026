@@ -3,6 +3,16 @@
 **Awesome AI Agents 2026** に関する主な変更はすべてここに記録しています。
 形式: `YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2026-12-10 (Desk audit) — 現行モデルの既定、DeepSeek の視覚とピーク時間、Qwen4、Gemini 4 Carbon、非推奨の代替
+
+**~変更**
+
+- **シナリオガイド** — 複雑な推論は **GPT-6.2 Astra**、**Claude Fable 5.2**、**Claude Opus 5.5**、**GPT-6.2 Sol**、**Gemini 4 Carbon** の比較になった。コーディングの基線は **GPT-6.2 Sol** で、より難しい課題は **GPT-6.2 Astra** か **Claude Fable 5.2** に出す。OpenAI エコシステムの既定は **GPT-6.2 Sol** と **GPT-6.2 Astra** へ移った。Anthropic は **Claude Fable 5.2**（`claude-fable-5-2`）を名指しする。Gemini エコシステムの既定は **Gemini 4 Hydrogen**、**Gemini 4 Neon**、**Gemini 4 Carbon** へ移った（[最新モデル](https://developers.openai.com/api/docs/guides/latest-model)、[GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra)、[Fable 5.2](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)、[Fast モード](https://platform.claude.com/docs/en/build-with-claude/fast-mode)、[モデルの選び方](https://aistudio.google.com/docs/choosing-a-model)；2026-12-10 確認）。
+- **DeepSeek のピーク時間** — 低コスト推論、最安のツール呼び出し、API 費用を抑える三箇所で、ピークは UTC 01:00–04:00 と 06:00–10:00、月曜から金曜、中国の祝日を除く、と書いた。週末とそれらの祝日は終日オフピークである（[価格](https://api-docs.deepseek.com/quick_start/pricing/)；2026-12-10 確認）。
+- **Qwen4** — 中国語エージェントと中国市場の既定は **Qwen4-Max**（`qwen4-max`）になった。MIT/Apache と許容的ライセンスのセルフホストに **Qwen4-35B-A3B** を加えた（Apache-2.0。カードは 35B に加え 20B の n-gram 埋め込みと 2B MTP を保存する）（[テキスト生成](https://www.alibabacloud.com/help/en/model-studio/text-generation-model/)、[重み](https://huggingface.co/Qwen/Qwen4-35B-A3B)；2026-12-10 確認）。
+- **比較表** — **Gemini 4 Carbon** の API 行を追加した（$4.00 / $20.00、キャッシュ入力 $0.20、無料枠の対象外）。GPT-6.1 Terra の備考は、キャッシュ入力 $0.05 と、272K 超で入力/キャッシュ 2 倍・出力 1.5 倍になった。DeepSeek V4.1-Flash のモダリティは、API・ローカル・中国語の各表でテキストと画像である。ローカルの Qwen4 は動画を加えた。GLM-5.4 は動画とファイルを加えた。GLM-5.3-Flash のコンテキストは 1M である。Veo 3.1 は Gemini API プレビューが 2026-10-22 に終了したと記す。画像行の名称は `gpt-image-2.6-sunburst` / `gpt-image-2.6-flare` である（[Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon)、[OpenAI 価格](https://developers.openai.com/api/docs/pricing)、[DeepSeek 価格](https://api-docs.deepseek.com/quick_start/pricing/)、[Qwen4](https://huggingface.co/Qwen/Qwen4-35B-A3B)、[Z.ai 価格](https://docs.z.ai/guides/overview/pricing)、[GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash)、[Veo](https://ai.google.dev/gemini-api/docs/veo)、[画像生成](https://developers.openai.com/api/docs/guides/image-generation)；2026-12-10 確認）。
+- **非推奨** — `o3` は `gpt-6.2-sol`、`o3-pro` は `reasoning.mode: pro` の `gpt-6.2-sol`、`o4-mini` は `gpt-5.6-terra`。`gpt-5` ファミリーはそれぞれ `gpt-6.2-sol`、`gpt-6.1-terra`、`gpt-6-luna`、`reasoning.mode: pro` の `gpt-6.2-sol`。Sonnet 4.5 は 2026-11-30 に Anthropic 運用基盤で退役し、Amazon Bedrock（`bedrock-runtime`）では非推奨モデルとして残る（[OpenAI 非推奨表](https://developers.openai.com/api/docs/deprecations)、[Anthropic 非推奨](https://platform.claude.com/docs/en/about-claude/model-deprecations)；2026-12-10 確認）。
+
 ### 2026-12-10 (AM) — 朝のリフレッシュ：Google AI Ultra コーディングエージェント試験、FLUX 3.1 Video、Ideogram 4.6 Dev、Magenta RealTime 3、SPECTER3、日中モデル、ローカルランタイム、12/11 ChatGPT 終了予定（en/zh/ja）
 
 カタログは各言語で 1,323 件から 1,354 件に増えました（基盤モデル、マルチモーダル、プロトコル、IDE、ツール、セキュリティ、ローカルランタイム、Web データ、コーディングエージェント、Physical AI、シミュレーション、ベンチマーク、ブラウザエージェント、パーソナルエージェント、エンタープライズプラットフォーム、AI 研究ツール、論文にまたがる +31 件）。あわせて埋め込みモデル比較表、2026 年タイムライン、`README.ja.md` の文法・バッジ整合修正、および 3 言語の変更履歴を更新しました。

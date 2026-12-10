@@ -2111,18 +2111,19 @@ Benchmark results require a named model, harness, dataset version and evaluation
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra) | OpenAI | 1.05M | 128K | $8.00 | $40.00 | Text, image | ❌ | Cached input $0.40; prompts above 272K double input/cache |
 | [GPT-6.2 Sol](https://developers.openai.com/api/docs/models/gpt-6.2-sol) | OpenAI | 1.05M | 128K | $2.00 | $10.00 | Text, image | ❌ | Cached input $0.10 |
-| [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra) | OpenAI | 1.05M | 128K | $1.00 | $5.00 | Text, image | ❌ | Up to 272K input; released 2026-10-26 |
+| [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra) | OpenAI | 1.05M | 128K | $1.00 | $5.00 | Text, image | ❌ | Cached input $0.05; prompts above 272K use 2× input/cache and 1.5× output |
 | [GPT-6 Luna](https://developers.openai.com/api/docs/models/gpt-6-luna) | OpenAI | 1.05M | 128K | $0.10 | $0.50 | Text, image | ❌ | Throughput and cost tier |
 | [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $8.00 | $40.00 | Text, image | ❌ | Always-on adaptive thinking; 30-day retention |
 | [Claude Opus 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $4.00 | $20.00 | Text, image | ❌ | Thinking always on; Fast mode preview |
 | [Claude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $2.00 | $10.00 | Text, image | ❌ | Cache reads $0.10/M |
 | [Claude Haiku 5.5](https://platform.claude.com/docs/en/models/overview) | Anthropic | 1M | 128K | $0.10 | $0.50 | Text, image | ❌ | Prompts ≤100K; $0.50/$2.50 above |
+| [Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) | Google | 1M | 64K sync / 1M long decode | $4.00 | $20.00 | Text, image, audio, video | ❌ | Cached input $0.20; not on the free tier |
 | [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 1M | $3.00 | $15.00 | Text, image, audio, video | ❌ | Cached input $0.15; long decode up to 1M |
 | [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | — | $1.50 | $7.50 | Text, image, audio, video | ❌ | Flat rate across the context window |
 | [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1.05M | 64K | $0.75 | $3.75 | Text, image, audio, video | ❌ | Intro price through 2026-12-31 |
 | [DeepSeek V4-Pro](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $1.32 / $0.66 | $3.96 / $1.98 | Text | ✅ | Peak / off-peak; cache miss |
-| [DeepSeek V4.1-Flash](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $0.30 / $0.15 | $1.20 / $0.60 | Text | ✅ | Peak / off-peak; `deepseek-flash` |
-| [GLM-5.4](https://docs.z.ai/guides/overview/pricing) | Z.ai | 1M | 128K | $1.40 | $4.40 | Text, image | ❌ | Cached input $0.26 |
+| [DeepSeek V4.1-Flash](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $0.30 / $0.15 | $1.20 / $0.60 | Text, image | ✅ | Peak / off-peak; `deepseek-flash` |
+| [GLM-5.4](https://docs.z.ai/guides/overview/pricing) | Z.ai | 1M | 128K | $1.40 | $4.40 | Text, image, video, file | ❌ | Cached input $0.26 |
 | [Amazon Ergo](https://www.aboutamazon.com/amazon-ergo) | Amazon Bedrock | 1M | 128K | $1.00 | $3.00 | Text | ✅ | Cached input $0.03; 400+ tok/s on Trainium3 |
 
 *Sources: [OpenAI pricing](https://developers.openai.com/api/docs/pricing) · [Anthropic pricing](https://platform.claude.com/docs/en/about-claude/pricing) · [Gemini pricing](https://ai.google.dev/gemini-api/docs/pricing) · [DeepSeek pricing](https://api-docs.deepseek.com/quick_start/pricing/) · [Z.ai pricing](https://docs.z.ai/guides/overview/pricing) · [AWS Ergo](https://www.aboutamazon.com/amazon-ergo). For the listed GPT-6 models, prompts above 272K use 2× input/cache and 1.5× output rates. Gemini 3.8 Flash becomes $1.50/$7.50 on 2027-01-01. Recheck linked rates for caching, batch, region and service-tier modifiers.*
@@ -2143,12 +2144,12 @@ Benchmark results require a named model, harness, dataset version and evaluation
 | **Qwen3.8-27B** | 27B | ~13.5 GB | — | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Apache-2.0 | Text, image, video |
 | **Gemma 4 31B** | 31B | ~15.5 GB | — | [google/gemma-4-31B-it](https://huggingface.co/google/gemma-4-31B-it) | Apache-2.0 | Text, image |
 | **Qwen3.6-35B-A3B** | 35B / 3B active | ~17.5 GB | — | [Qwen/Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) | Apache-2.0 | Text, image |
-| **Qwen4-35B-A3B** | 35B / 3B active | ~28.5 GB (57B total) | — | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Apache-2.0 | Text, image |
+| **Qwen4-35B-A3B** | 35B / 3B active | ~28.5 GB (57B total) | — | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Apache-2.0 | Text, image, video |
 | **Llama 3.3 70B** | 70B | ~35 GB | 128K | [meta-llama/Llama-3.3-70B-Instruct](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) | Llama Community | Text |
 | **Mistral Small 4** | 119B / 6B active | ~59.5 GB | 256K | [mistralai/Mistral-Small-4-119B-2603](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603) | Apache-2.0 | Text, image |
 | **Qwen3.8-Flash-Next** | 125B + 51B tables + 4B MTP | ~90 GB | — | [Qwen/Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | Qwen Community 1.0 | Text, image |
 | **Qwen3 235B A22B** | 235B / 22B active | ~117.5 GB | 128K | [Qwen/Qwen3-235B-A22B](https://huggingface.co/Qwen/Qwen3-235B-A22B) | Apache-2.0 | Text |
-| **DeepSeek V4.1-Flash** | 552B backbone / 8B prefill, 16B decode active | ~382 GB | 1M | [deepseek-ai/DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | MIT | Text |
+| **DeepSeek V4.1-Flash** | 552B backbone / 8B prefill, 16B decode active | ~382 GB | 1M | [deepseek-ai/DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | MIT | Text, image |
 | **Amazon Ergo** | 1.1T / 55B active | ~550 GB | 1M | [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | Amazon Ergo Open-Weights License | Text |
 
 Budget additional space for quantization scales, unquantized tensors, runtime buffers and KV cache. MoE active parameters describe compute, not total weight memory. Read custom weight licences separately from inference-code licences.
@@ -2240,7 +2241,7 @@ Voice-agent frameworks such as LiveKit Agents, Pipecat, Vapi and Retell wrap the
 | --- | --- | --- | --- | --- | --- |
 | [Nano Banana 3](https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3) | Hosted | 1K–8K generation, transparency, layer split | $0.0336 / 1K; $0.3402 / 8K | Provider terms | ✅ current |
 | [Nano Banana Pro](https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-image) | Hosted | Image generation / editing | — | Provider terms | ✅ current |
-| [gpt-image-2.6](https://developers.openai.com/api/docs/guides/image-generation) | Hosted | Generation and editing | — | Provider terms | ✅ current; `gpt-image-2` deprecated |
+| [gpt-image-2.6-sunburst / gpt-image-2.6-flare](https://developers.openai.com/api/docs/guides/image-generation) | Hosted | Generation and editing | — | Provider terms | ✅ current; `gpt-image-2` deprecated |
 | [Seedream 5.0 Pro](https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro) | Hosted | Layouts and design | — | Provider terms | ✅ current |
 | [FLUX 3.1 Image](https://bfl.ai/blog/flux-3) | API / open weights | Generation and reference editing | $0.015–$0.030 / MP | Pro / Dev / Klein differ | ✅ current |
 | [Midjourney V8.1](https://updates.midjourney.com/alpha-changelog-9-2-26/) | Web | Generation and editing | Subscription | Provider terms | ⚠️ V8.2 Edit is alpha |
@@ -2258,7 +2259,7 @@ Voice-agent frameworks such as LiveKit Agents, Pipecat, Vapi and Retell wrap the
 | Model | Workflow | Deployment | Native audio | Max clip | License / status |
 | --- | --- | --- | --- | --- | --- |
 | [Gemini Omni 1.2 Flash](https://aistudio.google.com/docs/omni) | Generation + editing | Hosted | ✅ | 15s | ✅ default since 2026-12-03 |
-| [Veo 3.1](https://ai.google.dev/gemini-api/docs/veo) | Video with audio | Hosted | ✅ | 4 / 6 / 8s | ⚠️ preview; extension limits differ |
+| [Veo 3.1](https://ai.google.dev/gemini-api/docs/veo) | Video with audio | Hosted | ✅ | 4 / 6 / 8s | Gemini API preview shut down 2026-10-22; GA remains on Gemini Enterprise Agent Platform; Gemini API replacement gemini-omni-1.2-flash |
 | [Runway Gen-4.5](https://docs.dev.runwayml.com/guides/models/) | Text / image-to-video | Hosted | ⚠️ | — | ✅ `gen4.5` |
 | [Runway Aleph 2.0](https://docs.dev.runwayml.com/guides/models/) | Video editing | Hosted | ⚠️ | — | ✅ `aleph2` |
 | [Kling VIDEO 3.0](https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be/) | Generation with audio | Hosted | ✅ | — | ✅ consult mode limits |
@@ -2578,11 +2579,11 @@ Grants of desktop control should be scoped per task; a screenshot-and-click loop
 | [Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | Alibaba | Multimodal | — | ✅ | Qwen Community 1.0 | ✅ |
 | [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Alibaba | Multimodal | — | ✅ | Apache-2.0 | ✅ |
 | [DeepSeek V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) | DeepSeek | Text reasoning / coding | 1M | ✅ | MIT | ✅ |
-| [DeepSeek V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | DeepSeek | Text reasoning / coding | 1M | ✅ | MIT | ✅ |
+| [DeepSeek V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | DeepSeek | Text, image / coding | 1M | ✅ | MIT | ✅ |
 | [Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) | Moonshot AI | Multimodal | — | ✅ | Kimi K3 License | ✅ |
 | [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) | Moonshot AI | Multimodal / coding | — | ✅ | Kimi K3.1 Pro License | ✅ |
 | [GLM-5.4](https://docs.z.ai/guides/llm/glm-5.4) | Z.ai | Multimodal / coding | 1M | ❌ | Provider terms | ✅ |
-| [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) | Z.ai | Multimodal | $0.15 / $0.50 | ✅ | MIT | ✅ |
+| [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) | Z.ai | Multimodal | 1M | ✅ | MIT | ✅ |
 | [MiniMax M4](https://www.minimax.io/blog/m4) | MiniMax | Multimodal / coding | — | ⚠️ launch | Provider terms | ✅ |
 | [Hunyuan Hy3](https://huggingface.co/tencent/Hy3) | Tencent | Reasoning / tool use | — | ✅ | Apache-2.0 | ✅ |
 | [Tencent Hy4](https://huggingface.co/tencent/Hy4) | Tencent | Multimodal / reasoning | 1M | ✅ | Tencent Hy License | ✅ |
@@ -3225,23 +3226,23 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 *Usage context ([OpenRouter State of AI 2026](https://openrouter.ai/state-of-ai/2026), OpenRouter traffic through 2026-11-30, not the whole market): agentic API keys sent 79% of November tokens (up from 19% in Dec 2025), open weights reached 78% of tokens while closed models took nearly three-quarters of spend, blended paid token price fell 84% primarily via caching, and coding-model token leadership rotated weekly.*
 
 **I need a model for complex multi-step reasoning**
-→ Compare **GPT-6 Astra** and **Claude Fable 5.1** on your tasks; **Claude Opus 5.5**, **GPT-6.1 Sol** and **Gemini 3.8 Flash** are the other current tradeoffs (checked 2026-12).
-- **GPT-6 Astra** — Pick if: the task is demanding reasoning, coding or computer use and the account can actually call it. Watch out: organizational access is still limited; verify the account separately from the model card ([model](https://developers.openai.com/api/docs/models/gpt-6-astra)).
-- **Claude Fable 5.1** — Pick if: you want the generally available Fable-class model. Watch out: Mythos 5.1 is the same model with different safeguards and is not the general endpoint ([post](https://www.anthropic.com/claude-fable-and-mythos-5-1)).
-- **Claude Opus 5.5** — Pick if: you want the current Opus-class default with a 1M context. Watch out: thinking cannot be turned off, and Fast mode is a research preview ([model](https://www.anthropic.com/claude-opus-5-5)).
-- **GPT-6.1 Sol** — Pick if: you want a balanced agentic model on the OpenAI API without Astra's access limits. Watch out: read the current token price on the announcement before you budget a workload ([post](https://openai.com/index/introducing-gpt-6-1-sol/)).
-- **Gemini 3.8 Flash** — Pick if: you need stable function calling and long multimodal input at Flash latency. Watch out: confirm whether introductory pricing is still the price you will be billed ([model](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)).
+→ Compare **GPT-6.2 Astra** and **Claude Fable 5.2** on your tasks; **Claude Opus 5.5**, **GPT-6.2 Sol** and **Gemini 4 Carbon** are the other current tradeoffs (checked 2026-12).
+- **GPT-6.2 Astra** — Pick if: the task is the hardest reasoning, coding or computer use. Watch out: this is the current most capable GPT-6.2 model; GPT-6 Astra is still sold at a higher token price ([model](https://developers.openai.com/api/docs/models/gpt-6.2-astra)).
+- **Claude Fable 5.2** — Pick if: you want the generally available Fable model, `claude-fable-5-2`. Watch out: Mythos 5.2 has the same capabilities through Anthropic verification programs only, thinking stays on, and forced tool choice returns HTTP 400 ([model](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)).
+- **Claude Opus 5.5** — Pick if: you want the current Opus-class default with a 1M context. Watch out: thinking cannot be turned off. Fast mode on this model is generally available with `speed: "fast"`; the research preview is the previous Claude Opus 5 ([docs](https://platform.claude.com/docs/en/build-with-claude/fast-mode)).
+- **GPT-6.2 Sol** — Pick if: you want OpenAI's current balanced model for complex work at a lower price than Astra. Watch out: GPT-6.1 Sol is still sold and is not this default; read the current token price before you budget ([guide](https://developers.openai.com/api/docs/guides/latest-model)).
+- **Gemini 4 Carbon** — Pick if: the job is long-horizon reasoning or deep verification on the Gemini API. Watch out: Neon and Carbon are paid-tier models. Hydrogen is the everyday tier, and Gemini 3.8 Flash remains a cheaper stable endpoint through its introductory window ([guide](https://aistudio.google.com/docs/choosing-a-model)).
 
 **I need inexpensive high-volume inference**
-→ Measure **GPT-6 Luna**, **Gemini 3.8 Flash** and **DeepSeek V4.1-Flash** on your output length and cache-hit rate. DeepSeek's peak hours, not off-peak, are 01:00–04:00 and 06:00–10:00 UTC (checked 2026-12).
+→ Measure **GPT-6 Luna**, **Gemini 3.8 Flash** and **DeepSeek V4.1-Flash** on your output length and cache-hit rate. DeepSeek's peak hours are 01:00–04:00 and 06:00–10:00 UTC, Monday through Friday, excluding Chinese public holidays. Weekends and those holidays are off-peak (checked 2026-12).
 - **GPT-6 Luna** — Pick if: the workload is high volume and a low posted token price matters more than the last point of quality. Watch out: the price on the model page is not your cost per successful task after retries ([model](https://developers.openai.com/api/docs/models/gpt-6-luna)).
 - **DeepSeek V4.1-Flash** — Pick if: you can route `deepseek-flash` and you have checked today's peak and off-peak card. Watch out: retired V4-Flash names are routed here; do not budget the old card ([pricing](https://api-docs.deepseek.com/quick_start/pricing/)).
 - **Gemini 3.8 Flash** — Pick if: Flash latency and function calling are enough and you will recheck the price after the intro window. Watch out: do not copy a promotional rate into a contract without the pricing page ([model](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)).
 - **OpenRouter** — Pick if: you want one key while you measure which cheap model actually finishes the task. Watch out: the router does not make a failed retry free ([site](https://openrouter.ai/)).
 
 **I need Chinese-language agents**
-→ Shortlist **Qwen3.8**, **Kimi K3**, **DeepSeek V4**, **GLM-5.3-Flash** and **ERNIE 5.1**, then test your terminology and tool schema (checked 2026-12).
-- **Qwen3.8** — Pick if: you want the current Qwen generation through Alibaba Cloud Model Studio or its open weights where published. Watch out: hosted access, downloadable weights and the licence are three different facts ([docs](https://www.alibabacloud.com/help/en/model-studio/)).
+→ Shortlist **Qwen4-Max**, **Kimi K3**, **DeepSeek V4**, **GLM-5.3-Flash** and **ERNIE 5.1**, then test your terminology and tool schema (checked 2026-12).
+- **Qwen4-Max** — Pick if: you want Alibaba's current best-performance Qwen model, `qwen4-max`. Watch out: Qwen3.8 weights remain available and are not this flagship. Hosted access, downloadable weights and the licence are three different facts. Use Qwen4-35B-A3B when the requirement is Apache-2.0 weights ([docs](https://www.alibabacloud.com/help/en/model-studio/text-generation-model/)).
 - **Kimi K3** — Pick if: you need a long-context Moonshot model and can accept the custom licence. Watch out: Kimi K3 is not MIT or Apache-2.0 ([weights](https://huggingface.co/moonshotai/Kimi-K3)).
 - **DeepSeek V4** — Pick if: the agent should call the current DeepSeek API and you will test Chinese tool traces yourself. Watch out: Pro and Flash checkpoints differ; confirm the id on the pricing page ([pricing](https://api-docs.deepseek.com/quick_start/pricing/)).
 - **GLM-5.3-Flash** — Pick if: you want MIT-licensed multimodal weights rather than the custom-licensed GLM-5.3. Watch out: Flash and the non-Flash checkpoint do not share a licence ([weights](https://huggingface.co/zai-org/GLM-5.3-Flash)).
@@ -3262,10 +3263,10 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 - **DeepSeek V4.1-Flash** — Pick if: the cluster can hold a hundreds-of-billions backbone, not a laptop. Watch out: the weights table is hundreds of gigabytes; active parameters do not shrink the download ([weights](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)).
 
 **I need a coding model**
-→ Baseline **Claude Sonnet 5.5** or **GPT-6.1 Sol**, then spend **GPT-6 Astra** or **Claude Fable 5.1** only on the harder tasks (checked 2026-12).
+→ Baseline **Claude Sonnet 5.5** or **GPT-6.2 Sol**, then spend **GPT-6.2 Astra** or **Claude Fable 5.2** only on the harder tasks (checked 2026-12).
 - **Claude Sonnet 5.5** — Pick if: you want the current Sonnet-class coding default. Watch out: forced tool choice returns HTTP 400, so test any agent that requires a tool ([model](https://www.anthropic.com/claude-sonnet-5-5)).
-- **GPT-6.1 Sol** — Pick if: coding runs through the OpenAI API or Codex on a paid plan. Watch out: vendor benchmark comparisons are not your repository's pass rate ([post](https://openai.com/index/introducing-gpt-6-1-sol/)).
-- **GPT-6 Astra** — Pick if: the hard tasks justify the access check and the higher tier. Watch out: confirm the account can call it ([model](https://developers.openai.com/api/docs/models/gpt-6-astra)).
+- **GPT-6.2 Sol** — Pick if: coding runs through the OpenAI API or Codex on a paid plan and you want the current balanced tier. Watch out: GPT-6.1 Sol is still sold; vendor benchmark comparisons are not your repository's pass rate ([guide](https://developers.openai.com/api/docs/guides/latest-model)).
+- **GPT-6.2 Astra** — Pick if: the hard tasks justify the higher tier. Watch out: GPT-6 Astra remains available at a higher token price ([model](https://developers.openai.com/api/docs/models/gpt-6.2-astra)).
 - **Muse Spark 1.3** — Pick if: you are already on the Meta Model API or Muse Code. Watch out: open weights of Spark were still described as on the roadmap, not as a local download ([post](https://research.meta.ai/blog/introducing-muse-spark-1-3)).
 - **Qwen3.8-27B** — Pick if: the coder must run on hardware you control. Watch out: Apache-2.0 covers these weights, not every other Qwen checkpoint ([weights](https://huggingface.co/Qwen/Qwen3.8-27B)).
 
@@ -3310,8 +3311,9 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 - **LTX-2.5** — Pick if: multishot video and audio must run on hardware you operate. Watch out: the licence is model-specific and commercial ([weights](https://huggingface.co/Lightricks/LTX-2.5)).
 
 **I need MIT or Apache-2.0 model weights**
-→ Prefer **Qwen3.8-27B**, **Gemma 4**, **Mistral Small 4**, **DeepSeek V4.1-Flash**, **GLM-5.3-Flash** and **Inkling** only where that checkpoint's own licence says so (checked 2026-12).
+→ Prefer **Qwen3.8-27B**, **Qwen4-35B-A3B**, **Gemma 4**, **Mistral Small 4**, **DeepSeek V4.1-Flash**, **GLM-5.3-Flash** and **Inkling** only where that checkpoint's own licence says so (checked 2026-12).
 - **Qwen3.8-27B** — Pick if: you need a 27B Apache-2.0 multimodal checkpoint. Watch out: do not copy this licence onto other Qwen names ([weights](https://huggingface.co/Qwen/Qwen3.8-27B)).
+- **Qwen4-35B-A3B** — Pick if: you want the December 2026 Apache-2.0 Qwen mixture-of-experts weights. Watch out: about 3B active is not the memory bill. The card also stores 20B n-gram embeddings and 2B MTP on top of the 35B ([weights](https://huggingface.co/Qwen/Qwen4-35B-A3B)).
 - **Gemma 4** — Pick if: the weights should be Google's Apache-2.0 Gemma family. Watch out: this is Gemma, not an open Gemini 4 ([weights](https://huggingface.co/google/gemma-4-31B-it)).
 - **Mistral Small 4** — Pick if: a 119B sparse model under Apache-2.0 fits the cluster. Watch out: confirm the file you downloaded is the Apache-2.0 checkpoint named on the card ([weights](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)).
 - **DeepSeek V4.1-Flash** — Pick if: you want the MIT text-and-image checkpoint published as DeepSeek-V4.1-Flash. Watch out: a retired V4-Flash API name is a route, not a second licence ([weights](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)).
@@ -3336,7 +3338,7 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 → Price the successful task, not the input token. Measure **GPT-6 Luna**, **Gemini 3.8 Flash** and **DeepSeek V4.1-Flash** with your real tool trace (checked 2026-12).
 - **GPT-6 Luna** — Pick if: the tool loop is simple and the posted Luna price is the budget. Watch out: retries and tool outputs can cost more than the input price suggests ([model](https://developers.openai.com/api/docs/models/gpt-6-luna)).
 - **Gemini 3.8 Flash** — Pick if: you need documented function calling at Flash latency. Watch out: recheck the price card before you call it the cheapest ([model](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)).
-- **DeepSeek V4.1-Flash** — Pick if: you can operate inside the published peak and off-peak card. Watch out: peak hours are 01:00–04:00 and 06:00–10:00 UTC, and a cache miss is a different price ([pricing](https://api-docs.deepseek.com/quick_start/pricing/)).
+- **DeepSeek V4.1-Flash** — Pick if: you can operate inside the published peak and off-peak card. Watch out: peak hours are 01:00–04:00 and 06:00–10:00 UTC, Monday through Friday, excluding Chinese public holidays. Weekends and those holidays are off-peak, and a cache miss is a different price ([pricing](https://api-docs.deepseek.com/quick_start/pricing/)).
 - **Bifrost** — Pick if: the cheapest model changes by task and you want the switch outside the prompt. Watch out: routing to a cheaper model that fails the tool schema is not a saving ([repo](https://github.com/maximhq/bifrost)).
 
 **I need a strong Japanese-language model**
@@ -3373,7 +3375,7 @@ Validate deployment assumptions with the selected components and workload.
 - **Bifrost** — Pick if: the cap should live in a gateway you run. Watch out: a direct key bypasses the cap ([repo](https://github.com/maximhq/bifrost)).
 - **Amazon Bedrock Gateway** — Pick if: the account is AWS and the stop must happen before the model. Watch out: this is the December 1, 2026 AWS feature, not a library ([news](https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs)).
 - **Helicone** — Pick if: you need to see which call actually cost the money. Watch out: a log does not refuse the next call ([repo](https://github.com/Helicone/helicone)).
-- **DeepSeek V4.1-Flash** — Pick if: a published peak and off-peak card is acceptable. Watch out: peak is 01:00–04:00 and 06:00–10:00 UTC ([pricing](https://api-docs.deepseek.com/quick_start/pricing/)).
+- **DeepSeek V4.1-Flash** — Pick if: a published peak and off-peak card is acceptable. Watch out: peak is 01:00–04:00 and 06:00–10:00 UTC, Monday through Friday, excluding Chinese public holidays. Weekends and those holidays are off-peak ([pricing](https://api-docs.deepseek.com/quick_start/pricing/)).
 
 **I want to scale to enterprise workloads**
 → Pick a runtime with quotas and a durable log: **Amazon Bedrock AgentCore** on AWS, or **LangGraph** beside your own queue (checked 2026-12).
@@ -3493,30 +3495,30 @@ Measure the complete agent workflow and document evaluator limitations.
 Stay inside one provider only when its admin, region and eval tools are the ones you will actually operate.
 
 **I want to build within the OpenAI ecosystem**
-→ Use the **OpenAI Agents SDK** with **GPT-6.1 Sol** for balanced work, **GPT-6 Luna** for volume, and **GPT-6 Astra** only where access and the task justify it (checked 2026-12).
+→ Use the **OpenAI Agents SDK** with **GPT-6.2 Sol** for balanced work, **GPT-6 Luna** for volume, and **GPT-6.2 Astra** for the hardest tasks (checked 2026-12).
 - **OpenAI Agents SDK** — Pick if: handoffs and guardrails should be the OpenAI Python or TypeScript SDK. Watch out: the stable release and the v1 alpha do not share defaults ([repo](https://github.com/openai/openai-agents-python)).
-- **GPT-6.1 Sol** — Pick if: the default model should be the balanced September 29, 2026 tier. Watch out: price the current card, not a comparison slogan ([post](https://openai.com/index/introducing-gpt-6-1-sol/)).
+- **GPT-6.2 Sol** — Pick if: the default model should be OpenAI's current balanced tier. Watch out: GPT-6.1 Sol, the September 29, 2026 tier, is still sold and is not this default. Price the current card, not a comparison slogan ([guide](https://developers.openai.com/api/docs/guides/latest-model)).
 - **GPT-6 Luna** — Pick if: a large share of turns can be the cheaper tier. Watch out: cheap turns that fail and retry are not cheap ([model](https://developers.openai.com/api/docs/models/gpt-6-luna)).
 - **E2B** — Pick if: tool code should run in a sandbox rather than on the API host. Watch out: minutes and egress are a separate bill ([repo](https://github.com/e2b-dev/E2B)).
 
 **I want to build within the Anthropic Claude ecosystem**
-→ Use **Claude Code** or the Claude API with **Claude Sonnet 5.5**, **Claude Opus 5.5** or **Claude Fable 5.1**, and trace with **Langfuse** (checked 2026-12).
+→ Use **Claude Code** or the Claude API with **Claude Sonnet 5.5**, **Claude Opus 5.5** or **Claude Fable 5.2**, and trace with **Langfuse** (checked 2026-12).
 - **Claude Code** — Pick if: the work is a repository and the developer lives in the terminal or an IDE. Watch out: it is not a permission boundary by itself ([docs](https://code.claude.com/docs/en/overview)).
 - **Claude Sonnet 5.5** — Pick if: most turns should be the current Sonnet-class model. Watch out: forced tool choice returns HTTP 400 ([model](https://www.anthropic.com/claude-sonnet-5-5)).
 - **Claude Opus 5.5** — Pick if: harder turns need the current Opus-class model. Watch out: thinking stays on ([model](https://www.anthropic.com/claude-opus-5-5)).
-- **Claude Fable 5.1** — Pick if: the top of the ladder should be the generally available Fable model. Watch out: Mythos is not that general endpoint ([post](https://www.anthropic.com/claude-fable-and-mythos-5-1)).
+- **Claude Fable 5.2** — Pick if: the top of the ladder should be the generally available Fable model, `claude-fable-5-2`. Watch out: Mythos 5.2 is the same capability with verification-program access, thinking stays on, and forced tool choice returns HTTP 400 ([model](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)).
 - **Langfuse** — Pick if: Claude traces should be exportable to storage you run. Watch out: Anthropic's own console is not this database ([repo](https://github.com/langfuse/langfuse)).
 
 **I want to build within the Google Gemini ecosystem**
-→ Use **Google Agent Development Kit** with **Gemini 3.8 Flash** or **Gemini 3.1 Pro Preview**, and check the endpoint's region and preview label (checked 2026-12).
+→ Use **Google Agent Development Kit** with **Gemini 4 Hydrogen** for everyday agent work, or **Gemini 4 Neon** or **Gemini 4 Carbon** for harder reasoning, and check the paid tier for Neon and Carbon (checked 2026-12).
 - **Google Agent Development Kit** — Pick if: the agent code should be the Python ADK. Watch out: 2.x and the 1.x maintenance line differ ([repo](https://github.com/google/adk-python)).
-- **Gemini 3.8 Flash** — Pick if: the default should be the stable Flash model with function calling. Watch out: confirm the price you will actually be billed ([model](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)).
-- **Gemini 3.1 Pro Preview** — Pick if: a preview Pro endpoint is acceptable for the harder calls. Watch out: preview status and the price card can change ([pricing](https://ai.google.dev/gemini-api/docs/pricing)).
+- **Gemini 4 Hydrogen** — Pick if: the default should be the fast everyday coding and agent model. Watch out: Gemini 3.8 Flash is still a stable endpoint, and its introductory price runs through 2026-12-31 ([guide](https://aistudio.google.com/docs/choosing-a-model)).
+- **Gemini 4 Neon** — Pick if: harder calls need the current upgrade from Gemini 3.1 Pro Preview. Watch out: Carbon is the alternative for the hardest problems, and both are paid-tier models ([guide](https://aistudio.google.com/docs/choosing-a-model)).
 - **Gemini Notebook** — Pick if: research notes over a fixed set of files belong in the notebook. Watch out: a notebook is not the production agent runtime ([product](https://notebooklm.google.com/)).
 
 **I want to build for the Chinese market**
-→ Compare **Qwen3.8**, **DeepSeek V4**, **ERNIE 5.1**, **Kimi K3** and **Coze Studio** on the endpoints your users can actually reach (checked 2026-12).
-- **Qwen3.8** — Pick if: the product should sit on the current Qwen generation. Watch out: a model name does not choose the data region ([docs](https://www.alibabacloud.com/help/en/model-studio/)).
+→ Compare **Qwen4-Max**, **DeepSeek V4**, **ERNIE 5.1**, **Kimi K3** and **Coze Studio** on the endpoints your users can actually reach (checked 2026-12).
+- **Qwen4-Max** — Pick if: the product should sit on Alibaba's current best-performance Qwen model, `qwen4-max`. Watch out: a model name does not choose the data region, and Qwen3.8 weights remain available ([docs](https://www.alibabacloud.com/help/en/model-studio/text-generation-model/)).
 - **DeepSeek V4** — Pick if: you will call the current DeepSeek API and test Chinese tool use. Watch out: confirm the checkpoint id ([pricing](https://api-docs.deepseek.com/quick_start/pricing/)).
 - **Coze Studio** — Pick if: the builder should be the Apache-2.0 repository your team can run. Watch out: Coze.cn is a separate mainland product ([repo](https://github.com/coze-dev/coze-studio)).
 - **Dify** — Pick if: operators in the market already know this visual builder. Watch out: do not treat the licence as plain MIT ([repo](https://github.com/langgenius/dify)).
@@ -3530,8 +3532,9 @@ Stay inside one provider only when its admin, region and eval tools are the ones
 - **Qdrant** — Pick if: the vector store must have a client your Node service can call. Watch out: the client does not pin the server's licence ([repo](https://github.com/qdrant/qdrant)).
 
 **I want a self-hosted stack with permissive model weights**
-→ Serve **Qwen3.8-27B** or **Gemma 4** with **Ollama** or **llama.cpp**, and add **LangGraph** plus **Qdrant** only after you have read each licence (checked 2026-12).
+→ Serve **Qwen3.8-27B**, **Qwen4-35B-A3B** or **Gemma 4** with **Ollama** or **llama.cpp**, and add **LangGraph** plus **Qdrant** only after you have read each licence (checked 2026-12).
 - **Qwen3.8-27B** — Pick if: the weights should be the Apache-2.0 27B. Watch out: other Qwen names are not this licence ([weights](https://huggingface.co/Qwen/Qwen3.8-27B)).
+- **Qwen4-35B-A3B** — Pick if: you want the December 2026 Apache-2.0 Qwen mixture-of-experts weights on hardware you control. Watch out: about 3B active is not the memory bill. The card also stores 20B n-gram embeddings and 2B MTP on top of the 35B ([weights](https://huggingface.co/Qwen/Qwen4-35B-A3B)).
 - **Gemma 4** — Pick if: you want Google's Apache-2.0 multimodal family. Watch out: size it to the GPU ([weights](https://huggingface.co/google/gemma-4-31B-it)).
 - **LangGraph** — Pick if: orchestration should be an MIT library you run. Watch out: hosted checkpointers are optional and not local ([repo](https://github.com/langchain-ai/langgraph)).
 - **Qdrant** — Pick if: the index binary is one you operate. Watch out: the cloud service is a separate offer ([repo](https://github.com/qdrant/qdrant)).
@@ -3603,9 +3606,9 @@ Stay inside one provider only when its admin, region and eval tools are the ones
 | One leaderboard score | Choosing a coding agent | Multiple benchmarks plus **your own repository eval** | Harnesses, task distributions and test quality differ; [OpenRouter's 2026 report](https://openrouter.ai/state-of-ai/2026) (through 2026-11-30) also shows benchmark rank diverging sharply from real token share |
 | Unpatched browser-enabled agent harnesses (e.g. Pydantic AI ≤2.79.0) | Opening untrusted or attacker-influenced pages | **Pydantic AI `v2.80.0+`** plus network-level egress isolation | High-severity [CVE-2026-148141](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) allowed `PlaywrightBrowser`/`CDPBrowser` egress bypasses to loopback/private networks via redirects, workers or speculation rules; network isolation remains necessary |
 | SSD-KV-cache headline savings (e.g. MFlashKV "99.4% cheaper") | Sizing total inference cost or general local deployment | **Measure end-to-end on your target hardware and serving stack** | 99.4% compares per-GB NVMe SSD vs HBM storage-media cost only; weights, active compute and hot caches still require HBM, with enterprise NIC/SSD hardware coupling ([MFlashKV](https://github.com/MiniMax-AI/MFlashKV)) |
-| OpenAI `gpt-5` / `gpt-5-mini` / `gpt-5-nano` / `gpt-5-pro` | New API builds after 2026-12-11 | `gpt-6.2-sol` / `gpt-6.1-terra` / `gpt-6-luna` | These model IDs shut down on the API on 2026-12-11, and OpenAI's deprecations table names the replacements ([deprecations](https://developers.openai.com/api/docs/deprecations)) |
-| `o3` / `o3-pro` / `o4-mini` | Reasoning calls after their shutdown dates | `gpt-6.2-sol` with `reasoning.mode: pro` | `o4-mini` ended on 2026-10-23 and `o3`/`o3-pro` end on 2026-12-11 ([deprecations](https://developers.openai.com/api/docs/deprecations)) |
-| `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | New Claude integrations | **Claude Sonnet 5.5** (`claude-sonnet-5-5`) | The model retired on Anthropic-operated platforms on 2026-11-30 and calls now return an error ([retirement notice](https://claude.com/changelog/claude-sonnet-4-5-retired)) |
+| OpenAI `gpt-5` / `gpt-5-mini` / `gpt-5-nano` / `gpt-5-pro` | New API builds after 2026-12-11 | `gpt-6.2-sol` for `gpt-5`; `gpt-6.1-terra` for `gpt-5-mini`; `gpt-6-luna` for `gpt-5-nano`; `gpt-6.2-sol` with `reasoning.mode: pro` for `gpt-5-pro` | These model IDs shut down on the API on 2026-12-11, and OpenAI's deprecations table names the replacements ([deprecations](https://developers.openai.com/api/docs/deprecations)) |
+| `o3` / `o3-pro` / `o4-mini` | Reasoning calls after their shutdown dates | `gpt-6.2-sol` for `o3`; `gpt-6.2-sol` with `reasoning.mode: pro` for `o3-pro`; `gpt-5.6-terra` for `o4-mini` | `o4-mini` ended on 2026-10-23 and `o3`/`o3-pro` end on 2026-12-11 ([deprecations](https://developers.openai.com/api/docs/deprecations)) |
+| `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | New Claude integrations | **Claude Sonnet 5.5** (`claude-sonnet-5-5`) | The model retired on Anthropic-operated platforms on 2026-11-30, where requests fail. It remains a deprecated model on Amazon Bedrock (`bedrock-runtime`) ([deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations)) |
 | `gemini-4-argon` | New Gemini API builds | **Gemini 4 Carbon** (`gemini-4-carbon`) or **Gemini 4 Neon** | Argon is deprecated; from 2026-12-15 it leaves Google AI Studio and requests route to Carbon at Carbon's rates ([deprecations](https://aistudio.google.com/docs/deprecations)) |
 | Gemini 3.8 Flash in GitHub Copilot | Copilot Chat, edits or agent mode after 2026-12-14 | **Gemini 4 Hydrogen** | GitHub retires Gemini 3.8 Flash across all Copilot surfaces on 2026-12-14 and suggests Hydrogen ([changelog](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)) |
 | Sora API | New video-generation features | A supported video API such as **Kling 3.0** or **Veo 3.1** | The Sora web and app experiences ended 2026-04-26 and the Sora API shut down 2026-09-24 ([OpenAI notice](https://help.openai.com/en/articles/20001152-what-you-need-to-know-about-the-sora-app-discontinuation)) |

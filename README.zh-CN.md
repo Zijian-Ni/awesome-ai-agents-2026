@@ -2109,18 +2109,19 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra) | OpenAI | 1.05M | 128K | $8.00 | $40.00 | 文本、图像 | ❌ | 缓存输入 $0.40；超过 272K 的提示词输入/缓存翻倍 |
 | [GPT-6.2 Sol](https://developers.openai.com/api/docs/models/gpt-6.2-sol) | OpenAI | 1.05M | 128K | $2.00 | $10.00 | 文本、图像 | ❌ | 缓存输入 $0.10 |
-| [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra) | OpenAI | 1.05M | 128K | $1.00 | $5.00 | 文本、图像 | ❌ | 输入上限 272K；2026-10-26 发布 |
+| [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra) | OpenAI | 1.05M | 128K | $1.00 | $5.00 | 文本、图像 | ❌ | 缓存输入 $0.05；超过 272K 的提示词按 2 倍输入/缓存与 1.5 倍输出计费 |
 | [GPT-6 Luna](https://developers.openai.com/api/docs/models/gpt-6-luna) | OpenAI | 1.05M | 128K | $0.10 | $0.50 | 文本、图像 | ❌ | 吞吐与成本档 |
 | [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $8.00 | $40.00 | 文本、图像 | ❌ | 常开自适应思考；30 天数据保留 |
 | [Claude Opus 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $4.00 | $20.00 | 文本、图像 | ❌ | 思考常开；Fast 模式为预览 |
 | [Claude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $2.00 | $10.00 | 文本、图像 | ❌ | 缓存读取 $0.10/M |
 | [Claude Haiku 5.5](https://platform.claude.com/docs/en/models/overview) | Anthropic | 1M | 128K | $0.10 | $0.50 | 文本、图像 | ❌ | 提示词 ≤100K；超出为 $0.50/$2.50 |
+| [Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) | Google | 1M | 64K sync / 1M long decode | $4.00 | $20.00 | 文本、图像、音频、视频 | ❌ | 缓存输入 $0.20；不在免费档 |
 | [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 1M | $3.00 | $15.00 | 文本、图像、音频、视频 | ❌ | 缓存输入 $0.15；最长解码 1M |
 | [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | — | $1.50 | $7.50 | 文本、图像、音频、视频 | ❌ | 全上下文统一费率 |
 | [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1.05M | 64K | $0.75 | $3.75 | 文本、图像、音频、视频 | ❌ | 优惠价至 2026-12-31 |
 | [DeepSeek V4-Pro](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $1.32 / $0.66 | $3.96 / $1.98 | 文本 | ✅ | 高峰 / 低谷；缓存未命中 |
-| [DeepSeek V4.1-Flash](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $0.30 / $0.15 | $1.20 / $0.60 | 文本 | ✅ | 高峰 / 低谷；`deepseek-flash` |
-| [GLM-5.4](https://docs.z.ai/guides/overview/pricing) | Z.ai | 1M | 128K | $1.40 | $4.40 | 文本、图像 | ❌ | 缓存输入 $0.26 |
+| [DeepSeek V4.1-Flash](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $0.30 / $0.15 | $1.20 / $0.60 | 文本、图像 | ✅ | 高峰 / 低谷；`deepseek-flash` |
+| [GLM-5.4](https://docs.z.ai/guides/overview/pricing) | Z.ai | 1M | 128K | $1.40 | $4.40 | 文本、图像、视频、文件 | ❌ | 缓存输入 $0.26 |
 | [Amazon Ergo](https://www.aboutamazon.com/amazon-ergo) | Amazon Bedrock | 1M | 128K | $1.00 | $3.00 | 文本 | ✅ | 缓存输入 $0.03；Trainium3 上 400+ tok/s |
 
 *来源：[OpenAI 定价](https://developers.openai.com/api/docs/pricing) · [Anthropic 定价](https://platform.claude.com/docs/en/about-claude/pricing) · [Gemini 定价](https://ai.google.dev/gemini-api/docs/pricing) · [DeepSeek 定价](https://api-docs.deepseek.com/quick_start/pricing/) · [Z.ai 定价](https://docs.z.ai/guides/overview/pricing) · [AWS Ergo](https://www.aboutamazon.com/amazon-ergo)。表中 GPT-6 模型在 272K 以上按 2 倍输入/缓存与 1.5 倍输出计费。Gemini 3.8 Flash 将于 2027-01-01 调整为 $1.50/$7.50。缓存、批量、区域与服务档位差异请重新核对链接费率。*
@@ -2141,12 +2142,12 @@
 | **Qwen3.8-27B** | 27B | 约 13.5 GB | — | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Apache-2.0 | 文本、图像、视频 |
 | **Gemma 4 31B** | 31B | 约 15.5 GB | — | [google/gemma-4-31B-it](https://huggingface.co/google/gemma-4-31B-it) | Apache-2.0 | 文本、图像 |
 | **Qwen3.6-35B-A3B** | 35B / 激活 3B | 约 17.5 GB | — | [Qwen/Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) | Apache-2.0 | 文本、图像 |
-| **Qwen4-35B-A3B** | 35B / 激活 3B | 约 28.5 GB（共 57B） | — | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Apache-2.0 | 文本、图像 |
+| **Qwen4-35B-A3B** | 35B / 激活 3B | 约 28.5 GB（共 57B） | — | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Apache-2.0 | 文本、图像、视频 |
 | **Llama 3.3 70B** | 70B | 约 35 GB | 128K | [meta-llama/Llama-3.3-70B-Instruct](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) | Llama Community | 文本 |
 | **Mistral Small 4** | 119B / 激活 6B | 约 59.5 GB | 256K | [mistralai/Mistral-Small-4-119B-2603](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603) | Apache-2.0 | 文本、图像 |
 | **Qwen3.8-Flash-Next** | 125B + 51B 表 + 4B MTP | 约 90 GB | — | [Qwen/Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | Qwen Community 1.0 | 文本、图像 |
 | **Qwen3 235B A22B** | 235B / 激活 22B | 约 117.5 GB | 128K | [Qwen/Qwen3-235B-A22B](https://huggingface.co/Qwen/Qwen3-235B-A22B) | Apache-2.0 | 文本 |
-| **DeepSeek V4.1-Flash** | 552B 主干 / 预填充 8B、解码 16B 激活 | 约 382 GB | 1M | [deepseek-ai/DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | MIT | 文本 |
+| **DeepSeek V4.1-Flash** | 552B 主干 / 预填充 8B、解码 16B 激活 | 约 382 GB | 1M | [deepseek-ai/DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | MIT | 文本、图像 |
 | **Amazon Ergo** | 1.1T / 激活 55B | 约 550 GB | 1M | [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | Amazon Ergo Open-Weights License | 文本 |
 
 还需为量化缩放系数、未量化张量、运行时缓冲与 KV 缓存预留空间。MoE 激活参数描述的是计算量，不是总权重显存。自定义权重许可证需与推理代码许可证分开阅读。
@@ -2238,7 +2239,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | --- | --- | --- | --- | --- | --- |
 | [Nano Banana 3](https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3) | 托管 | 1K–8K 生成、透明、图层拆分 | $0.0336 / 1K；$0.3402 / 8K | 供应商条款 | ✅ 当前 |
 | [Nano Banana Pro](https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-image) | 托管 | 图像生成 / 编辑 | — | 供应商条款 | ✅ 当前 |
-| [gpt-image-2.6](https://developers.openai.com/api/docs/guides/image-generation) | 托管 | 生成与编辑 | — | 供应商条款 | ✅ 当前；`gpt-image-2` 已弃用 |
+| [gpt-image-2.6-sunburst / gpt-image-2.6-flare](https://developers.openai.com/api/docs/guides/image-generation) | 托管 | 生成与编辑 | — | 供应商条款 | ✅ 当前；`gpt-image-2` 已弃用 |
 | [Seedream 5.0 Pro](https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro) | 托管 | 版式与设计 | — | 供应商条款 | ✅ 当前 |
 | [FLUX 3.1 Image](https://bfl.ai/blog/flux-3) | API / 开放权重 | 生成与参考编辑 | $0.015–$0.030 / MP | Pro / Dev / Klein 不同 | ✅ 当前 |
 | [Midjourney V8.1](https://updates.midjourney.com/alpha-changelog-9-2-26/) | Web | 生成与编辑 | 订阅制 | 供应商条款 | ⚠️ V8.2 Edit 为 alpha |
@@ -2256,7 +2257,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | 模型 | 工作流 | 部署 | 原生音频 | 最长片段 | 许可证 / 状态 |
 | --- | --- | --- | --- | --- | --- |
 | [Gemini Omni 1.2 Flash](https://aistudio.google.com/docs/omni) | 生成 + 编辑 | 托管 | ✅ | 15s | ✅ 自 2026-12-03 起默认 |
-| [Veo 3.1](https://ai.google.dev/gemini-api/docs/veo) | 带音频视频 | 托管 | ✅ | 4 / 6 / 8s | ⚠️ 预览；延长限制不同 |
+| [Veo 3.1](https://ai.google.dev/gemini-api/docs/veo) | 带音频视频 | 托管 | ✅ | 4 / 6 / 8s | Gemini API 预览已于 2026-10-22 关闭；GA 仍在 Gemini Enterprise Agent Platform；Gemini API 替代为 gemini-omni-1.2-flash |
 | [Runway Gen-4.5](https://docs.dev.runwayml.com/guides/models/) | 文 / 图生视频 | 托管 | ⚠️ | — | ✅ `gen4.5` |
 | [Runway Aleph 2.0](https://docs.dev.runwayml.com/guides/models/) | 视频编辑 | 托管 | ⚠️ | — | ✅ `aleph2` |
 | [Kling VIDEO 3.0](https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be/) | 带音频生成 | 托管 | ✅ | — | ✅ 具体模式限额另查 |
@@ -2576,11 +2577,11 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | 阿里巴巴 | 多模态 | — | ✅ | Qwen Community 1.0 | ✅ |
 | [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | 阿里巴巴 | 多模态 | — | ✅ | Apache-2.0 | ✅ |
 | [DeepSeek V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) | DeepSeek | 文本推理 / 编程 | 1M | ✅ | MIT | ✅ |
-| [DeepSeek V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | DeepSeek | 文本推理 / 编程 | 1M | ✅ | MIT | ✅ |
+| [DeepSeek V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | DeepSeek | 文本、图像 / 编程 | 1M | ✅ | MIT | ✅ |
 | [Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) | Moonshot AI | 多模态 | — | ✅ | Kimi K3 License | ✅ |
 | [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) | Moonshot AI | 多模态 / 编程 | — | ✅ | Kimi K3.1 Pro License | ✅ |
 | [GLM-5.4](https://docs.z.ai/guides/llm/glm-5.4) | Z.ai | 多模态 / 编程 | 1M | ❌ | 供应商条款 | ✅ |
-| [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) | Z.ai | 多模态 | $0.15 / $0.50 | ✅ | MIT | ✅ |
+| [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) | Z.ai | 多模态 | 1M | ✅ | MIT | ✅ |
 | [MiniMax M4](https://www.minimax.io/blog/m4) | MiniMax | 多模态 / 编程 | — | ⚠️ 发布时 | 供应商条款 | ✅ |
 | [Hunyuan Hy3](https://huggingface.co/tencent/Hy3) | 腾讯 | 推理 / 工具调用 | — | ✅ | Apache-2.0 | ✅ |
 | [Tencent Hy4](https://huggingface.co/tencent/Hy4) | 腾讯 | 多模态 / 推理 | 1M | ✅ | Tencent Hy License | ✅ |
@@ -3223,23 +3224,23 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 *用量背景（[OpenRouter State of AI 2026](https://openrouter.ai/state-of-ai/2026)，仅反映截至 2026-11-30 的 OpenRouter 平台流量，非全市场份额）：Agent 类 API Key 在 11 月发送了 79% 的 token（2025 年 12 月为 19%）；开放权重占 token 的 78%，但闭源模型仍占近四分之三消费额；付费混合单价下降 84%（主要受缓存驱动）；编程模型的 token 领先者几乎每周轮换。*
 
 **我需要处理复杂多步推理的模型**
-→ 在自己的任务上比较 **GPT-6 Astra** 和 **Claude Fable 5.1**；**Claude Opus 5.5**、**GPT-6.1 Sol** 和 **Gemini 3.8 Flash** 是其余当前的取舍（核对于 2026-12）。
-- **GPT-6 Astra** — 适合：任务是高要求的推理、编程或计算机使用，并且账户真的能调用它。注意：组织访问仍有限制；把账户核对与模型卡分开（[模型](https://developers.openai.com/api/docs/models/gpt-6-astra)）。
-- **Claude Fable 5.1** — 适合：你想要普遍可用的 Fable 级别模型。注意：Mythos 5.1 是同一模型的不同防护，不是通用端点（[文章](https://www.anthropic.com/claude-fable-and-mythos-5-1)）。
-- **Claude Opus 5.5** — 适合：你想要当前的 Opus 级默认模型，上下文为 1M。注意：思考不能关闭，Fast 模式是研究预览（[模型](https://www.anthropic.com/claude-opus-5-5)）。
-- **GPT-6.1 Sol** — 适合：你想要 OpenAI API 上均衡的智能体模型，而又没有 Astra 的访问限制。注意：给工作负载做预算之前，先读公告上的当前 token 价格（[文章](https://openai.com/index/introducing-gpt-6-1-sol/)）。
-- **Gemini 3.8 Flash** — 适合：你需要稳定的函数调用，以及 Flash 延迟下的长多模态输入。注意：确认介绍期价格是否仍是你会被计费的价格（[模型](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)）。
+→ 在自己的任务上比较 **GPT-6.2 Astra** 和 **Claude Fable 5.2**；**Claude Opus 5.5**、**GPT-6.2 Sol** 和 **Gemini 4 Carbon** 是其余当前的取舍（核对于 2026-12）。
+- **GPT-6.2 Astra** — 适合：任务是最难的推理、编程或计算机使用。注意：这是当前最强的 GPT-6.2 模型；GPT-6 Astra 仍在售，但 token 价格更高（[模型](https://developers.openai.com/api/docs/models/gpt-6.2-astra)）。
+- **Claude Fable 5.2** — 适合：你想要普遍可用的 Fable 模型 `claude-fable-5-2`。注意：Mythos 5.2 具有相同能力，但只能通过 Anthropic 的核验计划使用；思考保持开启，强制工具选择会返回 HTTP 400（[模型](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)）。
+- **Claude Opus 5.5** — 适合：你想要当前的 Opus 级默认模型，上下文为 1M。注意：思考不能关闭。这个模型上的 Fast 模式可通过 `speed: "fast"` 普遍使用；研究预览是以前的 Claude Opus 5（[文档](https://platform.claude.com/docs/en/build-with-claude/fast-mode)）。
+- **GPT-6.2 Sol** — 适合：你想要 OpenAI 当前的均衡模型，用比 Astra 更低的价格做复杂工作。注意：GPT-6.1 Sol 仍在售，并不是这个默认；做预算之前先读当前 token 价格（[指南](https://developers.openai.com/api/docs/guides/latest-model)）。
+- **Gemini 4 Carbon** — 适合：任务是 Gemini API 上的长程推理或深度核验。注意：Neon 和 Carbon 都是付费档。Hydrogen 是日常档，Gemini 3.8 Flash 在介绍期内仍是更便宜的稳定端点（[指南](https://aistudio.google.com/docs/choosing-a-model)）。
 
 **我需要低成本高吞吐推理**
-→ 按你的输出长度和缓存命中率测量 **GPT-6 Luna**、**Gemini 3.8 Flash** 和 **DeepSeek V4.1-Flash**。DeepSeek 的高峰时段（不是低谷）是 UTC 01:00–04:00 和 06:00–10:00（核对于 2026-12）。
+→ 按你的输出长度和缓存命中率测量 **GPT-6 Luna**、**Gemini 3.8 Flash** 和 **DeepSeek V4.1-Flash**。DeepSeek 的高峰时段是 UTC 01:00–04:00 和 06:00–10:00，限于周一至周五，不含中国法定节假日。周末和这些节假日全天为低谷（核对于 2026-12）。
 - **GPT-6 Luna** — 适合：工作负载量很大，而且标价里的低 token 价格比最后一点质量更重要。注意：模型页上的价格不是重试之后每次成功任务的成本（[模型](https://developers.openai.com/api/docs/models/gpt-6-luna)）。
 - **DeepSeek V4.1-Flash** — 适合：你可以路由 `deepseek-flash`，并且已经看过今天的高峰和低谷价目。注意：已退役的 V4-Flash 名称会被路由到这里；不要按旧价目做预算（[价格](https://api-docs.deepseek.com/quick_start/pricing/)）。
 - **Gemini 3.8 Flash** — 适合：Flash 的延迟和函数调用已经够用，并且你会在介绍期之后重新核对价格。注意：不要把促销价抄进合同而不看价格页（[模型](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)）。
 - **OpenRouter** — 适合：你想用一把密钥，同时测量哪个便宜模型真的能做完任务。注意：路由不会让失败的重试变成免费（[网站](https://openrouter.ai/)）。
 
 **我需要中文 Agent**
-→ 先把 **Qwen3.8**、**Kimi K3**、**DeepSeek V4**、**GLM-5.3-Flash** 和 **ERNIE 5.1** 列入候选，再测试你的术语和工具模式（核对于 2026-12）。
-- **Qwen3.8** — 适合：你想要当前这一代 Qwen，通过阿里云百炼，或在已发布的地方使用开放权重。注意：托管访问、可下载权重和许可是三件不同的事（[文档](https://www.alibabacloud.com/help/en/model-studio/)）。
+→ 先把 **Qwen4-Max**、**Kimi K3**、**DeepSeek V4**、**GLM-5.3-Flash** 和 **ERNIE 5.1** 列入候选，再测试你的术语和工具模式（核对于 2026-12）。
+- **Qwen4-Max** — 适合：你想要阿里巴巴当前性能最好的 Qwen 模型 `qwen4-max`。注意：Qwen3.8 权重仍可用，但不是这个旗舰。托管访问、可下载权重和许可是三件不同的事。要求是 Apache-2.0 权重时用 Qwen4-35B-A3B（[文档](https://www.alibabacloud.com/help/en/model-studio/text-generation-model/)）。
 - **Kimi K3** — 适合：你需要月之暗面的长上下文模型，并且能接受自定义许可。注意：Kimi K3 不是 MIT 或 Apache-2.0（[权重](https://huggingface.co/moonshotai/Kimi-K3)）。
 - **DeepSeek V4** — 适合：智能体应调用当前的 DeepSeek API，并且你会自己测试中文工具追踪。注意：Pro 和 Flash 检查点不同；在价格页上确认 id（[价格](https://api-docs.deepseek.com/quick_start/pricing/)）。
 - **GLM-5.3-Flash** — 适合：你想要 MIT 许可的多模态权重，而不是自定义许可的 GLM-5.3。注意：Flash 和非 Flash 检查点并不共享同一种许可（[权重](https://huggingface.co/zai-org/GLM-5.3-Flash)）。
@@ -3260,10 +3261,10 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **DeepSeek V4.1-Flash** — 适合：集群能放下数千亿参数的骨干，而不是一台笔记本。注意：权重量级是数百 GB；激活参数不会把下载变小（[权重](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)）。
 
 **我需要编程模型**
-→ 以 **Claude Sonnet 5.5** 或 **GPT-6.1 Sol** 为基线，只把更难的任务交给 **GPT-6 Astra** 或 **Claude Fable 5.1**（核对于 2026-12）。
+→ 以 **Claude Sonnet 5.5** 或 **GPT-6.2 Sol** 为基线，只把更难的任务交给 **GPT-6.2 Astra** 或 **Claude Fable 5.2**（核对于 2026-12）。
 - **Claude Sonnet 5.5** — 适合：你想要当前的 Sonnet 级编程默认模型。注意：强制工具选择会返回 HTTP 400，因此要测试任何必须调用工具的智能体（[模型](https://www.anthropic.com/claude-sonnet-5-5)）。
-- **GPT-6.1 Sol** — 适合：编程走 OpenAI API，或付费计划上的 Codex。注意：厂商的基准比较不是你的仓库的通过率（[文章](https://openai.com/index/introducing-gpt-6-1-sol/)）。
-- **GPT-6 Astra** — 适合：难题值得去做访问检查并使用更高的档。注意：确认账户能够调用它（[模型](https://developers.openai.com/api/docs/models/gpt-6-astra)）。
+- **GPT-6.2 Sol** — 适合：编程走 OpenAI API 或付费计划上的 Codex，并且你要当前的均衡档。注意：GPT-6.1 Sol 仍在售；厂商的基准比较不是你的仓库的通过率（[指南](https://developers.openai.com/api/docs/guides/latest-model)）。
+- **GPT-6.2 Astra** — 适合：难题值得使用更高的档。注意：GPT-6 Astra 仍可用，但 token 价格更高（[模型](https://developers.openai.com/api/docs/models/gpt-6.2-astra)）。
 - **Muse Spark 1.3** — 适合：你已经在用 Meta Model API 或 Muse Code。注意：Spark 的开放权重当时仍被写成路线图，而不是本地下载（[文章](https://research.meta.ai/blog/introducing-muse-spark-1-3)）。
 - **Qwen3.8-27B** — 适合：编程模型必须在你控制的硬件上运行。注意：Apache-2.0 覆盖的是这些权重，不是每一个其他 Qwen 检查点（[权重](https://huggingface.co/Qwen/Qwen3.8-27B)）。
 
@@ -3308,8 +3309,9 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **LTX-2.5** — 适合：多镜头视频和音频必须在你运营的硬件上运行。注意：许可是针对该模型的商业条款（[权重](https://huggingface.co/Lightricks/LTX-2.5)）。
 
 **我需要MIT或Apache-2.0模型权重**
-→ 只有在该检查点自己的许可如此写明时，才选择 **Qwen3.8-27B**、**Gemma 4**、**Mistral Small 4**、**DeepSeek V4.1-Flash**、**GLM-5.3-Flash** 和 **Inkling**（核对于 2026-12）。
+→ 只有在该检查点自己的许可如此写明时，才选择 **Qwen3.8-27B**、**Qwen4-35B-A3B**、**Gemma 4**、**Mistral Small 4**、**DeepSeek V4.1-Flash**、**GLM-5.3-Flash** 和 **Inkling**（核对于 2026-12）。
 - **Qwen3.8-27B** — 适合：你需要一个 27B 的 Apache-2.0 多模态检查点。注意：不要把这个许可抄到其他 Qwen 名称上（[权重](https://huggingface.co/Qwen/Qwen3.8-27B)）。
+- **Qwen4-35B-A3B** — 适合：你想要 2026 年 12 月的 Apache-2.0 Qwen 混合专家权重。注意：约 3B 激活并不是内存账单。模型卡还要存储 35B 之上的 20B n-gram 嵌入和 2B MTP（[权重](https://huggingface.co/Qwen/Qwen4-35B-A3B)）。
 - **Gemma 4** — 适合：权重应是 Google 的 Apache-2.0 Gemma 家族。注意：这是 Gemma，不是开放的 Gemini 4（[权重](https://huggingface.co/google/gemma-4-31B-it)）。
 - **Mistral Small 4** — 适合：一个 Apache-2.0 的 119B 稀疏模型适合这个集群。注意：确认你下载的文件就是模型卡上那个 Apache-2.0 检查点（[权重](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)）。
 - **DeepSeek V4.1-Flash** — 适合：你想要以 DeepSeek-V4.1-Flash 发布的 MIT 文本和图像检查点。注意：已退役的 V4-Flash API 名称是一条路由，不是第二份许可（[权重](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)）。
@@ -3334,7 +3336,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 → 按成功的任务计价，而不是按输入 token。用你真实的工具追踪测量 **GPT-6 Luna**、**Gemini 3.8 Flash** 和 **DeepSeek V4.1-Flash**（核对于 2026-12）。
 - **GPT-6 Luna** — 适合：工具循环很简单，预算就是公布的 Luna 价格。注意：重试和工具输出的花费可能高于输入价格所暗示的（[模型](https://developers.openai.com/api/docs/models/gpt-6-luna)）。
 - **Gemini 3.8 Flash** — 适合：你需要有文档的函数调用，以及 Flash 的延迟。注意：在你称它最便宜之前，重新看价格表（[模型](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)）。
-- **DeepSeek V4.1-Flash** — 适合：你可以在公布的高峰和低谷价目内运行。注意：高峰是 UTC 01:00–04:00 和 06:00–10:00，缓存未命中是另一个价格（[价格](https://api-docs.deepseek.com/quick_start/pricing/)）。
+- **DeepSeek V4.1-Flash** — 适合：你可以在公布的高峰和低谷价目内运行。注意：高峰是 UTC 01:00–04:00 和 06:00–10:00，限于周一至周五，不含中国法定节假日。周末和这些节假日全天为低谷，缓存未命中是另一个价格（[价格](https://api-docs.deepseek.com/quick_start/pricing/)）。
 - **Bifrost** — 适合：最便宜的模型会随任务变化，你希望切换发生在提示之外。注意：路由到一个更便宜但通不过工具模式的模型，并不是节省（[仓库](https://github.com/maximhq/bifrost)）。
 
 **我需要一个强的日语模型**
@@ -3371,7 +3373,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **Bifrost** — 适合：上限应放在你运行的网关里。注意：一把直连的密钥会绕过上限（[仓库](https://github.com/maximhq/bifrost)）。
 - **Amazon Bedrock Gateway** — 适合：账户在 AWS，停止必须发生在模型之前。注意：这是 2026 年 12 月 1 日的 AWS 功能，不是一个库（[新闻](https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs)）。
 - **Helicone** — 适合：你需要看见到底是哪一次调用花了钱。注意：日志不会拒绝下一次调用（[仓库](https://github.com/Helicone/helicone)）。
-- **DeepSeek V4.1-Flash** — 适合：你可以接受公布的高峰和低谷价目。注意：高峰是 UTC 01:00–04:00 和 06:00–10:00（[价格](https://api-docs.deepseek.com/quick_start/pricing/)）。
+- **DeepSeek V4.1-Flash** — 适合：你可以接受公布的高峰和低谷价目。注意：高峰是 UTC 01:00–04:00 和 06:00–10:00，限于周一至周五，不含中国法定节假日。周末和这些节假日全天为低谷（[价格](https://api-docs.deepseek.com/quick_start/pricing/)）。
 
 **我想扩展到企业级工作负载**
 → 选择带配额和持久日志的运行时：AWS 上用 **Amazon Bedrock AgentCore**，或把 **LangGraph** 放在你自己的队列旁边（核对于 2026-12）。
@@ -3491,30 +3493,30 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 只有当你真的会运营那一家的管理、区域和评测工具时，才留在单一提供商里。
 
 **我想在OpenAI生态构建**
-→ 均衡工作用 **OpenAI Agents SDK** 加 **GPT-6.1 Sol**，大量任务用 **GPT-6 Luna**，只有访问权限和任务都说得通时才用 **GPT-6 Astra**（核对于 2026-12）。
+→ 均衡工作用 **OpenAI Agents SDK** 加 **GPT-6.2 Sol**，大量任务用 **GPT-6 Luna**，最难的任务用 **GPT-6.2 Astra**（核对于 2026-12）。
 - **OpenAI Agents SDK** — 适合：交接和防护栏应使用 OpenAI 的 Python 或 TypeScript SDK。注意：稳定版和 v1 alpha 的默认值并不相同（[仓库](https://github.com/openai/openai-agents-python)）。
-- **GPT-6.1 Sol** — 适合：默认模型应是 2026 年 9 月 29 日那一档均衡模型。注意：按当前价目计价，而不是按比较口号（[文章](https://openai.com/index/introducing-gpt-6-1-sol/)）。
+- **GPT-6.2 Sol** — 适合：默认模型应是 OpenAI 当前的均衡档。注意：2026 年 9 月 29 日那一档 GPT-6.1 Sol 仍在售，并不是这个默认。按当前价目计价，而不是按比较口号（[指南](https://developers.openai.com/api/docs/guides/latest-model)）。
 - **GPT-6 Luna** — 适合：大量回合可以用更便宜的一档。注意：失败后又重试的便宜回合并不便宜（[模型](https://developers.openai.com/api/docs/models/gpt-6-luna)）。
 - **E2B** — 适合：工具代码应在沙箱里跑，而不是在 API 主机上。注意：时长和出站流量是另一张账单（[仓库](https://github.com/e2b-dev/E2B)）。
 
 **我想在Anthropic Claude生态构建**
-→ 使用 **Claude Code** 或 Claude API，模型选 **Claude Sonnet 5.5**、**Claude Opus 5.5** 或 **Claude Fable 5.1**，并用 **Langfuse** 追踪（核对于 2026-12）。
+→ 使用 **Claude Code** 或 Claude API，模型选 **Claude Sonnet 5.5**、**Claude Opus 5.5** 或 **Claude Fable 5.2**，并用 **Langfuse** 追踪（核对于 2026-12）。
 - **Claude Code** — 适合：工作是一个仓库，开发者在终端或 IDE 里。注意：它本身不是权限边界（[文档](https://code.claude.com/docs/en/overview)）。
 - **Claude Sonnet 5.5** — 适合：大多数回合应使用当前的 Sonnet 级模型。注意：强制工具选择会返回 HTTP 400（[模型](https://www.anthropic.com/claude-sonnet-5-5)）。
 - **Claude Opus 5.5** — 适合：更难的回合需要当前的 Opus 级模型。注意：思考保持开启（[模型](https://www.anthropic.com/claude-opus-5-5)）。
-- **Claude Fable 5.1** — 适合：阶梯的顶端应是普遍可用的 Fable 模型。注意：Mythos 不是那个通用端点（[文章](https://www.anthropic.com/claude-fable-and-mythos-5-1)）。
+- **Claude Fable 5.2** — 适合：阶梯的顶端应是普遍可用的 Fable 模型 `claude-fable-5-2`。注意：Mythos 5.2 是同一能力，但需要核验计划的访问；思考保持开启，强制工具选择会返回 HTTP 400（[模型](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)）。
 - **Langfuse** — 适合：Claude 的追踪应能导出到你运行的存储。注意：Anthropic 自己的控制台不是这个数据库（[仓库](https://github.com/langfuse/langfuse)）。
 
 **我想在Google Gemini生态构建**
-→ 使用 **Google Agent Development Kit**，模型选 **Gemini 3.8 Flash** 或 **Gemini 3.1 Pro Preview**，并核对端点的区域和预览标签（核对于 2026-12）。
+→ 使用 **Google Agent Development Kit**，日常智能体工作用 **Gemini 4 Hydrogen**，更难的推理用 **Gemini 4 Neon** 或 **Gemini 4 Carbon**，并核对 Neon 和 Carbon 的付费档（核对于 2026-12）。
 - **Google Agent Development Kit** — 适合：智能体代码应使用 Python 版 ADK。注意：2.x 和 1.x 维护线不同（[仓库](https://github.com/google/adk-python)）。
-- **Gemini 3.8 Flash** — 适合：默认应是带函数调用的稳定 Flash 模型。注意：确认你实际会被计费的价格（[模型](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)）。
-- **Gemini 3.1 Pro Preview** — 适合：更难的调用可以接受预览版 Pro 端点。注意：预览状态和价格表都会变（[价格](https://ai.google.dev/gemini-api/docs/pricing)）。
+- **Gemini 4 Hydrogen** — 适合：默认应是快速的日常编程和智能体模型。注意：Gemini 3.8 Flash 仍是稳定端点，介绍价持续到 2026-12-31（[指南](https://aistudio.google.com/docs/choosing-a-model)）。
+- **Gemini 4 Neon** — 适合：更难的调用需要从 Gemini 3.1 Pro Preview 升级后的当前模型。注意：Carbon 是最难问题的替代，两者都是付费档（[指南](https://aistudio.google.com/docs/choosing-a-model)）。
 - **Gemini Notebook** — 适合：针对固定文件集的研究笔记应放在笔记本里。注意：笔记本不是生产智能体运行时（[产品](https://notebooklm.google.com/)）。
 
 **我想面向中国市场构建**
-→ 在你的用户真正能访问的端点上比较 **Qwen3.8**、**DeepSeek V4**、**ERNIE 5.1**、**Kimi K3** 和 **Coze Studio**（核对于 2026-12）。
-- **Qwen3.8** — 适合：产品应基于当前这一代 Qwen。注意：模型名称不会替你选择数据区域（[文档](https://www.alibabacloud.com/help/en/model-studio/)）。
+→ 在你的用户真正能访问的端点上比较 **Qwen4-Max**、**DeepSeek V4**、**ERNIE 5.1**、**Kimi K3** 和 **Coze Studio**（核对于 2026-12）。
+- **Qwen4-Max** — 适合：产品应基于阿里巴巴当前性能最好的 Qwen 模型 `qwen4-max`。注意：模型名称不会替你选择数据区域，而且 Qwen3.8 权重仍可用（[文档](https://www.alibabacloud.com/help/en/model-studio/text-generation-model/)）。
 - **DeepSeek V4** — 适合：你会调用当前的 DeepSeek API，并测试中文工具使用。注意：确认检查点 id（[价格](https://api-docs.deepseek.com/quick_start/pricing/)）。
 - **Coze Studio** — 适合：构建器应是团队可以自己运行的 Apache-2.0 仓库。注意：Coze.cn 是另一个中国大陆产品（[仓库](https://github.com/coze-dev/coze-studio)）。
 - **Dify** — 适合：这个市场里的操作人员已经熟悉这个可视化构建器。注意：不要把许可当成纯粹的 MIT（[仓库](https://github.com/langgenius/dify)）。
@@ -3528,8 +3530,9 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **Qdrant** — 适合：向量库必须有你的 Node 服务能调用的客户端。注意：客户端不会钉住服务器的许可（[仓库](https://github.com/qdrant/qdrant)）。
 
 **我想要采用宽松许可模型权重的自托管栈**
-→ 用 **Ollama** 或 **llama.cpp** 提供 **Qwen3.8-27B** 或 **Gemma 4**，读完各自的许可之后再加 **LangGraph** 和 **Qdrant**（核对于 2026-12）。
+→ 用 **Ollama** 或 **llama.cpp** 提供 **Qwen3.8-27B**、**Qwen4-35B-A3B** 或 **Gemma 4**，读完各自的许可之后再加 **LangGraph** 和 **Qdrant**（核对于 2026-12）。
 - **Qwen3.8-27B** — 适合：权重应是 Apache-2.0 的 27B。注意：其他 Qwen 名称不是这个许可（[权重](https://huggingface.co/Qwen/Qwen3.8-27B)）。
+- **Qwen4-35B-A3B** — 适合：你想在自己控制的硬件上运行 2026 年 12 月的 Apache-2.0 Qwen 混合专家权重。注意：约 3B 激活并不是内存账单。模型卡还要存储 35B 之上的 20B n-gram 嵌入和 2B MTP（[权重](https://huggingface.co/Qwen/Qwen4-35B-A3B)）。
 - **Gemma 4** — 适合：你想要 Google 的 Apache-2.0 多模态家族。注意：按 GPU 来选尺寸（[权重](https://huggingface.co/google/gemma-4-31B-it)）。
 - **LangGraph** — 适合：编排应是你运行的 MIT 库。注意：托管的检查点存储器是可选的，并且不是本地的（[仓库](https://github.com/langchain-ai/langgraph)）。
 - **Qdrant** — 适合：索引的二进制文件由你运营。注意：云服务是另一项提供（[仓库](https://github.com/qdrant/qdrant)）。
@@ -3601,9 +3604,9 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | 单一排行榜分数 | 选择编程 Agent | 多个基准加**自有仓库评测** | 测试框架、任务分布和测试质量各不相同；[OpenRouter 2026 年度报告](https://openrouter.ai/state-of-ai/2026)（截至 2026-11-30）亦显示基准排名与真实 token 占比明显分化 |
 | 未打补丁的带浏览器 Agent 框架（如 Pydantic AI ≤2.79.0） | 打开不受信任或受攻击者影响的网页 | **Pydantic AI `v2.80.0+`** 配合网络层出站隔离 | 高危 [CVE-2026-148141](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) 允许 `PlaywrightBrowser`/`CDPBrowser` 借重定向、Worker 或 Speculation Rules 绕过出站策略访问回环/内网地址，网络层隔离仍不可省 |
 | SSD KV 缓存宣传降本幅度（如 MFlashKV「便宜 99.4%」） | 估算端到端推理总成本或通用本地部署 | **在目标硬件与推理栈上实测端到端成本** | 99.4% 仅比较每 GB NVMe SSD 与 HBM 存储介质单价；模型权重、实时计算与热缓存仍需 HBM，且强耦合企业级网卡与固态硬盘（[MFlashKV](https://github.com/MiniMax-AI/MFlashKV)） |
-| OpenAI `gpt-5` / `gpt-5-mini` / `gpt-5-nano` / `gpt-5-pro` | 2026-12-11 之后的新 API 构建 | `gpt-6.2-sol` / `gpt-6.1-terra` / `gpt-6-luna` | 这些模型 ID 于 2026-12-11 在 API 上关闭；OpenAI 的弃用表给出了替代型号（[弃用表](https://developers.openai.com/api/docs/deprecations)） |
-| `o3` / `o3-pro` / `o4-mini` | 在其关闭日期之后继续发起推理调用 | 使用 `reasoning.mode: pro` 的 `gpt-6.2-sol` | `o4-mini` 于 2026-10-23 结束，`o3`/`o3-pro` 于 2026-12-11 结束（[弃用表](https://developers.openai.com/api/docs/deprecations)） |
-| `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | 新的 Claude 集成 | **Claude Sonnet 5.5**（`claude-sonnet-5-5`） | 该模型已于 2026-11-30 在 Anthropic 运营平台上退役，现在调用会报错（[退役通知](https://claude.com/changelog/claude-sonnet-4-5-retired)） |
+| OpenAI `gpt-5` / `gpt-5-mini` / `gpt-5-nano` / `gpt-5-pro` | 2026-12-11 之后的新 API 构建 | `gpt-5` 用 `gpt-6.2-sol`；`gpt-5-mini` 用 `gpt-6.1-terra`；`gpt-5-nano` 用 `gpt-6-luna`；`gpt-5-pro` 用带 `reasoning.mode: pro` 的 `gpt-6.2-sol` | 这些模型 ID 于 2026-12-11 在 API 上关闭；OpenAI 的弃用表给出了替代型号（[弃用表](https://developers.openai.com/api/docs/deprecations)） |
+| `o3` / `o3-pro` / `o4-mini` | 在其关闭日期之后继续发起推理调用 | `o3` 用 `gpt-6.2-sol`；`o3-pro` 用带 `reasoning.mode: pro` 的 `gpt-6.2-sol`；`o4-mini` 用 `gpt-5.6-terra` | `o4-mini` 于 2026-10-23 结束，`o3`/`o3-pro` 于 2026-12-11 结束（[弃用表](https://developers.openai.com/api/docs/deprecations)） |
+| `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | 新的 Claude 集成 | **Claude Sonnet 5.5**（`claude-sonnet-5-5`） | 该模型已于 2026-11-30 在 Anthropic 运营平台上退役，那些平台上的请求会失败。它在 Amazon Bedrock（`bedrock-runtime`）上仍作为已弃用模型提供（[弃用说明](https://platform.claude.com/docs/en/about-claude/model-deprecations)） |
 | `gemini-4-argon` | 新的 Gemini API 构建 | **Gemini 4 Carbon**（`gemini-4-carbon`）或 **Gemini 4 Neon** | Argon 已弃用；从 2026-12-15 起 AI Studio 不再提供，API 请求将按 Carbon 费率路由到 Carbon（[弃用说明](https://aistudio.google.com/docs/deprecations)） |
 | GitHub Copilot 中的 Gemini 3.8 Flash | 2026-12-14 之后的 Copilot Chat、编辑或 Agent 模式 | **Gemini 4 Hydrogen** | GitHub 于 2026-12-14 在所有 Copilot 界面停用 Gemini 3.8 Flash，并建议改用 Hydrogen（[更新日志](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)） |
 | Sora API | 新的视频生成功能 | 受支持的视频 API，如 **Kling 3.0** 或 **Veo 3.1** | Sora 网页与应用体验于 2026-04-26 结束，Sora API 于 2026-09-24 关闭（[OpenAI 说明](https://help.openai.com/en/articles/20001152-what-you-need-to-know-about-the-sora-app-discontinuation)） |
