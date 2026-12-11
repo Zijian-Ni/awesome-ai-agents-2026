@@ -2207,7 +2207,7 @@
 | [SGLang](https://github.com/sgl-project/sglang) | RadixAttention | Linux GPU | ✅ | 高スループットサーバー | Apache-2.0 |
 | [LM Studio](https://lmstudio.ai/) | llama.cpp / MLX | macOS / Windows / Linux | ✅ | デスクトップ + ローカルサーバー | プロプライエタリ無償 |
 | [MLX](https://github.com/ml-explore/mlx) | Metal | Apple シリコン | ⚠️ ラッパー経由 | ライブラリ | MIT |
-| [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | TensorRT | NVIDIA GPU | ✅ | コンパイル型配信 | Apache-2.0 |
+| [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | TensorRT | NVIDIA GPU | ✅ | コンパイル型配信 | Apache-2.0、および列挙されたカーネルに対する NVIDIA Software License Agreement |
 | [LocalAI](https://github.com/mudler/LocalAI) | llama.cpp、vLLM ほか | CPU / GPU | ✅ | 自前ゲートウェイ | MIT |
 | [ExLlamaV2](https://github.com/turboderp-org/exllamav2) | EXL2 量子化 | NVIDIA GPU | ⚠️ ラッパー経由 | ライブラリ / サーバー | MIT |
 | [KoboldCpp](https://github.com/LostRuins/koboldcpp) | llama.cpp フォーク | CPU / GPU | ✅ | 単一バイナリサーバー | AGPL-3.0 |
@@ -2272,7 +2272,7 @@ tok/s の値はハードウェア、量子化、バッチサイズ、コンテ�
 | [Gemini Transcribe 1](https://aistudio.google.com/docs/models/gemini-transcribe-1) | 音声認識 | ホスト | プロバイダ条件 | ❌（バッチ） | ❌ | 最大 8 時間・93 言語・$1.25/$7.50 per 1M（約 $0.0032/分）；無料枠は製品改善に利用 |
 | [Gemini Transcribe Live 1](https://aistudio.google.com/docs/models/gemini-transcribe-live-1) | 音声認識 | ホスト | プロバイダ条件 | ✅ | ✅ Live API | 88 言語・8/16 kHz PCM・10 分セッション・$2.50/$15 per 1M（約 $0.0064/分） |
 | [MAI Transcribe 2.5](https://microsoft.ai/news/mai-transcribe-2-5/) | 音声認識 | ホスト | プロバイダ条件 | ❌（バッチ） | ❌ | 65 言語・最大 1 万キーワード・話者分離・$0.10/音声時間（ベンダー申告 6 秒未満/時間） |
-| [MAI Realtime 1](https://microsoft.ai/news/introducing-mai-realtime-1/) | 音声間会話 | ホスト | プロバイダ条件 | ✅ | ✅ | Microsoft AI 初の企業向けリアルタイム音声モデル、$0.01/音声分から |
+| [MAI Realtime 1](https://microsoft.ai/news/introducing-mai-realtime-1/) | 音声間会話 | ホスト | プロバイダ条件 | ✅ | ✅ | Foundry の限定アクセスプレビュー。公開プレビューまで課金なし。課金開始後の基本料金は $0.01/音声分。推論は別課金 |
 
 LiveKit Agents、Pipecat、Vapi、Retell などの音声エージェント基盤はこれらのモデルを包みます。遅延はモデルだけでなく伝送と編成にも由来します。
 
@@ -2326,7 +2326,7 @@ LiveKit Agents、Pipecat、Vapi、Retell などの音声エージェント基盤
 | [Cognee](https://github.com/topoteretes/cognee) | グラフ + ベクター知識 | ⚠️ | ✅ グラフ | ✅ | Apache-2.0 |
 | [txtai](https://github.com/neuml/txtai) | 埋め込み検索とワークフロー | ⚠️ | ✅ 内蔵 | ⚠️ | Apache-2.0 |
 | [LightRAG](https://github.com/HKUDS/LightRAG) | グラフベース検索 | ❌ | ✅ グラフ | ⚠️ | MIT |
-| [R2R](https://github.com/SciPhi-AI/R2R) | 本番向け RAG API | ✅ | ✅ | ✅ | Apache-2.0 |
+| [R2R](https://github.com/SciPhi-AI/R2R) | 本番向け RAG API | ✅ | ✅ | ✅ | MIT |
 
 ---
 
@@ -2467,7 +2467,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 
 | アシスタント | 用途 | ホスティング | チャネル | ローカルモデル | ライセンス |
 | --- | --- | --- | --- | --- | --- |
-| [OpenClaw](https://github.com/openclaw/openclaw) | メッセージ、スキル、メモリ、定期タスク | 自前ランタイム | ✅ 多数の IM | ✅ | ソース公開；リポジトリ参照 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | メッセージ、スキル、メモリ、定期タスク | 自前ランタイム | ✅ 多数の IM | ✅ | MIT |
 | [Khoj](https://github.com/khoj-ai/khoj) | 個人知識の検索と調査 | 自前 / マネージド | Web、デスクトップ、チャット | ✅ | AGPL-3.0 |
 | [Jan](https://github.com/janhq/jan) | デスクトップモデルチャット | ローカルデスクトップ | デスクトップ UI | ✅ | Apache-2.0 |
 | [LM Studio](https://lmstudio.ai/) | ローカルモデル管理とチャット | ローカルデスクトップ | デスクトップ + ローカル API | ✅ | プロプライエタリ無償 |
@@ -2489,7 +2489,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | ワークスペースチャット + 文書 + エージェント | デスクトップ / Web | ✅ | ✅ | MIT |
 | [LobeChat](https://github.com/lobehub/lobe-chat) | プラグインとエージェント付きチャット UI | Web / デスクトップ | ✅ | ✅ | Apache-2.0 |
 | [Jan](https://github.com/janhq/jan) | オフラインのデスクトップアシスタント | デスクトップ | ✅ | ⚠️ | Apache-2.0 |
-| [OpenClaw](https://github.com/openclaw/openclaw) | スキル付き個人エージェントランタイム | CLI + IM | ✅ | ✅ | ソース公開；リポジトリ参照 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | スキル付き個人エージェントランタイム | CLI + IM | ✅ | ✅ | MIT |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | ツールとメモリを備えたエージェント基盤 | CLI + メッセージ | ✅ | ⚠️ | リポジトリ参照 |
 | [Khoj](https://github.com/khoj-ai/khoj) | 自分の文書に対するセカンドブレイン | Web / デスクトップ | ✅ | ⚠️ | AGPL-3.0 |
 | [Chatbox](https://github.com/chatboxai/chatbox) | デスクトップのマルチプロバイダクライアント | デスクトップ | ✅ | ⚠️ | GPL-3.0 |
@@ -2588,9 +2588,9 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | [LiveAgent](https://github.com/Stack-Cairn/LiveAgent) | デスクトップ + WebUI エージェント | シェル + ネイティブアプリ | ローカル | MIT | プロセス監督 |
 | [ChatGPT Agent](https://openai.com/) | ホスト型ブラウジングと PC タスク | 仮想ブラウザ | ホスト | 商用 | クラウド VM |
 | [Manus AI](https://manus.im/) | 汎用タスクエージェント | 仮想コンピュータ | ホスト | 商用 | クラウドサンドボックス |
-| [Open Interpreter](https://github.com/openinterpreter/open-interpreter) | 自然言語による PC 制御 | シェル + コード | ローカル | AGPL-3.0 | ユーザー権限で実行 |
+| [Open Interpreter](https://github.com/openinterpreter/open-interpreter) | 低コストモデル向けのコーディングエージェント。コンピュータ操作は QA スキル | シェル + コード | ローカル | Apache-2.0 | macOS、Linux、Windows のネイティブ OS サンドボックス |
 | [UFO](https://github.com/microsoft/UFO) | Windows アプリ自動化 | Windows UI Automation | ローカル | MIT | Windows のみ |
-| [Screenpipe](https://github.com/screenpipe/screenpipe) | 画面録画とコンテキスト | 画面キャプチャ | ローカル | MIT | 録画レイヤーのみ |
+| [Screenpipe](https://github.com/screenpipe/screenpipe) | 画面録画とコンテキスト | 画面キャプチャ | ローカル | 商用ライセンス（リポジトリの LICENSE.md を参照） | 録画レイヤーのみ |
 | [Microsoft Sico](https://www.microsoft.com/) | GUI グラウンディングモデル | モデル | ローカル / API | モデルカード参照 | 研究プレビュー |
 
 デスクトップ制御はタスク単位で範囲を限定してください。スクリーンショットとクリックのループは、ユーザーが見えるものをすべて読み取れます。
@@ -2854,7 +2854,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 → 用語集と翻訳メモリを、その言語対で採点したモデルと組み合わせ、各ロケールのプレースホルダー、リンク、用語を確認する（2026-12 確認）。
 - **PLaMo 3 Translate** — 向いている：日本語と広い言語集合が重要で、PLaMo Community License を受け入れられるとき。注意点：そのライセンスは OSI 承認ではない。ホスト型 8B API と Hugging Face の重みは別の提供経路（[発表](https://www.preferred.jp/ja/news/1858)）。
 - **Claude** — 向いている：翻訳者が用語集とファイルを同じプロジェクトに置きたいとき。注意点：用語検査を行う。流暢さは用語の遵守ではない（[製品](https://claude.ai/)）。
-- **Qwen3.8** — 向いている：中国語と多言語の下書きが大半で、現行の Qwen API または重みを呼べるとき。注意点：中国語の比較表は、ホスト型、ダウンロード可能な重み、独自ライセンスを分けている（[ドキュメント](https://www.alibabacloud.com/help/en/model-studio/)）。
+- **Qwen4-Max** — 向いている：中国語と多言語の下書きが大半で、Alibaba の現行旗艦 qwen4-max を呼べるとき。注意点：Qwen3.8-Flash とダウンロードできる Qwen3.8 の重みはこの旗艦ではない。中国語の比較表は、ホスト型、ダウンロード可能な重み、独自ライセンスを分けている（[ドキュメント](https://www.alibabacloud.com/help/en/model-studio/text-generation-model/)）。
 - **LangGraph** — 向いている：各ロケールがプレースホルダーとリンクの検査を通るまで完了にできないようにしたいとき。注意点：検査はコードである必要があり、「注意して」というプロンプトでは足りない（[リポジトリ](https://github.com/langchain-ai/langgraph)）。
 
 **ターミナルのコーディングエージェントを使いたい**
@@ -3326,7 +3326,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 → **GPT-6 Astra**、**Claude Fable 5.1**、**Claude Sonnet 5.5**、**Gemini 3.8 Flash**、**Kimi K3** を比べる。ウィンドウは、プロンプトに残った余地と同じではない（2026-12 確認）。
 - **Gemini 3.8 Flash** — 向いている：約 100 万の入力トークンとマルチモーダルなファイルが必要なとき。注意点：出力の上限は入力ウィンドウよりずっと小さい（[モデル](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)）。
 - **Claude Sonnet 5.5** — 向いている：長い仕事がコーディングか文書で、予算が Sonnet 級のコストであるとき。注意点：1M のウィンドウにも、ツール、思考、出力が含まれる（[モデル](https://www.anthropic.com/claude-sonnet-5-5)）。
-- **Claude Fable 5.1** — 向いている：長い文書に、より強い Fable 級のモデルも必要なとき。注意点：この端点の文脈はモデルの記事で確認する。Sonnet の数字を写さない（[記事](https://www.anthropic.com/claude-fable-and-mythos-5-1)）。
+- **Claude Fable 5.2** — 向いている：長い文書に、現行の Fable 級モデル claude-fable-5-2 も必要なとき。注意点：Fable 5.1 は 1M のウィンドウのまま販売されており、このモデルではない。文脈は Fable 5.2 のページで確認し、Sonnet の数字を写さない（[モデル](https://platform.claude.com/docs/en/models/fable-5-2/overview)）。
 - **Kimi K3** — 向いている：長い文脈が、Moonshot のオープンウェイトのチェックポイントである必要があるとき。注意点：カスタムライセンスは、大規模なモデル提供事業に追加条件を持つ（[重み](https://huggingface.co/moonshotai/Kimi-K3)）。
 - **GPT-6 Astra** — 向いている：その長いタスクが、Astra に見せてよい種類のものであるとき。注意点：アクセスと長いプロンプトの追加料金はモデルページにあり、標語の中にはない（[モデル](https://developers.openai.com/api/docs/models/gpt-6-astra)）。
 
@@ -3656,7 +3656,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | 新しい Claude 統合 | **Claude Sonnet 5.5**（`claude-sonnet-5-5`） | このモデルは 2026-11-30 に Anthropic 運用基盤で退役し、そこではリクエストが失敗する。Amazon Bedrock（`bedrock-runtime`）では非推奨モデルとして残る（[非推奨](https://platform.claude.com/docs/en/about-claude/model-deprecations)） |
 | `gemini-4-argon` | 新しい Gemini API 構築 | **Gemini 4 Carbon**（`gemini-4-carbon`）または **Gemini 4 Neon** | Argon は非推奨。2026-12-15 から AI Studio で選択できなくなり、API リクエストは Carbon の料金で Carbon にルーティングされる（[非推奨](https://aistudio.google.com/docs/deprecations)） |
 | GitHub Copilot の Gemini 3.8 Flash | 2026-12-14 以降の Copilot Chat・編集・エージェントモード | **Gemini 4 Hydrogen** | GitHub は 2026-12-14 に全 Copilot 面で Gemini 3.8 Flash を廃止し、Hydrogen を推奨している（[変更履歴](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)） |
-| Sora API | 新しい動画生成機能 | **Kling 3.0** や **Veo 3.1** などのサポート中の動画 API | Sora の Web・アプリ体験は 2026-04-26 に終了し、Sora API は 2026-09-24 に停止した（[OpenAI の案内](https://help.openai.com/en/articles/20001152-what-you-need-to-know-about-the-sora-app-discontinuation)） |
+| Sora API | 新しい動画生成機能 | **Kling 3.0**、Gemini API 上の **Gemini Omni 1.2 Flash**、または Gemini Enterprise Agent Platform 上に限る **Veo 3.1** などのサポート中の動画 API | Sora の Web・アプリ体験は 2026-04-26 に終了し、Sora API は 2026-09-24 に停止した（[OpenAI の案内](https://help.openai.com/en/articles/20001152-what-you-need-to-know-about-the-sora-app-discontinuation)） |
 | 「Llama 5」チェックポイント | 本番計画 | **Llama 4** または **Muse Spark** | Meta の `meta-llama` 組織に Llama 5 の重みは存在しない。最新の Llama アップロードは Llama 4 で、Meta の 2026 年ラインは Muse Spark（[Llama 4 モデルカード](https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct)） |
 | 存在を前提にした `gemini-3.5-pro` エンドポイント | 新しい Google 構築 | **Gemini 3.1 Pro** または **Gemini 4 Carbon** | 公開 Gemini モデル目録に `gemini-3.5-pro` エンドポイントはない。発表済みモデルは Google が出荷するまでエンドポイントではないため、接続前にモデル ID を確認する（[モデル目録](https://ai.google.dev/gemini-api/docs/models)） |
 | 新規のテキスト to SQL サービスに Vanna | 本番分析 | **Wren AI** または **asksql** | Vanna は 2026-03-29 にアーカイブされ、約 227 件の未解決 issue が残る。コミュニティの後継は asksql（[asksql](https://pypi.org/project/asksql/)） |

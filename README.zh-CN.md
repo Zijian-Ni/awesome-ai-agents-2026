@@ -2205,7 +2205,7 @@
 | [SGLang](https://github.com/sgl-project/sglang) | RadixAttention | Linux GPU | ✅ | 高吞吐服务 | Apache-2.0 |
 | [LM Studio](https://lmstudio.ai/) | llama.cpp / MLX | macOS / Windows / Linux | ✅ | 桌面 + 本地服务 | 专有免费软件 |
 | [MLX](https://github.com/ml-explore/mlx) | Metal | Apple 芯片 | ⚠️ 经封装 | 库 | MIT |
-| [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | TensorRT | NVIDIA GPU | ✅ | 编译式服务 | Apache-2.0 |
+| [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | TensorRT | NVIDIA GPU | ✅ | 编译式服务 | Apache-2.0，另加列明内核上的 NVIDIA Software License Agreement |
 | [LocalAI](https://github.com/mudler/LocalAI) | llama.cpp、vLLM 等 | CPU / GPU | ✅ | 自托管网关 | MIT |
 | [ExLlamaV2](https://github.com/turboderp-org/exllamav2) | EXL2 量化 | NVIDIA GPU | ⚠️ 经封装 | 库 / 服务 | MIT |
 | [KoboldCpp](https://github.com/LostRuins/koboldcpp) | llama.cpp 分支 | CPU / GPU | ✅ | 单文件服务 | AGPL-3.0 |
@@ -2270,7 +2270,7 @@ tok/s 基准取决于硬件、量化、批大小与上下文长度；请对确�
 | [Gemini Transcribe 1](https://aistudio.google.com/docs/models/gemini-transcribe-1) | 语音识别 | 托管 | 供应商条款 | ❌（批处理） | ❌ | 最长 8 小时、93 语种、$1.25/$7.50 每百万（约 $0.0032/分）；免费档用于改进 Google 产品 |
 | [Gemini Transcribe Live 1](https://aistudio.google.com/docs/models/gemini-transcribe-live-1) | 语音识别 | 托管 | 供应商条款 | ✅ | ✅ Live API | 88 语种、8/16 kHz PCM、10 分钟会话、$2.50/$15 每百万（约 $0.0064/分） |
 | [MAI Transcribe 2.5](https://microsoft.ai/news/mai-transcribe-2-5/) | 语音识别 | 托管 | 供应商条款 | ❌（批处理） | ❌ | 65 语种、最多 1 万关键词、说话人分离、$0.10/音频小时（厂商自报 <6 秒/小时） |
-| [MAI Realtime 1](https://microsoft.ai/news/introducing-mai-realtime-1/) | 语音到语音 | 托管 | 供应商条款 | ✅ | ✅ | Microsoft AI 首个企业级实时语音模型，起价 $0.01/音频分钟 |
+| [MAI Realtime 1](https://microsoft.ai/news/introducing-mai-realtime-1/) | 语音到语音 | 托管 | 供应商条款 | ✅ | ✅ | Foundry 限量访问预览；公开预览前不计费。开始计费后基础价 $0.01/音频分钟；推理另行计费 |
 
 LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模型；其延迟既来自模型，也来自传输与编排。
 
@@ -2324,7 +2324,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [Cognee](https://github.com/topoteretes/cognee) | 图 + 向量知识 | ⚠️ | ✅ 图 | ✅ | Apache-2.0 |
 | [txtai](https://github.com/neuml/txtai) | 嵌入搜索与工作流 | ⚠️ | ✅ 内置 | ⚠️ | Apache-2.0 |
 | [LightRAG](https://github.com/HKUDS/LightRAG) | 基于图的检索 | ❌ | ✅ 图 | ⚠️ | MIT |
-| [R2R](https://github.com/SciPhi-AI/R2R) | 生产级 RAG API | ✅ | ✅ | ✅ | Apache-2.0 |
+| [R2R](https://github.com/SciPhi-AI/R2R) | 生产级 RAG API | ✅ | ✅ | ✅ | MIT |
 
 ---
 
@@ -2465,7 +2465,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 
 | 助手 | 用途 | 托管 | 渠道 | 本地模型 | 许可证 |
 | --- | --- | --- | --- | --- | --- |
-| [OpenClaw](https://github.com/openclaw/openclaw) | 消息、技能、记忆、定时任务 | 自托管运行时 | ✅ 多种 IM 渠道 | ✅ | 源码可得；以仓库为准 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | 消息、技能、记忆、定时任务 | 自托管运行时 | ✅ 多种 IM 渠道 | ✅ | MIT |
 | [Khoj](https://github.com/khoj-ai/khoj) | 个人知识搜索与研究 | 自托管 / 托管 | Web、桌面、聊天应用 | ✅ | AGPL-3.0 |
 | [Jan](https://github.com/janhq/jan) | 桌面模型聊天客户端 | 本地桌面 | 桌面 UI | ✅ | Apache-2.0 |
 | [LM Studio](https://lmstudio.ai/) | 本地模型管理与聊天 | 本地桌面 | 桌面 + 本地 API | ✅ | 专有免费软件 |
@@ -2487,7 +2487,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | 工作区聊天 + 文档 + Agent | 桌面 / Web | ✅ | ✅ | MIT |
 | [LobeChat](https://github.com/lobehub/lobe-chat) | 带插件与 Agent 的聊天 UI | Web / 桌面 | ✅ | ✅ | Apache-2.0 |
 | [Jan](https://github.com/janhq/jan) | 离线桌面助手 | 桌面 | ✅ | ⚠️ | Apache-2.0 |
-| [OpenClaw](https://github.com/openclaw/openclaw) | 带技能的个人 Agent 运行时 | CLI + IM | ✅ | ✅ | 源码可得；以仓库为准 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | 带技能的个人 Agent 运行时 | CLI + IM | ✅ | ✅ | MIT |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | 含工具与记忆的 Agent 框架 | CLI + 消息 | ✅ | ⚠️ | 以仓库为准 |
 | [Khoj](https://github.com/khoj-ai/khoj) | 面向个人文档的第二大脑 | Web / 桌面 | ✅ | ⚠️ | AGPL-3.0 |
 | [Chatbox](https://github.com/chatboxai/chatbox) | 桌面多供应商客户端 | 桌面 | ✅ | ⚠️ | GPL-3.0 |
@@ -2586,9 +2586,9 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [LiveAgent](https://github.com/Stack-Cairn/LiveAgent) | 桌面 + WebUI Agent | Shell + 原生应用 | 本地 | MIT | 进程监管 |
 | [ChatGPT Agent](https://openai.com/) | 托管浏览与电脑任务 | 虚拟浏览器 | 托管 | 商业 | 云虚拟机 |
 | [Manus AI](https://manus.im/) | 通用任务 Agent | 虚拟电脑 | 托管 | 商业 | 云沙箱 |
-| [Open Interpreter](https://github.com/openinterpreter/open-interpreter) | 自然语言电脑控制 | Shell + 代码 | 本地 | AGPL-3.0 | 以用户权限运行 |
+| [Open Interpreter](https://github.com/openinterpreter/open-interpreter) | 面向低成本模型的编程智能体；计算机使用是 QA 技能 | Shell + 代码 | 本地 | Apache-2.0 | macOS、Linux、Windows 上的原生 OS 沙箱 |
 | [UFO](https://github.com/microsoft/UFO) | Windows 应用自动化 | Windows UI Automation | 本地 | MIT | 仅 Windows |
-| [Screenpipe](https://github.com/screenpipe/screenpipe) | 屏幕录制与上下文 | 屏幕捕获 | 本地 | MIT | 仅录制层 |
+| [Screenpipe](https://github.com/screenpipe/screenpipe) | 屏幕录制与上下文 | 屏幕捕获 | 本地 | 商业许可（见仓库 LICENSE.md） | 仅录制层 |
 | [Microsoft Sico](https://www.microsoft.com/) | GUI 定位模型 | 模型 | 本地 / API | 以模型卡为准 | 研究预览 |
 
 桌面控制应按任务限定范围；截图-点击循环能读到用户可见的一切内容。
@@ -2852,7 +2852,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 → 把术语表和翻译记忆与你在该语言对上评过分的模型组合起来，然后检查每个语言的占位符、链接和术语（核对于 2026-12）。
 - **PLaMo 3 Translate** — 适合：日语和较宽的语言集合很重要，并且你能接受 PLaMo Community License。注意：该许可不是 OSI 许可；托管的 8B API 和 Hugging Face 权重是不同的交付方式（[公告](https://www.preferred.jp/ja/news/1858)）。
 - **Claude** — 适合：译者希望项目里术语表和文件放在一起。注意：要做术语检查；通顺不等于术语合规（[产品](https://claude.ai/)）。
-- **Qwen3.8** — 适合：工作主要是中文和多语言草稿，并且你可以调用当前的 Qwen API 或权重。注意：中文对比表把托管访问、可下载权重和自定义许可分开了（[文档](https://www.alibabacloud.com/help/en/model-studio/)）。
+- **Qwen4-Max** — 适合：工作主要是中文和多语言草稿，并且你可以调用阿里巴巴当前旗舰 qwen4-max。注意：Qwen3.8-Flash 和可下载的 Qwen3.8 权重不是这款旗舰，中文对比表把托管访问、可下载权重和自定义许可分开了（[文档](https://www.alibabacloud.com/help/en/model-studio/text-generation-model/)）。
 - **LangGraph** — 适合：每种语言必须先通过占位符和链接检查，才能标为完成。注意：检查必须是代码，而不是一句“请小心”的提示词（[仓库](https://github.com/langchain-ai/langgraph)）。
 
 **我想使用终端编程智能体**
@@ -3324,7 +3324,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 → 比较 **GPT-6 Astra**、**Claude Fable 5.1**、**Claude Sonnet 5.5**、**Gemini 3.8 Flash** 和 **Kimi K3**。窗口不等于提示词还剩下的空间（核对于 2026-12）。
 - **Gemini 3.8 Flash** — 适合：你需要大约一百万输入 token，以及多模态文件。注意：输出上限远低于输入窗口（[模型](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)）。
 - **Claude Sonnet 5.5** — 适合：长任务是编程或文档，预算是 Sonnet 这一档的成本。注意：1M 窗口仍然包括工具、思考和输出（[模型](https://www.anthropic.com/claude-sonnet-5-5)）。
-- **Claude Fable 5.1** — 适合：长文档同时也需要更强的 Fable 级模型。注意：在模型文章上确认这个端点的上下文，不要照抄 Sonnet 的数字（[文章](https://www.anthropic.com/claude-fable-and-mythos-5-1)）。
+- **Claude Fable 5.2** — 适合：长文档同时也需要当前的 Fable 级模型 claude-fable-5-2。注意：Fable 5.1 仍在销售，上下文仍是 1M，它不是这个模型；在 Fable 5.2 页面上确认上下文，不要照抄 Sonnet 的数字（[模型](https://platform.claude.com/docs/en/models/fable-5-2/overview)）。
 - **Kimi K3** — 适合：长上下文必须是月之暗面的开放权重检查点。注意：自定义许可对大型模型服务业务有额外条款（[权重](https://huggingface.co/moonshotai/Kimi-K3)）。
 - **GPT-6 Astra** — 适合：这个长任务是 Astra 被允许看到的那一类。注意：访问权限和长提示附加费在模型页上，不在口号里（[模型](https://developers.openai.com/api/docs/models/gpt-6-astra)）。
 
@@ -3654,7 +3654,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | 新的 Claude 集成 | **Claude Sonnet 5.5**（`claude-sonnet-5-5`） | 该模型已于 2026-11-30 在 Anthropic 运营平台上退役，那些平台上的请求会失败。它在 Amazon Bedrock（`bedrock-runtime`）上仍作为已弃用模型提供（[弃用说明](https://platform.claude.com/docs/en/about-claude/model-deprecations)） |
 | `gemini-4-argon` | 新的 Gemini API 构建 | **Gemini 4 Carbon**（`gemini-4-carbon`）或 **Gemini 4 Neon** | Argon 已弃用；从 2026-12-15 起 AI Studio 不再提供，API 请求将按 Carbon 费率路由到 Carbon（[弃用说明](https://aistudio.google.com/docs/deprecations)） |
 | GitHub Copilot 中的 Gemini 3.8 Flash | 2026-12-14 之后的 Copilot Chat、编辑或 Agent 模式 | **Gemini 4 Hydrogen** | GitHub 于 2026-12-14 在所有 Copilot 界面停用 Gemini 3.8 Flash，并建议改用 Hydrogen（[更新日志](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)） |
-| Sora API | 新的视频生成功能 | 受支持的视频 API，如 **Kling 3.0** 或 **Veo 3.1** | Sora 网页与应用体验于 2026-04-26 结束，Sora API 于 2026-09-24 关闭（[OpenAI 说明](https://help.openai.com/en/articles/20001152-what-you-need-to-know-about-the-sora-app-discontinuation)） |
+| Sora API | 新的视频生成功能 | 受支持的视频 API，如 **Kling 3.0**、Gemini API 上的 **Gemini Omni 1.2 Flash**，或仅在 Gemini Enterprise Agent Platform 上的 **Veo 3.1** | Sora 网页与应用体验于 2026-04-26 结束，Sora API 于 2026-09-24 关闭（[OpenAI 说明](https://help.openai.com/en/articles/20001152-what-you-need-to-know-about-the-sora-app-discontinuation)） |
 | 「Llama 5」检查点 | 生产规划 | **Llama 4** 或 **Muse Spark** | Meta 的 `meta-llama` 组织中没有 Llama 5 权重；最新 Llama 上传是 Llama 4，Meta 2026 年产品线是 Muse Spark（[Llama 4 模型卡](https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct)） |
 | 假定存在的 `gemini-3.5-pro` 端点 | 新的 Google 构建 | **Gemini 3.1 Pro** 或 **Gemini 4 Carbon** | 公开 Gemini 模型目录中没有 `gemini-3.5-pro` 端点；已宣布的模型在 Google 正式发布前并不等于可用端点，接入前先核实型号 ID（[模型目录](https://ai.google.dev/gemini-api/docs/models)） |
 | 为新文本转 SQL 服务使用 Vanna | 生产分析 | **Wren AI** 或 **asksql** | Vanna 于 2026-03-29 归档，约有 227 个未解决 issue，社区续作为 asksql（[asksql](https://pypi.org/project/asksql/)） |

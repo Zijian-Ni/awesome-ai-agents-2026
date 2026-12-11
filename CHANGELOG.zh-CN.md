@@ -3,6 +3,14 @@
 **Awesome AI Agents 2026** 的所有重要变更都记录于此。
 格式：`YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2026-12-11 (Desk audit) — 翻译选项改为 Qwen4-Max、长上下文改为 Fable 5.2、许可单元格、MAI Realtime 计费、Sora 视频替代
+
+**~变更**
+
+- **场景指南** — 翻译与本地化选项改为 **Qwen4-Max**（`qwen4-max`），即阿里巴巴当前旗舰。Qwen3.8-Flash 是成本优先模型，可下载的 Qwen3.8 权重不是这款旗舰（[qwen4-max](https://www.alibabacloud.com/help/en/model-studio/qwen4-max)、[文本生成](https://www.alibabacloud.com/help/en/model-studio/text-generation-model/)；核对于 2026-12-11）。长上下文的 Fable 选项改为 **Claude Fable 5.2**（`claude-fable-5-2`，1M 上下文，2026-11-09 发布）。Fable 5.1 仍列有 1M 窗口，并且是另一个模型（[Fable 5.2](https://platform.claude.com/docs/en/models/fable-5-2/overview)、[模型总览](https://platform.claude.com/docs/en/models/overview)；核对于 2026-12-11）。
+- **对比表** — Open Interpreter 行改为面向低成本模型的编程智能体，计算机使用是 QA 技能，许可为 Apache-2.0，边界是 macOS、Linux 与 Windows 上的原生 OS 沙箱（[LICENSE](https://github.com/openinterpreter/open-interpreter/blob/main/LICENSE)、[README](https://github.com/openinterpreter/open-interpreter/blob/main/README.md)）。个人助手表与自托管表中的 OpenClaw 许可单元格改为 MIT（[LICENSE](https://github.com/openclaw/openclaw/blob/main/LICENSE)）。R2R 改为 MIT（[LICENSE.md](https://github.com/SciPhi-AI/R2R/blob/main/LICENSE.md)）。Screenpipe 使用商业许可，见仓库 LICENSE.md（[LICENSE.md](https://github.com/screenpipe/screenpipe/blob/main/LICENSE.md)）。TensorRT-LLM 为 Apache-2.0，另加列明内核上的 NVIDIA Software License Agreement（[README](https://github.com/NVIDIA/TensorRT-LLM/blob/main/README.md)、[LICENSE](https://github.com/NVIDIA/TensorRT-LLM/blob/main/LICENSE)）。MAI Realtime 1 备注写明 Foundry 限量访问预览在公开预览前不计费，开始计费后基础价为每音频分钟 $0.01，推理另行计费（[博文](https://microsoft.ai/news/introducing-mai-realtime-1/)）。
+- **反选** — Sora API 的 Use Instead 单元格写明 **Kling 3.0**、Gemini API 上的 **Gemini Omni 1.2 Flash**，或仅在 Gemini Enterprise Agent Platform 上的 **Veo 3.1**。Gemini API 的 Veo 3.1 预览模型 ID 已于 2026-10-22 关闭（[弃用表](https://aistudio.google.com/docs/deprecations)、[Veo](https://aistudio.google.com/docs/veo)）。
+
 ### 2026-12-11 (AM) — 晨间更新：MCP Servers v2.8.0 安全修复、Anthropic Model 7 风险报告与工作论文 2026-04、Microsoft MAI 家族、Upstage Solar Mini 4.5、Inco Splash / DFlash 2、NVIDIA Sigma 与 UserSim、Exgentic、Project Chrysalis、GitHub Copilot 12/10 更新、中文生态与 PR #161 处理（en/zh/ja）
 
 目录在每种语言中从 1,371 条增至 1,392 条（基础模型、多模态、框架、工具集成、安全、本地运行时、编程 Agent、Physical AI、仿真、基准测试、DevOps/SRE、评估与论文共 +21 条），并同步更新语音与音频模型对比表（+2 行）、文档解析对比行、场景指南 Codex 版本锁定、反推荐表 OpenAI 下线状态注记、2026 AI 时间线及三语更新日志。依据 `CONTRIBUTING.md` 拒绝并关闭跨库批量推广 PR **#161**（Floo；2026-12-09..11 在 100+ 仓库提交 562 个 PR），当前未处理 PR 为 0、未关闭 Issue 为 0。

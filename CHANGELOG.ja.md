@@ -3,6 +3,14 @@
 **Awesome AI Agents 2026** に関する主な変更はすべてここに記録しています。
 形式: `YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2026-12-11 (Desk audit) — 翻訳の選択を Qwen4-Max に、長文脈を Fable 5.2 に、ライセンス欄、MAI Realtime の課金、Sora の動画代替
+
+**~変更**
+
+- **シナリオガイド** — 翻訳・ローカライズの選択肢は **Qwen4-Max**（`qwen4-max`）、Alibaba の現行旗艦になった。Qwen3.8-Flash はコスト優先モデルで、ダウンロードできる Qwen3.8 の重みはこの旗艦ではない（[qwen4-max](https://www.alibabacloud.com/help/en/model-studio/qwen4-max)、[テキスト生成](https://www.alibabacloud.com/help/en/model-studio/text-generation-model/)；2026-12-11 確認）。長文脈の Fable 選択肢は **Claude Fable 5.2**（`claude-fable-5-2`、1M コンテキスト、2026-11-09 公開）になった。Fable 5.1 は 1M ウィンドウのまま別モデルとして残る（[Fable 5.2](https://platform.claude.com/docs/en/models/fable-5-2/overview)、[モデル一覧](https://platform.claude.com/docs/en/models/overview)；2026-12-11 確認）。
+- **比較表** — Open Interpreter の行は、低コストモデル向けのコーディングエージェント、コンピュータ操作は QA スキル、ライセンスは Apache-2.0、境界は macOS・Linux・Windows のネイティブ OS サンドボックスになった（[LICENSE](https://github.com/openinterpreter/open-interpreter/blob/main/LICENSE)、[README](https://github.com/openinterpreter/open-interpreter/blob/main/README.md)）。パーソナルアシスタント表とセルフホスト表の OpenClaw ライセンス欄は MIT になった（[LICENSE](https://github.com/openclaw/openclaw/blob/main/LICENSE)）。R2R は MIT になった（[LICENSE.md](https://github.com/SciPhi-AI/R2R/blob/main/LICENSE.md)）。Screenpipe は商用ライセンスで、リポジトリの LICENSE.md を参照する（[LICENSE.md](https://github.com/screenpipe/screenpipe/blob/main/LICENSE.md)）。TensorRT-LLM は Apache-2.0 に加え、列挙されたカーネルに NVIDIA Software License Agreement が付く（[README](https://github.com/NVIDIA/TensorRT-LLM/blob/main/README.md)、[LICENSE](https://github.com/NVIDIA/TensorRT-LLM/blob/main/LICENSE)）。MAI Realtime 1 の注記は、Foundry の限定アクセスプレビューは公開プレビューまで課金されず、課金開始後の基本料金は音声 1 分あたり $0.01、推論は別課金と書いた（[記事](https://microsoft.ai/news/introducing-mai-realtime-1/)）。
+- **非推奨** — Sora API の Use Instead 欄は、**Kling 3.0**、Gemini API 上の **Gemini Omni 1.2 Flash**、または Gemini Enterprise Agent Platform 上に限る **Veo 3.1** を名指しする。Gemini API の Veo 3.1 プレビューのモデル ID は 2026-10-22 に停止した（[非推奨一覧](https://aistudio.google.com/docs/deprecations)、[Veo](https://aistudio.google.com/docs/veo)）。
+
 ### 2026-12-11 (AM) — 朝のリフレッシュ：MCP Servers v2.8.0 セキュリティ修正、Anthropic Model 7 リスク報告書＆論文 2026-04、Microsoft MAI 群、Upstage Solar Mini 4.5、Inco Splash / DFlash 2、NVIDIA Sigma・UserSim、Exgentic、Project Chrysalis、GitHub Copilot 12/10 更新、中国新作・PR #161 クローズ（en/zh/ja）
 
 カタログは各言語で 1,371 件から 1,392 件に増えました（基盤モデル、マルチモーダル、フレームワーク、ツール連携、セキュリティ、ローカルランタイム、コーディングエージェント、Physical AI、シミュレーション、ベンチマーク、DevOps/SRE、評価、論文にまたがる +21 件）。あわせて音声・オーディオモデル比較表（+2 行）、文書解析比較行、シナリオガイドの Codex ピン、アンチピックの OpenAI 停止注記、2026 年 AI タイムライン、および 3 言語の変更履歴を更新しました。マルチリスト一斉投稿キャンペーンに該当する PR **#161**（Floo；2026-12-09〜11 に 100 超リポジトリへ 562 PR）を `CONTRIBUTING.md` に基づき見送り・クローズし、オープン PR（0 件）・オープン Issue（0 件）を確認しました。

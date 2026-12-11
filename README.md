@@ -2207,7 +2207,7 @@ Budget additional space for quantization scales, unquantized tensors, runtime bu
 | [SGLang](https://github.com/sgl-project/sglang) | RadixAttention | Linux GPU | ✅ | High-throughput server | Apache-2.0 |
 | [LM Studio](https://lmstudio.ai/) | llama.cpp / MLX | macOS / Windows / Linux | ✅ | Desktop + local server | Proprietary freeware |
 | [MLX](https://github.com/ml-explore/mlx) | Metal | Apple silicon | ⚠️ via wrappers | Library | MIT |
-| [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | TensorRT | NVIDIA GPU | ✅ | Compiled serving | Apache-2.0 |
+| [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | TensorRT | NVIDIA GPU | ✅ | Compiled serving | Apache-2.0, plus NVIDIA Software License Agreement on listed kernels |
 | [LocalAI](https://github.com/mudler/LocalAI) | llama.cpp, vLLM, others | CPU / GPU | ✅ | Self-host gateway | MIT |
 | [ExLlamaV2](https://github.com/turboderp-org/exllamav2) | EXL2 quantization | NVIDIA GPU | ⚠️ via wrappers | Library / server | MIT |
 | [KoboldCpp](https://github.com/LostRuins/koboldcpp) | llama.cpp fork | CPU / GPU | ✅ | Single-binary server | AGPL-3.0 |
@@ -2272,7 +2272,7 @@ Benchmark tok/s numbers depend on hardware, quantization, batch size and context
 | [Gemini Transcribe 1](https://aistudio.google.com/docs/models/gemini-transcribe-1) | Speech recognition | Hosted | Provider terms | ❌ (batch) | ❌ | Up to 8h, 93 langs, $1.25/$7.50 per 1M (~$0.0032/min); free tier improves Google products |
 | [Gemini Transcribe Live 1](https://aistudio.google.com/docs/models/gemini-transcribe-live-1) | Speech recognition | Hosted | Provider terms | ✅ | ✅ Live API | 88 langs, 8/16 kHz PCM, 10m sessions, $2.50/$15 per 1M (~$0.0064/min) |
 | [MAI Transcribe 2.5](https://microsoft.ai/news/mai-transcribe-2-5/) | Speech recognition | Hosted | Provider terms | ❌ (batch) | ❌ | 65 langs, up to 10K keywords, diarization, $0.10/audio-hour (<6 s/h vendor-reported) |
-| [MAI Realtime 1](https://microsoft.ai/news/introducing-mai-realtime-1/) | Speech-to-speech | Hosted | Provider terms | ✅ | ✅ | Microsoft AI first realtime enterprise voice model, from $0.01/audio-min |
+| [MAI Realtime 1](https://microsoft.ai/news/introducing-mai-realtime-1/) | Speech-to-speech | Hosted | Provider terms | ✅ | ✅ | Limited-access Foundry preview; not billed until public preview. Base $0.01/audio-min once billed; reasoning billed separately |
 
 Voice-agent frameworks such as LiveKit Agents, Pipecat, Vapi and Retell wrap these models; their latency comes from transport and orchestration as much as from the model.
 
@@ -2326,7 +2326,7 @@ Voice-agent frameworks such as LiveKit Agents, Pipecat, Vapi and Retell wrap the
 | [Cognee](https://github.com/topoteretes/cognee) | Graph + vector knowledge | ⚠️ | ✅ graph | ✅ | Apache-2.0 |
 | [txtai](https://github.com/neuml/txtai) | Embedding search and workflows | ⚠️ | ✅ built-in | ⚠️ | Apache-2.0 |
 | [LightRAG](https://github.com/HKUDS/LightRAG) | Graph-based retrieval | ❌ | ✅ graph | ⚠️ | MIT |
-| [R2R](https://github.com/SciPhi-AI/R2R) | Production RAG API | ✅ | ✅ | ✅ | Apache-2.0 |
+| [R2R](https://github.com/SciPhi-AI/R2R) | Production RAG API | ✅ | ✅ | ✅ | MIT |
 
 ---
 
@@ -2467,7 +2467,7 @@ Text-to-SQL quality depends more on schema documentation, curated metrics and te
 
 | Assistant | Purpose | Hosting | Channels | Local models | License |
 | --- | --- | --- | --- | --- | --- |
-| [OpenClaw](https://github.com/openclaw/openclaw) | Messaging, skills, memory, schedules | Self-hosted runtime | ✅ many IM channels | ✅ | Source-available; check repo |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Messaging, skills, memory, schedules | Self-hosted runtime | ✅ many IM channels | ✅ | MIT |
 | [Khoj](https://github.com/khoj-ai/khoj) | Personal knowledge search and research | Self-host / managed | Web, desktop, chat apps | ✅ | AGPL-3.0 |
 | [Jan](https://github.com/janhq/jan) | Desktop model chat client | Local desktop | Desktop UI | ✅ | Apache-2.0 |
 | [LM Studio](https://lmstudio.ai/) | Local model management and chat | Local desktop | Desktop + local API | ✅ | Proprietary freeware |
@@ -2489,7 +2489,7 @@ Text-to-SQL quality depends more on schema documentation, curated metrics and te
 | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | Workspace chat + documents + agents | Desktop / web | ✅ | ✅ | MIT |
 | [LobeChat](https://github.com/lobehub/lobe-chat) | Chat UI with plugins and agents | Web / desktop | ✅ | ✅ | Apache-2.0 |
 | [Jan](https://github.com/janhq/jan) | Offline desktop assistant | Desktop | ✅ | ⚠️ | Apache-2.0 |
-| [OpenClaw](https://github.com/openclaw/openclaw) | Personal agent runtime with skills | CLI + IM | ✅ | ✅ | Source-available; check repo |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Personal agent runtime with skills | CLI + IM | ✅ | ✅ | MIT |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Agent harness with tools and memory | CLI + messaging | ✅ | ⚠️ | Check repo |
 | [Khoj](https://github.com/khoj-ai/khoj) | Second brain over your documents | Web / desktop | ✅ | ⚠️ | AGPL-3.0 |
 | [Chatbox](https://github.com/chatboxai/chatbox) | Desktop multi-provider client | Desktop | ✅ | ⚠️ | GPL-3.0 |
@@ -2588,9 +2588,9 @@ Detection is a defense layer, not an isolation boundary or a guarantee that mali
 | [LiveAgent](https://github.com/Stack-Cairn/LiveAgent) | Desktop + WebUI agent | Shell + native apps | Local | MIT | Process supervision |
 | [ChatGPT Agent](https://openai.com/) | Hosted browsing and computer tasks | Virtual browser | Hosted | Commercial | Cloud VM |
 | [Manus AI](https://manus.im/) | General task agent | Virtual computer | Hosted | Commercial | Cloud sandbox |
-| [Open Interpreter](https://github.com/openinterpreter/open-interpreter) | Natural-language computer control | Shell + code | Local | AGPL-3.0 | Runs with user privileges |
+| [Open Interpreter](https://github.com/openinterpreter/open-interpreter) | Coding agent for low-cost models; computer use is a QA skill | Shell + code | Local | Apache-2.0 | Native OS sandbox on macOS, Linux, and Windows |
 | [UFO](https://github.com/microsoft/UFO) | Windows app automation | Windows UI Automation | Local | MIT | Windows only |
-| [Screenpipe](https://github.com/screenpipe/screenpipe) | Screen recording and context | Screen capture | Local | MIT | Recording layer only |
+| [Screenpipe](https://github.com/screenpipe/screenpipe) | Screen recording and context | Screen capture | Local | Commercial license (see repo LICENSE.md) | Recording layer only |
 | [Microsoft Sico](https://www.microsoft.com/) | GUI grounding model | Model | Local / API | Check model card | Research preview |
 
 Grants of desktop control should be scoped per task; a screenshot-and-click loop can read anything the user can see.
@@ -2854,7 +2854,7 @@ These are implementation starting points, not benchmark rankings or fixed-price 
 → Combine a glossary and translation memory with a model you scored on that language pair, then check placeholders, links and terms in every locale (checked 2026-12).
 - **PLaMo 3 Translate** — Pick if: Japanese and a wide language set matter and you can accept the PLaMo Community License. Watch out: that licence is not OSI-approved; the hosted 8B API and the Hugging Face weights are different delivery paths ([announcement](https://www.preferred.jp/ja/news/1858)).
 - **Claude** — Pick if: translators want a project that holds the glossary next to the files. Watch out: run a terminology check; fluency is not term compliance ([product](https://claude.ai/)).
-- **Qwen3.8** — Pick if: Chinese and multilingual drafts are the bulk of the work and you can call the current Qwen API or weights. Watch out: the Chinese comparison table separates hosted access from downloadable weights and custom licences ([docs](https://www.alibabacloud.com/help/en/model-studio/)).
+- **Qwen4-Max** — Pick if: Chinese and multilingual drafts are the bulk of the work and you can call Alibaba's current flagship, qwen4-max. Watch out: Qwen3.8-Flash and downloadable Qwen3.8 weights are not this flagship, and the Chinese comparison table separates hosted access from downloadable weights and custom licences ([docs](https://www.alibabacloud.com/help/en/model-studio/text-generation-model/)).
 - **LangGraph** — Pick if: each locale must pass a placeholder and link check before it can be marked done. Watch out: the check has to be code, not a prompt that says 'be careful' ([repo](https://github.com/langchain-ai/langgraph)).
 
 **I want a terminal coding agent**
@@ -3326,7 +3326,7 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 → Compare **GPT-6 Astra**, **Claude Fable 5.1**, **Claude Sonnet 5.5**, **Gemini 3.8 Flash** and **Kimi K3**. The window is not the same as the room left for your prompt (checked 2026-12).
 - **Gemini 3.8 Flash** — Pick if: you need about a million input tokens and multimodal files. Watch out: output is capped far below the input window ([model](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)).
 - **Claude Sonnet 5.5** — Pick if: the long job is coding or a document and Sonnet-class cost is the budget. Watch out: a 1M window still includes the tools, the thinking and the output ([model](https://www.anthropic.com/claude-sonnet-5-5)).
-- **Claude Fable 5.1** — Pick if: the long document also needs the stronger Fable-class model. Watch out: confirm this endpoint's context on the model post rather than copying Sonnet's number ([post](https://www.anthropic.com/claude-fable-and-mythos-5-1)).
+- **Claude Fable 5.2** — Pick if: the long document also needs the current Fable-class model, claude-fable-5-2. Watch out: Fable 5.1 is still sold with a 1M window and is not this model; confirm the context on the Fable 5.2 page rather than copying Sonnet's number ([model](https://platform.claude.com/docs/en/models/fable-5-2/overview)).
 - **Kimi K3** — Pick if: the long context must be an open-weight Moonshot checkpoint. Watch out: the custom licence has extra terms for large model-service businesses ([weights](https://huggingface.co/moonshotai/Kimi-K3)).
 - **GPT-6 Astra** — Pick if: the long task is one Astra is allowed to see. Watch out: access and any long-prompt surcharge are on the model page, not in a slogan ([model](https://developers.openai.com/api/docs/models/gpt-6-astra)).
 
@@ -3656,7 +3656,7 @@ Stay inside one provider only when its admin, region and eval tools are the ones
 | `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | New Claude integrations | **Claude Sonnet 5.5** (`claude-sonnet-5-5`) | The model retired on Anthropic-operated platforms on 2026-11-30, where requests fail. It remains a deprecated model on Amazon Bedrock (`bedrock-runtime`) ([deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations)) |
 | `gemini-4-argon` | New Gemini API builds | **Gemini 4 Carbon** (`gemini-4-carbon`) or **Gemini 4 Neon** | Argon is deprecated; from 2026-12-15 it leaves Google AI Studio and requests route to Carbon at Carbon's rates ([deprecations](https://aistudio.google.com/docs/deprecations)) |
 | Gemini 3.8 Flash in GitHub Copilot | Copilot Chat, edits or agent mode after 2026-12-14 | **Gemini 4 Hydrogen** | GitHub retires Gemini 3.8 Flash across all Copilot surfaces on 2026-12-14 and suggests Hydrogen ([changelog](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)) |
-| Sora API | New video-generation features | A supported video API such as **Kling 3.0** or **Veo 3.1** | The Sora web and app experiences ended 2026-04-26 and the Sora API shut down 2026-09-24 ([OpenAI notice](https://help.openai.com/en/articles/20001152-what-you-need-to-know-about-the-sora-app-discontinuation)) |
+| Sora API | New video-generation features | A supported video API such as **Kling 3.0**, **Gemini Omni 1.2 Flash** on the Gemini API, or **Veo 3.1** only on Gemini Enterprise Agent Platform | The Sora web and app experiences ended 2026-04-26 and the Sora API shut down 2026-09-24 ([OpenAI notice](https://help.openai.com/en/articles/20001152-what-you-need-to-know-about-the-sora-app-discontinuation)) |
 | A “Llama 5” checkpoint | Production planning | **Llama 4** or **Muse Spark** | Meta's `meta-llama` organisation contains no Llama 5 weights; the newest Llama upload is Llama 4, and Meta's 2026 line is Muse Spark ([Llama 4 model card](https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct)) |
 | An assumed `gemini-3.5-pro` endpoint | New Google builds | **Gemini 3.1 Pro** or **Gemini 4 Carbon** | No `gemini-3.5-pro` endpoint appears in the public Gemini model catalogue; an announced model is not an endpoint until Google ships it, so verify the model ID before wiring it in ([models](https://ai.google.dev/gemini-api/docs/models)) |
 | Vanna for a new text-to-SQL service | Production analytics | **Wren AI** or **asksql** | Vanna was archived on 2026-03-29 with about 227 open issues, and asksql is the community continuation ([asksql](https://pypi.org/project/asksql/)) |
