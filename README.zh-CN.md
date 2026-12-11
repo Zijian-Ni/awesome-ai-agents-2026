@@ -925,6 +925,7 @@
 - [SandboxFusion](https://github.com/bytedance/SandboxFusion) - 🇨🇳 字节多语言代码执行沙箱，面向 Agent / 模型评测流水线。Apache 2.0。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fbytedance%2FSandboxFusion&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Northflank](https://northflank.com/) - 通用容器 PaaS，常被用作 Agent 运行时（每任务临时环境 + GPU 池）。
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) - 基于 KVM 的轻量 microVM 虚拟机监控器（VMM）；Apache-2.0。
+- [Floo](https://getfloo.com/) - ⚠️ **未经验证**（新提交；独立采用情况尚未验证）；为 Agent 提供云沙箱与生产应用托管，并通过 API 和远程 MCP 服务器管理 Postgres、身份验证、定时任务与存储。
 - [LangSmith Sandboxes](https://www.langchain.com/blog/interrupt-2026-overview) - **2026 年 5 月（Interrupt 2026）**。LangChain 托管的 Agent 安全代码执行环境——文件系统、shell、包管理、持久态、网络隔离。与 LangSmith Engine、Managed Deep Agents 同期发布。
 - [Google Antigravity Sandbox](https://antigravity.google/changelog) - 🆕 **2026-05（Google I/O）**。Agent 执行代码的沙箱化 Linux 环境；作为 Antigravity 2.0 技术栈的一部分交付 —— 子 Agent 在各自隔离的容器中运行，文件系统与网络访问受限。
 - [Amazon Bedrock AgentCore Runtime Instances](https://aws.amazon.com/about-aws/whats-new/2026/08/aws-bedrock-agentcore-runtime-instances-generally-available/) - 🆕 **2026-08-06 GA**。为 AgentCore Agent 提供 EC2 支撑的持久算力 —— Agent 会话最长可运行 **14 天**（serverless microVM 上限为 8 小时），通过 capacity provider 提供 GPU 加速、内存优化与计算优化实例族；部署/调用路径不变。首发覆盖 9 个区域。
