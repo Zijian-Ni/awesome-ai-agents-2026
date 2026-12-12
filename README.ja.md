@@ -2128,7 +2128,7 @@
 | エージェント | 種別 | モデル | ローカルモデル | MCP | バックグラウンド | 価格 | オープンソース |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE / デスクトップ | Claude Opus 5.5、Fable 5.2、Sonnet 5.5 | ❌ | ✅ | ✅ クラウドタスク | Pro / Max / API | ❌ |
-| [Codex CLI](https://github.com/openai/codex) | CLI / クラウド | GPT-6.2 Sol、Astra、Terra | ⚠️ ゲートウェイ経由 | ✅ | ✅ Codex クラウド | ChatGPT プラン / API | ✅ クライアント |
+| [Codex CLI](https://github.com/openai/codex) | CLI / クラウド | GPT-6.3 Astra、GPT-6.2 Sol、GPT-6.1 Terra | ⚠️ ゲートウェイ経由 | ✅ | ✅ Codex クラウド | ChatGPT プラン / API | ✅ クライアント |
 | [Cursor](https://www.cursor.com/) | IDE / CLI / クラウド | フロンティアモデルのルータ | ❌ | ✅ | ✅ クラウドエージェント | 無料 / Pro / チーム | ❌ |
 | [Cline](https://github.com/cline/cline) | IDE（VS Code） | 任意のプロバイダ | ✅ | ✅ | ❌ | 無料 / 従量 | ✅ |
 | [Aider](https://github.com/Aider-AI/aider) | CLI | 任意のプロバイダ | ✅ | ⚠️ | ❌ | 無料 / 従量 | ✅ |
@@ -2189,12 +2189,12 @@
 | [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra) | OpenAI | 1.05M | 128K | $1.00 | $5.00 | テキスト、画像 | ❌ | キャッシュ入力 $0.05；272K 超のプロンプトは入力/キャッシュ 2 倍、出力 1.5 倍 |
 | [GPT-6 Luna](https://developers.openai.com/api/docs/models/gpt-6-luna) | OpenAI | 1.05M | 128K | $0.10 | $0.50 | テキスト、画像 | ❌ | スループットとコストの階層 |
 | [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $8.00 | $40.00 | テキスト、画像 | ❌ | 常時適応型思考；30 日保持 |
-| [Claude Opus 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $4.00 | $20.00 | テキスト、画像 | ❌ | 思考は常時有効；Fast モードはプレビュー |
+| [Claude Opus 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $4.00 | $20.00 | テキスト、画像 | ❌ | 思考は常時有効；Fast モードは利用可能 |
 | [Claude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $2.00 | $10.00 | テキスト、画像 | ❌ | キャッシュ読み取り $0.10/M |
 | [Claude Haiku 5.5](https://platform.claude.com/docs/en/models/overview) | Anthropic | 1M | 128K | $0.10 | $0.50 | テキスト、画像 | ❌ | プロンプト ≤100K；超過時 $0.50/$2.50 |
 | [Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) | Google | 1M | 64K sync / 1M long decode | $4.00 | $20.00 | テキスト、画像、音声、動画 | ❌ | キャッシュ入力 $0.20；無料枠対象外；2027-01-12 よりキャッシュ書込 1.25× |
-| [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 1M | $3.00 | $15.00 | テキスト、画像、音声、動画 | ❌ | キャッシュ入力 $0.15；最大 1M デコード |
-| [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | — | $1.50 | $7.50 | テキスト、画像、音声、動画 | ❌ | コンテキスト全体で均一料金 |
+| [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $3.00 | $15.00 | テキスト、画像、音声、動画 | ❌ | キャッシュ入力 $0.15；最大 1M デコード |
+| [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $1.50 | $7.50 | テキスト、画像、音声、動画 | ❌ | コンテキスト全体で均一料金 |
 | [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1.05M | 64K | $0.75 | $3.75 | テキスト、画像、音声、動画 | ❌ | 2026-12-31 までの導入価格 |
 | [DeepSeek V4-Pro](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $1.32 / $0.66 | $3.96 / $1.98 | テキスト | ✅ | ピーク / オフピーク；キャッシュミス |
 | [DeepSeek V4.1-Flash](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $0.30 / $0.15 | $1.20 / $0.60 | テキスト、画像 | ✅ | ピーク / オフピーク；`deepseek-flash` |
@@ -2321,10 +2321,10 @@ LiveKit Agents、Pipecat、Vapi、Retell などの音声エージェント基盤
 | [Nano Banana 3](https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3) | ホスト | 1K–8K 生成、透過、レイヤー分割 | $0.0336 / 1K；$0.3402 / 8K | プロバイダ条件 | ✅ 現行 |
 | [Nano Banana Pro](https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-image) | ホスト | 画像生成 / 編集 | — | プロバイダ条件 | ✅ 現行 |
 | [gpt-image-2.6-sunburst / gpt-image-2.6-flare](https://developers.openai.com/api/docs/guides/image-generation) | ホスト | 生成と編集 | — | プロバイダ条件 | ✅ 現行；`gpt-image-2` は非推奨 |
-| [Seedream 5.0 Pro](https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro) | ホスト | レイアウトとデザイン | — | プロバイダ条件 | ✅ 現行 |
-| [FLUX 3.1 Image](https://bfl.ai/blog/flux-3) | API / オープンウェイト | 生成と参照編集 | $0.015–$0.030 / MP | Pro / Dev / Klein で異なる | ✅ 現行 |
+| [Seedream 5.5](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5) | ホスト | レイアウトとデザイン | — | プロバイダ条件 | ✅ 現行（5.0 Pro は前版） |
+| [FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1) | API / オープンウェイト | 生成と参照編集 | $0.015–$0.030 / MP | Pro / Dev / Klein で異なる | ✅ 現行 |
 | [Midjourney V8.1](https://updates.midjourney.com/alpha-changelog-9-2-26/) | Web | 生成と編集 | サブスク | プロバイダ条件 | ⚠️ V8.2 Edit は alpha |
-| [Ideogram 4.0](https://ideogram.ai/models/4.0/) | ホスト / 量子化ウェイト | タイポグラフィとレイアウト | — | 非商用ウェイト | ✅ 現行 |
+| [Ideogram 4.6](https://ideogram.ai/models/4.6-dev/) | ホスト / 量子化ウェイト | タイポグラフィとレイアウト | — | 4.6 Non-Commercial（<$1M）；コード Apache-2.0 | ✅ 現行（4.6 Dev） |
 | [Stable Diffusion 3.5](https://huggingface.co/stabilityai/stable-diffusion-3.5-large) | オープンウェイト | セルフホスト生成 | ハードウェア | Stability AI Community | ⚠️ やや旧 |
 | [Qwen-Image-3.0-Pro](https://docs.qwencloud.com/changelog/models) | ホスト | 高密度レイアウト、小さい文字 | — | プロバイダ条件 | ✅ 現行 |
 | [Unlimited SVG](https://github.com/baidu/Unlimited-SVG) | オープンウェイト | 画像から編集可能 SVG へ | ハードウェア | MIT | ✅ 現行 |
@@ -2524,10 +2524,10 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | [LobeChat](https://github.com/lobehub/lobe-chat) | プラグインとエージェント付きチャット UI | Web / デスクトップ | ✅ | ✅ | Apache-2.0 |
 | [Jan](https://github.com/janhq/jan) | オフラインのデスクトップアシスタント | デスクトップ | ✅ | ⚠️ | Apache-2.0 |
 | [OpenClaw](https://github.com/openclaw/openclaw) | スキル付き個人エージェントランタイム | CLI + IM | ✅ | ✅ | MIT |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | ツールとメモリを備えたエージェント基盤 | CLI + メッセージ | ✅ | ⚠️ | リポジトリ参照 |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | ツールとメモリを備えたエージェント基盤 | CLI + メッセージ | ✅ | ⚠️ | MIT |
 | [Khoj](https://github.com/khoj-ai/khoj) | 自分の文書に対するセカンドブレイン | Web / デスクトップ | ✅ | ⚠️ | AGPL-3.0 |
 | [Chatbox](https://github.com/chatboxai/chatbox) | デスクトップのマルチプロバイダクライアント | デスクトップ | ✅ | ⚠️ | GPL-3.0 |
-| [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | デスクトップのマルチプロバイダクライアント | デスクトップ | ✅ | ✅ | Apache-2.0 |
+| [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | デスクトップのマルチプロバイダクライアント | デスクトップ | ✅ | ✅ | AGPL-3.0 |
 
 セルフホストはシート課金を減らしますが、モデル・セキュリティ・更新のコストを内製化します。両方を予算に入れてください。
 
@@ -2805,7 +2805,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Claude** — 向いている：長い文書、プロジェクト、接続ツールが日常の作業であるとき。注意点：コネクタの有無はプランと管理者で決まり、宣伝ページだけでは決まらない（[製品](https://claude.ai/)）。
 - **Perplexity** — 向いている：ほとんどの質問に、今のウェブ出典を付けたいとき。注意点：引用はポインタであり、その文を出典が支えている保証ではない（[製品](https://www.perplexity.ai/)）。
 - **Gemini Spark** — 向いている：Gemini アプリ内で、Google アカウントのデータに渡って動くマネージドエージェントが欲しいとき。注意点：含まれる階層は変わっている。発表記事ではなく現行の Gemini プランを確認（[製品](https://gemini.google/overview/agent/spark/)）。
-- **Microsoft Scout** — 向いている：助手を Microsoft 365 に置き、Teams、Outlook、ファイルにまたがらせたいとき。注意点：Build 2026 の紹介はプライベートプレビューで、独自のライセンス要件がある（[発表](https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent/)）。
+- **Microsoft 365 Copilot Autopilot** — 向いている：助手を Microsoft 365 に置き、Teams、Outlook、ファイルにまたがらせ、そのテナントで Autopilot（旧称 Scout）が有効なとき。注意点：2026 年 9 月 25 日時点で、Autopilot はプライベートプレビューへ拡大中だった。記事は、Autopilot がユーザーのサブスクリプションライセンスとは別の従量課金で動くと書いている（[発表](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)）。
 
 **RAG アプリを作りたい**
 → **LlamaIndex** か **Haystack**、**Qdrant** か **pgvector**、言語に合う埋め込みと再ランキングから始める。検索の採点と最終回答は分ける（2026-12 確認）。
@@ -2916,7 +2916,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **会議メモとアクション項目が欲しい**
 → 会議を録音するかアップロードし、文字起こしを残すツールで担当と日付を抜き出す。要約を記録そのものにしない（2026-12 確認）。
 - **Gemini Notebook** — 向いている：文字起こしをアップロードし、その資料への質問と音声概要が欲しいとき。注意点：渡した資料から答える。聞いていない会議は補わない（[製品](https://notebooklm.google.com/)）。
-- **Microsoft Scout** — 向いている：会議、メール、ファイルがすでに Microsoft 365 にあるとき。注意点：公開された紹介はプライベートプレビューで、追加のライセンス要件がある（[発表](https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent/)）。
+- **Microsoft 365 Copilot Autopilot** — 向いている：会議、メール、ファイルがすでに Microsoft 365 にあり、そのテナントで Autopilot（旧称 Scout）が有効なとき。注意点：2026 年 9 月 25 日の発表は、Autopilot をプライベートプレビューへ拡大中とまだ書いていた。2026 年 6 月の Scout 記事は、プレビューが有効である証明にはならない（[発表](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)）。
 - **Qwen3-ASR** — 向いている：Apache-2.0 の重みで音声認識をし、中国語の方言も含めたいとき。注意点：認識はアクション一覧ではない。担当の抽出は別モデルが必要（[重み](https://huggingface.co/Qwen/Qwen3-ASR-1.7B)）。
 - **Khoj** — 向いている：メモを自分でホストするナレッジベースへ入れたいとき。注意点：録音をつなげない限り、通話には参加しない（[リポジトリ](https://github.com/khoj-ai/khoj)）。
 
@@ -2930,7 +2930,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **メールとカレンダーの助手が欲しい**
 → 使っているメールボックスにすでにある助手を優先し、送信や予約の前に確認を必須にする（2026-12 確認）。
 - **Gemini Spark** — 向いている：メールとカレンダーが Google Workspace で、Gemini アプリのマネージドエージェントが欲しいとき。注意点：触れてよい範囲は階層と管理者設定で決まる（[製品](https://gemini.google/overview/agent/spark/)）。
-- **Microsoft Scout** — 向いている：メールボックスが Microsoft 365 のとき。注意点：Build 2026 のプレビューが自分のテナントで有効とは限らない（[発表](https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent/)）。
+- **Microsoft 365 Copilot Autopilot** — 向いている：メールボックスが Microsoft 365 で、そのテナントで Autopilot（旧称 Scout）が有効なとき。注意点：2026 年 9 月 25 日の発表は、その月末のプライベートプレビューとまだ書いており、2026 年 6 月の紹介はテナント有効化を保証しない（[発表](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)）。
 - **Claude** — 向いている：メール作業が下書きで、送信は人が行うとき。注意点：コネクタは、自分で決めた確認なしに送ってよい許可ではない（[製品](https://claude.ai/)）。
 - **n8n** — 向いている：別の助手を買うよりルールを描きたいとき。注意点：メールを送れるフローには承認ノードが必要で、ライセンスは fair-code（[ライセンス](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)）。
 
@@ -3116,12 +3116,12 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Ollama** — 向いている：アプリが OpenAI 互換のローカル端点だけを必要とするとき。注意点：取得したモデルは、そのモデル自身のライセンスに従う（[リポジトリ](https://github.com/ollama/ollama)）。
 - **llama.cpp** — 向いている：サーバーが、今ある機材で GGUF を動かすとき。注意点：量子化は品質を変える。測る（[リポジトリ](https://github.com/ggml-org/llama.cpp)）。
 - **vLLM** — 向いている：複数の内部アプリが GPU サーバー上のスループットを必要とするとき。注意点：v0.35.0（2026-12-08）はリリースイメージを Python 3.14 / CUDA 13.2.1 / ROCm 10.1 に移行しており、アップグレード前に GPU ドライバー互換性を確認する必要がある（[リリース](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)）。
-- **SGLang** — 向いている：構造化生成と、すでに統合されたモデルを持つサービングが欲しいとき。注意点：v0.5.19 は 2026 年 9 月のリリースである。動かしているビルドにそのモデルがあるか確認する（[リリース](https://github.com/sgl-project/sglang/releases/tag/v0.5.19)）。
+- **SGLang** — 向いている：構造化生成と、すでに統合されたモデルを持つサービングが欲しいとき。注意点：Latest リリースは v1.0.0 である（リリースページは 04 Dec と書き、年は印字されていない）。0.5 系（v0.5.19 を含む）からのアップグレードは、0.5 で非推奨になったフラグを削除し、管理ルートには admin API キーが必要である（[リリース](https://github.com/sgl-project/sglang/releases/tag/v1.0.0)）。
 
 **モデルを振り分け、支出に上限を付けるゲートウェイが欲しい**
 → モデル呼び出しの前に予算を適用する。ゲートウェイを自分で置くなら **Bifrost**、アカウントが AWS なら **Amazon Bedrock Gateway**（2026-12 確認）。
 - **Bifrost** — 向いている：ルーティングとガードレールを持つ Apache-2.0 のゲートウェイを自分で配備したいとき。注意点：ゲートウェイは、別に直接呼んでいるプロバイダーを制限できない（[リポジトリ](https://github.com/maximhq/bifrost)）。
-- **Amazon Bedrock Gateway** — 向いている：リクエストが Bedrock のモデルに届く前に、ユーザーまたはグループ単位で支出を止めたいとき。注意点：2026 年 12 月 1 日の発表は AWS の機能であり、持ち運べるプロキシではない（[ニュース](https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs)）。
+- **Amazon Bedrock Gateway** — 向いている：リクエストが Bedrock のモデルに届く前に、ユーザーまたはグループ単位で支出を止めたいとき、かつアカウントが 2026 年 12 月 1 日の発表が述べたゲート付きプレビューにあるとき。注意点：その発表は Bedrock Gateway をゲート付きプレビューに置いた。これは AWS の機能であり、持ち運べるプロキシではない（[ニュース](https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs)）。
 - **OpenRouter** — 向いている：一つの鍵で複数のホスト型モデルに届き、比較したいとき。注意点：統一 API は、それだけではチーム別の予算ではない（[サイト](https://openrouter.ai/)）。
 - **Helicone** — 向いている：呼び出し後のトークンと費用のログが必要なとき。注意点：可観測性は、その制御を足さない限り、予算超過のリクエストを拒否しない（[リポジトリ](https://github.com/Helicone/helicone)）。
 
@@ -3306,8 +3306,8 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 *利用傾向の参考（[OpenRouter State of AI 2026](https://openrouter.ai/state-of-ai/2026)、2026-11-30 までの OpenRouter トラフィック集計であり市場全体ではない）：エージェント系 API キーが 11 月のトークン量の 79% を占め（2025 年 12 月は 19%）、オープンウェイトがトークンの 78% を占める一方、支出の約 4 分の 3 はクローズドモデルに集中。有料混合単価はキャッシュ主導で 84% 下落し、コーディング向けトークン首位モデルは毎週入れ替わった。*
 
 **複雑な多段階推論を処理したい**
-→ 自分の課題で **GPT-6.2 Astra** と **Claude Fable 5.2** を比べる。他の現行のトレードオフは **Claude Opus 5.5**、**GPT-6.2 Sol**、**Gemini 4 Carbon**（2026-12 確認）。
-- **GPT-6.2 Astra** — 向いている：課題が最も難しい推論、コーディング、コンピュータ使用であるとき。注意点：2026-12-11 に OpenAI 旗艦は **GPT-6.3 Astra**（`gpt-6.3-astra`、同価格 $8/$40、ネイティブ音声・動画および Persistent モード対応；[6.3 モデル](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[6.2 モデル](https://developers.openai.com/api/docs/models/gpt-6.2-astra)）へ刷新済み。GPT-6 Astra はより高いトークン価格でまだ販売されている。
+→ 自分の課題で **GPT-6.3 Astra** と **Claude Fable 5.2** を比べる。他の現行のトレードオフは **Claude Opus 5.5**、**GPT-6.2 Sol**、**Gemini 4 Carbon**（2026-12 確認）。
+- **GPT-6.3 Astra** — 向いている：課題が最も難しい推論、コーディング、コンピュータ使用であるとき。注意点：GPT-6.2 Astra は前の旗艦で、同じ標準価格 $8/$40、入力はテキストと画像だけでまだ販売されている。GPT-6.3 Astra はネイティブ音声と Responses の video_read ツール、および最長 24 時間の Persistent モードを加える。動画は入力モダリティではない（[6.3 モデル](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[6.2 モデル](https://developers.openai.com/api/docs/models/gpt-6.2-astra)、[ガイド](https://developers.openai.com/api/docs/guides/latest-model)）。
 - **Claude Fable 5.2** — 向いている：一般提供の Fable モデル `claude-fable-5-2` が欲しいとき。注意点：Mythos 5.2 は同じ能力だが、Anthropic の検証プログラム経由に限られる。思考はオンのままで、強制ツール選択は HTTP 400 を返す（[モデル](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)）。
 - **Claude Opus 5.5** — 向いている：1M の文脈を持つ、現行の Opus 級の既定が欲しいとき。注意点：思考は切れない。このモデルの Fast モードは `speed: "fast"` で一般提供されている。研究プレビューは以前の Claude Opus 5 である（[ドキュメント](https://platform.claude.com/docs/en/build-with-claude/fast-mode)）。
 - **GPT-6.2 Sol** — 向いている：Astra より低い価格で、OpenAI の現行の均衡モデルを複雑な仕事に使いたいとき。注意点：GPT-6.1 Sol はまだ販売されており、この既定ではない。予算を決める前に現行のトークン価格を読む（[ガイド](https://developers.openai.com/api/docs/guides/latest-model)）。
@@ -3343,10 +3343,10 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **DeepSeek V4.1-Flash** — 向いている：クラスタがノート PC ではなく、数千億規模のバックボーンを載せられるとき。注意点：重みは数百 GB 級である。活性化パラメータはダウンロードを小さくしない（[重み](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)）。
 
 **コーディング用モデルを選びたい**
-→ 基線は **Claude Sonnet 5.5** か **GPT-6.2 Sol**。より難しい課題だけを **GPT-6.2 Astra** か **Claude Fable 5.2** に出す（2026-12 確認）。
+→ 基線は **Claude Sonnet 5.5** か **GPT-6.2 Sol**。より難しい課題だけを **GPT-6.3 Astra** か **Claude Fable 5.2** に出す（2026-12 確認）。
 - **Claude Sonnet 5.5** — 向いている：現行の Sonnet 級コーディングの既定が欲しいとき。注意点：強制ツール選択は HTTP 400 を返す。ツール必須のエージェントは試す（[モデル](https://www.anthropic.com/claude-sonnet-5-5)）。
 - **GPT-6.2 Sol** — 向いている：コーディングを OpenAI API か有料プランの Codex で行い、現行の均衡ティアが欲しいとき。注意点：GPT-6.1 Sol はまだ販売されている。ベンダーのベンチマーク比較は、自分のリポジトリの合格率ではない（[ガイド](https://developers.openai.com/api/docs/guides/latest-model)）。
-- **GPT-6.2 Astra** — 向いている：難しい課題が上位ティアに見合うとき。注意点：GPT-6 Astra はより高いトークン価格でまだ使える（[モデル](https://developers.openai.com/api/docs/models/gpt-6.2-astra)）。
+- **GPT-6.3 Astra** — 向いている：難しい課題が現行旗艦 gpt-6.3-astra に見合うとき。注意点：GPT-6.2 Astra は同じ標準価格 $8/$40 でまだ販売され、入力はテキストと画像だけで、video_read ツールはない（[6.3 モデル](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[6.2 モデル](https://developers.openai.com/api/docs/models/gpt-6.2-astra)）。
 - **Muse Spark 1.3** — 向いている：すでに Meta Model API か Muse Code を使っているとき。注意点：Spark のオープンウェイトは、ローカルなダウンロードではなく、当時ロードマップと書かれていた（[記事](https://research.meta.ai/blog/introducing-muse-spark-1-3)）。
 - **Qwen3.8-27B** — 向いている：コーダーを、自分の管理する機材で動かす必要があるとき。注意点：Apache-2.0 が覆うのはこの重みであり、他のすべての Qwen チェックポイントではない（[重み](https://huggingface.co/Qwen/Qwen3.8-27B)）。
 
@@ -3565,7 +3565,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 → すべての呼び出しを見るゲートウェイかログから警報を出す。**Bifrost**、**Helicone**、**Amazon Bedrock Gateway**（2026-12 確認）。
 - **Bifrost** — 向いている：急増を、自分で動かすゲートウェイで止めたいとき。注意点：ゲートウェイを通らない呼び出しは、警報に出ない（[リポジトリ](https://github.com/maximhq/bifrost)）。
 - **Helicone** — 向いている：費用のダッシュボードと、見えているトラフィックへの閾値が欲しいとき。注意点：リクエストを通さない鍵は見えない（[リポジトリ](https://github.com/Helicone/helicone)）。
-- **Amazon Bedrock Gateway** — 向いている：予算が AWS 内のユーザーまたはグループ単位であるとき。注意点：この制御は 2026 年 12 月 1 日の Bedrock 機能である（[ニュース](https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs)）。
+- **Amazon Bedrock Gateway** — 向いている：予算が AWS 内のユーザーまたはグループ単位で、アカウントが 2026 年 12 月 1 日の発表が述べたゲート付きプレビューにあるとき。注意点：その発表はこの制御をゲート付きプレビューに置いたので、公開の Bedrock アカウントが自動的に持つわけではない（[ニュース](https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs)）。
 - **Langfuse** — 向いている：警報を、すでにトレースしているスコアかトークン合計で出したいとき。注意点：閾値は自分で定義する。トレースストアは推測しない（[リポジトリ](https://github.com/langfuse/langfuse)）。
 
 ---
@@ -3575,9 +3575,10 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 一つのプロバイダーに留まるのは、その管理、地域、評価ツールを実際に運用するときだけにする。
 
 **OpenAIエコシステムで構築したい**
-→ 均衡した作業は **OpenAI Agents SDK** と **GPT-6.2 Sol**、量は **GPT-6 Luna**、最も難しい課題は **GPT-6.2 Astra**（2026-12 確認）。
+→ 均衡した作業は **OpenAI Agents SDK** と **GPT-6.2 Sol**、量は **GPT-6 Luna**、最も難しい課題は **GPT-6.3 Astra**（2026-12 確認）。
 - **OpenAI Agents SDK** — 向いている：ハンドオフとガードレールを OpenAI の Python または TypeScript SDK にするとき。注意点：安定版と v1 alpha は既定を共有しない（[リポジトリ](https://github.com/openai/openai-agents-python)）。
 - **GPT-6.2 Sol** — 向いている：既定モデルを OpenAI の現行の均衡ティアにするとき。注意点：2026 年 9 月 29 日のティアである GPT-6.1 Sol はまだ販売されており、この既定ではない。比較の標語ではなく、現行の価格表で見積もる（[ガイド](https://developers.openai.com/api/docs/guides/latest-model)）。
+- **GPT-6.3 Astra** — 向いている：最も難しい課題に、OpenAI の現行旗艦 gpt-6.3-astra を使うとき。注意点：GPT-6.2 Astra は同じ標準価格 $8/$40 でまだ販売され、入力はテキストと画像だけである。GPT-6.3 Astra では動画は video_read ツールであり、ネイティブ入力ではない。Pro と Ultrafast は非対応である（[6.3 モデル](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[ガイド](https://developers.openai.com/api/docs/guides/latest-model)）。
 - **GPT-6 Luna** — 向いている：ターンの多くを、より安いティアにできるとき。注意点：失敗して再試行する安いターンは安くない（[モデル](https://developers.openai.com/api/docs/models/gpt-6-luna)）。
 - **E2B** — 向いている：ツールのコードを API ホストではなくサンドボックスで動かすとき。注意点：時間と外向き通信は別の請求である（[リポジトリ](https://github.com/e2b-dev/E2B)）。
 

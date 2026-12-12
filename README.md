@@ -2128,7 +2128,7 @@ Benchmark results require a named model, harness, dataset version and evaluation
 | Agent | Type | Models | Local models | MCP | Background agents | Pricing | Open source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE / desktop | Claude Opus 5.5, Fable 5.2, Sonnet 5.5 | ❌ | ✅ | ✅ cloud tasks | Pro / Max / API | ❌ |
-| [Codex CLI](https://github.com/openai/codex) | CLI / cloud | GPT-6.2 Sol, Astra, Terra | ⚠️ via gateways | ✅ | ✅ Codex cloud | ChatGPT plan / API | ✅ client |
+| [Codex CLI](https://github.com/openai/codex) | CLI / cloud | GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra | ⚠️ via gateways | ✅ | ✅ Codex cloud | ChatGPT plan / API | ✅ client |
 | [Cursor](https://www.cursor.com/) | IDE / CLI / cloud | Router across frontier models | ❌ | ✅ | ✅ cloud agents | Free / Pro / Teams | ❌ |
 | [Cline](https://github.com/cline/cline) | IDE (VS Code) | Any provider | ✅ | ✅ | ❌ | Free / usage | ✅ |
 | [Aider](https://github.com/Aider-AI/aider) | CLI | Any provider | ✅ | ⚠️ | ❌ | Free / usage | ✅ |
@@ -2189,12 +2189,12 @@ Benchmark results require a named model, harness, dataset version and evaluation
 | [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra) | OpenAI | 1.05M | 128K | $1.00 | $5.00 | Text, image | ❌ | Cached input $0.05; prompts above 272K use 2× input/cache and 1.5× output |
 | [GPT-6 Luna](https://developers.openai.com/api/docs/models/gpt-6-luna) | OpenAI | 1.05M | 128K | $0.10 | $0.50 | Text, image | ❌ | Throughput and cost tier |
 | [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $8.00 | $40.00 | Text, image | ❌ | Always-on adaptive thinking; 30-day retention |
-| [Claude Opus 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $4.00 | $20.00 | Text, image | ❌ | Thinking always on; Fast mode preview |
+| [Claude Opus 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $4.00 | $20.00 | Text, image | ❌ | Thinking always on; Fast mode available |
 | [Claude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $2.00 | $10.00 | Text, image | ❌ | Cache reads $0.10/M |
 | [Claude Haiku 5.5](https://platform.claude.com/docs/en/models/overview) | Anthropic | 1M | 128K | $0.10 | $0.50 | Text, image | ❌ | Prompts ≤100K; $0.50/$2.50 above |
 | [Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) | Google | 1M | 64K sync / 1M long decode | $4.00 | $20.00 | Text, image, audio, video | ❌ | Cached input $0.20; not on free tier; 1.25× cache writes start 2027-01-12 |
-| [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 1M | $3.00 | $15.00 | Text, image, audio, video | ❌ | Cached input $0.15; long decode up to 1M |
-| [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | — | $1.50 | $7.50 | Text, image, audio, video | ❌ | Flat rate across the context window |
+| [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $3.00 | $15.00 | Text, image, audio, video | ❌ | Cached input $0.15; long decode up to 1M |
+| [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $1.50 | $7.50 | Text, image, audio, video | ❌ | Flat rate across the context window |
 | [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1.05M | 64K | $0.75 | $3.75 | Text, image, audio, video | ❌ | Intro price through 2026-12-31 |
 | [DeepSeek V4-Pro](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $1.32 / $0.66 | $3.96 / $1.98 | Text | ✅ | Peak / off-peak; cache miss |
 | [DeepSeek V4.1-Flash](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $0.30 / $0.15 | $1.20 / $0.60 | Text, image | ✅ | Peak / off-peak; `deepseek-flash` |
@@ -2321,10 +2321,10 @@ Voice-agent frameworks such as LiveKit Agents, Pipecat, Vapi and Retell wrap the
 | [Nano Banana 3](https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3) | Hosted | 1K–8K generation, transparency, layer split | $0.0336 / 1K; $0.3402 / 8K | Provider terms | ✅ current |
 | [Nano Banana Pro](https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-image) | Hosted | Image generation / editing | — | Provider terms | ✅ current |
 | [gpt-image-2.6-sunburst / gpt-image-2.6-flare](https://developers.openai.com/api/docs/guides/image-generation) | Hosted | Generation and editing | — | Provider terms | ✅ current; `gpt-image-2` deprecated |
-| [Seedream 5.0 Pro](https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro) | Hosted | Layouts and design | — | Provider terms | ✅ current |
-| [FLUX 3.1 Image](https://bfl.ai/blog/flux-3) | API / open weights | Generation and reference editing | $0.015–$0.030 / MP | Pro / Dev / Klein differ | ✅ current |
+| [Seedream 5.5](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5) | Hosted | Layouts and design | — | Provider terms | ✅ current (5.0 Pro previous) |
+| [FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1) | API / open weights | Generation and reference editing | $0.015–$0.030 / MP | Pro / Dev / Klein differ | ✅ current |
 | [Midjourney V8.1](https://updates.midjourney.com/alpha-changelog-9-2-26/) | Web | Generation and editing | Subscription | Provider terms | ⚠️ V8.2 Edit is alpha |
-| [Ideogram 4.0](https://ideogram.ai/models/4.0/) | Hosted / quantized weights | Typography and layout | — | Noncommercial weights | ✅ current |
+| [Ideogram 4.6](https://ideogram.ai/models/4.6-dev/) | Hosted / quantized weights | Typography and layout | — | 4.6 Non-Commercial (<$1M); code Apache-2.0 | ✅ current (4.6 Dev) |
 | [Stable Diffusion 3.5](https://huggingface.co/stabilityai/stable-diffusion-3.5-large) | Open weights | Self-hosted generation | Hardware | Stability AI Community | ⚠️ older |
 | [Qwen-Image-3.0-Pro](https://docs.qwencloud.com/changelog/models) | Hosted | Dense layouts, small text | — | Provider terms | ✅ current |
 | [Unlimited SVG](https://github.com/baidu/Unlimited-SVG) | Open weights | Image-to-editable-SVG | Hardware | MIT | ✅ current |
@@ -2524,10 +2524,10 @@ Text-to-SQL quality depends more on schema documentation, curated metrics and te
 | [LobeChat](https://github.com/lobehub/lobe-chat) | Chat UI with plugins and agents | Web / desktop | ✅ | ✅ | Apache-2.0 |
 | [Jan](https://github.com/janhq/jan) | Offline desktop assistant | Desktop | ✅ | ⚠️ | Apache-2.0 |
 | [OpenClaw](https://github.com/openclaw/openclaw) | Personal agent runtime with skills | CLI + IM | ✅ | ✅ | MIT |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Agent harness with tools and memory | CLI + messaging | ✅ | ⚠️ | Check repo |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Agent harness with tools and memory | CLI + messaging | ✅ | ⚠️ | MIT |
 | [Khoj](https://github.com/khoj-ai/khoj) | Second brain over your documents | Web / desktop | ✅ | ⚠️ | AGPL-3.0 |
 | [Chatbox](https://github.com/chatboxai/chatbox) | Desktop multi-provider client | Desktop | ✅ | ⚠️ | GPL-3.0 |
-| [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | Desktop multi-provider client | Desktop | ✅ | ✅ | Apache-2.0 |
+| [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | Desktop multi-provider client | Desktop | ✅ | ✅ | AGPL-3.0 |
 
 Self-hosting removes per-seat SaaS fees but moves model, security and update costs in-house; budget for both.
 
@@ -2805,7 +2805,7 @@ These are implementation starting points, not benchmark rankings or fixed-price 
 - **Claude** — Pick if: long documents, projects and connected tools are the daily work. Watch out: connector availability follows the plan and the admin, not the marketing page alone ([product](https://claude.ai/)).
 - **Perplexity** — Pick if: most questions need a current web source attached. Watch out: a citation is a pointer, not a guarantee the source supports the sentence ([product](https://www.perplexity.ai/)).
 - **Gemini Spark** — Pick if: you want a managed agent inside the Gemini app that can work across Google account data. Watch out: which tier includes it has changed, so check the current Gemini plan rather than a launch post ([product](https://gemini.google/overview/agent/spark/)).
-- **Microsoft Scout** — Pick if: the assistant should live in Microsoft 365 across Teams, Outlook and files. Watch out: the Build 2026 introduction was a private preview with its own licence requirements ([announcement](https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent/)).
+- **Microsoft 365 Copilot Autopilot** — Pick if: the assistant should live in Microsoft 365 across Teams, Outlook and files, and Autopilot, previously called Scout, is enabled for that tenant. Watch out: as of 25 September 2026, Autopilot was expanding to private preview. The post says Autopilot runs on usage-based billing, separate from the user subscription licence ([announcement](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)).
 
 **I want to build a RAG application**
 → Start with **LlamaIndex** or **Haystack**, **Qdrant** or **pgvector**, and an embedding plus reranker matched to the language; score retrieval separately from the final answer (checked 2026-12).
@@ -2916,7 +2916,7 @@ Everyday assistants. A managed account is a different product from a process you
 **I want meeting notes and action items**
 → Record or upload the meeting, then extract owners and dates with a tool that keeps the transcript; do not treat a summary as the record (checked 2026-12).
 - **Gemini Notebook** — Pick if: you can upload the transcript and want questions plus an audio overview of that source set. Watch out: it answers from the sources you gave it, not from the meeting it did not hear ([product](https://notebooklm.google.com/)).
-- **Microsoft Scout** — Pick if: the meeting, mail and files are already in Microsoft 365. Watch out: the published introduction was a private preview with extra licence requirements ([announcement](https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent/)).
+- **Microsoft 365 Copilot Autopilot** — Pick if: the meeting, mail and files are already in Microsoft 365 and Autopilot, previously called Scout, is enabled for that tenant. Watch out: the 25 September 2026 announcement still described Autopilot as expanding to private preview, so the June 2026 Scout post does not prove the preview is on ([announcement](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)).
 - **Qwen3-ASR** — Pick if: you want speech recognition you can run from Apache-2.0 weights, including Chinese dialects. Watch out: recognition is not the action-item list; a second model still has to extract owners ([weights](https://huggingface.co/Qwen/Qwen3-ASR-1.7B)).
 - **Khoj** — Pick if: notes should land in a knowledge base you host. Watch out: it will not join a call unless you connect a recorder ([repo](https://github.com/khoj-ai/khoj)).
 
@@ -2930,7 +2930,7 @@ Everyday assistants. A managed account is a different product from a process you
 **I want an email and calendar assistant**
 → Prefer the assistant that already sits in the mailbox you use, and require a confirmation before it sends or books (checked 2026-12).
 - **Gemini Spark** — Pick if: mail and calendar are Google Workspace and you want a managed agent in the Gemini app. Watch out: tier and admin settings decide what it may touch ([product](https://gemini.google/overview/agent/spark/)).
-- **Microsoft Scout** — Pick if: the mailbox is Microsoft 365. Watch out: do not assume the Build 2026 preview is on for your tenant ([announcement](https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent/)).
+- **Microsoft 365 Copilot Autopilot** — Pick if: the mailbox is Microsoft 365 and Autopilot, previously called Scout, is enabled for that tenant. Watch out: the 25 September 2026 announcement still described private preview at the end of that month, and tenant enablement is not guaranteed by the June 2026 introduction ([announcement](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)).
 - **Claude** — Pick if: the mailbox work is drafting and the send still needs a person. Watch out: a connector is not permission to send without the confirmation you set ([product](https://claude.ai/)).
 - **n8n** — Pick if: you would rather draw the rule than buy another assistant. Watch out: a workflow that can send mail needs an approval node, and the licence is fair-code ([licence](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)).
 
@@ -3116,12 +3116,12 @@ Put the approval, the budget and the log outside the model. A successful demo is
 - **Ollama** — Pick if: applications only need an OpenAI-compatible local endpoint. Watch out: a model you pull is still subject to that model's licence ([repo](https://github.com/ollama/ollama)).
 - **llama.cpp** — Pick if: the server should run a GGUF on the hardware you already have. Watch out: quantization changes quality; measure it ([repo](https://github.com/ggml-org/llama.cpp)).
 - **vLLM** — Pick if: several internal apps need throughput on a GPU server. Watch out: v0.35.0 (2026-12-08) moved release images to Python 3.14 / CUDA 13.2.1 / ROCm 10.1, so verify GPU driver compatibility before upgrading ([release](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)).
-- **SGLang** — Pick if: you want a serving stack with structured generation and the models it already integrates. Watch out: v0.5.19 is a September 2026 release; confirm the model is on the build you run ([release](https://github.com/sgl-project/sglang/releases/tag/v0.5.19)).
+- **SGLang** — Pick if: you want a serving stack with structured generation and the models it already integrates. Watch out: the Latest release is v1.0.0 (04 Dec on the release page; the page does not print a year). Upgrading from the 0.5 line, including v0.5.19, removes flags deprecated in 0.5 and admin routes need an admin API key ([release](https://github.com/sgl-project/sglang/releases/tag/v1.0.0)).
 
 **I want a gateway that routes models and caps spend**
 → Enforce the budget before the model call: **Bifrost** if you self-host the gateway, **Amazon Bedrock Gateway** if the account is AWS (checked 2026-12).
 - **Bifrost** — Pick if: you want an Apache-2.0 gateway with routing, guardrails and your own deployment. Watch out: a gateway cannot cap a provider you also call directly ([repo](https://github.com/maximhq/bifrost)).
-- **Amazon Bedrock Gateway** — Pick if: spend must be stopped per user or group before the request reaches a Bedrock model. Watch out: the December 1, 2026 announcement is an AWS feature, not a portable proxy ([news](https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs)).
+- **Amazon Bedrock Gateway** — Pick if: spend must be stopped per user or group before the request reaches a Bedrock model and the account is in the gated preview the 1 December 2026 announcement described. Watch out: that announcement put Bedrock Gateway in gated preview; it is an AWS feature, not a portable proxy ([news](https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs)).
 - **OpenRouter** — Pick if: one key should reach many hosted models while you compare them. Watch out: a unified API is not by itself a per-team budget ([site](https://openrouter.ai/)).
 - **Helicone** — Pick if: you need a log of tokens and cost after the call. Watch out: observability does not refuse an over-budget request unless you add that control ([repo](https://github.com/Helicone/helicone)).
 
@@ -3306,8 +3306,8 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 *Usage context ([OpenRouter State of AI 2026](https://openrouter.ai/state-of-ai/2026), OpenRouter traffic through 2026-11-30, not the whole market): agentic API keys sent 79% of November tokens (up from 19% in Dec 2025), open weights reached 78% of tokens while closed models took nearly three-quarters of spend, blended paid token price fell 84% primarily via caching, and coding-model token leadership rotated weekly.*
 
 **I need a model for complex multi-step reasoning**
-→ Compare **GPT-6.2 Astra** and **Claude Fable 5.2** on your tasks; **Claude Opus 5.5**, **GPT-6.2 Sol** and **Gemini 4 Carbon** are the other current tradeoffs (checked 2026-12).
-- **GPT-6.2 Astra** — Pick if: the task is the hardest reasoning, coding or computer use. Watch out: superseded on 2026-12-11 by **GPT-6.3 Astra** (`gpt-6.3-astra`, same $8/$40 price, native audio/video and persistent mode; [6.3 model](https://developers.openai.com/api/docs/models/gpt-6.3-astra), [6.2 model](https://developers.openai.com/api/docs/models/gpt-6.2-astra)); GPT-6 Astra is still sold at a higher token price.
+→ Compare **GPT-6.3 Astra** and **Claude Fable 5.2** on your tasks; **Claude Opus 5.5**, **GPT-6.2 Sol** and **Gemini 4 Carbon** are the other current tradeoffs (checked 2026-12).
+- **GPT-6.3 Astra** — Pick if: the task is the hardest reasoning, coding or computer use. Watch out: GPT-6.2 Astra is the previous flagship and is still sold at the same $8/$40 standard price with text and image only. GPT-6.3 Astra adds native audio and the Responses video_read tool, plus persistent mode up to 24 hours; video is not an input modality ([6.3 model](https://developers.openai.com/api/docs/models/gpt-6.3-astra), [6.2 model](https://developers.openai.com/api/docs/models/gpt-6.2-astra), [guide](https://developers.openai.com/api/docs/guides/latest-model)).
 - **Claude Fable 5.2** — Pick if: you want the generally available Fable model, `claude-fable-5-2`. Watch out: Mythos 5.2 has the same capabilities through Anthropic verification programs only, thinking stays on, and forced tool choice returns HTTP 400 ([model](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)).
 - **Claude Opus 5.5** — Pick if: you want the current Opus-class default with a 1M context. Watch out: thinking cannot be turned off. Fast mode on this model is generally available with `speed: "fast"`; the research preview is the previous Claude Opus 5 ([docs](https://platform.claude.com/docs/en/build-with-claude/fast-mode)).
 - **GPT-6.2 Sol** — Pick if: you want OpenAI's current balanced model for complex work at a lower price than Astra. Watch out: GPT-6.1 Sol is still sold and is not this default; read the current token price before you budget ([guide](https://developers.openai.com/api/docs/guides/latest-model)).
@@ -3343,10 +3343,10 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 - **DeepSeek V4.1-Flash** — Pick if: the cluster can hold a hundreds-of-billions backbone, not a laptop. Watch out: the weights table is hundreds of gigabytes; active parameters do not shrink the download ([weights](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)).
 
 **I need a coding model**
-→ Baseline **Claude Sonnet 5.5** or **GPT-6.2 Sol**, then spend **GPT-6.2 Astra** or **Claude Fable 5.2** only on the harder tasks (checked 2026-12).
+→ Baseline **Claude Sonnet 5.5** or **GPT-6.2 Sol**, then spend **GPT-6.3 Astra** or **Claude Fable 5.2** only on the harder tasks (checked 2026-12).
 - **Claude Sonnet 5.5** — Pick if: you want the current Sonnet-class coding default. Watch out: forced tool choice returns HTTP 400, so test any agent that requires a tool ([model](https://www.anthropic.com/claude-sonnet-5-5)).
 - **GPT-6.2 Sol** — Pick if: coding runs through the OpenAI API or Codex on a paid plan and you want the current balanced tier. Watch out: GPT-6.1 Sol is still sold; vendor benchmark comparisons are not your repository's pass rate ([guide](https://developers.openai.com/api/docs/guides/latest-model)).
-- **GPT-6.2 Astra** — Pick if: the hard tasks justify the higher tier. Watch out: GPT-6 Astra remains available at a higher token price ([model](https://developers.openai.com/api/docs/models/gpt-6.2-astra)).
+- **GPT-6.3 Astra** — Pick if: the hard tasks justify the current flagship, gpt-6.3-astra. Watch out: GPT-6.2 Astra remains sold at the same $8/$40 standard price with text and image input only, and it has no video_read tool ([6.3 model](https://developers.openai.com/api/docs/models/gpt-6.3-astra), [6.2 model](https://developers.openai.com/api/docs/models/gpt-6.2-astra)).
 - **Muse Spark 1.3** — Pick if: you are already on the Meta Model API or Muse Code. Watch out: open weights of Spark were still described as on the roadmap, not as a local download ([post](https://research.meta.ai/blog/introducing-muse-spark-1-3)).
 - **Qwen3.8-27B** — Pick if: the coder must run on hardware you control. Watch out: Apache-2.0 covers these weights, not every other Qwen checkpoint ([weights](https://huggingface.co/Qwen/Qwen3.8-27B)).
 
@@ -3565,7 +3565,7 @@ Measure the complete agent workflow and document evaluator limitations.
 → Alert from a gateway or a log that sees every call: **Bifrost**, **Helicone** or **Amazon Bedrock Gateway** (checked 2026-12).
 - **Bifrost** — Pick if: the spike should be stopped at a gateway you run. Watch out: calls that skip the gateway never alert ([repo](https://github.com/maximhq/bifrost)).
 - **Helicone** — Pick if: you want a cost dashboard and a threshold on the traffic it sees. Watch out: it cannot see a key that never sends the request through it ([repo](https://github.com/Helicone/helicone)).
-- **Amazon Bedrock Gateway** — Pick if: the budget is per user or group inside AWS. Watch out: the control is the December 1, 2026 Bedrock feature ([news](https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs)).
+- **Amazon Bedrock Gateway** — Pick if: the budget is per user or group inside AWS and the account is in the gated preview the 1 December 2026 announcement described. Watch out: that announcement put this control in gated preview, so a public Bedrock account does not automatically have it ([news](https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs)).
 - **Langfuse** — Pick if: the alert should fire on a score or a token total you already trace. Watch out: you have to define the threshold; the trace store will not guess it ([repo](https://github.com/langfuse/langfuse)).
 
 ---
@@ -3575,9 +3575,10 @@ Measure the complete agent workflow and document evaluator limitations.
 Stay inside one provider only when its admin, region and eval tools are the ones you will actually operate.
 
 **I want to build within the OpenAI ecosystem**
-→ Use the **OpenAI Agents SDK** with **GPT-6.2 Sol** for balanced work, **GPT-6 Luna** for volume, and **GPT-6.2 Astra** for the hardest tasks (checked 2026-12).
+→ Use the **OpenAI Agents SDK** with **GPT-6.2 Sol** for balanced work, **GPT-6 Luna** for volume, and **GPT-6.3 Astra** for the hardest tasks (checked 2026-12).
 - **OpenAI Agents SDK** — Pick if: handoffs and guardrails should be the OpenAI Python or TypeScript SDK. Watch out: the stable release and the v1 alpha do not share defaults ([repo](https://github.com/openai/openai-agents-python)).
 - **GPT-6.2 Sol** — Pick if: the default model should be OpenAI's current balanced tier. Watch out: GPT-6.1 Sol, the September 29, 2026 tier, is still sold and is not this default. Price the current card, not a comparison slogan ([guide](https://developers.openai.com/api/docs/guides/latest-model)).
+- **GPT-6.3 Astra** — Pick if: the hardest tasks should use OpenAI's current flagship, gpt-6.3-astra. Watch out: GPT-6.2 Astra is still sold at the same $8/$40 standard token price and accepts text and image only. On GPT-6.3 Astra, video is the video_read tool, not a native input, and Pro and Ultrafast are not supported ([6.3 model](https://developers.openai.com/api/docs/models/gpt-6.3-astra), [guide](https://developers.openai.com/api/docs/guides/latest-model)).
 - **GPT-6 Luna** — Pick if: a large share of turns can be the cheaper tier. Watch out: cheap turns that fail and retry are not cheap ([model](https://developers.openai.com/api/docs/models/gpt-6-luna)).
 - **E2B** — Pick if: tool code should run in a sandbox rather than on the API host. Watch out: minutes and egress are a separate bill ([repo](https://github.com/e2b-dev/E2B)).
 

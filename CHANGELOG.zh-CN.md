@@ -3,6 +3,16 @@
 **Awesome AI Agents 2026** 的所有重要变更都记录于此。
 格式：`YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2026-12-12 (Desk audit) — GPT-6.3 Astra 选项、SGLang v1.0.0、Autopilot 更名、Bedrock Gateway 门控预览、对比表校正
+
+**~变更**
+
+- **场景指南** — OpenAI 生态里最难的任务改为 **GPT-6.3 Astra**（`gpt-6.3-astra`），并在 **GPT-6.2 Sol** 旁新增一条选项。GPT-6.2 Astra 仍以相同的标准价 $8/$40 在售，输入只有文本和图像。在 GPT-6.3 Astra 上，视频是 `video_read` 工具，不是原生输入，并且不支持 Pro 与 Ultrafast。**GPT-6.2 Sol** 仍是均衡模型（[6.3 模型](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[6.2 模型](https://developers.openai.com/api/docs/models/gpt-6.2-astra)、[6.2 Sol](https://developers.openai.com/api/docs/models/gpt-6.2-sol)、[指南](https://developers.openai.com/api/docs/guides/latest-model)）。编程模型与复杂推理选项改为以 **GPT-6.3 Astra** 领先。GPT-6.3 Astra 增加原生音频、Responses 的 `video_read` 工具，以及最长 24 小时的持久模式。这些页面没有印出 2026-12-11。
+- **SGLang** — 本地服务选项改为指向 Latest 发布 **v1.0.0**。发布页写 04 Dec，没有印年份。从 0.5 系列（含 v0.5.19）升级会移除在 0.5 中弃用的标志，管理路由需要 admin API key（[发布](https://github.com/sgl-project/sglang/releases/tag/v1.0.0)）。
+- **Microsoft 365 Copilot Autopilot** — 三条 Scout 场景选项改名为 Autopilot（原名 Scout）。截至 2026 年 9 月 25 日，博文仍把 Autopilot 描述为正在扩大到私人预览。易搭建那一条写明按用量计费，与用户订阅许可分开。没有把预览写成已经结束（[公告](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)）。
+- **Amazon Bedrock Gateway** — 自动化网关与花费告警两条选项写明：2026 年 12 月 1 日的公告把 Bedrock Gateway 置于门控预览。没有写预览已经结束（[新闻](https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs)）。
+- **对比表** — Codex CLI 深入对比的模型单元格改为 **GPT-6.3 Astra**、**GPT-6.2 Sol** 与 **GPT-6.1 Terra**（[Codex 模型](https://learn.chatgpt.com/codex/models.md)）。Claude Opus 5.5 的备注改为 Fast 模式可用；研究预览的标签只留在 Opus 5（[Fast 模式](https://platform.claude.com/docs/en/build-with-claude/fast-mode)）。Gemini 4 Neon 与 Hydrogen 的最大输出改为 `64K sync / 1M long decode`（[Neon](https://aistudio.google.com/docs/models/gemini-4-neon)、[Hydrogen](https://aistudio.google.com/docs/models/gemini-4-hydrogen)）。图像行改为 **Ideogram 4.6**（年收入低于 $1M 的 4.6 Non-Commercial；代码 Apache-2.0；状态为当前 4.6 Dev）（[4.6 Dev](https://ideogram.ai/models/4.6-dev/)、[协议](https://ideogram.ai/legal/ideogram-4-6-non-commercial-model-agreement/)）和 **Seedream 5.5**，Seedream 5.0 Pro 为上一版图像模型（[Seedream 5.5](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5)）。**FLUX 3.1 Image** 链到 3.1 博文，价格单元格未改（[FLUX 3.1](https://bfl.ai/blog/flux-3-1)）。Cherry Studio 为 AGPL-3.0（[LICENSE](https://github.com/CherryHQ/cherry-studio/blob/main/LICENSE)）。Hermes Agent 为 MIT（[LICENSE](https://github.com/NousResearch/hermes-agent/blob/main/LICENSE)）。
+
 ### 2026-12-11 (PM) — 晚间更新：GPT-6.3 Astra、Mini-Frontier-Lab、ZAYA1.5-8B-Diffusion、LingSante-3.1-flash、WeMM-Embedding-Omni、Grafana O11y-1/Gavel-1、AWS SA3、Runlayer/Conduct/Arcjet、Claude Cowork Dispatch 退役与 PR #162 关闭 (en/zh/ja)
 
 目录在每种语言中从 1,392 条增至 1,419 条（基础模型、协议、框架、安全、LLM 网关、提示词编程/技能、网页数据、编程 Agent、仿真与世界模型、基准测试、桌面操控、浏览器 Agent、个人 Agent、企业平台、托管运行时、DevOps/SRE、科学医疗与评估共 +27 条），并同步更新基础模型 API 对比表（+1 行及 Gemini 4 缓存写入预告）、嵌入模型对比表（+1 行）、场景指南 GPT-6.3 Astra 提示、反推荐退役表（+1 行 Claude Cowork Dispatch）、2026 AI 时间线与三语更新日志。依据 `CONTRIBUTING.md` 拒绝并关闭并发群发 PR **#162**（`CareerBoom MCP`，`@careerboomAI`；2026-12-07..11 在 100+ 仓库提交 126 个 PR、仅改英文、0 星仅含文档/清单仓库且托管端需鉴权），当前开放 PR 0 个、开放 Issue 0 个。

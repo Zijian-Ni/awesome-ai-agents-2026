@@ -2126,7 +2126,7 @@
 | Agent | 类型 | 模型 | 本地模型 | MCP | 后台 Agent | 定价 | 开源 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE / 桌面 | Claude Opus 5.5、Fable 5.2、Sonnet 5.5 | ❌ | ✅ | ✅ 云任务 | Pro / Max / API | ❌ |
-| [Codex CLI](https://github.com/openai/codex) | CLI / 云 | GPT-6.2 Sol、Astra、Terra | ⚠️ 经网关 | ✅ | ✅ Codex 云 | ChatGPT 套餐 / API | ✅ 客户端 |
+| [Codex CLI](https://github.com/openai/codex) | CLI / 云 | GPT-6.3 Astra、GPT-6.2 Sol、GPT-6.1 Terra | ⚠️ 经网关 | ✅ | ✅ Codex 云 | ChatGPT 套餐 / API | ✅ 客户端 |
 | [Cursor](https://www.cursor.com/) | IDE / CLI / 云 | 前沿模型路由 | ❌ | ✅ | ✅ 云 Agent | 免费 / Pro / 团队 | ❌ |
 | [Cline](https://github.com/cline/cline) | IDE（VS Code） | 任意供应商 | ✅ | ✅ | ❌ | 免费 / 用量 | ✅ |
 | [Aider](https://github.com/Aider-AI/aider) | CLI | 任意供应商 | ✅ | ⚠️ | ❌ | 免费 / 用量 | ✅ |
@@ -2187,12 +2187,12 @@
 | [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra) | OpenAI | 1.05M | 128K | $1.00 | $5.00 | 文本、图像 | ❌ | 缓存输入 $0.05；超过 272K 的提示词按 2 倍输入/缓存与 1.5 倍输出计费 |
 | [GPT-6 Luna](https://developers.openai.com/api/docs/models/gpt-6-luna) | OpenAI | 1.05M | 128K | $0.10 | $0.50 | 文本、图像 | ❌ | 吞吐与成本档 |
 | [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $8.00 | $40.00 | 文本、图像 | ❌ | 常开自适应思考；30 天数据保留 |
-| [Claude Opus 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $4.00 | $20.00 | 文本、图像 | ❌ | 思考常开；Fast 模式为预览 |
+| [Claude Opus 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $4.00 | $20.00 | 文本、图像 | ❌ | 思考常开；Fast 模式可用 |
 | [Claude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $2.00 | $10.00 | 文本、图像 | ❌ | 缓存读取 $0.10/M |
 | [Claude Haiku 5.5](https://platform.claude.com/docs/en/models/overview) | Anthropic | 1M | 128K | $0.10 | $0.50 | 文本、图像 | ❌ | 提示词 ≤100K；超出为 $0.50/$2.50 |
 | [Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) | Google | 1M | 64K sync / 1M long decode | $4.00 | $20.00 | 文本、图像、音频、视频 | ❌ | 缓存输入 $0.20；不在免费档；2027-01-12 起缓存写入按 1.25× 计费 |
-| [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 1M | $3.00 | $15.00 | 文本、图像、音频、视频 | ❌ | 缓存输入 $0.15；最长解码 1M |
-| [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | — | $1.50 | $7.50 | 文本、图像、音频、视频 | ❌ | 全上下文统一费率 |
+| [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $3.00 | $15.00 | 文本、图像、音频、视频 | ❌ | 缓存输入 $0.15；最长解码 1M |
+| [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $1.50 | $7.50 | 文本、图像、音频、视频 | ❌ | 全上下文统一费率 |
 | [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1.05M | 64K | $0.75 | $3.75 | 文本、图像、音频、视频 | ❌ | 优惠价至 2026-12-31 |
 | [DeepSeek V4-Pro](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $1.32 / $0.66 | $3.96 / $1.98 | 文本 | ✅ | 高峰 / 低谷；缓存未命中 |
 | [DeepSeek V4.1-Flash](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $0.30 / $0.15 | $1.20 / $0.60 | 文本、图像 | ✅ | 高峰 / 低谷；`deepseek-flash` |
@@ -2319,10 +2319,10 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [Nano Banana 3](https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3) | 托管 | 1K–8K 生成、透明、图层拆分 | $0.0336 / 1K；$0.3402 / 8K | 供应商条款 | ✅ 当前 |
 | [Nano Banana Pro](https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-image) | 托管 | 图像生成 / 编辑 | — | 供应商条款 | ✅ 当前 |
 | [gpt-image-2.6-sunburst / gpt-image-2.6-flare](https://developers.openai.com/api/docs/guides/image-generation) | 托管 | 生成与编辑 | — | 供应商条款 | ✅ 当前；`gpt-image-2` 已弃用 |
-| [Seedream 5.0 Pro](https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro) | 托管 | 版式与设计 | — | 供应商条款 | ✅ 当前 |
-| [FLUX 3.1 Image](https://bfl.ai/blog/flux-3) | API / 开放权重 | 生成与参考编辑 | $0.015–$0.030 / MP | Pro / Dev / Klein 不同 | ✅ 当前 |
+| [Seedream 5.5](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5) | 托管 | 版式与设计 | — | 供应商条款 | ✅ 当前（5.0 Pro 为上一版） |
+| [FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1) | API / 开放权重 | 生成与参考编辑 | $0.015–$0.030 / MP | Pro / Dev / Klein 不同 | ✅ 当前 |
 | [Midjourney V8.1](https://updates.midjourney.com/alpha-changelog-9-2-26/) | Web | 生成与编辑 | 订阅制 | 供应商条款 | ⚠️ V8.2 Edit 为 alpha |
-| [Ideogram 4.0](https://ideogram.ai/models/4.0/) | 托管 / 量化权重 | 排版与布局 | — | 非商用权重 | ✅ 当前 |
+| [Ideogram 4.6](https://ideogram.ai/models/4.6-dev/) | 托管 / 量化权重 | 排版与布局 | — | 4.6 Non-Commercial（<$1M）；代码 Apache-2.0 | ✅ 当前（4.6 Dev） |
 | [Stable Diffusion 3.5](https://huggingface.co/stabilityai/stable-diffusion-3.5-large) | 开放权重 | 自托管生成 | 硬件成本 | Stability AI Community | ⚠️ 较旧 |
 | [Qwen-Image-3.0-Pro](https://docs.qwencloud.com/changelog/models) | 托管 | 密集版式、小字号 | — | 供应商条款 | ✅ 当前 |
 | [Unlimited SVG](https://github.com/baidu/Unlimited-SVG) | 开放权重 | 图转可编辑 SVG | 硬件成本 | MIT | ✅ 当前 |
@@ -2522,10 +2522,10 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [LobeChat](https://github.com/lobehub/lobe-chat) | 带插件与 Agent 的聊天 UI | Web / 桌面 | ✅ | ✅ | Apache-2.0 |
 | [Jan](https://github.com/janhq/jan) | 离线桌面助手 | 桌面 | ✅ | ⚠️ | Apache-2.0 |
 | [OpenClaw](https://github.com/openclaw/openclaw) | 带技能的个人 Agent 运行时 | CLI + IM | ✅ | ✅ | MIT |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | 含工具与记忆的 Agent 框架 | CLI + 消息 | ✅ | ⚠️ | 以仓库为准 |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | 含工具与记忆的 Agent 框架 | CLI + 消息 | ✅ | ⚠️ | MIT |
 | [Khoj](https://github.com/khoj-ai/khoj) | 面向个人文档的第二大脑 | Web / 桌面 | ✅ | ⚠️ | AGPL-3.0 |
 | [Chatbox](https://github.com/chatboxai/chatbox) | 桌面多供应商客户端 | 桌面 | ✅ | ⚠️ | GPL-3.0 |
-| [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | 桌面多供应商客户端 | 桌面 | ✅ | ✅ | Apache-2.0 |
+| [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | 桌面多供应商客户端 | 桌面 | ✅ | ✅ | AGPL-3.0 |
 
 自托管省下按席位订阅费，但把模型、安全与升级成本转回内部；两者都要计入预算。
 
@@ -2803,7 +2803,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **Claude** — 适合：日常工作是长文档、项目和已连接的工具。注意：连接器是否可用取决于套餐和管理员，不能只看宣传页（[产品](https://claude.ai/)）。
 - **Perplexity** — 适合：大多数问题都需要附上当前网页来源。注意：引用只是指针，不能保证来源支持那句话（[产品](https://www.perplexity.ai/)）。
 - **Gemini Spark** — 适合：要在 Gemini 应用里使用能访问 Google 账号数据的托管智能体。注意：包含它的档位变过，应核对当前 Gemini 套餐而不是发布稿（[产品](https://gemini.google/overview/agent/spark/)）。
-- **Microsoft Scout** — 适合：助手应待在 Microsoft 365 里，覆盖 Teams、Outlook 和文件。注意：Build 2026 的介绍是私人预览，并有单独的许可要求（[公告](https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent/)）。
+- **Microsoft 365 Copilot Autopilot** — 适合：助手应待在 Microsoft 365 里，覆盖 Teams、Outlook 和文件，并且该租户已启用 Autopilot（原名 Scout）。注意：截至 2026 年 9 月 25 日，Autopilot 仍在扩大到私人预览。博文写明 Autopilot 按用量计费，与用户订阅许可分开（[公告](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)）。
 
 **我想构建 RAG 应用**
 → 从 **LlamaIndex** 或 **Haystack**、**Qdrant** 或 **pgvector**，以及与语言匹配的嵌入和重排模型开始；检索评分与最终答案分开（核对于 2026-12）。
@@ -2914,7 +2914,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想要会议记录和待办事项**
 → 先录下或上传会议，再用能保留逐字稿的工具抽出负责人和日期；不要把摘要当成记录本身（核对于 2026-12）。
 - **Gemini Notebook** — 适合：你可以上传逐字稿，并想针对这组来源提问和生成音频概览。注意：它只根据你给的来源回答，不会补上它没听到的会议（[产品](https://notebooklm.google.com/)）。
-- **Microsoft Scout** — 适合：会议、邮件和文件已经在 Microsoft 365 里。注意：已发布的介绍是私人预览，并有额外许可要求（[公告](https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent/)）。
+- **Microsoft 365 Copilot Autopilot** — 适合：会议、邮件和文件已经在 Microsoft 365 里，并且该租户已启用 Autopilot（原名 Scout）。注意：2026 年 9 月 25 日的公告仍把 Autopilot 描述为正在扩大到私人预览，因此 2026 年 6 月的 Scout 博文并不能证明预览已经开启（[公告](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)）。
 - **Qwen3-ASR** — 适合：希望用 Apache-2.0 权重做语音识别，并覆盖中文方言。注意：识别不是待办清单；抽出负责人仍要第二个模型（[权重](https://huggingface.co/Qwen/Qwen3-ASR-1.7B)）。
 - **Khoj** — 适合：笔记应进入你托管的知识库。注意：除非接上录音，它不会加入通话（[仓库](https://github.com/khoj-ai/khoj)）。
 
@@ -2928,7 +2928,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想要邮件和日历助手**
 → 优先使用已经在你所用邮箱里的助手，并在它发送或预订之前要求确认（核对于 2026-12）。
 - **Gemini Spark** — 适合：邮件和日历在 Google Workspace，并且你想要 Gemini 应用里的托管智能体。注意：它能碰什么取决于档位和管理员设置（[产品](https://gemini.google/overview/agent/spark/)）。
-- **Microsoft Scout** — 适合：邮箱是 Microsoft 365。注意：不要假设 Build 2026 的预览已对你的租户开启（[公告](https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent/)）。
+- **Microsoft 365 Copilot Autopilot** — 适合：邮箱是 Microsoft 365，并且该租户已启用 Autopilot（原名 Scout）。注意：2026 年 9 月 25 日的公告仍把私人预览写在当月末，2026 年 6 月的介绍并不能保证租户已启用（[公告](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)）。
 - **Claude** — 适合：邮箱工作是起草，发送仍需要人。注意：连接器不等于可以不经你设定的确认就发送（[产品](https://claude.ai/)）。
 - **n8n** — 适合：你宁愿画出规则，也不想再买一个助手。注意：能发邮件的工作流需要批准节点，许可是 fair-code（[许可](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)）。
 
@@ -3114,12 +3114,12 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **Ollama** — 适合：应用只需要一个兼容 OpenAI 的本地端点。注意：你拉取的模型仍受该模型自己的许可约束（[仓库](https://github.com/ollama/ollama)）。
 - **llama.cpp** — 适合：服务器应在你已有的硬件上跑 GGUF。注意：量化会改变质量；要实测（[仓库](https://github.com/ggml-org/llama.cpp)）。
 - **vLLM** — 适合：多个内部应用需要 GPU 服务器上的吞吐。注意：v0.35.0（2026-12-08）已将发行镜像迁至 Python 3.14 / CUDA 13.2.1 / ROCm 10.1，升级前请核对 GPU 驱动兼容性（[发布](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)）。
-- **SGLang** — 适合：你想要一个带结构化生成、并且已经集成了你要用的模型的服务栈。注意：v0.5.19 是 2026 年 9 月的发布；确认模型在你正在跑的构建里（[发布](https://github.com/sgl-project/sglang/releases/tag/v0.5.19)）。
+- **SGLang** — 适合：你想要一个带结构化生成、并且已经集成了你要用的模型的服务栈。注意：Latest 发布是 v1.0.0（发布页写 04 Dec，页面没有印年份）。从 0.5 系列（含 v0.5.19）升级会移除在 0.5 中弃用的标志，管理路由需要 admin API key（[发布](https://github.com/sgl-project/sglang/releases/tag/v1.0.0)）。
 
 **我想要能路由模型并封顶花费的网关**
 → 在模型调用之前执行预算：自托管网关用 **Bifrost**，账户在 AWS 用 **Amazon Bedrock Gateway**（核对于 2026-12）。
 - **Bifrost** — 适合：你想要一个 Apache-2.0 的网关，自己部署，并带路由和防护。注意：网关限制不了你同时还在直接调用的那个提供商（[仓库](https://github.com/maximhq/bifrost)）。
-- **Amazon Bedrock Gateway** — 适合：花费必须在请求到达 Bedrock 模型之前按用户或组停住。注意：2026 年 12 月 1 日的公告是 AWS 功能，不是可移植的代理（[新闻](https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs)）。
+- **Amazon Bedrock Gateway** — 适合：花费必须在请求到达 Bedrock 模型之前按用户或组停住，并且账户处于 2026 年 12 月 1 日公告所述的门控预览中。注意：该公告把 Bedrock Gateway 置于门控预览；它是 AWS 功能，不是可移植的代理（[新闻](https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs)）。
 - **OpenRouter** — 适合：一把密钥要能访问多个托管模型，方便你比较。注意：统一 API 本身不是按团队的预算（[网站](https://openrouter.ai/)）。
 - **Helicone** — 适合：你需要调用之后的 token 和费用日志。注意：可观测性不会拒绝超预算请求，除非你另外加上这个控制（[仓库](https://github.com/Helicone/helicone)）。
 
@@ -3304,8 +3304,8 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 *用量背景（[OpenRouter State of AI 2026](https://openrouter.ai/state-of-ai/2026)，仅反映截至 2026-11-30 的 OpenRouter 平台流量，非全市场份额）：Agent 类 API Key 在 11 月发送了 79% 的 token（2025 年 12 月为 19%）；开放权重占 token 的 78%，但闭源模型仍占近四分之三消费额；付费混合单价下降 84%（主要受缓存驱动）；编程模型的 token 领先者几乎每周轮换。*
 
 **我需要处理复杂多步推理的模型**
-→ 在自己的任务上比较 **GPT-6.2 Astra** 和 **Claude Fable 5.2**；**Claude Opus 5.5**、**GPT-6.2 Sol** 和 **Gemini 4 Carbon** 是其余当前的取舍（核对于 2026-12）。
-- **GPT-6.2 Astra** — 适合：任务是最难的推理、编程或计算机使用。注意：2026-12-11 已被 **GPT-6.3 Astra** 取代为 OpenAI 旗舰（`gpt-6.3-astra`，维持 $8/$40 价格，新增原生音视频与持久模式；[6.3 模型](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[6.2 模型](https://developers.openai.com/api/docs/models/gpt-6.2-astra)）；GPT-6 Astra 仍在售，但 token 价格更高。
+→ 在自己的任务上比较 **GPT-6.3 Astra** 和 **Claude Fable 5.2**；**Claude Opus 5.5**、**GPT-6.2 Sol** 和 **Gemini 4 Carbon** 是其余当前的取舍（核对于 2026-12）。
+- **GPT-6.3 Astra** — 适合：任务是最难的推理、编程或计算机使用。注意：GPT-6.2 Astra 是上一款旗舰，仍以相同的标准价 $8/$40 在售，输入只有文本和图像。GPT-6.3 Astra 增加原生音频和 Responses 的 video_read 工具，以及最长 24 小时的持久模式；视频不是输入模态（[6.3 模型](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[6.2 模型](https://developers.openai.com/api/docs/models/gpt-6.2-astra)、[指南](https://developers.openai.com/api/docs/guides/latest-model)）。
 - **Claude Fable 5.2** — 适合：你想要普遍可用的 Fable 模型 `claude-fable-5-2`。注意：Mythos 5.2 具有相同能力，但只能通过 Anthropic 的核验计划使用；思考保持开启，强制工具选择会返回 HTTP 400（[模型](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)）。
 - **Claude Opus 5.5** — 适合：你想要当前的 Opus 级默认模型，上下文为 1M。注意：思考不能关闭。这个模型上的 Fast 模式可通过 `speed: "fast"` 普遍使用；研究预览是以前的 Claude Opus 5（[文档](https://platform.claude.com/docs/en/build-with-claude/fast-mode)）。
 - **GPT-6.2 Sol** — 适合：你想要 OpenAI 当前的均衡模型，用比 Astra 更低的价格做复杂工作。注意：GPT-6.1 Sol 仍在售，并不是这个默认；做预算之前先读当前 token 价格（[指南](https://developers.openai.com/api/docs/guides/latest-model)）。
@@ -3341,10 +3341,10 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **DeepSeek V4.1-Flash** — 适合：集群能放下数千亿参数的骨干，而不是一台笔记本。注意：权重量级是数百 GB；激活参数不会把下载变小（[权重](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)）。
 
 **我需要编程模型**
-→ 以 **Claude Sonnet 5.5** 或 **GPT-6.2 Sol** 为基线，只把更难的任务交给 **GPT-6.2 Astra** 或 **Claude Fable 5.2**（核对于 2026-12）。
+→ 以 **Claude Sonnet 5.5** 或 **GPT-6.2 Sol** 为基线，只把更难的任务交给 **GPT-6.3 Astra** 或 **Claude Fable 5.2**（核对于 2026-12）。
 - **Claude Sonnet 5.5** — 适合：你想要当前的 Sonnet 级编程默认模型。注意：强制工具选择会返回 HTTP 400，因此要测试任何必须调用工具的智能体（[模型](https://www.anthropic.com/claude-sonnet-5-5)）。
 - **GPT-6.2 Sol** — 适合：编程走 OpenAI API 或付费计划上的 Codex，并且你要当前的均衡档。注意：GPT-6.1 Sol 仍在售；厂商的基准比较不是你的仓库的通过率（[指南](https://developers.openai.com/api/docs/guides/latest-model)）。
-- **GPT-6.2 Astra** — 适合：难题值得使用更高的档。注意：GPT-6 Astra 仍可用，但 token 价格更高（[模型](https://developers.openai.com/api/docs/models/gpt-6.2-astra)）。
+- **GPT-6.3 Astra** — 适合：难题值得使用当前旗舰 gpt-6.3-astra。注意：GPT-6.2 Astra 仍以相同的标准价 $8/$40 在售，输入只有文本和图像，并且没有 video_read 工具（[6.3 模型](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[6.2 模型](https://developers.openai.com/api/docs/models/gpt-6.2-astra)）。
 - **Muse Spark 1.3** — 适合：你已经在用 Meta Model API 或 Muse Code。注意：Spark 的开放权重当时仍被写成路线图，而不是本地下载（[文章](https://research.meta.ai/blog/introducing-muse-spark-1-3)）。
 - **Qwen3.8-27B** — 适合：编程模型必须在你控制的硬件上运行。注意：Apache-2.0 覆盖的是这些权重，不是每一个其他 Qwen 检查点（[权重](https://huggingface.co/Qwen/Qwen3.8-27B)）。
 
@@ -3563,7 +3563,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 → 从能看见每一次调用的网关或日志告警：**Bifrost**、**Helicone** 或 **Amazon Bedrock Gateway**（核对于 2026-12）。
 - **Bifrost** — 适合：突增应在你运行的网关处被停住。注意：绕过网关的调用永远不会告警（[仓库](https://github.com/maximhq/bifrost)）。
 - **Helicone** — 适合：你想要一个成本仪表板，以及对它看见的流量设阈值。注意：它看不见一把从未把请求发给它的密钥（[仓库](https://github.com/Helicone/helicone)）。
-- **Amazon Bedrock Gateway** — 适合：预算是 AWS 里按用户或按组的。注意：这个控制是 2026 年 12 月 1 日的 Bedrock 功能（[新闻](https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs)）。
+- **Amazon Bedrock Gateway** — 适合：预算是 AWS 里按用户或按组的，并且账户处于 2026 年 12 月 1 日公告所述的门控预览中。注意：该公告把这项控制置于门控预览，因此一个公开的 Bedrock 账户并不会自动拥有它（[新闻](https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs)）。
 - **Langfuse** — 适合：告警应基于你已经在追踪的分数或 token 总量。注意：阈值要你来定；追踪存储不会猜（[仓库](https://github.com/langfuse/langfuse)）。
 
 ---
@@ -3573,9 +3573,10 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 只有当你真的会运营那一家的管理、区域和评测工具时，才留在单一提供商里。
 
 **我想在OpenAI生态构建**
-→ 均衡工作用 **OpenAI Agents SDK** 加 **GPT-6.2 Sol**，大量任务用 **GPT-6 Luna**，最难的任务用 **GPT-6.2 Astra**（核对于 2026-12）。
+→ 均衡工作用 **OpenAI Agents SDK** 加 **GPT-6.2 Sol**，大量任务用 **GPT-6 Luna**，最难的任务用 **GPT-6.3 Astra**（核对于 2026-12）。
 - **OpenAI Agents SDK** — 适合：交接和防护栏应使用 OpenAI 的 Python 或 TypeScript SDK。注意：稳定版和 v1 alpha 的默认值并不相同（[仓库](https://github.com/openai/openai-agents-python)）。
 - **GPT-6.2 Sol** — 适合：默认模型应是 OpenAI 当前的均衡档。注意：2026 年 9 月 29 日那一档 GPT-6.1 Sol 仍在售，并不是这个默认。按当前价目计价，而不是按比较口号（[指南](https://developers.openai.com/api/docs/guides/latest-model)）。
+- **GPT-6.3 Astra** — 适合：最难的任务应使用 OpenAI 当前旗舰 gpt-6.3-astra。注意：GPT-6.2 Astra 仍以相同的标准价 $8/$40 在售，且只接受文本和图像。在 GPT-6.3 Astra 上，视频是 video_read 工具，不是原生输入，并且不支持 Pro 与 Ultrafast（[6.3 模型](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[指南](https://developers.openai.com/api/docs/guides/latest-model)）。
 - **GPT-6 Luna** — 适合：大量回合可以用更便宜的一档。注意：失败后又重试的便宜回合并不便宜（[模型](https://developers.openai.com/api/docs/models/gpt-6-luna)）。
 - **E2B** — 适合：工具代码应在沙箱里跑，而不是在 API 主机上。注意：时长和出站流量是另一张账单（[仓库](https://github.com/e2b-dev/E2B)）。
 
