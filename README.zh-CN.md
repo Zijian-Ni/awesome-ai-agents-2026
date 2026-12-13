@@ -2043,7 +2043,7 @@
 | 协议 | 维护方 | 用途 | 传输 | 许可证 | 采用 / 状态 |
 | --- | --- | --- | --- | --- | --- |
 | [MCP](https://modelcontextprotocol.io/) | Agentic AI Foundation | Agent 的工具、资源、提示 | stdio / 可流式 HTTP | MIT | ✅ 事实上的工具标准；2026-07-28 规范 |
-| [A2A](https://a2a-protocol.org/) | Linux Foundation | Agent 间任务委派 | HTTP + JSON-RPC | Apache-2.0 | ✅ 跨厂商；1.x |
+| [A2A](https://a2a-protocol.org/) | Linux Foundation | Agent 间任务委派 | HTTP/SSE 上的 JSON-RPC 2.0、gRPC、HTTP/REST | Apache-2.0 | ✅ 跨厂商；1.x |
 | [ACP](https://github.com/agentclientprotocol/agent-client-protocol) | Zed Industries | 编辑器 ↔ 编程 Agent 协议 | JSON-RPC over stdio | Apache-2.0 | ⚠️ 编辑器生态 |
 | [AGENTS.md](https://agents.md/) | 开放约定 | 仓库级 Agent 指令 | Markdown 文件 | 开放约定 | ✅ 编程 Agent 广泛读取 |
 | [AP2](https://ap2-protocol.org/) | Google + 合作伙伴 | Agent 支付与授权 | HTTP + 签名授权 | Apache-2.0 | 🧪 试点 |
@@ -2209,10 +2209,10 @@
 
 | 模型 | 参数量 | 4-bit 存储 | 上下文 | 官方权重 | 许可证 | 模态 |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Gemma 4 E4B** | 约 8B 存储 | 约 4 GB | — | [google/gemma-4-E4B-it](https://huggingface.co/google/gemma-4-E4B-it) | Apache-2.0 | 文本、图像 |
-| **Gemma 4 12B** | 12B | 约 6 GB | — | [google/gemma-4-12B-it](https://huggingface.co/google/gemma-4-12B-it) | Apache-2.0 | 文本、图像 |
+| **Gemma 4 E4B** | 约 8B 存储 | 约 4 GB | — | [google/gemma-4-E4B-it](https://huggingface.co/google/gemma-4-E4B-it) | Apache-2.0 | 文本、图像、音频 |
+| **Gemma 4 12B** | 12B | 约 6 GB | — | [google/gemma-4-12B-it](https://huggingface.co/google/gemma-4-12B-it) | Apache-2.0 | 文本、图像、音频 |
 | **Phi-4** | 14B | 约 7 GB | — | [microsoft/phi-4](https://huggingface.co/microsoft/phi-4) | MIT | 文本 |
-| **MiniCPM5-15B-A2.5B** | 15B / 激活 2.5B | 约 7.5 GB | — | [openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) | Apache-2.0 | 文本、图像 |
+| **MiniCPM5-15B-A2.5B** | 15B / 激活 2.5B | 约 7.5 GB | — | [openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) | Apache-2.0 | 文本 |
 | **Gemma 4 26B A4B** | 26B / 激活 4B | 约 13 GB | — | [google/gemma-4-26B-A4B-it](https://huggingface.co/google/gemma-4-26B-A4B-it) | Apache-2.0 | 文本、图像 |
 | **Qwen3.8-27B** | 27B | 约 13.5 GB | — | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Apache-2.0 | 文本、图像、视频 |
 | **Gemma 4 31B** | 31B | 约 15.5 GB | — | [google/gemma-4-31B-it](https://huggingface.co/google/gemma-4-31B-it) | Apache-2.0 | 文本、图像 |
@@ -2273,12 +2273,12 @@ tok/s 基准取决于硬件、量化、批大小与上下文长度；请对确�
 | --- | --- | --- | --- | --- | --- |
 | [LiteLLM](https://github.com/BerriAI/litellm) | ✅ 100+ 供应商、重试 | ✅ 精确 + 语义 | ✅ 钩子 | 自托管 / 代理 | MIT 核心 |
 | [OpenRouter](https://openrouter.ai/) | ✅ 400+ 模型、供应商回退 | ⚠️ 供应商缓存 | ✅ 活动 | 托管 | 商业 |
-| [Portkey Gateway](https://github.com/Portkey-AI/gateway) | ✅ 条件路由 | ✅ | ✅ | 自托管 / 云 | Apache-2.0 |
+| [Portkey Gateway](https://github.com/Portkey-AI/gateway) | ✅ 条件路由 | ✅ | ✅ | 自托管 / 云 | MIT |
 | [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | ✅ | ✅ | ✅ 分析 | Cloudflare | 商业 |
 | [Kong AI Gateway](https://docs.konghq.com/gateway/latest/ai-gateway/) | ✅ | ✅ | ✅ | 自托管 / Konnect | Apache-2.0 核心 |
 | [Helicone](https://github.com/Helicone/helicone) | ⚠️ 代理 | ✅ | ✅ | 云 / 自托管 | Apache-2.0 |
 | [Bifrost](https://github.com/maximhq/bifrost) | ✅ | ✅ | ✅ | 自托管 | Apache-2.0 |
-| [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ 智能路由 | ✅ | ✅ | AWS 托管 | 商业 |
+| [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ 智能路由 | ✅ | ✅ | AWS 托管（门控预览） | 商业 |
 | [Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway) | ✅ | ⚠️ | ✅ | Kubernetes | Apache-2.0 |
 | [Traefik AI Gateway](https://doc.traefik.io/traefik/) | ⚠️ | ❌ | ✅ | 自托管 | MIT |
 
@@ -2298,7 +2298,7 @@ tok/s 基准取决于硬件、量化、批大小与上下文长度；请对确�
 | [Qwen3-TTS](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice) | 语音生成 | 开放权重 | Apache-2.0 | ✅ | ⚠️ | Base、CustomVoice、VoiceDesign |
 | [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) | 语音生成 | 开放权重 | Apache-2.0 | ⚠️ | ❌ | 紧凑本地 TTS |
 | [Voxtral Realtime](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602) | 语音识别 | 开放权重 | Apache-2.0 | ✅ | ✅ | 流式转写 |
-| [Voxtral TTS](https://docs.mistral.ai/models/voxtral-tts-26-03) | 语音生成 | 开放权重 | CC-BY-NC-4.0 | ✅ | ⚠️ | 商用需另行授权 |
+| [Voxtral TTS](https://docs.mistral.ai/models/voxtral-tts-26-03) | 语音生成 | 开放权重 | CC-BY-NC-4.0 | ✅ | ⚠️ | 自 2026-10-31 起弃用；CC BY-NC 4.0，未授予商业使用。页面点名的后继是 Voxtral Mini TTS 3。 |
 | [Cohere Transcribe 2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) | 语音识别 | 开放权重 | Apache-2.0 | ⚠️ | ❌ | 2B，14 种语言，带时间戳 |
 | [Zyphra ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini-hf) | 语音生成 | 开放权重 | Apache-2.0 | ⚠️ | ❌ | 43 语言紧凑 TTS |
 | [Gemini Transcribe 1](https://aistudio.google.com/docs/models/gemini-transcribe-1) | 语音识别 | 托管 | 供应商条款 | ❌（批处理） | ❌ | 最长 8 小时、93 语种、$1.25/$7.50 每百万（约 $0.0032/分）；免费档用于改进 Google 产品 |
@@ -2335,12 +2335,12 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 
 | 模型 | 工作流 | 部署 | 原生音频 | 最长片段 | 许可证 / 状态 |
 | --- | --- | --- | --- | --- | --- |
-| [Gemini Omni 1.2 Flash](https://aistudio.google.com/docs/omni) | 生成 + 编辑 | 托管 | ✅ | 15s | ✅ 自 2026-12-03 起默认 |
+| [Gemini Omni 1.2 Flash](https://aistudio.google.com/docs/omni) | 生成 + 编辑 | 托管 | ✅ | 15s | ✅ 自 2026-12-10 起 1.1 路由到此 |
 | [Veo 3.1](https://ai.google.dev/gemini-api/docs/veo) | 带音频视频 | 托管 | ✅ | 4 / 6 / 8s | Gemini API 预览已于 2026-10-22 关闭；GA 仍在 Gemini Enterprise Agent Platform；Gemini API 替代为 gemini-omni-1.2-flash |
 | [Runway Gen-4.5](https://docs.dev.runwayml.com/guides/models/) | 文 / 图生视频 | 托管 | ⚠️ | — | ✅ `gen4.5` |
 | [Runway Aleph 2.0](https://docs.dev.runwayml.com/guides/models/) | 视频编辑 | 托管 | ⚠️ | — | ✅ `aleph2` |
 | [Kling VIDEO 3.0](https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be/) | 带音频生成 | 托管 | ✅ | — | ✅ 具体模式限额另查 |
-| [Seedance 2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) | 参考引导视频 | 托管 | ⚠️ | 30s 单次 | ✅ 延长为独立功能 |
+| [Seedance 2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) | 参考引导视频 | 托管 | ✅ | 30s 单次 | ✅ 延长为独立功能 |
 | [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) | 视频 + 立体声 | 开放权重 | ✅ | 15s / 2K | ⚠️ 自定义许可证 |
 | [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | 多镜头视频/音频 | 开放权重 | ✅ | — | ⚠️ 自定义商用条款 |
 | [HappyWan](https://docs.qwencloud.com/models/happywan) | 参考视频 + 延长 | 托管 | ⚠️ | 45s 单次 | ✅ 480P–1080P |
@@ -2385,7 +2385,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [Unstructured](https://github.com/Unstructured-IO/unstructured) | PDF、HTML、Office | 元素 / JSON | ✅ | 本地 / API | Apache-2.0 |
 | [Mistral OCR 4.1](https://docs.mistral.ai/models/ocr-4-1) | PDF、图片 | Markdown + 坐标框 | ✅ | 托管 API | 供应商条款 |
 | [LlamaParse](https://www.llamaindex.ai/llamaparse) | PDF、Office、图片 | Markdown / JSON | ✅ | 托管 API | 商业 |
-| [Marker](https://github.com/datalab-to/marker) | PDF、图片 | Markdown / JSON | ✅ | 本地 / API | GPL-3.0；可购商用许可 |
+| [Marker](https://github.com/datalab-to/marker) | PDF、图片 | Markdown / JSON | ✅ | 本地 / API | Apache-2.0 |
 | [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 图片、PDF | 文本、表格 + 版面（VL-1.8） | ✅（VL-1.8） | 本地 | Apache-2.0 |
 | [Tesseract](https://github.com/tesseract-ocr/tesseract) | 图片、PDF | 文本 | ❌ | 本地 | Apache-2.0 |
 | [Azure AI Document Intelligence](https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence) | PDF、图片 | 字段 / Markdown | ✅ | Azure | 商业 |
@@ -2595,7 +2595,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 
 | 工具 | 用途 | 层级 | 部署 | 许可证 | 状态 |
 | --- | --- | --- | --- | --- | --- |
-| [Snyk Agent Scan](https://github.com/snyk/agent-scan) | 发现并扫描 Agent、MCP 服务器、技能 | 发现 / 扫描 | CLI | 专有 | ✅ 当前 |
+| [Snyk Agent Scan](https://github.com/snyk/agent-scan) | 发现并扫描 Agent、MCP 服务器、技能 | 发现 / 扫描 | CLI | Apache-2.0 | ✅ 当前 |
 | [LLM Guard](https://github.com/protectai/llm-guard) | 输入/输出净化 | 提示词防火墙 | 自托管 | MIT | ✅ |
 | [Guardrails AI](https://github.com/guardrails-ai/guardrails) | 校验器与结构化安全检查 | 输出校验 | 库 / 服务 | Apache-2.0 | ✅ |
 | [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | 可编程对话护栏 | 对话策略 | 自托管 | Apache-2.0 | ✅ |
@@ -2603,7 +2603,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [Prompt Armor](https://promptarmor.com/) | 提示词注入检测 | 提示词防火墙 | SaaS | 商业 | ✅ |
 | [Microsoft Prompt Shields](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection) | 越狱与间接攻击检测 | 内容安全 | Azure | 商业 | ✅ |
 | [AWS Greenlight](https://aws.amazon.com/) | 自动推理策略执行 | 策略引擎 | AWS 预览 | 商业 | 🧪 预览 |
-| [AWS Continuum](https://aws.amazon.com/) | 供应链、MCP、威胁治理 | 平台 | AWS 托管 | 商业 | ✅ |
+| [AWS Continuum](https://aws.amazon.com/) | 供应链、MCP、威胁治理 | 平台 | AWS 托管 | 商业 | 🧪 preview |
 | [Garak](https://github.com/NVIDIA/garak) | LLM 漏洞扫描 | 红队测试 | CLI | Apache-2.0 | ✅ |
 | [PyRIT](https://github.com/Azure/PyRIT) | 风险识别工具集 | 红队测试 | 库 | MIT | ✅ |
 | [AgentDojo](https://github.com/ethz-spylab/agentdojo) | Agent 提示词注入基准 | 评测 | 库 | MIT | ✅ |
@@ -2778,7 +2778,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **LiveKit Agents** — 适合：需要实时语音或视频房间，以及 OpenTelemetry 风格的追踪。注意：1.8.0 改了追踪约定，现有仪表板要看迁移说明（[发布](https://github.com/livekit/agents/releases/tag/livekit-agents%401.8.0)）。
 - **Pipecat** — 适合：要用 Python 流水线更换语音和语言模型。注意：代码是 BSD-2-Clause，每家语音厂商仍有自己的条款和延迟（[仓库](https://github.com/pipecat-ai/pipecat)）。
 - **GPT-Realtime-2.1** — 适合：要一个语音进、语音出的模型，而不是三段流水线。注意：ChatGPT 里的全双工语音和这个 API 模型是不同产品（[模型](https://developers.openai.com/api/docs/models/gpt-realtime-2.1)）。
-- **Gemini 4 Live** — 适合：语音会话应使用 2026-12-02 宣布的语音到语音模型。注意：该公告没有给出 API 价格，推出渠道是 AI Studio 和 Gemini Live API（[公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)）。
+- **Gemini 4 Live** — 适合：语音会话应使用 2026-12-02 宣布的语音到语音模型。注意：12 月 2 日的公告不是价目表。Gemini API 定价页列出付费音频输入为每百万 token $3.00 或每分钟 $0.005，付费音频输出为每百万 token $12.00 或每分钟 $0.018。推出渠道是 AI Studio 和 Gemini Live API（[定价](https://aistudio.google.com/docs/pricing#gemini-4-live)、[公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)）。
 
 **我想构建多智能体编排系统**
 → 显式图用 **LangGraph**，交接用 **OpenAI Agents SDK**，组合用 **Google Agent Development Kit**，TypeScript 用 **Mastra**；每个委派任务都要有负责人和停止条件（核对于 2026-12）。
@@ -2892,7 +2892,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 
 **我想使用终端编程智能体**
 → 已经购买该厂商服务时，默认用 **Codex CLI** 或 **Claude Code**；智能体本身必须开源时，用 **OpenCode**、**Aider** 或 **goose**（核对于 2026-12）。
-- **Codex CLI** — 适合：要用 OpenAI 的终端智能体，并能接受 Apache-2.0 客户端配合 OpenAI 托管模型。注意：rust-v0.175.0 移除了 `codex cloud` 和 `codex apply`（改用 `codex exec --cloud`）；最新稳定版为 [rust-v0.177.1](https://github.com/openai/codex/releases/tag/rust-v0.177.1)。
+- **Codex CLI** — 适合：要用 OpenAI 的终端智能体，并能接受 Apache-2.0 客户端配合 OpenAI 托管模型。注意：rust-v0.175.0 移除了 `codex cloud` 和 `codex apply`（改用 `codex exec --cloud`）；最新稳定版为 [rust-v0.177.4](https://github.com/openai/codex/releases/tag/rust-v0.177.4)。
 - **Claude Code** — 适合：终端会话要用当前 Claude 阵容，包括 Fable、Opus 和 Sonnet 5.5。注意：能调用哪个模型取决于订阅或 API 密钥，而不是是否装了 CLI（[文档](https://code.claude.com/docs/en/overview)）。
 - **OpenCode** — 适合：要一个可以指向多个提供商的开源终端智能体。注意：v2.5.x 收紧了 Git 和 URL 插件的 `plugin.use` 通配符，过宽的旧设置可能无法加载（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.5.1)）。
 - **Aider** — 适合：会话应是了解 Git 的结对程序员，而不是长时间自主任务。注意：它会修改你指定的工作区（[仓库](https://github.com/Aider-AI/aider)）。
@@ -2976,15 +2976,15 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想要营销或产品图片**
 → 需要托管编辑时从 **Nano Banana 3** 或 **GPT-Image-2.6** 开始；大量静帧用 **FLUX 3.1**（核对于 2026-12）。
 - **Nano Banana 3** — 适合：图像必须通过 Gemini API 生成或编辑，包括版式很重的产品图。注意：锁定分辨率前先看当前价格表；不要把新工作放在已退役的 DALL·E 3 API 上（[模型](https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3)）。
-- **GPT-Image-2.6** — 适合：你要用 OpenAI 做图像生成或编辑，包括 SVG 或短 GIF。注意：`gpt-image-2` 已弃用；新工作应放在 2.6 模型上（[指南](https://developers.openai.com/api/docs/guides/image-generation#gpt-image-26)）。
+- **GPT-Image-2.6** — 适合：你要用 OpenAI 做图像生成或编辑，包括 SVG 或短 GIF。注意：`gpt-image-2` 与 `gpt-image-2-2026-04-21` 为 Deprecated，关停日期 February 10, 2027；推荐替换是 `gpt-image-2.6-sunburst` 或 `gpt-image-2.6-flare`（[弃用表](https://developers.openai.com/api/docs/deprecations)）。
 - **Seedream 5.5** — 适合：素材会经过多轮修改，并且必须保持视觉一致。注意：这是字节的图像系列，不是 Seedance 视频系列（[文章](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5)）。
-- **FLUX 3.1** — 适合：你需要通过 Black Forest Labs API 快速生产静帧。注意：公布的按百万像素计价是静帧的厂商价格，不是视频报价（[文章](https://bfl.ai/blog/flux-3-1)）。
+- **FLUX 3.1** — 适合：你需要通过 Black Forest Labs API 快速生产静帧。注意：博文把静帧标为 1 MP 下每张图 `fast` $0.015、`quality` $0.030。这是静帧价格，不是视频报价（[文章](https://bfl.ai/blog/flux-3-1)）。
 - **MiniMax H3-Image** — 适合：你想要可下载的权重，做带多张参考图的 4K 图像。注意：社区许可不是 Apache-2.0（[权重](https://huggingface.co/MiniMaxAI/MiniMax-H3-Image)）。
 
 **我想根据简报做短视频**
-→ 对话式修改用 **Gemini Omni 1.2 Flash**，短的分镜控制用 **Veo 3.1**，权重必须在你这边跑时用 **LTX-2.5**（核对于 2026-12）。
+→ 在 Gemini API 上做对话式修改用 **Gemini Omni 1.2 Flash**，权重必须在你这边跑时用 **LTX-2.5**。不要在 Veo 3.1 预览上新开一条 Gemini API 流水线（核对于 2026-12）。
 - **Gemini Omni 1.2 Flash** — 适合：会有人用对话和少量参考图来改这条片子。注意：当前默认是最长 15 秒的托管片段，更早的 Omni Flash 请求会被转到这里（[文档](https://aistudio.google.com/docs/omni)）。
-- **Veo 3.1** — 适合：你需要音频、首帧或尾帧，或者短的延长。注意：预览生成是 4、6 或 8 秒，1080p 或 4K 只限于 8 秒（[文档](https://ai.google.dev/gemini-api/docs/veo)）。
+- **Veo 3.1** — 适合：你已经有 Gemini Enterprise Agent Platform 上的 Veo 3.1 GA 访问权限。注意：Gemini API 预览 ID veo-3.1-generate-preview、veo-3.1-fast-generate-preview 和 veo-3.1-lite-generate-preview 已于 2026-10-22 关闭，而且指南里的示例代码仍在调用已关闭的预览 ID。新的 Gemini API 视频工作应放在 Gemini Omni 1.2 Flash 上（[文档](https://aistudio.google.com/docs/veo)）。
 - **HappyWan** — 适合：你想要托管的参考视频，包括更长的单镜头。注意：没有开放权重；45 秒是托管单镜头的上限，不是无限时间轴（[文档](https://docs.qwencloud.com/models/happywan)）。
 - **Runway Gen-4.5** — 适合：成片会在制作编辑器里完成，而不是一次 API 调用。注意：OpenAI Videos API 的关闭日 2026-09-24 已过，不要把新流程建在 Sora 2 上（[模型](https://docs.dev.runwayml.com/guides/models/)）。
 - **Seedance 2.5** — 适合：你需要最长约 30 秒的托管单镜头，并带多张图像、视频和音频参考。注意：全球 API 当时仍是预发布，没有官方价目表（[文章](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5)）。
@@ -3000,7 +3000,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想修改一张已有的图片**
 → 优先选择带指令编辑和参考图的模型：**Nano Banana 3**、**GPT-Image-2.6** 或 **Midjourney V8.2 Edit**（核对于 2026-12）。
 - **Nano Banana 3** — 适合：你需要通过 Gemini API 做蒙版、分层或高分辨率输出。注意：官方价目表里，图像输出和文本输出是分开计价的（[价格](https://ai.google.dev/gemini-api/docs/pricing)）。
-- **GPT-Image-2.6** — 适合：编辑由标注引导，或必须留在 OpenAI API 里。注意：从已弃用的 `gpt-image-2` 迁走（[指南](https://developers.openai.com/api/docs/guides/image-generation#gpt-image-26)）。
+- **GPT-Image-2.6** — 适合：编辑由标注引导，或必须留在 OpenAI API 里。注意：`gpt-image-2` 与 `gpt-image-2-2026-04-21` 为 Deprecated，关停日期 February 10, 2027；推荐替换是 `gpt-image-2.6-sunburst` 或 `gpt-image-2.6-flare`（[弃用表](https://developers.openai.com/api/docs/deprecations)）。
 - **Midjourney V8.2 Edit** — 适合：作者已经在 Midjourney 的 alpha 站点工作，并能提供最多四张参考图。注意：V8.2 Edit 是 alpha；主生成模型仍是 V8.1（[更新日志](https://updates.midjourney.com/alpha-changelog-9-2-26/)）。
 - **FLUX 3.1** — 适合：你想要快速的 API 修改，并且已经有 Black Forest Labs 账户。注意：FLUX.2 的开放权重变体与托管的 3.1 API 条款不同（[文章](https://bfl.ai/blog/flux-3-1)）。
 - **Seedream 5.5** — 适合：同一张产品图必须经得起一长串修改。注意：多轮一致性是厂商的说法；用你自己的产品图来核对（[文章](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5)）。
@@ -3356,7 +3356,8 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **Inkling** — 适合：你需要接受文本、图像和音频的大型 Apache-2.0 模型。注意：完整模型是数千亿参数，不是一个 16 GB 的下载（[模型](https://thinkingmachines.ai/inkling/)）。
 
 **我需要至少500K token上下文**
-→ 比较 **GPT-6 Astra**、**Claude Fable 5.1**、**Claude Sonnet 5.5**、**Gemini 3.8 Flash** 和 **Kimi K3**。窗口不等于提示词还剩下的空间（核对于 2026-12）。
+→ 比较 **GPT-6.3 Astra**、**Claude Fable 5.2**、**Claude Sonnet 5.5**、**Gemini 3.8 Flash** 和 **Kimi K3**。**GPT-6 Astra** 仍是上下文 1.05M 的模型，标准价格更高。窗口不等于提示词还剩下的空间（核对于 2026-12）。
+- **GPT-6.3 Astra** — 适合：你想要当前旗舰，上下文为 1,050,000 token。注意：标准价格是每百万 token 输入 $8、输出 $40；输入超过 272K 时标准费率为输入 $16、输出 $60；视频是 Responses 的 `video_read` 工具，不是原生输入；不支持 Pro 和 Ultrafast（[模型](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[指南](https://developers.openai.com/api/docs/guides/latest-model)）。
 - **Gemini 3.8 Flash** — 适合：你需要大约一百万输入 token，以及多模态文件。注意：输出上限远低于输入窗口（[模型](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)）。
 - **Claude Sonnet 5.5** — 适合：长任务是编程或文档，预算是 Sonnet 这一档的成本。注意：1M 窗口仍然包括工具、思考和输出（[模型](https://www.anthropic.com/claude-sonnet-5-5)）。
 - **Claude Fable 5.2** — 适合：长文档同时也需要当前的 Fable 级模型 claude-fable-5-2。注意：Fable 5.1 仍在销售，上下文仍是 1M，它不是这个模型；在 Fable 5.2 页面上确认上下文，不要照抄 Sonnet 的数字（[模型](https://platform.claude.com/docs/en/models/fable-5-2/overview)）。
@@ -3366,7 +3367,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我需要实时语音**
 → 语音到语音请评估 **GPT-Realtime-2.1** 或 **Gemini 4 Live**。如果是流水线，把 **Qwen3-ASR** 与 **Qwen3-TTS** 或 **Kokoro-82M** 分开（核对于 2026-12）。
 - **GPT-Realtime-2.1** — 适合：你想要 OpenAI 当前的语音到语音 API 模型。注意：ChatGPT 的全双工语音和这个 API 模型是不同的产品（[模型](https://developers.openai.com/api/docs/models/gpt-realtime-2.1)）。
-- **Gemini 4 Live** — 适合：你想要 Google 于 2026-12-02 宣布、用于 AI Studio 和 Live API 的语音模型。注意：公告没有给出 API 价格（[文章](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)）。
+- **Gemini 4 Live** — 适合：你想要 Google 于 2026-12-02 宣布、用于 AI Studio 和 Live API 的语音模型。注意：公告不是价目表。定价页上的付费音频为输入每百万 token $3.00 或每分钟 $0.005，输出每百万 token $12.00 或每分钟 $0.018（[定价](https://aistudio.google.com/docs/pricing#gemini-4-live)、[文章](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)）。
 - **Gemini 3.1 Flash Live** — 适合：你需要更早的 Live API 预览，而不是 12 月 2 日的公告。注意：把它当作预览，并自己测试打断（[模型](https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-live-preview)）。
 - **Qwen3-ASR** — 适合：识别应是你运行的 Apache-2.0 权重，回复再用单独的声音。注意：这个检查点不会把话再说回来（[权重](https://huggingface.co/Qwen/Qwen3-ASR-1.7B)）。
 - **Kokoro-82M** — 适合：回复的声音必须小、在本地、并且是 Apache-2.0。注意：它不做语音识别（[权重](https://huggingface.co/hexgrad/Kokoro-82M)）。
@@ -3374,15 +3375,15 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我需要图像生成或编辑**
 → 用你自己的参考图比较 **Nano Banana 3**、**GPT-Image-2.6**、**Seedream 5.5** 和 **FLUX 3.1**。不要把新工作放在 DALL·E 3 或 `gpt-image-2` 上（核对于 2026-12）。
 - **Nano Banana 3** — 适合：生成和编辑应走当前的 Gemini 图像模型。注意：阅读你实际会请求的那个分辨率的价格（[价格](https://ai.google.dev/gemini-api/docs/pricing)）。
-- **GPT-Image-2.6** — 适合：图像留在 OpenAI API 里，包括 SVG 或短 GIF。注意：从已弃用的 `gpt-image-2` 迁走（[指南](https://developers.openai.com/api/docs/guides/image-generation#gpt-image-26)）。
+- **GPT-Image-2.6** — 适合：图像留在 OpenAI API 里，包括 SVG 或短 GIF。注意：`gpt-image-2` 与 `gpt-image-2-2026-04-21` 为 Deprecated，关停日期 February 10, 2027；推荐替换是 `gpt-image-2.6-sunburst` 或 `gpt-image-2.6-flare`（[弃用表](https://developers.openai.com/api/docs/deprecations)）。
 - **Seedream 5.5** — 适合：这张图会跨很多轮来改。注意：它是图像家族，不是 Seedance 视频（[文章](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5)）。
 - **FLUX 3.1** — 适合：你想要 2026 年 12 月的 Black Forest Labs 静帧 API。注意：托管的 3.1 价格不是 FLUX.2 开放权重的条款（[文章](https://bfl.ai/blog/flux-3-1)）。
 - **Midjourney V8.2 Edit** — 适合：作者在 alpha 站点上，工作是按指令修改。注意：它是 alpha；主生成器仍是 V8.1（[更新日志](https://updates.midjourney.com/alpha-changelog-9-2-26/)）。
 
 **我需要视频生成或编辑**
-→ 对话式修改用 **Gemini Omni 1.2 Flash**，短的受控片段用 **Veo 3.1**，必须自己跑权重时用 **LTX-2.5**。不要把新流程建在已退役的 OpenAI Videos API 上（核对于 2026-12）。
+→ 在 Gemini API 上做对话式修改用 **Gemini Omni 1.2 Flash**，必须自己跑权重时用 **LTX-2.5**。不要在 Veo 3.1 预览上新开一条 Gemini API 流水线，也不要把新流程建在已退役的 OpenAI Videos API 上（核对于 2026-12）。
 - **Gemini Omni 1.2 Flash** — 适合：会有人用对话修改一条短的同步片段。注意：托管默认最长 15 秒（[文档](https://aistudio.google.com/docs/omni)）。
-- **Veo 3.1** — 适合：你需要音频，加上首帧、尾帧或短的延长。注意：预览片段是 4、6 或 8 秒（[文档](https://ai.google.dev/gemini-api/docs/veo)）。
+- **Veo 3.1** — 适合：你已经有 Gemini Enterprise Agent Platform 上的 Veo 3.1 GA 访问权限。注意：Gemini API 预览 ID veo-3.1-generate-preview、veo-3.1-fast-generate-preview 和 veo-3.1-lite-generate-preview 已于 2026-10-22 关闭。新的 Gemini API 视频工作应放在 Gemini Omni 1.2 Flash 上（[文档](https://aistudio.google.com/docs/veo)）。
 - **HappyWan** — 适合：你想要更长单镜头的托管参考视频。注意：没有开放权重（[文档](https://docs.qwencloud.com/models/happywan)）。
 - **Seedance 2.5** — 适合：简报是一条最长约 30 秒的托管镜头。注意：全球 API 当时是没有官方价目表的预发布（[文章](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5)）。
 - **MiniMax H3** — 适合：你想要带原生音频的视频开放权重，而不是更早的 Hailuo 产品线。注意：社区许可不是 Apache-2.0，Hailuo 2.3 是已被取代的旗舰（[权重](https://huggingface.co/MiniMaxAI/MiniMax-H3)）。
@@ -3695,7 +3696,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | 「Llama 5」检查点 | 生产规划 | **Llama 4** 或 **Muse Spark** | Meta 的 `meta-llama` 组织中没有 Llama 5 权重；最新 Llama 上传是 Llama 4，Meta 2026 年产品线是 Muse Spark（[Llama 4 模型卡](https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct)） |
 | 假定存在的 `gemini-3.5-pro` 端点 | 新的 Google 构建 | **Gemini 3.1 Pro** 或 **Gemini 4 Carbon** | 公开 Gemini 模型目录中没有 `gemini-3.5-pro` 端点；已宣布的模型在 Google 正式发布前并不等于可用端点，接入前先核实型号 ID（[模型目录](https://ai.google.dev/gemini-api/docs/models)） |
 | 为新文本转 SQL 服务使用 Vanna | 生产分析 | **Wren AI** 或 **asksql** | Vanna 于 2026-03-29 归档，约有 227 个未解决 issue，社区续作为 asksql（[asksql](https://pypi.org/project/asksql/)） |
-| n8n 社区版 | 付费托管的自动化服务 | **Temporal** | n8n 的 Sustainable Use License 仅允许免费、非商业地分发，并限制将其作为服务托管（[许可证](https://docs.n8n.io/n8n-community-license)） |
+| n8n 社区版 | 付费托管的自动化服务 | **Temporal** | n8n 的 Sustainable Use License 把使用和修改限制为你自己的内部商业用途，或非商业及个人用途，并且只有在免费且用于非商业目的时，才允许分发该软件或提供给他人（[LICENSE](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)） |
 | 将 Dify 源码用于多租户 SaaS | 白标 Agent 平台 | Dify 商业许可证或宽松许可的运行时 | Dify 修改版 Apache 2.0 许可证禁止未经书面授权运营多租户环境，也禁止移除控制台 Logo（[LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)） |
 | Terraform（BUSL） | 构建竞争的托管 IaC 产品 | **OpenTofu**（MPL-2.0） | HashiCorp 的 Business Source License 限制将 Terraform 作为竞争的托管或管理产品提供（[BUSL](https://www.hashicorp.com/legal/business-source-license)） |
 | 默认使用 Redis 7.4+ / Redis 8 | 将缓存或 Agent 记忆嵌入转售服务 | **Valkey** 或 **PostgreSQL** | Redis 8 采用 RSALv2、SSPLv1 与 AGPLv3 三许可；AGPLv3 增加网络 copyleft 义务，8 之前条款限制托管服务（[许可证](https://redis.io/legal/licenses/)） |

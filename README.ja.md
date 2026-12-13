@@ -2045,7 +2045,7 @@
 | プロトコル | 管理主体 | 用途 | トランスポート | ライセンス | 採用 / 状態 |
 | --- | --- | --- | --- | --- | --- |
 | [MCP](https://modelcontextprotocol.io/) | Agentic AI Foundation | エージェント向けツール・リソース・プロンプト | stdio / ストリーム可能 HTTP | MIT | ✅ 事実上のツール標準；2026-07-28 仕様 |
-| [A2A](https://a2a-protocol.org/) | Linux Foundation | エージェント間のタスク委譲 | HTTP + JSON-RPC | Apache-2.0 | ✅ ベンダー横断；1.x |
+| [A2A](https://a2a-protocol.org/) | Linux Foundation | エージェント間のタスク委譲 | HTTP/SSE 上の JSON-RPC 2.0、gRPC、HTTP/REST | Apache-2.0 | ✅ ベンダー横断；1.x |
 | [ACP](https://github.com/agentclientprotocol/agent-client-protocol) | Zed Industries | エディタ ↔ コーディングエージェント | JSON-RPC over stdio | Apache-2.0 | ⚠️ エディタ生態系 |
 | [AGENTS.md](https://agents.md/) | オープンな慣習 | リポジトリ単位のエージェント指示 | Markdown ファイル | オープンな慣習 | ✅ コーディングエージェントが広く読む |
 | [AP2](https://ap2-protocol.org/) | Google + パートナー | エージェント決済と委任 | HTTP + 署名付き委任 | Apache-2.0 | 🧪 パイロット |
@@ -2211,10 +2211,10 @@
 
 | モデル | パラメータ | 4-bit ストレージ | コンテキスト | 公式ウェイト | ライセンス | モダリティ |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Gemma 4 E4B** | 約 8B 保存 | 約 4 GB | — | [google/gemma-4-E4B-it](https://huggingface.co/google/gemma-4-E4B-it) | Apache-2.0 | テキスト、画像 |
-| **Gemma 4 12B** | 12B | 約 6 GB | — | [google/gemma-4-12B-it](https://huggingface.co/google/gemma-4-12B-it) | Apache-2.0 | テキスト、画像 |
+| **Gemma 4 E4B** | 約 8B 保存 | 約 4 GB | — | [google/gemma-4-E4B-it](https://huggingface.co/google/gemma-4-E4B-it) | Apache-2.0 | テキスト、画像、音声 |
+| **Gemma 4 12B** | 12B | 約 6 GB | — | [google/gemma-4-12B-it](https://huggingface.co/google/gemma-4-12B-it) | Apache-2.0 | テキスト、画像、音声 |
 | **Phi-4** | 14B | 約 7 GB | — | [microsoft/phi-4](https://huggingface.co/microsoft/phi-4) | MIT | テキスト |
-| **MiniCPM5-15B-A2.5B** | 15B / アクティブ 2.5B | 約 7.5 GB | — | [openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) | Apache-2.0 | テキスト、画像 |
+| **MiniCPM5-15B-A2.5B** | 15B / アクティブ 2.5B | 約 7.5 GB | — | [openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) | Apache-2.0 | テキスト |
 | **Gemma 4 26B A4B** | 26B / アクティブ 4B | 約 13 GB | — | [google/gemma-4-26B-A4B-it](https://huggingface.co/google/gemma-4-26B-A4B-it) | Apache-2.0 | テキスト、画像 |
 | **Qwen3.8-27B** | 27B | 約 13.5 GB | — | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Apache-2.0 | テキスト、画像、動画 |
 | **Gemma 4 31B** | 31B | 約 15.5 GB | — | [google/gemma-4-31B-it](https://huggingface.co/google/gemma-4-31B-it) | Apache-2.0 | テキスト、画像 |
@@ -2275,12 +2275,12 @@ tok/s の値はハードウェア、量子化、バッチサイズ、コンテ�
 | --- | --- | --- | --- | --- | --- |
 | [LiteLLM](https://github.com/BerriAI/litellm) | ✅ 100+ プロバイダ、再試行 | ✅ 完全一致 + セマンティック | ✅ フック | 自前 / プロキシ | MIT コア |
 | [OpenRouter](https://openrouter.ai/) | ✅ 400+ モデル、プロバイダフォールバック | ⚠️ プロバイダキャッシュ | ✅ アクティビティ | ホスト | 商用 |
-| [Portkey Gateway](https://github.com/Portkey-AI/gateway) | ✅ 条件付きルーティング | ✅ | ✅ | 自前 / クラウド | Apache-2.0 |
+| [Portkey Gateway](https://github.com/Portkey-AI/gateway) | ✅ 条件付きルーティング | ✅ | ✅ | 自前 / クラウド | MIT |
 | [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | ✅ | ✅ | ✅ 分析 | Cloudflare | 商用 |
 | [Kong AI Gateway](https://docs.konghq.com/gateway/latest/ai-gateway/) | ✅ | ✅ | ✅ | 自前 / Konnect | Apache-2.0 コア |
 | [Helicone](https://github.com/Helicone/helicone) | ⚠️ プロキシ | ✅ | ✅ | クラウド / 自前 | Apache-2.0 |
 | [Bifrost](https://github.com/maximhq/bifrost) | ✅ | ✅ | ✅ | 自前 | Apache-2.0 |
-| [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ スマートルーティング | ✅ | ✅ | AWS マネージド | 商用 |
+| [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ スマートルーティング | ✅ | ✅ | AWS マネージド（ゲート付きプレビュー） | 商用 |
 | [Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway) | ✅ | ⚠️ | ✅ | Kubernetes | Apache-2.0 |
 | [Traefik AI Gateway](https://doc.traefik.io/traefik/) | ⚠️ | ❌ | ✅ | 自前 | MIT |
 
@@ -2300,7 +2300,7 @@ tok/s の値はハードウェア、量子化、バッチサイズ、コンテ�
 | [Qwen3-TTS](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice) | 音声生成 | オープンウェイト | Apache-2.0 | ✅ | ⚠️ | Base、CustomVoice、VoiceDesign |
 | [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) | 音声生成 | オープンウェイト | Apache-2.0 | ⚠️ | ❌ | コンパクトなローカル TTS |
 | [Voxtral Realtime](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602) | 音声認識 | オープンウェイト | Apache-2.0 | ✅ | ✅ | ストリーミング文字起こし |
-| [Voxtral TTS](https://docs.mistral.ai/models/voxtral-tts-26-03) | 音声生成 | オープンウェイト | CC-BY-NC-4.0 | ✅ | ⚠️ | 商用利用は別途許諾 |
+| [Voxtral TTS](https://docs.mistral.ai/models/voxtral-tts-26-03) | 音声生成 | オープンウェイト | CC-BY-NC-4.0 | ✅ | ⚠️ | 2026-10-31 から非推奨；CC BY-NC 4.0、商用利用は許諾されない。ページが名指しする後継は Voxtral Mini TTS 3。 |
 | [Cohere Transcribe 2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) | 音声認識 | オープンウェイト | Apache-2.0 | ⚠️ | ❌ | 2B、14 言語、タイムスタンプ |
 | [Zyphra ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini-hf) | 音声生成 | オープンウェイト | Apache-2.0 | ⚠️ | ❌ | 43 言語のコンパクト TTS |
 | [Gemini Transcribe 1](https://aistudio.google.com/docs/models/gemini-transcribe-1) | 音声認識 | ホスト | プロバイダ条件 | ❌（バッチ） | ❌ | 最大 8 時間・93 言語・$1.25/$7.50 per 1M（約 $0.0032/分）；無料枠は製品改善に利用 |
@@ -2337,12 +2337,12 @@ LiveKit Agents、Pipecat、Vapi、Retell などの音声エージェント基盤
 
 | モデル | ワークフロー | デプロイ | ネイティブ音声 | 最大クリップ | ライセンス / 状態 |
 | --- | --- | --- | --- | --- | --- |
-| [Gemini Omni 1.2 Flash](https://aistudio.google.com/docs/omni) | 生成 + 編集 | ホスト | ✅ | 15s | ✅ 2026-12-03 から既定 |
+| [Gemini Omni 1.2 Flash](https://aistudio.google.com/docs/omni) | 生成 + 編集 | ホスト | ✅ | 15s | ✅ 2026-12-10 から 1.1 はここへルーティング |
 | [Veo 3.1](https://ai.google.dev/gemini-api/docs/veo) | 音声付き動画 | ホスト | ✅ | 4 / 6 / 8s | Gemini API プレビューは 2026-10-22 に終了；GA は Gemini Enterprise Agent Platform に残る；Gemini API の代替は gemini-omni-1.2-flash |
 | [Runway Gen-4.5](https://docs.dev.runwayml.com/guides/models/) | テキスト / 画像から動画 | ホスト | ⚠️ | — | ✅ `gen4.5` |
 | [Runway Aleph 2.0](https://docs.dev.runwayml.com/guides/models/) | 動画編集 | ホスト | ⚠️ | — | ✅ `aleph2` |
 | [Kling VIDEO 3.0](https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be/) | 音声付き生成 | ホスト | ✅ | — | ✅ モード別上限を確認 |
-| [Seedance 2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) | 参照ガイド動画 | ホスト | ⚠️ | 30s ワンショット | ✅ 延長は別機能 |
+| [Seedance 2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) | 参照ガイド動画 | ホスト | ✅ | 30s ワンショット | ✅ 延長は別機能 |
 | [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) | 動画 + ステレオ音声 | オープンウェイト | ✅ | 15s / 2K | ⚠️ 独自ライセンス |
 | [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | マルチショット動画/音声 | オープンウェイト | ✅ | — | ⚠️ 独自の商用条件 |
 | [HappyWan](https://docs.qwencloud.com/models/happywan) | 参照動画 + 延長 | ホスト | ⚠️ | 45s ワンショット | ✅ 480P–1080P |
@@ -2387,7 +2387,7 @@ LiveKit Agents、Pipecat、Vapi、Retell などの音声エージェント基盤
 | [Unstructured](https://github.com/Unstructured-IO/unstructured) | PDF、HTML、Office | 要素 / JSON | ✅ | ローカル / API | Apache-2.0 |
 | [Mistral OCR 4.1](https://docs.mistral.ai/models/ocr-4-1) | PDF、画像 | Markdown + 座標 | ✅ | ホスト API | プロバイダ条件 |
 | [LlamaParse](https://www.llamaindex.ai/llamaparse) | PDF、Office、画像 | Markdown / JSON | ✅ | ホスト API | 商用 |
-| [Marker](https://github.com/datalab-to/marker) | PDF、画像 | Markdown / JSON | ✅ | ローカル / API | GPL-3.0；商用ライセンスあり |
+| [Marker](https://github.com/datalab-to/marker) | PDF、画像 | Markdown / JSON | ✅ | ローカル / API | Apache-2.0 |
 | [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 画像、PDF | テキスト・表 + レイアウト（VL-1.8） | ✅（VL-1.8） | ローカル | Apache-2.0 |
 | [Tesseract](https://github.com/tesseract-ocr/tesseract) | 画像、PDF | テキスト | ❌ | ローカル | Apache-2.0 |
 | [Azure AI Document Intelligence](https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence) | PDF、画像 | フィールド / Markdown | ✅ | Azure | 商用 |
@@ -2597,7 +2597,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 
 | ツール | 用途 | レイヤー | デプロイ | ライセンス | 状態 |
 | --- | --- | --- | --- | --- | --- |
-| [Snyk Agent Scan](https://github.com/snyk/agent-scan) | エージェント、MCP サーバー、スキルの検出とスキャン | 検出 / スキャン | CLI | プロプライエタリ | ✅ 現行 |
+| [Snyk Agent Scan](https://github.com/snyk/agent-scan) | エージェント、MCP サーバー、スキルの検出とスキャン | 検出 / スキャン | CLI | Apache-2.0 | ✅ 現行 |
 | [LLM Guard](https://github.com/protectai/llm-guard) | 入力/出力のサニタイズ | プロンプトファイアウォール | 自前 | MIT | ✅ |
 | [Guardrails AI](https://github.com/guardrails-ai/guardrails) | バリデータと構造化安全検査 | 出力検証 | ライブラリ / サーバー | Apache-2.0 | ✅ |
 | [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | プログラマブルな対話ガードレール | 対話ポリシー | 自前 | Apache-2.0 | ✅ |
@@ -2605,7 +2605,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | [Prompt Armor](https://promptarmor.com/) | プロンプトインジェクション検出 | プロンプトファイアウォール | SaaS | 商用 | ✅ |
 | [Microsoft Prompt Shields](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection) | ジェイルブレイクと間接攻撃の検出 | コンテンツ安全 | Azure | 商用 | ✅ |
 | [AWS Greenlight](https://aws.amazon.com/) | 自動推論によるポリシー執行 | ポリシーエンジン | AWS プレビュー | 商用 | 🧪 プレビュー |
-| [AWS Continuum](https://aws.amazon.com/) | サプライチェーン、MCP、脅威の統制 | プラットフォーム | AWS マネージド | 商用 | ✅ |
+| [AWS Continuum](https://aws.amazon.com/) | サプライチェーン、MCP、脅威の統制 | プラットフォーム | AWS マネージド | 商用 | 🧪 preview |
 | [Garak](https://github.com/NVIDIA/garak) | LLM 脆弱性スキャン | レッドチーミング | CLI | Apache-2.0 | ✅ |
 | [PyRIT](https://github.com/Azure/PyRIT) | リスク特定ツールキット | レッドチーミング | ライブラリ | MIT | ✅ |
 | [AgentDojo](https://github.com/ethz-spylab/agentdojo) | エージェント向けプロンプトインジェクション基準 | 評価 | ライブラリ | MIT | ✅ |
@@ -2780,7 +2780,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **LiveKit Agents** — 向いている：リアルタイムの音声または動画ルームと、OpenTelemetry 型のトレースが欲しいとき。注意点：1.8.0 でトレースの規約が変わった。既存のダッシュボードは移行メモを見る（[リリース](https://github.com/livekit/agents/releases/tag/livekit-agents%401.8.0)）。
 - **Pipecat** — 向いている：音声モデルと言語モデルを差し替えられる Python パイプラインが欲しいとき。注意点：コードは BSD-2-Clause でも、各音声ベンダーの規約と遅延は別（[リポジトリ](https://github.com/pipecat-ai/pipecat)）。
 - **GPT-Realtime-2.1** — 向いている：三段階のパイプラインではなく、音声入力から音声出力までの一つのモデルが欲しいとき。注意点：ChatGPT の全二重音声とこの API モデルは別製品（[モデル](https://developers.openai.com/api/docs/models/gpt-realtime-2.1)）。
-- **Gemini 4 Live** — 向いている：音声セッションに 2026-12-02 発表の音声対音声モデルを使いたいとき。注意点：その発表には API 価格がなく、提供は AI Studio と Gemini Live API 経由（[発表](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)）。
+- **Gemini 4 Live** — 向いている：音声セッションに 2026-12-02 発表の音声対音声モデルを使いたいとき。注意点：12 月 2 日の発表は価格表ではない。Gemini API の料金ページは、有料の音声入力を 100 万トークンあたり $3.00 または 1 分あたり $0.005、有料の音声出力を 100 万トークンあたり $12.00 または 1 分あたり $0.018 と載せている。提供は AI Studio と Gemini Live API 経由（[料金](https://aistudio.google.com/docs/pricing#gemini-4-live)、[発表](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)）。
 
 **マルチエージェントを構築したい**
 → 明示的なグラフは **LangGraph**、引き継ぎは **OpenAI Agents SDK**、構成は **Google Agent Development Kit**、TypeScript は **Mastra**。委任する作業ごとに責任者と停止条件を置く（2026-12 確認）。
@@ -2894,7 +2894,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 
 **ターミナルのコーディングエージェントを使いたい**
 → すでにその提供者へ支払っているなら **Codex CLI** か **Claude Code**、エージェント自体をオープンソースにしたいなら **OpenCode**、**Aider**、**goose** を既定にする（2026-12 確認）。
-- **Codex CLI** — 向いている：OpenAI の端末エージェントを使い、Apache-2.0 のクライアントと OpenAI ホストのモデルを受け入れられるとき。注意点：rust-v0.175.0 で `codex cloud` と `codex apply` は削除された（`codex exec --cloud` を使用）；最新安定版は [rust-v0.177.1](https://github.com/openai/codex/releases/tag/rust-v0.177.1)。
+- **Codex CLI** — 向いている：OpenAI の端末エージェントを使い、Apache-2.0 のクライアントと OpenAI ホストのモデルを受け入れられるとき。注意点：rust-v0.175.0 で `codex cloud` と `codex apply` は削除された（`codex exec --cloud` を使用）；最新安定版は [rust-v0.177.4](https://github.com/openai/codex/releases/tag/rust-v0.177.4)。
 - **Claude Code** — 向いている：端末セッションで現行の Claude（Fable、Opus、Sonnet 5.5 を含む）を使いたいとき。注意点：呼べるモデルは CLI の有無ではなく、契約または API キーで決まる（[ドキュメント](https://code.claude.com/docs/en/overview)）。
 - **OpenCode** — 向いている：複数の提供元を向ける一つのオープンな端末エージェントが欲しいとき。注意点：v2.5.x は Git と URL プラグインの `plugin.use` ワイルドカードを厳格化し、緩い旧設定は読み込まれないことがある（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.5.1)）。
 - **Aider** — 向いている：長い自律ジョブではなく、Git を理解したペアプログラマが欲しいとき。注意点：指定した作業ツリーを編集する（[リポジトリ](https://github.com/Aider-AI/aider)）。
@@ -2978,15 +2978,15 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **マーケティングや商品の画像が欲しい**
 → ホスト型の編集が要るときは **Nano Banana 3** か **GPT-Image-2.6**、大量の静止画は **FLUX 3.1** から始める（2026-12 確認）。
 - **Nano Banana 3** — 向いている：版組みの重い商品画像を含め、Gemini API で生成または編集したいとき。注意点：解像度を固定する前に現行の価格表を読む。退役した DALL·E 3 API で新しい作業を始めない（[モデル](https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3)）。
-- **GPT-Image-2.6** — 向いている：SVG や短い GIF を含め、OpenAI で画像を生成または編集したいとき。注意点：`gpt-image-2` は非推奨である。新しい作業は 2.6 のモデルに置く（[ガイド](https://developers.openai.com/api/docs/guides/image-generation#gpt-image-26)）。
+- **GPT-Image-2.6** — 向いている：SVG や短い GIF を含め、OpenAI で画像を生成または編集したいとき。注意点：`gpt-image-2` と `gpt-image-2-2026-04-21` は Deprecated で、停止日は February 10, 2027。推奨の置き換えは `gpt-image-2.6-sunburst` または `gpt-image-2.6-flare`（[非推奨一覧](https://developers.openai.com/api/docs/deprecations)）。
 - **Seedream 5.5** — 向いている：素材が何度も編集され、見た目の一貫性が必要なとき。注意点：これは ByteDance の画像系列であり、Seedance の動画系列ではない（[記事](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5)）。
-- **FLUX 3.1** — 向いている：Black Forest Labs の API で、速い量産用静止画が欲しいとき。注意点：公表されているメガピクセル単価は静止画のベンダー価格であり、動画の見積もりではない（[記事](https://bfl.ai/blog/flux-3-1)）。
+- **FLUX 3.1** — 向いている：Black Forest Labs の API で、速い量産用静止画が欲しいとき。注意点：記事は静止画を 1 MP で 1 枚あたり `fast` $0.015、`quality` $0.030 と書いている。これは静止画の価格であり、動画の見積もりではない（[記事](https://bfl.ai/blog/flux-3-1)）。
 - **MiniMax H3-Image** — 向いている：複数の参照画像を使う 4K 生成のオープンウェイトが欲しいとき。注意点：コミュニティライセンスは Apache-2.0 ではない（[重み](https://huggingface.co/MiniMaxAI/MiniMax-H3-Image)）。
 
 **ブリーフから短い動画を作りたい**
-→ 対話的な修正は **Gemini Omni 1.2 Flash**、短いフレーム制御は **Veo 3.1**、重みを自分側で動かすときは **LTX-2.5**（2026-12 確認）。
+→ Gemini API 上の対話的な修正は **Gemini Omni 1.2 Flash**、重みを自分側で動かすときは **LTX-2.5**。Veo 3.1 プレビューで新しい Gemini API の流れを始めない（2026-12 確認）。
 - **Gemini Omni 1.2 Flash** — 向いている：人が会話と少数の参照画像でクリップを直すとき。注意点：現行の既定は最長 15 秒のホスト型クリップで、古い Omni Flash のリクエストはここへ回される（[ドキュメント](https://aistudio.google.com/docs/omni)）。
-- **Veo 3.1** — 向いている：音声、最初か最後のフレーム、または短い延長が必要なとき。注意点：プレビューの生成は 4、6、8 秒で、1080p と 4K は 8 秒に限られる（[ドキュメント](https://ai.google.dev/gemini-api/docs/veo)）。
+- **Veo 3.1** — 向いている：Gemini Enterprise Agent Platform で Veo 3.1 GA へのアクセスがすでにあるとき。注意点：Gemini API のプレビュー ID veo-3.1-generate-preview、veo-3.1-fast-generate-preview、veo-3.1-lite-generate-preview は 2026-10-22 に停止し、ガイドのサンプルコードは停止したプレビュー ID をまだ呼んでいる。新しい Gemini API の動画作業は Gemini Omni 1.2 Flash に置く（[ドキュメント](https://aistudio.google.com/docs/veo)）。
 - **HappyWan** — 向いている：より長い単一ショットを含む、ホスト型の参照動画が欲しいとき。注意点：オープンウェイトはなく、45 秒はホスト型シングルショットの上限であり、無制限のタイムラインではない（[ドキュメント](https://docs.qwencloud.com/models/happywan)）。
 - **Runway Gen-4.5** — 向いている：完成は一回の API 呼び出しではなく、制作エディタで行うとき。注意点：OpenAI Videos API の終了日 2026-09-24 は過ぎている。新しい流れを Sora 2 に載せない（[モデル](https://docs.dev.runwayml.com/guides/models/)）。
 - **Seedance 2.5** — 向いている：複数の画像、動画、音声参照を持つ、最長約 30 秒のホスト型ワンショットが欲しいとき。注意点：グローバル API は公式料金表のないプレリリースだった（[記事](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5)）。
@@ -3002,7 +3002,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **既存の画像を編集したい**
 → 指示による編集と参照画像があるモデルを優先する。**Nano Banana 3**、**GPT-Image-2.6**、**Midjourney V8.2 Edit**（2026-12 確認）。
 - **Nano Banana 3** — 向いている：Gemini API でマスク、レイヤー、高い出力解像度が必要なとき。注意点：公式の価格表では、画像出力はテキスト出力と別に課金される（[価格](https://ai.google.dev/gemini-api/docs/pricing)）。
-- **GPT-Image-2.6** — 向いている：編集がマークアップ誘導か、OpenAI API の中に留める必要があるとき。注意点：非推奨の `gpt-image-2` から移す（[ガイド](https://developers.openai.com/api/docs/guides/image-generation#gpt-image-26)）。
+- **GPT-Image-2.6** — 向いている：編集がマークアップ誘導か、OpenAI API の中に留める必要があるとき。注意点：`gpt-image-2` と `gpt-image-2-2026-04-21` は Deprecated で、停止日は February 10, 2027。推奨の置き換えは `gpt-image-2.6-sunburst` または `gpt-image-2.6-flare`（[非推奨一覧](https://developers.openai.com/api/docs/deprecations)）。
 - **Midjourney V8.2 Edit** — 向いている：作り手がすでに Midjourney の alpha サイトで作業し、参照を最大四つ渡せるとき。注意点：V8.2 Edit は alpha である。主生成モデルは引き続き V8.1（[変更履歴](https://updates.midjourney.com/alpha-changelog-9-2-26/)）。
 - **FLUX 3.1** — 向いている：速い API 編集が欲しく、すでに Black Forest Labs のアカウントがあるとき。注意点：FLUX.2 のオープンウェイト版は、ホスト型 3.1 API と条件が異なる（[記事](https://bfl.ai/blog/flux-3-1)）。
 - **Seedream 5.5** — 向いている：同じ商品写真が長い編集の連鎖に耐える必要があるとき。注意点：複数ラウンドの一貫性はベンダーの主張である。自分の商品写真で確認する（[記事](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5)）。
@@ -3358,7 +3358,8 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Inkling** — 向いている：テキスト、画像、音声を受ける大きな Apache-2.0 モデルが必要なとき。注意点：完全なモデルは数千億パラメータであり、16 GB のダウンロードではない（[モデル](https://thinkingmachines.ai/inkling/)）。
 
 **500K token以上の文脈が必要**
-→ **GPT-6 Astra**、**Claude Fable 5.1**、**Claude Sonnet 5.5**、**Gemini 3.8 Flash**、**Kimi K3** を比べる。ウィンドウは、プロンプトに残った余地と同じではない（2026-12 確認）。
+→ **GPT-6.3 Astra**、**Claude Fable 5.2**、**Claude Sonnet 5.5**、**Gemini 3.8 Flash**、**Kimi K3** を比べる。**GPT-6 Astra** は標準価格がより高い 1.05M のモデルのままである。ウィンドウは、プロンプトに残った余地と同じではない（2026-12 確認）。
+- **GPT-6.3 Astra** — 向いている：現在の旗艦で、1,050,000 トークンの文脈が欲しいとき。注意点：標準価格は 100 万トークンあたり入力 $8、出力 $40。入力が 272K を超えると標準料金は入力 $16、出力 $60。動画は Responses の `video_read` ツールであり、ネイティブ入力ではない。Pro と Ultrafast は非対応（[モデル](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[ガイド](https://developers.openai.com/api/docs/guides/latest-model)）。
 - **Gemini 3.8 Flash** — 向いている：約 100 万の入力トークンとマルチモーダルなファイルが必要なとき。注意点：出力の上限は入力ウィンドウよりずっと小さい（[モデル](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)）。
 - **Claude Sonnet 5.5** — 向いている：長い仕事がコーディングか文書で、予算が Sonnet 級のコストであるとき。注意点：1M のウィンドウにも、ツール、思考、出力が含まれる（[モデル](https://www.anthropic.com/claude-sonnet-5-5)）。
 - **Claude Fable 5.2** — 向いている：長い文書に、現行の Fable 級モデル claude-fable-5-2 も必要なとき。注意点：Fable 5.1 は 1M のウィンドウのまま販売されており、このモデルではない。文脈は Fable 5.2 のページで確認し、Sonnet の数字を写さない（[モデル](https://platform.claude.com/docs/en/models/fable-5-2/overview)）。
@@ -3368,7 +3369,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **リアルタイム音声が必要**
 → 音声対音声は **GPT-Realtime-2.1** か **Gemini 4 Live** を評価する。パイプラインなら **Qwen3-ASR** を **Qwen3-TTS** または **Kokoro-82M** と分ける（2026-12 確認）。
 - **GPT-Realtime-2.1** — 向いている：OpenAI の現行の音声対音声 API モデルが欲しいとき。注意点：ChatGPT の全二重音声と、この API モデルは別の製品である（[モデル](https://developers.openai.com/api/docs/models/gpt-realtime-2.1)）。
-- **Gemini 4 Live** — 向いている：2026-12-02 に発表された、AI Studio と Live API 向けの音声モデルが欲しいとき。注意点：発表は API 価格を述べていない（[記事](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)）。
+- **Gemini 4 Live** — 向いている：2026-12-02 に発表された、AI Studio と Live API 向けの音声モデルが欲しいとき。注意点：発表は価格表ではない。料金ページの有料音声は、入力が 100 万トークンあたり $3.00 または 1 分あたり $0.005、出力が 100 万トークンあたり $12.00 または 1 分あたり $0.018（[料金](https://aistudio.google.com/docs/pricing#gemini-4-live)、[記事](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)）。
 - **Gemini 3.1 Flash Live** — 向いている：12 月 2 日の発表ではなく、それ以前の Live API プレビューが必要なとき。注意点：プレビューとして扱い、割り込みは自分で試す（[モデル](https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-live-preview)）。
 - **Qwen3-ASR** — 向いている：認識は自分で動かす Apache-2.0 の重みで、返事は別の声にするとき。注意点：このチェックポイントは話し返さない（[重み](https://huggingface.co/Qwen/Qwen3-ASR-1.7B)）。
 - **Kokoro-82M** — 向いている：返事の声が小さく、ローカルで、Apache-2.0 である必要があるとき。注意点：音声認識はしない（[重み](https://huggingface.co/hexgrad/Kokoro-82M)）。
@@ -3376,15 +3377,15 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **画像生成・編集が必要**
 → 自分の参照で **Nano Banana 3**、**GPT-Image-2.6**、**Seedream 5.5**、**FLUX 3.1** を比べる。新しい作業を DALL·E 3 や `gpt-image-2` で始めない（2026-12 確認）。
 - **Nano Banana 3** — 向いている：生成と編集を、現行の Gemini 画像モデルで行うとき。注意点：実際に頼む解像度の価格を読む（[価格](https://ai.google.dev/gemini-api/docs/pricing)）。
-- **GPT-Image-2.6** — 向いている：SVG や短い GIF を含め、画像を OpenAI API に残すとき。注意点：非推奨の `gpt-image-2` から移す（[ガイド](https://developers.openai.com/api/docs/guides/image-generation#gpt-image-26)）。
+- **GPT-Image-2.6** — 向いている：SVG や短い GIF を含め、画像を OpenAI API に残すとき。注意点：`gpt-image-2` と `gpt-image-2-2026-04-21` は Deprecated で、停止日は February 10, 2027。推奨の置き換えは `gpt-image-2.6-sunburst` または `gpt-image-2.6-flare`（[非推奨一覧](https://developers.openai.com/api/docs/deprecations)）。
 - **Seedream 5.5** — 向いている：画像を何ラウンドも編集するとき。注意点：これは画像のファミリーであり、Seedance の動画ではない（[記事](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5)）。
 - **FLUX 3.1** — 向いている：2026 年 12 月の Black Forest Labs 静止画 API が欲しいとき。注意点：ホスト型 3.1 の価格は、FLUX.2 オープンウェイトの条件ではない（[記事](https://bfl.ai/blog/flux-3-1)）。
 - **Midjourney V8.2 Edit** — 向いている：作り手が alpha サイトにいて、仕事が指示による編集であるとき。注意点：これは alpha である。主生成器は V8.1 のまま（[変更履歴](https://updates.midjourney.com/alpha-changelog-9-2-26/)）。
 
 **動画生成・編集が必要**
-→ 対話的な修正は **Gemini Omni 1.2 Flash**、短い制御クリップは **Veo 3.1**、重みを自分で動かすときは **LTX-2.5**。新しい流れを退役した OpenAI Videos API に載せない（2026-12 確認）。
+→ Gemini API 上の対話的な修正は **Gemini Omni 1.2 Flash**、重みを自分で動かすときは **LTX-2.5**。Veo 3.1 プレビューで新しい Gemini API の流れを始めず、退役した OpenAI Videos API にも新しい流れを載せない（2026-12 確認）。
 - **Gemini Omni 1.2 Flash** — 向いている：人が会話で、短い同期クリップを直すとき。注意点：ホスト型の既定は最長 15 秒である（[ドキュメント](https://aistudio.google.com/docs/omni)）。
-- **Veo 3.1** — 向いている：音声に加え、最初のフレーム、最後のフレーム、または短い延長が必要なとき。注意点：プレビューのクリップは 4、6、8 秒である（[ドキュメント](https://ai.google.dev/gemini-api/docs/veo)）。
+- **Veo 3.1** — 向いている：Gemini Enterprise Agent Platform で Veo 3.1 GA へのアクセスがすでにあるとき。注意点：Gemini API のプレビュー ID veo-3.1-generate-preview、veo-3.1-fast-generate-preview、veo-3.1-lite-generate-preview は 2026-10-22 に停止した。新しい Gemini API の動画作業は Gemini Omni 1.2 Flash に置く（[ドキュメント](https://aistudio.google.com/docs/veo)）。
 - **HappyWan** — 向いている：より長い単一ショットの、ホスト型参照動画が欲しいとき。注意点：オープンウェイトはない（[ドキュメント](https://docs.qwencloud.com/models/happywan)）。
 - **Seedance 2.5** — 向いている：ブリーフが、最長約 30 秒のホスト型ワンショットであるとき。注意点：グローバル API は公式料金表のないプレリリースだった（[記事](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5)）。
 - **MiniMax H3** — 向いている：古い Hailuo の系統ではなく、ネイティブ音声付き動画のオープンウェイトが欲しいとき。注意点：コミュニティライセンスは Apache-2.0 ではなく、Hailuo 2.3 は置き換えられた旗艦である（[重み](https://huggingface.co/MiniMaxAI/MiniMax-H3)）。
@@ -3697,7 +3698,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | 「Llama 5」チェックポイント | 本番計画 | **Llama 4** または **Muse Spark** | Meta の `meta-llama` 組織に Llama 5 の重みは存在しない。最新の Llama アップロードは Llama 4 で、Meta の 2026 年ラインは Muse Spark（[Llama 4 モデルカード](https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct)） |
 | 存在を前提にした `gemini-3.5-pro` エンドポイント | 新しい Google 構築 | **Gemini 3.1 Pro** または **Gemini 4 Carbon** | 公開 Gemini モデル目録に `gemini-3.5-pro` エンドポイントはない。発表済みモデルは Google が出荷するまでエンドポイントではないため、接続前にモデル ID を確認する（[モデル目録](https://ai.google.dev/gemini-api/docs/models)） |
 | 新規のテキスト to SQL サービスに Vanna | 本番分析 | **Wren AI** または **asksql** | Vanna は 2026-03-29 にアーカイブされ、約 227 件の未解決 issue が残る。コミュニティの後継は asksql（[asksql](https://pypi.org/project/asksql/)） |
-| n8n コミュニティ版 | 有料のホスト型自動化サービス | **Temporal** | n8n の Sustainable Use License は無償・非商業目的の配布のみを許し、サービスとしてのホストを制限する（[ライセンス](https://docs.n8n.io/n8n-community-license)） |
+| n8n コミュニティ版 | 有料のホスト型自動化サービス | **Temporal** | n8n の Sustainable Use License は、使用と改変を自身の内部業務、または非商用・個人利用に限り、ソフトウェアの配布や他者への提供は無償かつ非商用目的の場合だけ許す（[LICENSE](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)） |
 | Dify ソースをマルチテナント SaaS に利用 | ホワイトラベルのエージェント基盤 | Dify の商用ライセンスまたは緩いライセンスのランタイム | Dify の改変 Apache 2.0 ライセンスは書面の許可なくマルチテナント環境を運用することを禁じ、コンソールのロゴ削除も禁じる（[LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)） |
 | Terraform（BUSL） | 競合するマネージド IaC 製品の構築 | **OpenTofu**（MPL-2.0） | HashiCorp の Business Source License は Terraform を競合するホスト型またはマネージド製品として提供することを制限する（[BUSL](https://www.hashicorp.com/legal/business-source-license)） |
 | 既定で Redis 7.4+ / Redis 8 を使う | キャッシュやエージェントメモリを再販サービスに組み込む | **Valkey** または **PostgreSQL** | Redis 8 は RSALv2・SSPLv1・AGPLv3 の三重ライセンスで、AGPLv3 はネットワーク copyleft 義務を追加し、8 以前の条件はマネージド提供を制限する（[ライセンス](https://redis.io/legal/licenses/)） |

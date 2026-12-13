@@ -2045,7 +2045,7 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 | Protocol | Steward | Purpose | Transport | License | Adoption / status |
 | --- | --- | --- | --- | --- | --- |
 | [MCP](https://modelcontextprotocol.io/) | Agentic AI Foundation | Tools, resources, prompts for agents | stdio / streamable HTTP | MIT | ✅ de facto tool standard; 2026-07-28 spec |
-| [A2A](https://a2a-protocol.org/) | Linux Foundation | Agent-to-agent task delegation | HTTP + JSON-RPC | Apache-2.0 | ✅ cross-vendor; 1.x |
+| [A2A](https://a2a-protocol.org/) | Linux Foundation | Agent-to-agent task delegation | JSON-RPC 2.0 over HTTP/SSE, gRPC, HTTP/REST | Apache-2.0 | ✅ cross-vendor; 1.x |
 | [ACP](https://github.com/agentclientprotocol/agent-client-protocol) | Zed Industries | Editor ↔ coding-agent protocol | JSON-RPC over stdio | Apache-2.0 | ⚠️ editor ecosystem |
 | [AGENTS.md](https://agents.md/) | Open convention | Repo-level agent instructions | Markdown file | Open convention | ✅ widely read by coding agents |
 | [AP2](https://ap2-protocol.org/) | Google + partners | Agent payments and mandates | HTTP + signed mandates | Apache-2.0 | 🧪 pilot |
@@ -2211,10 +2211,10 @@ Benchmark results require a named model, harness, dataset version and evaluation
 
 | Model | Parameters | 4-bit storage | Context | Official weights | License | Modality |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Gemma 4 E4B** | ~8B stored | ~4 GB | — | [google/gemma-4-E4B-it](https://huggingface.co/google/gemma-4-E4B-it) | Apache-2.0 | Text, image |
-| **Gemma 4 12B** | 12B | ~6 GB | — | [google/gemma-4-12B-it](https://huggingface.co/google/gemma-4-12B-it) | Apache-2.0 | Text, image |
+| **Gemma 4 E4B** | ~8B stored | ~4 GB | — | [google/gemma-4-E4B-it](https://huggingface.co/google/gemma-4-E4B-it) | Apache-2.0 | Text, image, audio |
+| **Gemma 4 12B** | 12B | ~6 GB | — | [google/gemma-4-12B-it](https://huggingface.co/google/gemma-4-12B-it) | Apache-2.0 | Text, image, audio |
 | **Phi-4** | 14B | ~7 GB | — | [microsoft/phi-4](https://huggingface.co/microsoft/phi-4) | MIT | Text |
-| **MiniCPM5-15B-A2.5B** | 15B / 2.5B active | ~7.5 GB | — | [openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) | Apache-2.0 | Text, image |
+| **MiniCPM5-15B-A2.5B** | 15B / 2.5B active | ~7.5 GB | — | [openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) | Apache-2.0 | Text |
 | **Gemma 4 26B A4B** | 26B / 4B active | ~13 GB | — | [google/gemma-4-26B-A4B-it](https://huggingface.co/google/gemma-4-26B-A4B-it) | Apache-2.0 | Text, image |
 | **Qwen3.8-27B** | 27B | ~13.5 GB | — | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Apache-2.0 | Text, image, video |
 | **Gemma 4 31B** | 31B | ~15.5 GB | — | [google/gemma-4-31B-it](https://huggingface.co/google/gemma-4-31B-it) | Apache-2.0 | Text, image |
@@ -2275,12 +2275,12 @@ Benchmark tok/s numbers depend on hardware, quantization, batch size and context
 | --- | --- | --- | --- | --- | --- |
 | [LiteLLM](https://github.com/BerriAI/litellm) | ✅ 100+ providers, retries | ✅ exact + semantic | ✅ hooks | Self-host / proxy | MIT core |
 | [OpenRouter](https://openrouter.ai/) | ✅ 400+ models, provider fallback | ⚠️ provider cache | ✅ activity | Hosted | Commercial |
-| [Portkey Gateway](https://github.com/Portkey-AI/gateway) | ✅ conditional routing | ✅ | ✅ | Self-host / cloud | Apache-2.0 |
+| [Portkey Gateway](https://github.com/Portkey-AI/gateway) | ✅ conditional routing | ✅ | ✅ | Self-host / cloud | MIT |
 | [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | ✅ | ✅ | ✅ analytics | Cloudflare | Commercial |
 | [Kong AI Gateway](https://docs.konghq.com/gateway/latest/ai-gateway/) | ✅ | ✅ | ✅ | Self-host / Konnect | Apache-2.0 core |
 | [Helicone](https://github.com/Helicone/helicone) | ⚠️ proxy | ✅ | ✅ | Cloud / self-host | Apache-2.0 |
 | [Bifrost](https://github.com/maximhq/bifrost) | ✅ | ✅ | ✅ | Self-host | Apache-2.0 |
-| [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ smart routing | ✅ | ✅ | AWS managed | Commercial |
+| [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ smart routing | ✅ | ✅ | AWS managed (gated preview) | Commercial |
 | [Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway) | ✅ | ⚠️ | ✅ | Kubernetes | Apache-2.0 |
 | [Traefik AI Gateway](https://doc.traefik.io/traefik/) | ⚠️ | ❌ | ✅ | Self-host | MIT |
 
@@ -2300,7 +2300,7 @@ Benchmark tok/s numbers depend on hardware, quantization, batch size and context
 | [Qwen3-TTS](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice) | Speech generation | Open weights | Apache-2.0 | ✅ | ⚠️ | Base, CustomVoice, VoiceDesign |
 | [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) | Speech generation | Open weights | Apache-2.0 | ⚠️ | ❌ | Compact local TTS |
 | [Voxtral Realtime](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602) | Speech recognition | Open weights | Apache-2.0 | ✅ | ✅ | Streaming transcription |
-| [Voxtral TTS](https://docs.mistral.ai/models/voxtral-tts-26-03) | Speech generation | Open weights | CC-BY-NC-4.0 | ✅ | ⚠️ | Commercial use needs permission |
+| [Voxtral TTS](https://docs.mistral.ai/models/voxtral-tts-26-03) | Speech generation | Open weights | CC-BY-NC-4.0 | ✅ | ⚠️ | Deprecated since 2026-10-31; CC BY-NC 4.0, commercial use not licensed. Successor named on the page: Voxtral Mini TTS 3. |
 | [Cohere Transcribe 2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) | Speech recognition | Open weights | Apache-2.0 | ⚠️ | ❌ | 2B, 14 languages, timestamps |
 | [Zyphra ZONOS3-Mini](https://huggingface.co/Zyphra/ZONOS3-Mini-hf) | Speech generation | Open weights | Apache-2.0 | ⚠️ | ❌ | 43-language compact TTS |
 | [Gemini Transcribe 1](https://aistudio.google.com/docs/models/gemini-transcribe-1) | Speech recognition | Hosted | Provider terms | ❌ (batch) | ❌ | Up to 8h, 93 langs, $1.25/$7.50 per 1M (~$0.0032/min); free tier improves Google products |
@@ -2337,12 +2337,12 @@ Voice-agent frameworks such as LiveKit Agents, Pipecat, Vapi and Retell wrap the
 
 | Model | Workflow | Deployment | Native audio | Max clip | License / status |
 | --- | --- | --- | --- | --- | --- |
-| [Gemini Omni 1.2 Flash](https://aistudio.google.com/docs/omni) | Generation + editing | Hosted | ✅ | 15s | ✅ default since 2026-12-03 |
+| [Gemini Omni 1.2 Flash](https://aistudio.google.com/docs/omni) | Generation + editing | Hosted | ✅ | 15s | ✅ 1.1 routes here since 2026-12-10 |
 | [Veo 3.1](https://ai.google.dev/gemini-api/docs/veo) | Video with audio | Hosted | ✅ | 4 / 6 / 8s | Gemini API preview shut down 2026-10-22; GA remains on Gemini Enterprise Agent Platform; Gemini API replacement gemini-omni-1.2-flash |
 | [Runway Gen-4.5](https://docs.dev.runwayml.com/guides/models/) | Text / image-to-video | Hosted | ⚠️ | — | ✅ `gen4.5` |
 | [Runway Aleph 2.0](https://docs.dev.runwayml.com/guides/models/) | Video editing | Hosted | ⚠️ | — | ✅ `aleph2` |
 | [Kling VIDEO 3.0](https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be/) | Generation with audio | Hosted | ✅ | — | ✅ consult mode limits |
-| [Seedance 2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) | Reference-guided video | Hosted | ⚠️ | 30s one-shot | ✅ extension is separate |
+| [Seedance 2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) | Reference-guided video | Hosted | ✅ | 30s one-shot | ✅ extension is separate |
 | [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) | Video + stereo audio | Open weights | ✅ | 15s / 2K | ⚠️ custom license |
 | [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | Multishot video/audio | Open weights | ✅ | — | ⚠️ custom commercial terms |
 | [HappyWan](https://docs.qwencloud.com/models/happywan) | Reference video + extension | Hosted | ⚠️ | 45s single-shot | ✅ 480P–1080P |
@@ -2387,7 +2387,7 @@ Voice-agent frameworks such as LiveKit Agents, Pipecat, Vapi and Retell wrap the
 | [Unstructured](https://github.com/Unstructured-IO/unstructured) | PDF, HTML, Office | Elements / JSON | ✅ | Local / API | Apache-2.0 |
 | [Mistral OCR 4.1](https://docs.mistral.ai/models/ocr-4-1) | PDF, images | Markdown + boxes | ✅ | Hosted API | Provider terms |
 | [LlamaParse](https://www.llamaindex.ai/llamaparse) | PDF, Office, images | Markdown / JSON | ✅ | Hosted API | Commercial |
-| [Marker](https://github.com/datalab-to/marker) | PDF, images | Markdown / JSON | ✅ | Local / API | GPL-3.0; commercial licence available |
+| [Marker](https://github.com/datalab-to/marker) | PDF, images | Markdown / JSON | ✅ | Local / API | Apache-2.0 |
 | [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | Images, PDF | Text, tables + layout (VL-1.8) | ✅ (VL-1.8) | Local | Apache-2.0 |
 | [Tesseract](https://github.com/tesseract-ocr/tesseract) | Images, PDF | Text | ❌ | Local | Apache-2.0 |
 | [Azure AI Document Intelligence](https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence) | PDF, images | Fields / Markdown | ✅ | Azure | Commercial |
@@ -2597,7 +2597,7 @@ Choose dimensions, modality and chunk length using your retrieval evaluation. [Q
 
 | Tool | Purpose | Layer | Deployment | License | Status |
 | --- | --- | --- | --- | --- | --- |
-| [Snyk Agent Scan](https://github.com/snyk/agent-scan) | Discover and scan agents, MCP servers, skills | Discovery / scanning | CLI | Proprietary | ✅ current |
+| [Snyk Agent Scan](https://github.com/snyk/agent-scan) | Discover and scan agents, MCP servers, skills | Discovery / scanning | CLI | Apache-2.0 | ✅ current |
 | [LLM Guard](https://github.com/protectai/llm-guard) | Input/output sanitization | Prompt firewall | Self-host | MIT | ✅ |
 | [Guardrails AI](https://github.com/guardrails-ai/guardrails) | Validators and structured safety checks | Output validation | Library / server | Apache-2.0 | ✅ |
 | [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | Programmable dialogue guardrails | Conversation policy | Self-host | Apache-2.0 | ✅ |
@@ -2605,7 +2605,7 @@ Choose dimensions, modality and chunk length using your retrieval evaluation. [Q
 | [Prompt Armor](https://promptarmor.com/) | Prompt-injection detection | Prompt firewall | SaaS | Commercial | ✅ |
 | [Microsoft Prompt Shields](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection) | Jailbreak and indirect attack detection | Content safety | Azure | Commercial | ✅ |
 | [AWS Greenlight](https://aws.amazon.com/) | Automated-reasoning policy enforcement | Policy engine | AWS preview | Commercial | 🧪 preview |
-| [AWS Continuum](https://aws.amazon.com/) | Supply-chain, MCP, threat governance | Platform | AWS managed | Commercial | ✅ |
+| [AWS Continuum](https://aws.amazon.com/) | Supply-chain, MCP, threat governance | Platform | AWS managed | Commercial | 🧪 preview |
 | [Garak](https://github.com/NVIDIA/garak) | LLM vulnerability scanning | Red teaming | CLI | Apache-2.0 | ✅ |
 | [PyRIT](https://github.com/Azure/PyRIT) | Risk identification toolkit | Red teaming | Library | MIT | ✅ |
 | [AgentDojo](https://github.com/ethz-spylab/agentdojo) | Prompt-injection benchmark for agents | Evaluation | Library | MIT | ✅ |
@@ -2780,7 +2780,7 @@ These are implementation starting points, not benchmark rankings or fixed-price 
 - **LiveKit Agents** — Pick if: you need realtime voice or video rooms and OpenTelemetry-style traces. Watch out: 1.8.0 changed tracing conventions, so existing dashboards need the migration notes ([release](https://github.com/livekit/agents/releases/tag/livekit-agents%401.8.0)).
 - **Pipecat** — Pick if: you want a Python pipeline that swaps speech and language models. Watch out: it is BSD-2-Clause code, but each speech vendor has its own terms and latency ([repo](https://github.com/pipecat-ai/pipecat)).
 - **GPT-Realtime-2.1** — Pick if: you want one speech-in, speech-out model instead of a three-step pipeline. Watch out: full-duplex ChatGPT voice and this API model are different products ([model](https://developers.openai.com/api/docs/models/gpt-realtime-2.1)).
-- **Gemini 4 Live** — Pick if: the voice session should use the speech-to-speech model announced 2026-12-02. Watch out: that announcement does not state an API price, and rollout is through AI Studio and the Gemini Live API ([announcement](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)).
+- **Gemini 4 Live** — Pick if: the voice session should use the speech-to-speech model announced 2026-12-02. Watch out: the 2 December announcement post is not the price card. The Gemini API pricing page lists paid audio input at $3.00 per 1M tokens or $0.005 per minute, and paid audio output at $12.00 per 1M tokens or $0.018 per minute. Rollout is through AI Studio and the Gemini Live API ([pricing](https://aistudio.google.com/docs/pricing#gemini-4-live), [announcement](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)).
 
 **I want a multi-agent orchestration system**
 → Choose **LangGraph** for an explicit graph, **OpenAI Agents SDK** for handoffs, **Google Agent Development Kit** for composition, or **Mastra** for TypeScript; name an owner and a stop condition for every delegated task (checked 2026-12).
@@ -2894,7 +2894,7 @@ These are implementation starting points, not benchmark rankings or fixed-price 
 
 **I want a terminal coding agent**
 → Default to **Codex CLI** or **Claude Code** when you already pay that vendor, and to **OpenCode**, **Aider** or **goose** when the agent itself must be open source (checked 2026-12).
-- **Codex CLI** — Pick if: you want OpenAI's terminal agent and can accept Apache-2.0 client code with OpenAI-hosted models. Watch out: `codex cloud` and `codex apply` were removed in rust-v0.175.0 (use `codex exec --cloud`); latest stable is [rust-v0.177.1](https://github.com/openai/codex/releases/tag/rust-v0.177.1).
+- **Codex CLI** — Pick if: you want OpenAI's terminal agent and can accept Apache-2.0 client code with OpenAI-hosted models. Watch out: `codex cloud` and `codex apply` were removed in rust-v0.175.0 (use `codex exec --cloud`); latest stable is [rust-v0.177.4](https://github.com/openai/codex/releases/tag/rust-v0.177.4).
 - **Claude Code** — Pick if: the terminal session should use the current Claude lineup, including Fable, Opus and Sonnet 5.5. Watch out: the subscription or API key, not the CLI install, decides which model you can call ([docs](https://code.claude.com/docs/en/overview)).
 - **OpenCode** — Pick if: you want one open terminal agent that can point at more than one provider. Watch out: v2.5.x tightens `plugin.use` wildcards for Git and URL plugins, so old loose plugin settings can stop loading ([release](https://github.com/anomalyco/opencode/releases/tag/v2.5.1)).
 - **Aider** — Pick if: the session should be a Git-aware pair programmer rather than a long autonomous job. Watch out: it edits the working tree you point it at ([repo](https://github.com/Aider-AI/aider)).
@@ -2978,15 +2978,15 @@ These picks are for making assets. A vendor demo is not a licence to use a real 
 **I want marketing or product images**
 → Start with **Nano Banana 3** or **GPT-Image-2.6** when you need a hosted editor, and **FLUX 3.1** when the job is high-volume stills (checked 2026-12).
 - **Nano Banana 3** — Pick if: the image must be generated or edited through the Gemini API, including layout-heavy product shots. Watch out: read the current price card before you lock a resolution; do not start new work on the retired DALL·E 3 API ([model](https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-3)).
-- **GPT-Image-2.6** — Pick if: you want OpenAI image generation or editing, including SVG or a short animated GIF. Watch out: `gpt-image-2` is deprecated; new work belongs on the 2.6 models ([guide](https://developers.openai.com/api/docs/guides/image-generation#gpt-image-26)).
+- **GPT-Image-2.6** — Pick if: you want OpenAI image generation or editing, including SVG or a short animated GIF. Watch out: `gpt-image-2` and `gpt-image-2-2026-04-21` are Deprecated, with shutdown date February 10, 2027; the recommended replacement is `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare` ([deprecations](https://developers.openai.com/api/docs/deprecations)).
 - **Seedream 5.5** — Pick if: the asset will go through many edit rounds and must stay visually consistent. Watch out: this is ByteDance's image family, not the Seedance video family ([post](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5)).
-- **FLUX 3.1** — Pick if: you need fast production stills through the Black Forest Labs API. Watch out: the published per-megapixel rates are vendor prices for stills, not a video quote ([post](https://bfl.ai/blog/flux-3-1)).
+- **FLUX 3.1** — Pick if: you need fast production stills through the Black Forest Labs API. Watch out: the blog prices stills at $0.015 (`fast`) and $0.030 (`quality`) per image at 1 MP. Those are stills prices, not a video quote ([post](https://bfl.ai/blog/flux-3-1)).
 - **MiniMax H3-Image** — Pick if: you want open weights for 4K image generation with several reference images. Watch out: the community licence is not Apache-2.0 ([weights](https://huggingface.co/MiniMaxAI/MiniMax-H3-Image)).
 
 **I want a short video from a brief**
-→ Use **Gemini Omni 1.2 Flash** for conversational edits, **Veo 3.1** for short frame-controlled clips, and **LTX-2.5** when the weights must run on your side (checked 2026-12).
+→ Use **Gemini Omni 1.2 Flash** for conversational edits on the Gemini API, and **LTX-2.5** when the weights must run on your side. Do not start a new Gemini API pipeline on Veo 3.1 preview (checked 2026-12).
 - **Gemini Omni 1.2 Flash** — Pick if: a person will revise the clip by talking to it, with a few reference images. Watch out: the current default is a hosted clip of up to 15 seconds, and older Omni Flash requests are routed here ([docs](https://aistudio.google.com/docs/omni)).
-- **Veo 3.1** — Pick if: you need audio, a first or last frame, or a short extension. Watch out: preview generations are 4, 6 or 8 seconds, and 1080p or 4K is limited to 8 seconds ([docs](https://ai.google.dev/gemini-api/docs/veo)).
+- **Veo 3.1** — Pick if: you already have Gemini Enterprise Agent Platform access to Veo 3.1 GA. Watch out: Gemini API preview IDs veo-3.1-generate-preview, veo-3.1-fast-generate-preview and veo-3.1-lite-generate-preview shut down on 2026-10-22, and the guide's sample code still calls the shut-down preview ID. New Gemini API video work belongs on Gemini Omni 1.2 Flash ([docs](https://aistudio.google.com/docs/veo)).
 - **HappyWan** — Pick if: you want a hosted reference video, including a longer single shot. Watch out: there are no open weights, and the 45-second figure is the hosted single-shot cap, not an unlimited timeline ([docs](https://docs.qwencloud.com/models/happywan)).
 - **Runway Gen-4.5** — Pick if: the cut will be finished in a production editor rather than one API call. Watch out: the OpenAI Videos API shutdown date of 2026-09-24 has passed, so do not plan a new pipeline on Sora 2 ([models](https://docs.dev.runwayml.com/guides/models/)).
 - **Seedance 2.5** — Pick if: you need one hosted shot up to 30 seconds with several image, video and audio references. Watch out: the global API was still a pre-release without an official rate card ([post](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5)).
@@ -3002,7 +3002,7 @@ These picks are for making assets. A vendor demo is not a licence to use a real 
 **I want to edit an existing picture**
 → Prefer a model with instruction edits and reference images: **Nano Banana 3**, **GPT-Image-2.6** or **Midjourney V8.2 Edit** (checked 2026-12).
 - **Nano Banana 3** — Pick if: you need masks, layers or a high output resolution through the Gemini API. Watch out: image output is priced separately from text output on the official card ([pricing](https://ai.google.dev/gemini-api/docs/pricing)).
-- **GPT-Image-2.6** — Pick if: the edit is markup-guided or must stay inside the OpenAI API. Watch out: migrate off `gpt-image-2`, which is deprecated ([guide](https://developers.openai.com/api/docs/guides/image-generation#gpt-image-26)).
+- **GPT-Image-2.6** — Pick if: the edit is markup-guided or must stay inside the OpenAI API. Watch out: `gpt-image-2` and `gpt-image-2-2026-04-21` are Deprecated, with shutdown date February 10, 2027; the recommended replacement is `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare` ([deprecations](https://developers.openai.com/api/docs/deprecations)).
 - **Midjourney V8.2 Edit** — Pick if: artists already work on the Midjourney alpha site and can supply up to four references. Watch out: V8.2 Edit is alpha; the main generator is still V8.1 ([changelog](https://updates.midjourney.com/alpha-changelog-9-2-26/)).
 - **FLUX 3.1** — Pick if: you want a fast API edit and already have a Black Forest Labs account. Watch out: FLUX.2 open-weight variants have different terms from the hosted 3.1 API ([post](https://bfl.ai/blog/flux-3-1)).
 - **Seedream 5.5** — Pick if: the same product photo must survive a long chain of edits. Watch out: consistency across rounds is the vendor's claim; check it on your own packshots ([post](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5)).
@@ -3358,7 +3358,8 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 - **Inkling** — Pick if: you need the large Apache-2.0 model that accepts text, images and audio. Watch out: the full model is hundreds of billions of parameters, not a 16 GB download ([model](https://thinkingmachines.ai/inkling/)).
 
 **I need at least 500K tokens of context**
-→ Compare **GPT-6 Astra**, **Claude Fable 5.1**, **Claude Sonnet 5.5**, **Gemini 3.8 Flash** and **Kimi K3**. The window is not the same as the room left for your prompt (checked 2026-12).
+→ Compare **GPT-6.3 Astra**, **Claude Fable 5.2**, **Claude Sonnet 5.5**, **Gemini 3.8 Flash** and **Kimi K3**. **GPT-6 Astra** remains a 1.05M model at a higher standard price. The window is not the same as the room left for your prompt (checked 2026-12).
+- **GPT-6.3 Astra** — Pick if: you want the current flagship with a 1,050,000-token context. Watch out: standard price is $8 input and $40 output per 1M tokens; above 272K input the standard rates are $16 input and $60 output; video is the Responses `video_read` tool, not a native input; Pro and Ultrafast are not supported ([model](https://developers.openai.com/api/docs/models/gpt-6.3-astra), [guide](https://developers.openai.com/api/docs/guides/latest-model)).
 - **Gemini 3.8 Flash** — Pick if: you need about a million input tokens and multimodal files. Watch out: output is capped far below the input window ([model](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)).
 - **Claude Sonnet 5.5** — Pick if: the long job is coding or a document and Sonnet-class cost is the budget. Watch out: a 1M window still includes the tools, the thinking and the output ([model](https://www.anthropic.com/claude-sonnet-5-5)).
 - **Claude Fable 5.2** — Pick if: the long document also needs the current Fable-class model, claude-fable-5-2. Watch out: Fable 5.1 is still sold with a 1M window and is not this model; confirm the context on the Fable 5.2 page rather than copying Sonnet's number ([model](https://platform.claude.com/docs/en/models/fable-5-2/overview)).
@@ -3368,7 +3369,7 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 **I need real-time voice**
 → For speech-to-speech, evaluate **GPT-Realtime-2.1** or **Gemini 4 Live**. For a pipeline, separate **Qwen3-ASR** from **Qwen3-TTS** or **Kokoro-82M** (checked 2026-12).
 - **GPT-Realtime-2.1** — Pick if: you want OpenAI's current speech-to-speech API model. Watch out: ChatGPT's full-duplex voice is a different product from this API model ([model](https://developers.openai.com/api/docs/models/gpt-realtime-2.1)).
-- **Gemini 4 Live** — Pick if: you want the speech model Google announced on 2026-12-02 for AI Studio and the Live API. Watch out: the announcement does not state an API price ([post](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)).
+- **Gemini 4 Live** — Pick if: you want the speech model Google announced on 2026-12-02 for AI Studio and the Live API. Watch out: the announcement post is not the price card. Paid audio on the pricing page is $3.00 per 1M tokens or $0.005 per minute in, and $12.00 per 1M tokens or $0.018 per minute out ([pricing](https://aistudio.google.com/docs/pricing#gemini-4-live), [post](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)).
 - **Gemini 3.1 Flash Live** — Pick if: you need the earlier Live API preview rather than the December 2 announcement. Watch out: treat it as a preview and test barge-in yourself ([model](https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-live-preview)).
 - **Qwen3-ASR** — Pick if: recognition should be Apache-2.0 weights you run, with a separate voice for the reply. Watch out: this checkpoint does not speak back ([weights](https://huggingface.co/Qwen/Qwen3-ASR-1.7B)).
 - **Kokoro-82M** — Pick if: the reply voice must be small, local and Apache-2.0. Watch out: it does not recognize speech ([weights](https://huggingface.co/hexgrad/Kokoro-82M)).
@@ -3376,15 +3377,15 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 **I need image generation or editing**
 → Compare **Nano Banana 3**, **GPT-Image-2.6**, **Seedream 5.5** and **FLUX 3.1** on your own references. Do not start new work on DALL·E 3 or `gpt-image-2` (checked 2026-12).
 - **Nano Banana 3** — Pick if: generation and edits should go through the current Gemini image model. Watch out: read the price for the resolution you will actually request ([pricing](https://ai.google.dev/gemini-api/docs/pricing)).
-- **GPT-Image-2.6** — Pick if: the image stays in the OpenAI API, including SVG or a short GIF. Watch out: migrate off deprecated `gpt-image-2` ([guide](https://developers.openai.com/api/docs/guides/image-generation#gpt-image-26)).
+- **GPT-Image-2.6** — Pick if: the image stays in the OpenAI API, including SVG or a short GIF. Watch out: `gpt-image-2` and `gpt-image-2-2026-04-21` are Deprecated, with shutdown date February 10, 2027; the recommended replacement is `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare` ([deprecations](https://developers.openai.com/api/docs/deprecations)).
 - **Seedream 5.5** — Pick if: the picture will be edited across many rounds. Watch out: it is the image family, not Seedance video ([post](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5)).
 - **FLUX 3.1** — Pick if: you want the December 2026 Black Forest Labs still-image API. Watch out: hosted 3.1 prices are not the FLUX.2 open-weight terms ([post](https://bfl.ai/blog/flux-3-1)).
 - **Midjourney V8.2 Edit** — Pick if: artists are on the alpha site and the job is an instruction edit. Watch out: it is alpha; the main generator remains V8.1 ([changelog](https://updates.midjourney.com/alpha-changelog-9-2-26/)).
 
 **I need video generation or editing**
-→ Use **Gemini Omni 1.2 Flash** for conversational edits, **Veo 3.1** for short controlled clips, and **LTX-2.5** when you must run weights yourself. Do not plan a new pipeline on the retired OpenAI Videos API (checked 2026-12).
+→ Use **Gemini Omni 1.2 Flash** for conversational edits on the Gemini API, and **LTX-2.5** when you must run weights yourself. Do not start a new Gemini API pipeline on Veo 3.1 preview, and do not plan a new pipeline on the retired OpenAI Videos API (checked 2026-12).
 - **Gemini Omni 1.2 Flash** — Pick if: a person will revise a short synced clip in conversation. Watch out: the hosted default is up to 15 seconds ([docs](https://aistudio.google.com/docs/omni)).
-- **Veo 3.1** — Pick if: you need audio plus a first frame, a last frame or a short extension. Watch out: preview clips are 4, 6 or 8 seconds ([docs](https://ai.google.dev/gemini-api/docs/veo)).
+- **Veo 3.1** — Pick if: you already have Gemini Enterprise Agent Platform access to Veo 3.1 GA. Watch out: Gemini API preview IDs veo-3.1-generate-preview, veo-3.1-fast-generate-preview and veo-3.1-lite-generate-preview shut down on 2026-10-22. New Gemini API video work belongs on Gemini Omni 1.2 Flash ([docs](https://aistudio.google.com/docs/veo)).
 - **HappyWan** — Pick if: you want a hosted reference video with a longer single shot. Watch out: there are no open weights ([docs](https://docs.qwencloud.com/models/happywan)).
 - **Seedance 2.5** — Pick if: one hosted shot up to about 30 seconds is the brief. Watch out: the global API was a pre-release without an official rate card ([post](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5)).
 - **MiniMax H3** — Pick if: you want open weights for video with native audio, not the older Hailuo line. Watch out: the community licence is not Apache-2.0, and Hailuo 2.3 is the superseded flagship ([weights](https://huggingface.co/MiniMaxAI/MiniMax-H3)).
@@ -3697,7 +3698,7 @@ Stay inside one provider only when its admin, region and eval tools are the ones
 | A “Llama 5” checkpoint | Production planning | **Llama 4** or **Muse Spark** | Meta's `meta-llama` organisation contains no Llama 5 weights; the newest Llama upload is Llama 4, and Meta's 2026 line is Muse Spark ([Llama 4 model card](https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct)) |
 | An assumed `gemini-3.5-pro` endpoint | New Google builds | **Gemini 3.1 Pro** or **Gemini 4 Carbon** | No `gemini-3.5-pro` endpoint appears in the public Gemini model catalogue; an announced model is not an endpoint until Google ships it, so verify the model ID before wiring it in ([models](https://ai.google.dev/gemini-api/docs/models)) |
 | Vanna for a new text-to-SQL service | Production analytics | **Wren AI** or **asksql** | Vanna was archived on 2026-03-29 with about 227 open issues, and asksql is the community continuation ([asksql](https://pypi.org/project/asksql/)) |
-| n8n Community Edition | A paid hosted automation service | **Temporal** | n8n's Sustainable Use License permits distribution only free of charge for non-commercial purposes and restricts hosting it as a service ([license](https://docs.n8n.io/n8n-community-license)) |
+| n8n Community Edition | A paid hosted automation service | **Temporal** | n8n's Sustainable Use License limits use and modification to your own internal business purposes or non-commercial or personal use, and allows you to distribute the software or provide it to others only free of charge for non-commercial purposes ([LICENSE](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)) |
 | Dify source as a multi-tenant SaaS | A white-label agent platform | A commercial Dify license or a permissively licensed runtime | Dify's modified Apache 2.0 license forbids operating a multi-tenant environment without written authorization and forbids removing the console logo ([LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)) |
 | Terraform (BUSL) | Building a competing managed IaC product | **OpenTofu** (MPL-2.0) | HashiCorp's Business Source License restricts offering Terraform as a competing hosted or managed product ([BUSL](https://www.hashicorp.com/legal/business-source-license)) |
 | Redis 7.4+ / Redis 8 by default | Embedding a cache or agent memory in a resold service | **Valkey** or **PostgreSQL** | Redis 8 is tri-licensed under RSALv2, SSPLv1 and AGPLv3; AGPLv3 adds network-copyleft obligations and the pre-8 terms restrict managed offerings ([licenses](https://redis.io/legal/licenses/)) |

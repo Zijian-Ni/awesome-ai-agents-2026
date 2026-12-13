@@ -3,6 +3,15 @@
 **Awesome AI Agents 2026** 的所有重要变更都记录于此。
 格式：`YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2026-12-13 (Desk audit) — Veo 预览关停、GPT-6.3 Astra 长上下文、Gemini 4 Live 价格、许可与模态单元格
+
+**~变更**
+
+- **场景指南** — 短视频和视频生成的默认项不再在 Veo 3.1 预览上新开 Gemini API 流水线。预览 ID `veo-3.1-generate-preview`、`veo-3.1-fast-generate-preview` 和 `veo-3.1-lite-generate-preview` 已于 2026-10-22 关闭；新的 Gemini API 视频工作属于 **Gemini Omni 1.2 Flash**，Veo 3.1 GA 只在已有 Gemini Enterprise Agent Platform 访问权限时才作为选项。短视频的注意写明指南示例仍在调用已关闭的预览 ID（[Veo](https://aistudio.google.com/docs/veo)、[弃用表](https://aistudio.google.com/docs/deprecations)）。终端智能体选项的最新稳定版改为 **rust-v0.177.4**（[发布](https://github.com/openai/codex/releases/tag/rust-v0.177.4)）。语音智能体和实时语音两条选项改引付费音频：输入每百万 token $3.00 或每分钟 $0.005，输出每百万 token $12.00 或每分钟 $0.018。12 月 2 日的公告不是价目表（[定价](https://aistudio.google.com/docs/pricing#gemini-4-live)）。50 万上下文的默认项改为以 **GPT-6.3 Astra** 和 **Claude Fable 5.2** 领先，并新增一条 **GPT-6.3 Astra** 选项：上下文 1,050,000 token，标准价 $8/$40，输入超过 272K 为 $16/$60，视频走 `video_read`，不支持 Pro 和 Ultrafast。**GPT-6 Astra** 仍是上下文 1.05M、标准价格更高的模型（[6.3 模型](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[指南](https://developers.openai.com/api/docs/guides/latest-model)、[Fable 5.2](https://platform.claude.com/docs/en/models/fable-5-2/overview)）。营销图的注意改用博文上的静帧价格：1 MP 下每张图 `fast` $0.015、`quality` $0.030（[FLUX 3.1](https://bfl.ai/blog/flux-3-1)）。三条图像注意保留弃用事实：`gpt-image-2` 与 `gpt-image-2-2026-04-21` 为 Deprecated，关停日期 February 10, 2027，替换为 `gpt-image-2.6-sunburst` 或 `gpt-image-2.6-flare`（[弃用表](https://developers.openai.com/api/docs/deprecations)）。
+- **对比表** — A2A 传输改为 HTTP/SSE 上的 JSON-RPC 2.0、gRPC 与 HTTP/REST（[规范](https://a2a-protocol.org/latest/llms.txt)）。Gemma 4 E4B 与 12B 的模态改为文本、图像、音频（[E4B](https://huggingface.co/google/gemma-4-E4B-it)）。MiniCPM5-15B-A2.5B 的模态改为文本（[模型卡](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B)）。Amazon Bedrock Gateway 的部署改为 AWS 托管（门控预览）（[用户指南](https://docs.aws.amazon.com/bedrock/latest/userguide/gateway-getting-started.html)）。Portkey Gateway 为 MIT（[LICENSE](https://github.com/Portkey-AI/gateway/blob/HEAD/LICENSE)）。Voxtral TTS 自 2026-10-31 起弃用，许可为 CC BY-NC 4.0，后继是 Voxtral Mini TTS 3（[模型](https://docs.mistral.ai/models/voxtral-tts-26-03)）。Gemini Omni 1.2 Flash 注明自 2026-12-10 起 1.1 路由到此（[弃用表](https://aistudio.google.com/docs/deprecations)）。Seedance 2.5 的原生音频为 30 秒单次生成（[文章](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5)）。Marker 与 Snyk Agent Scan 为 Apache-2.0（[Marker LICENSE](https://github.com/datalab-to/marker/blob/HEAD/LICENSE)、[Snyk LICENSE](https://github.com/snyk/agent-scan/blob/HEAD/LICENSE)）。AWS Continuum 新增的供应链、威胁与 Agent 能力处于预览（[文章](https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents)）。
+- **反推荐** — n8n 的 Why 单元格改依 Sustainable Use License：限于自己的内部商业用途，或非商业及个人用途；只有免费且用于非商业目的时，才可分发该软件或提供给他人（[LICENSE](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)）。
+- **保持不变** — gpt-5 与 o3 的后继页面互相不一致，这两条反推荐不动。DeepSeek V4.1-Flash 的参数规模互相不一致，本地部署行不动。Mistral Small 4 的激活参数表述互相不一致，激活 6B 的单元格不动。
+
 ### 2026-12-12 (Desk audit) — GPT-6.3 Astra 选项、SGLang v1.0.0、Autopilot 更名、Bedrock Gateway 门控预览、对比表校正
 
 **~变更**
