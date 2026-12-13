@@ -1100,6 +1100,7 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 - [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/changelog/) - ⚡ Proxy in front of model providers. The [changelog](https://developers.cloudflare.com/ai-gateway/changelog/) (**December 4, 2026**) adds policies for who may call which models and how much they may spend. Multi-provider routing, documented **December 2, 2026**, is on by default for gateways created from **December 9, 2026**.
 - [Kong AI Proxy](https://docs.konghq.com/plugins/ai-proxy/) - Kong Gateway plugin. The docs say it accepts a few standardized OpenAI request formats, translates them to the configured provider, and translates the response back.
 - [Vercel AI Gateway](https://vercel.com/docs/ai-gateway/models-and-providers) - Hosted unified model API. The docs describe provider routing, fallbacks and a public model list at `https://ai-gateway.vercel.sh/v1/models` (no authentication).
+- [Muart API](https://muart.ai/) - Unified multimodal AI media API gateway and stateless remote MCP server (`https://muart.ai/mcp`) routing 50+ image, video, audio, and 3D generation models with transparent pay-as-you-go pricing.
 
 ## 🎯 Fine-tuning, Post-training & Agent RL
 
