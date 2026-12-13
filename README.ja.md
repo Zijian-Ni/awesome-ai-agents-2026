@@ -932,6 +932,7 @@
 - [Alchemy & Visa AgentCard](https://www.coindesk.com/business/2026/06/18/alchemy-s-ai-driven-identity-and-payment-service-gains-access-to-visa-network) - *「🔌 ツールと API 連携」にも掲載 —— ID/決済スタック視点；ここではエージェント経済の観点で参照。*
 - [Amazon Bedrock AgentCore Payments](https://aws.amazon.com/about-aws/whats-new/2026/04/amazon-bedrock-agentcore-payments-preview/) - *「🏢 エンタープライズエージェントプラットフォーム」にも掲載 —— AgentCore エージェント向けマネージド決済レイヤー（Coinbase/Stripe 統合、支出上限）。*
 - [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - ⚠️ **未検証**（確認時点で 0 スター。第三者の導入実績とセキュリティ対策は未検証）。MIT ライセンスのリポジトリで、読み取り専用ドキュメントと Ed25519 署名によるプリペイド決済用の MCP ツールを配布。ホスト型の [OpenAPI 3.0.3 API](https://imbawallet.com/openapi/agent.json) を通じてバーチャルカード、旅行用 eSIM、ギフトカードを扱う。ベンダーによれば暗号資産の出金用エンドポイントは提供されない。 ![GitHub stars](https://img.shields.io/github/stars/IMBAwallet/agent-mcp?style=flat-square)
+- [Holosol SuperRPC & FTL](https://github.com/staccDOTsol/holosol-adapters) - x402 USDC 従量課金対応のマルチチェーン JSON-RPC（Solana および 13 の EVM チェーン、[holosol.xyz](https://holosol.xyz)）と 78 エンドポイントの Solana DeFi コンポーザー（[ftl.holosol.xyz](https://ftl.holosol.xyz)）。Streamable HTTP MCP サーバー（`xyz.holosol/superrpc`、`xyz.holosol/ftl-composer`）および TypeScript/Python エージェントアダプターを提供。 ![GitHub stars](https://img.shields.io/github/stars/staccDOTsol/holosol-adapters?style=flat-square)
 
 ---
 

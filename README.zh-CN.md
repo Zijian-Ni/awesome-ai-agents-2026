@@ -932,6 +932,7 @@
 - [Alchemy & Visa AgentCard](https://www.coindesk.com/business/2026/06/18/alchemy-s-ai-driven-identity-and-payment-service-gains-access-to-visa-network) - *「🔌 工具与 API 集成」分类中已收录其身份/支付技术栈；此处仅标注与 Agent 经济相关的角度。*
 - [Amazon Bedrock AgentCore Payments](https://aws.amazon.com/about-aws/whats-new/2026/04/amazon-bedrock-agentcore-payments-preview/) - *「🏢 企业级 Agent 平台」分类中已收录；此处为 AgentCore Agent 的托管支付层（Coinbase/Stripe 集成、消费上限）。*
 - [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - ⚠️ **未经验证**（评审时 0 星，独立采用情况和安全控制未经验证）。MIT 许可仓库封装了只读文档和使用 Ed25519 签名的预付消费 MCP 工具，对接托管的 [OpenAPI 3.0.3 API](https://imbawallet.com/openapi/agent.json)，支持虚拟卡、旅行 eSIM 和礼品卡。厂商表示该 API 未提供加密货币提现端点。 ![GitHub stars](https://img.shields.io/github/stars/IMBAwallet/agent-mcp?style=flat-square)
+- [Holosol SuperRPC & FTL](https://github.com/staccDOTsol/holosol-adapters) - 基于 x402 USDC 按次结算的多链 JSON-RPC（Solana 及 13 条 EVM 链，[holosol.xyz](https://holosol.xyz)）与 78 端点 Solana DeFi 组合网关（[ftl.holosol.xyz](https://ftl.holosol.xyz)），提供 Streamable HTTP MCP 服务（`xyz.holosol/superrpc`、`xyz.holosol/ftl-composer`）及 TypeScript/Python 智能体适配器。 ![GitHub stars](https://img.shields.io/github/stars/staccDOTsol/holosol-adapters?style=flat-square)
 
 ---
 
