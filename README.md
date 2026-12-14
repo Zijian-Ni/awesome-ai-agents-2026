@@ -1833,6 +1833,7 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 - [TxGemma](https://developers.google.com/health-ai-developer-foundations/txgemma) - Google's open therapeutic models (predictive and chat variants) for drug-discovery tasks, deployable locally or as a Vertex AI Model Garden endpoint with health-AI safeguards.
 
 ---
+- [Health Vietnam Clinical Skills & Remote MCP](https://github.com/healthvietnam/healthvietnam.com) - Open 15-language clinical evidence directory (CC BY 4.0) with 5 installable `SKILL.md` agent skills (medical Q&A with red-flag screening, blood-test interpretation, WHO Asia-Pacific BMI/GLP-1 nutrition, maternal/sleep wellness) backed by a live zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`) providing 8-language hybrid medical search and 13 deterministic clinical calculators (CKD-EPI 2021 eGFR, FIB-4, ADAG HbA1c, lipids, VNHA/ESC blood pressure).
 
 ## ⚖️ Finance, Legal & Professional-Services Agents
 
