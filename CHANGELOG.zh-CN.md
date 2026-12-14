@@ -3,6 +3,16 @@
 **Awesome AI Agents 2026** 的所有重要变更都记录于此。
 格式：`YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2026-12-14 (Desk audit) — Dify 许可、Flux STT、OpenHands beta、编程默认模型、Gems 日期、harness 包、IBM Terraform、Vanna issue 数、Zo 用途、Ergo 速度
+
+**~变更**
+
+- **场景指南** — 客服场景的 **Dify** 注意改为：仓库使用带附加条件的修改版 Apache-2.0，包含多租户与前端品牌限制，不是普通 MIT（[LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)）。创业编程场景的 **OpenHands** 注意不再说当前 README 把 Agent Canvas 标为 beta；该 README 把它写成控制中心界面，并没有使用这个词（[README](https://github.com/OpenHands/OpenHands)）。
+- **技术栈配方** — 语音助手流水线的栈改为 **Deepgram Flux**，不再写 Nova-3。Deepgram 把 Flux 推荐给实时语音智能体，并且没有弃用 Nova-3。Eleven v4 保留（[Deepgram](https://developers.deepgram.com/docs/models-languages-overview)、[ElevenLabs](https://elevenlabs.io/docs/overview/models)）。
+- **对比表** — 头条精选的默认模型：Codex CLI 在列出时用 GPT-6.3 Astra，日常编程用 GPT-6.2 Sol（[Codex 模型](https://learn.chatgpt.com/codex/models.md)）。Claude Code 的推荐默认是 Opus 5.5；Fable 5.2 需显式选择，不是账号默认（[模型配置](https://code.claude.com/docs/en/model-config.md)）。Gemini CLI 的 Auto 是 Gemini 3 preview 或 Gemini 2.5；Gemini 4 不是 CLI 默认（[模型选择](https://geminicli.com/docs/cli/model)）。Zo Computer 的用途是面向团队的共享 API 优先云，用于智能体与代码（[Zo](https://www.zo.computer/)）。Amazon Ergo 的备注改为在 Amazon Bedrock 上输出超过 400 token/秒，不再写 Trainium3；$1.00 / $3.00 价格和 $0.03 缓存读取保留（[模型卡](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html)）。
+- **反推荐** — Gemini Gems：年满 18 岁的个人 Google 账号自 2026-11-17 起只读，并于 2026-12-17 移除；未满 18 岁的个人账号不在此时间表；Workspace 商业、企业与非营利为 2027 年 3 月；Workspace 教育为 2027 年 6 月。Skills 通过输入 `/` 调用；`@` 已计划、尚未可用（[帮助](https://support.google.com/gemini/answer/18560919)）。浏览器出站绕过这一行改为 `pydantic-ai-harness` <= 0.79.0，补丁版本 0.80.0，即 GHSA-7rc6-jpf2-2wcw 上的包和版本（[公告](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw)）。Terraform 1.6.0 及以后版本的许可方是 IBM；替代项仍是 OpenTofu（[LICENSE](https://github.com/hashicorp/terraform/blob/main/LICENSE)）。Vanna 的归档日仍是 2026-03-29，因为仓库横幅写了这一天；2026-12-14 的未解决 issue 为 288（[仓库](https://github.com/vanna-ai/vanna)）。
+- **保持不变** — gpt-5 与 o3 的后继页面互相不一致，退役公告所指的当天 Copilot 模型列表仍把 Gemini 3.8 Flash 标为 GA，DeepSeek V4.1-Flash 的模型卡写 552B 骨干参数而 safetensors 总量不同。FLUX 3.1 的许可单元格仍写 Pro / Dev / Klein 不同，因为 3.1 页面写的是 fast 与 quality 价格，没有可以替换该单元格的许可句。目录简介、旧更新日志里的 Trainium3 句子、第 4 组 Dify v1.17.0 说明，以及 pydantic-ai 2.80.0 的场景句保持不变；该发布还修复了其他公告，包括 pydantic-ai 上的 CVE-2026-148142，那是与这次 harness 公告不同的包。
+
 ### 2026-12-14 (AM) — 晨间更新：LongCat-2.5 MIT 开放权重纠偏、OpenAI math、OpenWorker、oMLX、OpenUI、Archify、Basalt、Strata、ABot-World 0.5、HF Container Repos、MCP Ruby SDK、Open Responses、AAIF 10 项目、Dola、WorkBuddy Code、Spark-X2.6、Gemini Gems→Skills 与 PR #165 关闭 (en/zh/ja)
 
 目录在每种语言中从 1,455 条增至 1,479 条（基础模型、协议、框架、安全、本地运行时、提示词编程、编程 Agent、具身智能、仿真与世界模型、基准测试、个人 Agent、企业平台、托管运行时、研究工具与学习资源共 +24 条），并在三语 README 中将 **美团 LongCat-2.5** 从“专有仅 API”更正为 MIT 开放权重，在反推荐表新增 **Google Gemini Gems → Skills** 退役行，同时更新 2026 AI 时间线与三语更新日志，完整保留决策台与横向对比表。依据 `CONTRIBUTING.md` 平行群发、描述偏差、结构与三语同步规则拒绝并关闭 PR **#165**（`Health Vietnam Clinical Skills & Remote MCP`，`@pluginmd`，2026-12-14 跨 50+ 列表提交 51 个 PR），当前开放 PR 0 个、开放 Issue 0 个。
