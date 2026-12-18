@@ -1390,6 +1390,7 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 
 ### Autonomous Software Engineers
 
+- [Kyboro](https://www.kyboro.com) - 💰 Autonomous software engineering agent with dual-process metacognition, GroundTruth runtime verification, real terminal & browser execution, and support for 174+ languages.
 - [Cursor 3.4 Cloud Agent Environments](https://cursor.com/changelog) - **May 13, 2026**. New dev environments for cloud agents: multi-repo workspaces, Dockerfile-based config with build secrets, 70% faster cached image layers, per-environment version history with rollback, audit logs, scoped egress and secrets. Companion to the Cursor 3.4 release.
 - [Devin Bots](https://docs.devin.ai/release-notes) - 🆕 **November 19, 2026**. Always-on Devins with their own identity, memory and permissions that keep working toward a goal; also shipped into the Devin Desktop editor on November 17.
 - [Devin Stacked PRs](https://devin.ai/blog/introducing-pr-stacks) - 🆕 **2026-07-30**. Devin + GitHub: large tasks auto-split into independent small PRs, downstream PRs auto-rebased, focused context in Devin Review. Includes Faros AI data from 10,000+ developers.
