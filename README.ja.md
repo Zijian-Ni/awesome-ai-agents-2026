@@ -2334,10 +2334,10 @@
 | ランタイム | 用途 | モデル接続 | スケーリング | デプロイ | ライセンス / 条件 |
 | --- | --- | --- | --- | --- | --- |
 | [Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore/) | マネージドなエージェント実行基盤とツール | Bedrock + 外部モデル | ✅ セッション分離、自動スケール | AWS マネージド | 商用 |
-| [Vertex AI Agent Engine](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/overview) | エージェントのデプロイと運用 | Gemini + Model Garden | ✅ マネージド | Google Cloud | 商用 |
-| [Azure AI Foundry Agent Service](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview) | 企業統制付きホスト型エージェント | Azure OpenAI + カタログ | ✅ マネージド | Azure | 商用 |
+| [Gemini platform Agent Runtime](https://docs.cloud.google.com/gemini/platform/scale) | エージェントのデプロイと運用 | Gemini | ✅ マネージド | Google Cloud | 商用 |
+| [Microsoft Foundry Agent Service](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) | 企業統制付きホスト型エージェント | Azure OpenAI + カタログ | ✅ マネージド | Azure | 商用 |
 | [Cloudflare Agents](https://github.com/cloudflare/agents) | Workers 上のステートフルエージェント | Workers AI + 外部 API | ✅ Durable Objects | Cloudflare エッジ | MIT SDK；サービス条件 |
-| [LangGraph Platform](https://docs.langchain.com/langgraph-platform) | LangGraph グラフのデプロイ | 任意のプロバイダ | ✅ キュー / 自動スケール | マネージドまたは自前 | 商用 |
+| [LangSmith Agent Server](https://docs.langchain.com/langsmith/deploy-overview) | LangGraph とその他のエージェントフレームワークをデプロイ | 任意のプロバイダ | ✅ 水平スケール | マネージドクラウド、ハイブリッド、または自前 | 商用（クラウドは Plus または Enterprise） |
 | [Vercel Eve](https://github.com/vercel/eve) | エージェントディレクトリをサービス化 | 任意のモデル | ✅ サーバーレス | Vercel | Apache-2.0 |
 | [E2B](https://github.com/e2b-dev/E2B) | サンドボックス実行ホスト | モデル非依存 | ✅ サンドボックス単位 | マネージドまたは自前 | Apache-2.0 |
 | [Modal](https://modal.com/) | エージェント向けサーバーレス計算 | モデル非依存 | ✅ GPU / CPU バースト | マネージドクラウド | 商用 |
@@ -2390,7 +2390,7 @@
 | [Cline](https://github.com/cline/cline) | IDE（VS Code） | 任意のプロバイダ | ✅ | ✅ | ❌ | 無料 / 従量 | ✅ |
 | [Aider](https://github.com/Aider-AI/aider) | CLI | 任意のプロバイダ | ✅ | ⚠️ | ❌ | 無料 / 従量 | ✅ |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | クラウド / 自前 | 任意のプロバイダ | ✅ | ✅ | ✅ | 無料 / クラウドシート | ✅ |
-| [Devin](https://devin.ai/) | クラウド | 独自 | ❌ | ✅ | ✅ 並列セッション | シート + ACU 従量 | ❌ |
+| [Devin](https://devin.ai/) | クラウド | OpenAI、Claude、Gemini、SpaceXAI とその他のフロンティアモデル | ❌ | ✅ | ✅ 並列セッション | Free $0；Pro $20/month；Max $200/month；Teams $80/month の定額（最大 100 名、オンデマンドクレジット付き、シート単価なし） | ❌ |
 | [GitHub Copilot](https://github.com/features/copilot) | IDE / CLI / クラウド | マルチモデル | ❌ | ✅ | ✅ コーディングエージェント | シート単位プラン | ❌ |
 | [Kiro](https://kiro.dev/) | IDE | マルチモデル | ❌ | ✅ | ⚠️ | シート単位プラン | ❌ |
 | [Amp](https://ampcode.com/) | CLI / IDE | マルチモデル | ❌ | ✅ | ⚠️ | 従量制 | ❌ |
@@ -2452,7 +2452,7 @@
 | [Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) | Google | 1M | 64K sync / 1M long decode | $4.00 | $20.00 | テキスト、画像、音声、動画 | ❌ | キャッシュ入力 $0.20；無料枠対象外；2027-01-12 よりキャッシュ書込 1.25× |
 | [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $3.00 | $15.00 | テキスト、画像、音声、動画 | ❌ | キャッシュ入力 $0.15；最大 1M デコード |
 | [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $1.50 | $7.50 | テキスト、画像、音声、動画 | ❌ | コンテキスト全体で均一料金 |
-| [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1.05M | 64K | $0.75 | $3.75 | テキスト、画像、音声、動画 | ❌ | 2026-12-31 までの導入価格 |
+| [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K | $0.75 | $3.75 | テキスト、画像、音声、動画 | ❌ | 2026-12-31 までの導入価格 |
 | [DeepSeek V4-Pro](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $1.32 / $0.66 | $3.96 / $1.98 | テキスト | ✅ | ピーク / オフピーク；キャッシュミス |
 | [DeepSeek V4.1-Flash](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $0.30 / $0.15 | $1.20 / $0.60 | テキスト、画像 | ✅ | ピーク / オフピーク；`deepseek-flash`（1214） |
 | [GLM-5.4](https://docs.z.ai/guides/overview/pricing) | Z.ai | 1M | 128K | $1.40 | $4.40 | テキスト、画像、動画、ファイル | ❌ | キャッシュ入力 $0.26 |
@@ -2513,7 +2513,7 @@ tok/s の値はハードウェア、量子化、バッチサイズ、コンテ�
 | --- | --- | --- | --- | --- | --- |
 | [Together AI](https://www.together.ai/) | オープンモデル推論 | トークン / GPU 時間 | ✅ | ✅ | 商用 |
 | [Fireworks AI](https://fireworks.ai/) | 高速オープンモデル配信 | トークン / GPU 時間 | ✅ | ✅ | 商用 |
-| [Groq](https://groq.com/) | LPU 低遅延推論 | トークン | ✅ | ❌ | 商用 |
+| [Groq](https://groq.com/) | LPU 低遅延推論 | トークン | ✅ | ✅ ベアメタル（NVIDIA Groq 3 LPX と Vera Rubin を含む）および LPU 推論 | 商用 |
 | [Cerebras](https://www.cerebras.ai/) | ウェハースケール推論 | トークン | ✅ | ❌ | 商用 |
 | [Replicate](https://replicate.com/) | モデルホスティングと微調整 | 秒単位 | ⚠️ | ✅ | 商用 |
 | [Baseten](https://www.baseten.co/) | 本番モデル配信 | 分 / トークン | ✅ | ✅ | 商用 |
@@ -2580,7 +2580,7 @@ LiveKit Agents、Pipecat、Vapi、Retell などの音声エージェント基盤
 | [Nano Banana Pro](https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-image) | ホスト | 画像生成 / 編集 | — | プロバイダ条件 | ✅ 現行 |
 | [gpt-image-2.6-sunburst / gpt-image-2.6-flare](https://developers.openai.com/api/docs/guides/image-generation) | ホスト | 生成と編集 | — | プロバイダ条件 | ✅ 現行；`gpt-image-2` は非推奨 |
 | [Seedream 5.5](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5) | ホスト | レイアウトとデザイン | — | プロバイダ条件 | ✅ 現行（5.0 Pro は前版） |
-| [FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1) | API / オープンウェイト | 生成と参照編集 | $0.015–$0.030 / MP | Pro / Dev / Klein で異なる | ✅ 現行 |
+| [FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1) | API | 生成と参照編集 | $0.015–$0.030 / MP | Pro / Dev / Klein で異なる | ✅ 現行 |
 | [Midjourney V8.1](https://updates.midjourney.com/alpha-changelog-9-2-26/) | Web | 生成と編集 | サブスク | プロバイダ条件 | ⚠️ V8.2 Edit は alpha |
 | [Ideogram 4.6](https://ideogram.ai/models/4.6-dev/) | ホスト / 量子化ウェイト | タイポグラフィとレイアウト | — | 4.6 Non-Commercial（<$1M）；コード Apache-2.0 | ✅ 現行（4.6 Dev） |
 | [Stable Diffusion 3.5](https://huggingface.co/stabilityai/stable-diffusion-3.5-large) | オープンウェイト | セルフホスト生成 | ハードウェア | Stability AI Community | ⚠️ やや旧 |
@@ -2599,7 +2599,7 @@ LiveKit Agents、Pipecat、Vapi、Retell などの音声エージェント基盤
 | [Veo 3.1](https://ai.google.dev/gemini-api/docs/veo) | 音声付き動画 | ホスト | ✅ | 4 / 6 / 8s | Gemini API プレビューは 2026-10-22 に終了；GA は Gemini Enterprise Agent Platform に残る；Gemini API の代替は gemini-omni-1.2-flash |
 | [Runway Gen-4.5](https://docs.dev.runwayml.com/guides/models/) | テキスト / 画像から動画 | ホスト | ⚠️ | — | ✅ `gen4.5` |
 | [Runway Aleph 2.0](https://docs.dev.runwayml.com/guides/models/) | 動画編集 | ホスト | ⚠️ | — | ✅ `aleph2` |
-| [Kling VIDEO 3.0](https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be/) | 音声付き生成 | ホスト | ✅ | — | ✅ モード別上限を確認 |
+| [Kling 4.5 Preview](https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access) | 音声付き生成 | ホスト | ✅ | 45s | ⚠️ 購読者プレビュー；一部企業向け API；完全版 4.5 は未公開 |
 | [Seedance 2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) | 参照ガイド動画 | ホスト | ✅ | 30s ワンショット | ✅ 延長は別機能 |
 | [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) | 動画 + ステレオ音声 | オープンウェイト | ✅ | 15s / 2K | ⚠️ 独自ライセンス |
 | [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | マルチショット動画/音声 | オープンウェイト | ✅ | — | ⚠️ 独自の商用条件 |
@@ -2727,7 +2727,7 @@ LiveKit Agents、Pipecat、Vapi、Retell などの音声エージェント基盤
 
 | ツール | 方式 | ウェアハウス | 自前 | デプロイ | ライセンス |
 | --- | --- | --- | --- | --- | --- |
-| [Wren AI](https://github.com/Canner/WrenAI) | セマンティックレイヤー + SQL 生成 | Postgres、BigQuery、Snowflake ほか | ✅ | クラウド / 自前 | AGPL-3.0 |
+| [Wren AI](https://github.com/Canner/WrenAI) | セマンティックレイヤー + SQL 生成 | Postgres、BigQuery、Snowflake ほか | ✅ | クラウド / 自前 | Apache-2.0（core、sdk、skills、examples、root）；docs は CC BY 4.0；AGPL-3.0 の本文は将来のモジュール用に予約 |
 | [DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | エージェント型データアプリ基盤 | コネクタ経由で多数 | ✅ | 自前 | MIT |
 | [Dataherald](https://github.com/Dataherald/dataherald) | 企業向け自然言語→SQL | Postgres、Snowflake、BigQuery | ✅ | 自前 / クラウド | Apache-2.0 |
 | [SQLGlot](https://github.com/tobymao/sqlglot) | SQL 解析と変換 | 20+ 方言 | ✅ | ライブラリ | MIT |
@@ -2779,7 +2779,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | [Open WebUI](https://github.com/open-webui/open-webui) | Ollama と API 上の自前チャット | Web | ✅ | ✅ | Open WebUI License（BSD-3 + ブランド条項） |
 | [LibreChat](https://github.com/danny-avila/LibreChat) | マルチプロバイダのチャットとエージェント | Web | ✅ | ✅ | MIT |
 | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | ワークスペースチャット + 文書 + エージェント | デスクトップ / Web | ✅ | ✅ | MIT |
-| [LobeChat](https://github.com/lobehub/lobe-chat) | プラグインとエージェント付きチャット UI | Web / デスクトップ | ✅ | ✅ | Apache-2.0 |
+| [LobeChat](https://github.com/lobehub/lobe-chat) | プラグインとエージェント付きチャット UI | Web / デスクトップ | ✅ | ✅ | LobeHub Community License（Apache-2.0 に追加条項；派生物を商用配布するには商用ライセンスが必要） |
 | [Jan](https://github.com/janhq/jan) | オフラインのデスクトップアシスタント | デスクトップ | ✅ | ⚠️ | Apache-2.0 |
 | [OpenClaw](https://github.com/openclaw/openclaw) | スキル付き個人エージェントランタイム | CLI + IM | ✅ | ✅ | MIT |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | ツールとメモリを備えたエージェント基盤 | CLI + メッセージ | ✅ | ⚠️ | MIT |
@@ -2953,7 +2953,6 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | [MediaPipe](https://github.com/google-ai-edge/mediapipe) | クロスプラットフォーム ML タスク | ✅ | Android / iOS / Web | Apache-2.0 | 対応タスクはプラットフォーム毎に異なる |
 | [Core ML](https://developer.apple.com/documentation/coreml) | Apple プラットフォームの推論 | ✅ | Apple プラットフォーム | プロプライエタリ SDK | デバイス毎に変換とテスト |
 | [Google AI Edge](https://developers.google.com/edge) | オンデバイス配備ツール | ✅ | Android / iOS / Web | Apache-2.0 | 対応ランタイムを選択 |
-| [Ollama モバイルクライアント](https://ollama.com/) | モバイルアプリが Ollama サーバーへ接続 | ❌ サーバー側 | iOS / Android | MIT | 推論はサーバーで実行 |
 | [Qualcomm AI Hub](https://aihub.qualcomm.com/) | Snapdragon 向けモデル最適化 | ✅ | Snapdragon 端末 | 商用条件 | チップセット互換性を確認 |
 | [ExecuTorch](https://github.com/pytorch/executorch) | PyTorch オンデバイスランタイム | ✅ | Android / iOS | BSD-3-Clause | 演算子とモデル対応は版により異なる |
 
@@ -2985,7 +2984,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **OSS コーディングエージェントをセルフホストしたい**
 → ソフトウェアエージェント基盤は **OpenHands**、端末エージェントは **OpenCode** か **goose**、エディタは **Cline**、Git 中心のペア作業は **Aider**。各ライセンスとモデル要求の送信先を確認する（2026-12 確認）。
 - **OpenHands** — 向いている：チームの作業も含め、自分で動かせる基盤が欲しいとき。注意点：設定したモデルがホスト型 API なら、UI をセルフホストしてもデータはローカルに留まらない（[リポジトリ](https://github.com/OpenHands/OpenHands)）。
-- **OpenCode** — 向いている：MCP とデスクトップアプリ付きのオープンな端末コーディングエージェントが欲しいとき。注意点：anomalyco/opencode であり、アーカイブ済みの opencode-ai/opencode ではない（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.6.3)）。
+- **OpenCode** — 向いている：MCP とデスクトップアプリ付きのオープンな端末コーディングエージェントが欲しいとき。注意点：anomalyco/opencode であり、アーカイブ済みの opencode-ai/opencode ではない（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)）。
 - **goose** — 向いている：Agentic AI Foundation がホストする Apache-2.0 のデスクトップ兼 CLI エージェントが欲しいとき。注意点：拡張とモデル提供元は依然としてデータを端末外へ送れる（[リリース](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)）。
 - **Cline** — 向いている：エージェントをエディタ内に置き、実行前に確認させたいとき。注意点：2026-12-16 に Replit が買収（Apache-2.0 は継続するがホスト版新規登録終了・クレジット／ClinePass は 2027-01-15 まで）、かつ差分とコマンドを人が実際に読まなければ承認プロンプトは機能しない（[リポジトリ](https://github.com/cline/cline)）。
 - **Aider** — 向いている：端末でのペア作業を Git コミットと一緒に進めたいとき。注意点：ソフトは Apache-2.0 でも、接続するモデルは別ライセンスになり得る（[リポジトリ](https://github.com/Aider-AI/aider)）。
@@ -3154,7 +3153,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 → すでにその提供者へ支払っているなら **Codex CLI** か **Claude Code**、エージェント自体をオープンソースにしたいなら **OpenCode**、**Aider**、**goose** を既定にする（2026-12 確認）。
 - **Codex CLI** — 向いている：OpenAI の端末エージェントを使い、Apache-2.0 のクライアントと OpenAI ホストのモデルを受け入れられるとき。注意点：rust-v0.175.0 で `codex cloud` と `codex apply` は削除された（`codex exec --cloud` を使用）；最新安定版は [rust-v0.177.4](https://github.com/openai/codex/releases/tag/rust-v0.177.4)。
 - **Claude Code** — 向いている：端末セッションで現行の Claude（Fable、Opus、Sonnet 5.5 を含む）を使いたいとき。注意点：呼べるモデルは CLI の有無ではなく、契約または API キーで決まる（[ドキュメント](https://code.claude.com/docs/en/overview)）。
-- **OpenCode** — 向いている：複数の提供元を向ける一つのオープンな端末エージェントが欲しいとき。注意点：v2.6.x は Electron から Rune ネイティブデスクトップ／Web へ移行した（v2.5.x の Git・URL 向け `plugin.use` 厳格化も継続）ため既存のプラグイン設定を確認する（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.6.3)）。
+- **OpenCode** — 向いている：複数の提供元を向ける一つのオープンな端末エージェントが欲しいとき。注意点：v2.6.x は Electron から Rune ネイティブデスクトップ／Web へ移行した（v2.5.x の Git・URL 向け `plugin.use` 厳格化も継続）ため既存のプラグイン設定を確認する（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)）。
 - **Aider** — 向いている：長い自律ジョブではなく、Git を理解したペアプログラマが欲しいとき。注意点：指定した作業ツリーを編集する（[リポジトリ](https://github.com/Aider-AI/aider)）。
 - **goose** — 向いている：ローカル CLI とデスクトップ、拡張レシピが欲しいとき。注意点：レシピはリポジトリ外のツールを許可し得る（[リポジトリ](https://github.com/aaif-goose/goose)）。
 
@@ -3223,7 +3222,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **自分のパソコンで音声チャットがしたい**
 → ローカルの音声モデルとホスト型のリアルタイム API を分け、自分のマイクで割り込みを試す（2026-12 確認）。
 - **Qwen3-ASR** — 向いている：音声認識を Apache-2.0 の重みで動かしたいとき。注意点：会話にするには言語モデルと音声合成モデルがまだ必要（[重み](https://huggingface.co/Qwen/Qwen3-ASR-1.7B)）。
-- **Qwen3-TTS** — 向いている：音声出力も Apache-2.0 の重みにしたいとき。注意点：音声デザインとストリーミングは別のチェックポイントと設定（[重み](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice)）。
+- **Qwen3-TTS** — 向いている：音声出力も Apache-2.0 の重みにしたいとき。注意点：音声デザインは別チェックポイント Qwen3-TTS-12Hz-1.7B-VoiceDesign である。この CustomVoice チェックポイント自体がストリーミングと非ストリーミングの両方を行う（[重み](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice)）。
 - **Pipecat** — 向いている：それらのモデルをローカルパイプラインへ配線するとき。注意点：一段でもホスト型 API なら、ローカルパイプラインは外へ通信する（[リポジトリ](https://github.com/pipecat-ai/pipecat)）。
 - **GPT-Realtime-2.1** — 向いている：統合の手間を減らすため、ホスト型の音声対音声モデルを受け入れるとき。注意点：音声はコンピュータの外へ出る（[モデル](https://developers.openai.com/api/docs/models/gpt-realtime-2.1)）。
 
@@ -3477,7 +3476,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **モデルを外へ呼ばずにコーディングの助けが欲しい**
 → **Aider**、**OpenCode**、**goose** をローカルサーバーに向ける。この構成をプライベートと呼ぶ前にテレメトリを切る（2026-12 確認）。
 - **Aider** — 向いている：ローカルモデルを向いた、ターミナルの git ワークフローが欲しいとき。注意点：既定のモデル設定は、ホスト型 API のままになりやすい（[リポジトリ](https://github.com/Aider-AI/aider)）。
-- **OpenCode** — 向いている：アーカイブされた古いリポジトリではなく、現行の OpenCode が欲しいとき。注意点：v2.6.3（2026-12-17）はネイティブ Rust の Rune 刷新版である。バイナリが `anomalyco/opencode` 由来か確認する（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.6.3)）。
+- **OpenCode** — 向いている：アーカイブされた古いリポジトリではなく、現行の OpenCode が欲しいとき。注意点：v2.6.4（2026-12-18）はネイティブ Rust の Rune 刷新版である。バイナリが `anomalyco/opencode` 由来か確認する（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)）。
 - **goose** — 向いている：Apache-2.0 の AAIF エージェントをローカル端点に向けたいとき。注意点：v1.63.0 は 2026-12-10 のリリースである。拡張はネットワークツールを足し得る（[リリース](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)）。
 - **Ollama** — 向いている：コーディングエージェントが localhost のモデルを呼ぶとき。注意点：エージェントがウェブツールも持つなら、localhost はプライベートではない（[リポジトリ](https://github.com/ollama/ollama)）。
 
@@ -3774,7 +3773,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **出力品質を評価したい**
 → **DeepEval** か **Agenta** をルーブリックと一緒に使い、判定モデルを決定的な検査と組にする（2026-12 確認）。
 - **DeepEval** — 向いている：リポジトリで pytest 風の検査が欲しいとき。注意点：判定スコアは、それだけでは合格テストではない（[リポジトリ](https://github.com/confident-ai/deepeval)）。
-- **Agenta** — 向いている：プロンプト、評価実行、トレースが一つのオープンソース UI を共有すべきとき。注意点：ホスト型のボタンは、自分で動かすリポジトリとは別の配備である（[リポジトリ](https://github.com/agenta-ai/agenta)）。
+- **Agenta** — 向いている：チームがエージェントを作り、共有し、各実行のトレースとコスト記録を残すオープンソースのワークスペースが欲しいとき。注意点：ホスト型のボタンは、自分で動かすリポジトリとは別の配備である（[リポジトリ](https://github.com/agenta-ai/agenta)）。
 - **LangSmith** — 向いている：チームがすでにそこで LangGraph をデバッグしているとき。注意点：実験の公平さは、凍結したデータセットまでである（[製品](https://www.langchain.com/langsmith)）。
 - **Braintrust** — 向いている：実験とプロンプトのプレイグラウンドを記録の仕組みにしたいとき。注意点：制御プレーンは商用サービスである（[サイト](https://www.braintrust.dev/)）。
 
@@ -3795,14 +3794,14 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **モデルやプロンプトを比較したい**
 → データセット、ツール、予算を凍結する。**Braintrust**、**Agenta**、**LangSmith** を使い、モデルの正確なスナップショットを記録する（2026-12 確認）。
 - **Braintrust** — 向いている：比較が、保存されたデータセットを持つ実験であるべきとき。注意点：実行の途中で採点器を変えると、表は無効になる（[サイト](https://www.braintrust.dev/)）。
-- **Agenta** — 向いている：プレイグラウンドと評価実行を、一つのオープンソースアプリに置きたいとき。注意点：プレイグラウンドの集合でだけ勝つプロンプトは、リリースではない（[リポジトリ](https://github.com/agenta-ai/agenta)）。
+- **Agenta** — 向いている：チームが一つのオープンソースのワークスペースでエージェントを作り共有し、実行トレースを残すべきとき。注意点：ワークスペースのデモは、凍結した比較データセットではない（[リポジトリ](https://github.com/agenta-ai/agenta)）。
 - **LangSmith** — 向いている：プロンプトがすでに LangGraph のトレースの横にあるとき。注意点：ツールを一定に保たないと、比べているのはスタックになる（[製品](https://www.langchain.com/langsmith)）。
 - **DeepEval** — 向いている：比較がスライドではなくプルリクエストであるとき。注意点：確率的な実行は繰り返す。一つのシードは物語にすぎない（[リポジトリ](https://github.com/confident-ai/deepeval)）。
 
 **自分のタスクでモデルを評価したい**
 → 実例のホールドアウト集合を作る。公開リーダーボードの順位は、自分の合格率ではない（2026-12 確認）。
 - **DeepEval** — 向いている：ベンチマークをユニットテストの横で動かしたいとき。注意点：ホールドアウト集合でプロンプトを調整しない（[リポジトリ](https://github.com/confident-ai/deepeval)）。
-- **Agenta** — 向いている：作者以外も、事例とスコアを見る必要があるとき。注意点：小さなプレイグラウンド集合は、すべてのモデルを良く見せる（[リポジトリ](https://github.com/agenta-ai/agenta)）。
+- **Agenta** — 向いている：作者以外も、エージェントとトレース付きの実行を見る必要があるとき。注意点：小さなワークスペースのデモは、ホールドアウト集合の代わりにならない（[リポジトリ](https://github.com/agenta-ai/agenta)）。
 - **LangSmith** — 向いている：事例が、再利用を許可された本番トレースであるとき。注意点：人が期待結果を足すまで、トレースはラベルではない（[製品](https://www.langchain.com/langsmith)）。
 - **Braintrust** — 向いている：データセットとスコアを、残す記録にしたいとき。注意点：ベンダーのリーダーボードは別のデータセットである（[サイト](https://www.braintrust.dev/)）。
 
@@ -3946,16 +3945,16 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | 一つのランキングの点数 | コーディングエージェント選定 | 複数のベンチマークと**自前のリポジトリ評価** | ハーネス、課題分布、テスト品質は異なる。[OpenRouter 2026 年次報告](https://openrouter.ai/state-of-ai/2026)（2026-11-30 時点）でもベンチマーク順位と実トークン比率の乖離が顕著 |
 | 未修正のブラウザ内蔵エージェントハーネス（例：pydantic-ai-harness <= 0.79.0） | 信頼できないページや攻撃者制御ページの閲覧 | **pydantic-ai-harness `0.80.0+`** とネットワーク層エグレス隔離 | 高深刻度 [CVE-2026-148141](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) ではリダイレクト・Worker・Speculation Rules 経由で `PlaywrightBrowser`/`CDPBrowser` のエグレス制限を迂回しローカル／内部網へ到達可能であり、ネットワーク層隔離が引き続き必須 |
 | SSD KV キャッシュの見出し削減率（例：MFlashKV の「99.4% 安価」） | 推論総コストの見積りや一般的なローカル運用 | **対象ハードウェアと推論スタックでのエンドツーエンド実測** | 99.4% は GB 当たり NVMe SSD と HBM の媒体単価比較であり、重み・演算・ホットキャッシュには依然 HBM が必要で、企業向け NIC/SSD との強い結合を伴う（[MFlashKV](https://github.com/MiniMax-AI/MFlashKV)） |
-| OpenAI `gpt-5` / `gpt-5-mini` / `gpt-5-nano` / `gpt-5-pro` | 2026-12-11 以降の新規 API 構築 | `gpt-5` は `gpt-6.2-sol`；`gpt-5-mini` は `gpt-6.1-terra`；`gpt-5-nano` は `gpt-6-luna`；`gpt-5-pro` は `reasoning.mode: pro` の `gpt-6.2-sol` | 停止日は 2026-12-11：OpenAI の[モデル一覧](https://developers.openai.com/api/docs/models/all)は Shut down 表示、一方[非推奨表](https://developers.openai.com/api/docs/deprecations)は Upcoming に `Deprecated` のままこれら代替モデルを示す |
-| `o3` / `o3-pro` / `o4-mini` | 停止日以降の推論呼び出し | `o3` は `gpt-6.2-sol`；`o3-pro` は `reasoning.mode: pro` の `gpt-6.2-sol`；`o4-mini` は `gpt-5.6-terra` | `o4-mini` は 2026-10-23 に終了、`o3`/`o3-pro` の停止日は 2026-12-11（[モデル一覧](https://developers.openai.com/api/docs/models/all)は Shut down、[非推奨表](https://developers.openai.com/api/docs/deprecations)は `Deprecated` 表示） |
+| OpenAI `gpt-5` / `gpt-5-mini` / `gpt-5-nano` / `gpt-5-pro` | 2026-12-11 以降の新規 API 構築 | `gpt-5` は `gpt-6.2-sol`；`gpt-5-mini` は `gpt-6.1-terra`；`gpt-5-nano` は `gpt-6-luna`；`gpt-5-pro` は `reasoning.mode: pro` の `gpt-6.2-sol` | これらの ID は 2026-12-11 に停止し、Past deprecations に載っており、Upcoming の Deprecated ではない。代替は gpt-6.2-sol、gpt-6.1-terra、gpt-6-luna、および reasoning.mode pro の gpt-6.2-sol のままである（[非推奨表](https://developers.openai.com/api/docs/deprecations)） |
+| `o3` / `o3-pro` / `o4-mini` | 停止日以降の推論呼び出し | `o3` は `gpt-6.2-sol`；`o3-pro` は `reasoning.mode: pro` の `gpt-6.2-sol`；`o4-mini` は `gpt-5.6-terra` | `o4-mini` は 2026-10-23 に停止し、記載の代替は gpt-5.6-terra である。`o3` と `o3-pro` は 2026-12-11 に停止し、Past deprecations にあり、Deprecated とはもう記載されていない（[非推奨表](https://developers.openai.com/api/docs/deprecations)） |
 | `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | 新しい Claude 統合 | **Claude Sonnet 5.5**（`claude-sonnet-5-5`） | このモデルは 2026-11-30 に Anthropic 運用基盤で退役し、そこではリクエストが失敗する。Amazon Bedrock（`bedrock-runtime`）では非推奨モデルとして残る（[非推奨](https://platform.claude.com/docs/en/about-claude/model-deprecations)） |
 | Claude Cowork Dispatch | リモートまたは定期実行の Cowork タスク | **Claude Cowork**（Web・デスクトップ・モバイルからのクラウド実行） | 2026-12-11 に全ユーザー向けに終了；ローカル定期タスクは実行されず Dispatch のチャット・メモリは自動移行されないが、デスクトップ保存設定は最低 30 日間維持（[変更履歴](https://claude.com/changelog/dispatch-is-now-retired)） |
 | `gemini-4-argon` | 新しい Gemini API 構築 | **Gemini 4 Carbon**（`gemini-4-carbon`）または **Gemini 4 Neon** | Argon は非推奨。2026-12-15 から AI Studio で選択できなくなり、API リクエストは Carbon の料金で Carbon にルーティングされる（[非推奨](https://aistudio.google.com/docs/deprecations)） |
-| GitHub Copilot の Gemini 3.8 Flash | 2026-12-14 以降の Copilot Chat・編集・エージェントモード | **Gemini 4 Hydrogen** | GitHub は 2026-12-14 に全 Copilot 面で Gemini 3.8 Flash を廃止し、Hydrogen を推奨している（[変更履歴](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)） |
-| Sora API | 新しい動画生成機能 | **Kling 3.0**、Gemini API 上の **Gemini Omni 1.2 Flash**、または Gemini Enterprise Agent Platform 上に限る **Veo 3.1** などのサポート中の動画 API | Sora の Web・アプリ体験は 2026-04-26 に終了し、Sora API は 2026-09-24 に停止した（[OpenAI の案内](https://help.openai.com/en/articles/20001152-what-you-need-to-know-about-the-sora-app-discontinuation)） |
+| GitHub Copilot の Gemini 3.8 Flash | 2026-12-14 以降の Copilot Chat・編集・エージェントモード | **Gemini 4 Hydrogen** | GitHub は 2026-12-14 に大半の Copilot 体験で Gemini 3.8 Flash を非推奨にし、Hydrogen を勧めている（[変更履歴](https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/)） |
+| Sora API | 新しい動画生成機能 | **Kling 4.5 Preview**（購読者向けプレビュー；完全版 4.5 は未公開）、Gemini API 上の **Gemini Omni 1.2 Flash**、または Gemini Enterprise Agent Platform 上に限る **Veo 3.1** などのサポート中の動画 API | Sora の Web・アプリ体験は 2026-04-26 に終了し、Sora API は 2026-09-24 に停止した（[OpenAI の案内](https://help.openai.com/en/articles/20001152-what-you-need-to-know-about-the-sora-app-discontinuation)） |
 | 「Llama 5」チェックポイント | 本番計画 | **Llama 4** または **Muse Spark** | Meta の `meta-llama` 組織に Llama 5 の重みは存在しない。最新の Llama アップロードは Llama 4 で、Meta の 2026 年ラインは Muse Spark（[Llama 4 モデルカード](https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct)） |
 | 存在を前提にした `gemini-3.5-pro` エンドポイント | 新しい Google 構築 | **Gemini 3.1 Pro** または **Gemini 4 Carbon** | 公開 Gemini モデル目録に `gemini-3.5-pro` エンドポイントはない。発表済みモデルは Google が出荷するまでエンドポイントではないため、接続前にモデル ID を確認する（[モデル目録](https://ai.google.dev/gemini-api/docs/models)） |
-| 新規のテキスト to SQL サービスに Vanna | 本番分析 | **Wren AI** または **asksql** | Vanna は 2026-03-29 にアーカイブされた。2026-12-14 時点の未解決 issue は 288 件。コミュニティの後継は asksql（[asksql](https://pypi.org/project/asksql/)） |
+| 新規のテキスト to SQL サービスに Vanna | 本番分析 | **Wren AI** または **asksql** | Vanna は 2026-03-29 にアーカイブされた。2026-12-18 時点の未解決 issue は 226 件。コミュニティの後継は asksql（[asksql](https://pypi.org/project/asksql/)） |
 | n8n コミュニティ版 | 有料のホスト型自動化サービス | **Temporal** | n8n の Sustainable Use License は、使用と改変を自身の内部業務、または非商用・個人利用に限り、ソフトウェアの配布や他者への提供は無償かつ非商用目的の場合だけ許す（[LICENSE](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)） |
 | Dify ソースをマルチテナント SaaS に利用 | ホワイトラベルのエージェント基盤 | Dify の商用ライセンスまたは緩いライセンスのランタイム | Dify の改変 Apache 2.0 ライセンスは書面の許可なくマルチテナント環境を運用することを禁じ、コンソールのロゴ削除も禁じる（[LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)） |
 | Terraform（BUSL） | 競合するマネージド IaC 製品の構築 | **OpenTofu**（MPL-2.0） | IBM の Business Source License は Terraform 1.6.0 以降について、IBM の有償版と競合する形で第三者へホスト型または組み込みで提供することを除く（[LICENSE](https://github.com/hashicorp/terraform/blob/main/LICENSE)） |

@@ -2332,10 +2332,10 @@
 | 运行时 | 用途 | 模型接入 | 扩缩容 | 部署 | 许可证 / 条款 |
 | --- | --- | --- | --- | --- | --- |
 | [Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore/) | 托管 Agent 运行时与工具 | Bedrock + 外部模型 | ✅ 会话隔离、自动扩缩 | AWS 托管 | 商业 |
-| [Vertex AI Agent Engine](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/overview) | 部署与运营 Agent | Gemini + Model Garden | ✅ 托管 | Google Cloud | 商业 |
-| [Azure AI Foundry Agent Service](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview) | 带企业管控的托管 Agent | Azure OpenAI + 目录 | ✅ 托管 | Azure | 商业 |
+| [Gemini platform Agent Runtime](https://docs.cloud.google.com/gemini/platform/scale) | 部署与运营 Agent | Gemini | ✅ 托管 | Google Cloud | 商业 |
+| [Microsoft Foundry Agent Service](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) | 带企业管控的托管 Agent | Azure OpenAI + 目录 | ✅ 托管 | Azure | 商业 |
 | [Cloudflare Agents](https://github.com/cloudflare/agents) | Workers 上的有状态 Agent | Workers AI + 外部 API | ✅ Durable Objects | Cloudflare 边缘 | MIT SDK；服务条款 |
-| [LangGraph Platform](https://docs.langchain.com/langgraph-platform) | 部署 LangGraph 图 | 任意供应商 | ✅ 队列 / 自动扩缩 | 托管或自托管 | 商业 |
+| [LangSmith Agent Server](https://docs.langchain.com/langsmith/deploy-overview) | 部署 LangGraph 及其他 Agent 框架 | 任意供应商 | ✅ 水平扩展 | 托管云、混合或自托管 | 商业（云端为 Plus 或 Enterprise） |
 | [Vercel Eve](https://github.com/vercel/eve) | 将 Agent 目录编译为服务 | 任意模型 | ✅ 无服务器 | Vercel | Apache-2.0 |
 | [E2B](https://github.com/e2b-dev/E2B) | 沙箱化执行主机 | 模型无关 | ✅ 按沙箱 | 托管或自托管 | Apache-2.0 |
 | [Modal](https://modal.com/) | Agent 无服务器算力 | 模型无关 | ✅ 突发 GPU / CPU | 托管云 | 商业 |
@@ -2388,7 +2388,7 @@
 | [Cline](https://github.com/cline/cline) | IDE（VS Code） | 任意供应商 | ✅ | ✅ | ❌ | 免费 / 用量 | ✅ |
 | [Aider](https://github.com/Aider-AI/aider) | CLI | 任意供应商 | ✅ | ⚠️ | ❌ | 免费 / 用量 | ✅ |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | 云 / 自托管 | 任意供应商 | ✅ | ✅ | ✅ | 免费 / 云席位 | ✅ |
-| [Devin](https://devin.ai/) | 云 | 专有 | ❌ | ✅ | ✅ 并行会话 | 席位 + ACU 用量 | ❌ |
+| [Devin](https://devin.ai/) | 云 | OpenAI、Claude、Gemini、SpaceXAI 及其他前沿模型 | ❌ | ✅ | ✅ 并行会话 | Free $0；Pro $20/month；Max $200/month；Teams $80/month 固定价，最多 100 名成员，另加按需额度（无按席位价格） | ❌ |
 | [GitHub Copilot](https://github.com/features/copilot) | IDE / CLI / 云 | 多模型 | ❌ | ✅ | ✅ 编程 Agent | 按席位套餐 | ❌ |
 | [Kiro](https://kiro.dev/) | IDE | 多模型 | ❌ | ✅ | ⚠️ | 按席位套餐 | ❌ |
 | [Amp](https://ampcode.com/) | CLI / IDE | 多模型 | ❌ | ✅ | ⚠️ | 按用量 | ❌ |
@@ -2450,7 +2450,7 @@
 | [Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) | Google | 1M | 64K sync / 1M long decode | $4.00 | $20.00 | 文本、图像、音频、视频 | ❌ | 缓存输入 $0.20；不在免费档；2027-01-12 起缓存写入按 1.25× 计费 |
 | [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $3.00 | $15.00 | 文本、图像、音频、视频 | ❌ | 缓存输入 $0.15；最长解码 1M |
 | [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $1.50 | $7.50 | 文本、图像、音频、视频 | ❌ | 全上下文统一费率 |
-| [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1.05M | 64K | $0.75 | $3.75 | 文本、图像、音频、视频 | ❌ | 优惠价至 2026-12-31 |
+| [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K | $0.75 | $3.75 | 文本、图像、音频、视频 | ❌ | 优惠价至 2026-12-31 |
 | [DeepSeek V4-Pro](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $1.32 / $0.66 | $3.96 / $1.98 | 文本 | ✅ | 高峰 / 低谷；缓存未命中 |
 | [DeepSeek V4.1-Flash](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $0.30 / $0.15 | $1.20 / $0.60 | 文本、图像 | ✅ | 高峰 / 低谷；`deepseek-flash`（1214） |
 | [GLM-5.4](https://docs.z.ai/guides/overview/pricing) | Z.ai | 1M | 128K | $1.40 | $4.40 | 文本、图像、视频、文件 | ❌ | 缓存输入 $0.26 |
@@ -2511,7 +2511,7 @@ tok/s 基准取决于硬件、量化、批大小与上下文长度；请对确�
 | --- | --- | --- | --- | --- | --- |
 | [Together AI](https://www.together.ai/) | 开放模型推理 | 按 token / GPU 小时 | ✅ | ✅ | 商业 |
 | [Fireworks AI](https://fireworks.ai/) | 高速开放模型服务 | 按 token / GPU 小时 | ✅ | ✅ | 商业 |
-| [Groq](https://groq.com/) | LPU 低延迟推理 | 按 token | ✅ | ❌ | 商业 |
+| [Groq](https://groq.com/) | LPU 低延迟推理 | 按 token | ✅ | ✅ 裸金属，包括 NVIDIA Groq 3 LPX 与 Vera Rubin，以及 LPU 推理 | 商业 |
 | [Cerebras](https://www.cerebras.ai/) | 晶圆级推理 | 按 token | ✅ | ❌ | 商业 |
 | [Replicate](https://replicate.com/) | 模型托管与微调 | 按秒 | ⚠️ | ✅ | 商业 |
 | [Baseten](https://www.baseten.co/) | 生产级模型服务 | 按分钟 / token | ✅ | ✅ | 商业 |
@@ -2578,7 +2578,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [Nano Banana Pro](https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-image) | 托管 | 图像生成 / 编辑 | — | 供应商条款 | ✅ 当前 |
 | [gpt-image-2.6-sunburst / gpt-image-2.6-flare](https://developers.openai.com/api/docs/guides/image-generation) | 托管 | 生成与编辑 | — | 供应商条款 | ✅ 当前；`gpt-image-2` 已弃用 |
 | [Seedream 5.5](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5) | 托管 | 版式与设计 | — | 供应商条款 | ✅ 当前（5.0 Pro 为上一版） |
-| [FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1) | API / 开放权重 | 生成与参考编辑 | $0.015–$0.030 / MP | Pro / Dev / Klein 不同 | ✅ 当前 |
+| [FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1) | API | 生成与参考编辑 | $0.015–$0.030 / MP | Pro / Dev / Klein 不同 | ✅ 当前 |
 | [Midjourney V8.1](https://updates.midjourney.com/alpha-changelog-9-2-26/) | Web | 生成与编辑 | 订阅制 | 供应商条款 | ⚠️ V8.2 Edit 为 alpha |
 | [Ideogram 4.6](https://ideogram.ai/models/4.6-dev/) | 托管 / 量化权重 | 排版与布局 | — | 4.6 Non-Commercial（<$1M）；代码 Apache-2.0 | ✅ 当前（4.6 Dev） |
 | [Stable Diffusion 3.5](https://huggingface.co/stabilityai/stable-diffusion-3.5-large) | 开放权重 | 自托管生成 | 硬件成本 | Stability AI Community | ⚠️ 较旧 |
@@ -2597,7 +2597,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [Veo 3.1](https://ai.google.dev/gemini-api/docs/veo) | 带音频视频 | 托管 | ✅ | 4 / 6 / 8s | Gemini API 预览已于 2026-10-22 关闭；GA 仍在 Gemini Enterprise Agent Platform；Gemini API 替代为 gemini-omni-1.2-flash |
 | [Runway Gen-4.5](https://docs.dev.runwayml.com/guides/models/) | 文 / 图生视频 | 托管 | ⚠️ | — | ✅ `gen4.5` |
 | [Runway Aleph 2.0](https://docs.dev.runwayml.com/guides/models/) | 视频编辑 | 托管 | ⚠️ | — | ✅ `aleph2` |
-| [Kling VIDEO 3.0](https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be/) | 带音频生成 | 托管 | ✅ | — | ✅ 具体模式限额另查 |
+| [Kling 4.5 Preview](https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access) | 带音频生成 | 托管 | ✅ | 45s | ⚠️ 订阅者预览；面向部分企业的 API；完整版 4.5 尚未发布 |
 | [Seedance 2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) | 参考引导视频 | 托管 | ✅ | 30s 单次 | ✅ 延长为独立功能 |
 | [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) | 视频 + 立体声 | 开放权重 | ✅ | 15s / 2K | ⚠️ 自定义许可证 |
 | [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | 多镜头视频/音频 | 开放权重 | ✅ | — | ⚠️ 自定义商用条款 |
@@ -2725,7 +2725,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 
 | 工具 | 方法 | 数据仓库 | 自托管 | 部署 | 许可证 |
 | --- | --- | --- | --- | --- | --- |
-| [Wren AI](https://github.com/Canner/WrenAI) | 语义层 + SQL 生成 | Postgres、BigQuery、Snowflake 等 | ✅ | 云 / 自托管 | AGPL-3.0 |
+| [Wren AI](https://github.com/Canner/WrenAI) | 语义层 + SQL 生成 | Postgres、BigQuery、Snowflake 等 | ✅ | 云 / 自托管 | Apache-2.0（core、sdk、skills、examples、root）；docs 为 CC BY 4.0；AGPL-3.0 文本预留给未来模块 |
 | [DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | Agentic 数据应用框架 | 多源经连接器 | ✅ | 自托管 | MIT |
 | [Dataherald](https://github.com/Dataherald/dataherald) | 企业级自然语言转 SQL | Postgres、Snowflake、BigQuery | ✅ | 自托管 / 云 | Apache-2.0 |
 | [SQLGlot](https://github.com/tobymao/sqlglot) | SQL 解析与转译 | 20+ 方言 | ✅ | 库 | MIT |
@@ -2777,7 +2777,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [Open WebUI](https://github.com/open-webui/open-webui) | 基于 Ollama 与 API 的自托管聊天 | Web | ✅ | ✅ | Open WebUI License（BSD-3 + 品牌条款） |
 | [LibreChat](https://github.com/danny-avila/LibreChat) | 多供应商聊天与 Agent | Web | ✅ | ✅ | MIT |
 | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | 工作区聊天 + 文档 + Agent | 桌面 / Web | ✅ | ✅ | MIT |
-| [LobeChat](https://github.com/lobehub/lobe-chat) | 带插件与 Agent 的聊天 UI | Web / 桌面 | ✅ | ✅ | Apache-2.0 |
+| [LobeChat](https://github.com/lobehub/lobe-chat) | 带插件与 Agent 的聊天 UI | Web / 桌面 | ✅ | ✅ | LobeHub Community License（Apache-2.0 加附加条款；商业分发衍生作品需要商业许可证） |
 | [Jan](https://github.com/janhq/jan) | 离线桌面助手 | 桌面 | ✅ | ⚠️ | Apache-2.0 |
 | [OpenClaw](https://github.com/openclaw/openclaw) | 带技能的个人 Agent 运行时 | CLI + IM | ✅ | ✅ | MIT |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | 含工具与记忆的 Agent 框架 | CLI + 消息 | ✅ | ⚠️ | MIT |
@@ -2951,7 +2951,6 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [MediaPipe](https://github.com/google-ai-edge/mediapipe) | 跨平台 ML 任务 | ✅ | Android / iOS / Web | Apache-2.0 | 支持任务因平台而异 |
 | [Core ML](https://developer.apple.com/documentation/coreml) | Apple 平台模型推理 | ✅ | Apple 平台 | 专有 SDK | 需逐设备转换与测试 |
 | [Google AI Edge](https://developers.google.com/edge) | 端侧部署工具 | ✅ | Android / iOS / Web | Apache-2.0 | 需选择受支持运行时 |
-| [Ollama 移动端](https://ollama.com/) | 移动应用连接 Ollama 服务器 | ❌ 服务端 | iOS / Android | MIT | 推理由服务器执行 |
 | [Qualcomm AI Hub](https://aihub.qualcomm.com/) | 面向骁龙的模型优化 | ✅ | 骁龙设备 | 商业条款 | 需核对芯片兼容性 |
 | [ExecuTorch](https://github.com/pytorch/executorch) | PyTorch 端侧运行时 | ✅ | Android / iOS | BSD-3-Clause | 算子与模型覆盖因版本而异 |
 
@@ -2983,7 +2982,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想自行托管开源编程智能体**
 → 软件智能体平台用 **OpenHands**，终端智能体用 **OpenCode** 或 **goose**，编辑器里用 **Cline**，以 Git 为中心的结对编程用 **Aider**；逐个核对许可以及模型请求发往何处（核对于 2026-12）。
 - **OpenHands** — 适合：要一个可以自己运行的平台，包括团队工作流。注意：如果配置的模型是托管 API，自托管界面并不等于数据留在本地（[仓库](https://github.com/OpenHands/OpenHands)）。
-- **OpenCode** — 适合：要一个带 MCP 和桌面应用的开源终端编程智能体。注意：这是 anomalyco/opencode，不是已归档的 opencode-ai/opencode（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.6.3)）。
+- **OpenCode** — 适合：要一个带 MCP 和桌面应用的开源终端编程智能体。注意：这是 anomalyco/opencode，不是已归档的 opencode-ai/opencode（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)）。
 - **goose** — 适合：要一个现由 Agentic AI Foundation 托管的 Apache-2.0 桌面和 CLI 智能体。注意：扩展和模型提供商仍可能把数据送出本机（[发布](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)）。
 - **Cline** — 适合：智能体应待在编辑器里，并在行动前征得同意。注意：已于 2026-12-16 被 Replit 收购（维持 Apache-2.0 开源，但托管账号停招且积分/ClinePass 至 2027-01-15 截止），且批准提示仅在人工认真审查差异时有效（[仓库](https://github.com/cline/cline)）。
 - **Aider** — 适合：要在终端里结对编程，并通过 Git 提交。注意：软件是 Apache-2.0，你接入的模型未必是（[仓库](https://github.com/Aider-AI/aider)）。
@@ -3152,7 +3151,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 → 已经购买该厂商服务时，默认用 **Codex CLI** 或 **Claude Code**；智能体本身必须开源时，用 **OpenCode**、**Aider** 或 **goose**（核对于 2026-12）。
 - **Codex CLI** — 适合：要用 OpenAI 的终端智能体，并能接受 Apache-2.0 客户端配合 OpenAI 托管模型。注意：rust-v0.175.0 移除了 `codex cloud` 和 `codex apply`（改用 `codex exec --cloud`）；最新稳定版为 [rust-v0.177.4](https://github.com/openai/codex/releases/tag/rust-v0.177.4)。
 - **Claude Code** — 适合：终端会话要用当前 Claude 阵容，包括 Fable、Opus 和 Sonnet 5.5。注意：能调用哪个模型取决于订阅或 API 密钥，而不是是否装了 CLI（[文档](https://code.claude.com/docs/en/overview)）。
-- **OpenCode** — 适合：要一个可以指向多个提供商的开源终端智能体。注意：v2.6.x 已弃用 Electron 切换至 Rune 原生桌面/网页端（并延续 v2.5.x 对 Git/URL 插件更严格的 `plugin.use` 通配符规则），迁移前请核对旧插件配置（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.6.3)）。
+- **OpenCode** — 适合：要一个可以指向多个提供商的开源终端智能体。注意：v2.6.x 已弃用 Electron 切换至 Rune 原生桌面/网页端（并延续 v2.5.x 对 Git/URL 插件更严格的 `plugin.use` 通配符规则），迁移前请核对旧插件配置（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)）。
 - **Aider** — 适合：会话应是了解 Git 的结对程序员，而不是长时间自主任务。注意：它会修改你指定的工作区（[仓库](https://github.com/Aider-AI/aider)）。
 - **goose** — 适合：要本地 CLI 加桌面外壳，并用扩展配方。注意：配方可能授予仓库以外的工具（[仓库](https://github.com/aaif-goose/goose)）。
 
@@ -3221,7 +3220,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想在自己的电脑上进行语音聊天**
 → 把本地语音模型和托管的实时 API 分开，并用你的麦克风测试打断（核对于 2026-12）。
 - **Qwen3-ASR** — 适合：语音识别应使用 Apache-2.0 权重运行。注意：要进行对话，你仍需要语言模型和语音合成模型（[权重](https://huggingface.co/Qwen/Qwen3-ASR-1.7B)）。
-- **Qwen3-TTS** — 适合：语音输出也应使用 Apache-2.0 权重。注意：声音设计和流式输出是不同的检查点与配置（[权重](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice)）。
+- **Qwen3-TTS** — 适合：语音输出也应使用 Apache-2.0 权重。注意：声音设计是单独的检查点 Qwen3-TTS-12Hz-1.7B-VoiceDesign。这个 CustomVoice 检查点本身同时支持流式与非流式生成（[权重](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice)）。
 - **Pipecat** — 适合：你会把这些模型接进本地流水线。注意：只要有一段是托管 API，本地流水线仍会对外请求（[仓库](https://github.com/pipecat-ai/pipecat)）。
 - **GPT-Realtime-2.1** — 适合：你接受托管的语音到语音模型，以减少集成工作。注意：音频会离开这台电脑（[模型](https://developers.openai.com/api/docs/models/gpt-realtime-2.1)）。
 
@@ -3475,7 +3474,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想要编程帮助且不向外调用模型**
 → 让 **Aider**、**OpenCode** 或 **goose** 连接本地服务；在你把这套环境称为私有之前，先关掉遥测（核对于 2026-12）。
 - **Aider** — 适合：你想要一个指向本地模型的终端 git 工作流。注意：默认的模型设置很容易仍指向托管 API（[仓库](https://github.com/Aider-AI/aider)）。
-- **OpenCode** — 适合：你想要当前的 OpenCode 项目，而不是更早那个已归档的仓库。注意：v2.6.3（2026-12-17）采用 Rune 原生 Rust 桌面/网页架构；请确认二进制来自 `anomalyco/opencode`（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.6.3)）。
+- **OpenCode** — 适合：你想要当前的 OpenCode 项目，而不是更早那个已归档的仓库。注意：v2.6.4（2026-12-18）采用 Rune 原生 Rust 桌面/网页架构；请确认二进制来自 `anomalyco/opencode`（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)）。
 - **goose** — 适合：你想要 Apache-2.0 的 AAIF 智能体，并指向本地端点。注意：v1.63.0 是 2026-12-10 的发布；扩展仍可能加上网络工具（[发布](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)）。
 - **Ollama** — 适合：编程智能体应调用本机上的模型。注意：如果智能体还有网页工具，localhost 并不等于私有（[仓库](https://github.com/ollama/ollama)）。
 
@@ -3772,7 +3771,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想评估智能体输出质量**
 → 用 **DeepEval** 或 **Agenta** 加一套评分标准，并把评判模型和确定性检查配在一起（核对于 2026-12）。
 - **DeepEval** — 适合：你想在仓库里做 pytest 风格的检查。注意：评判分数本身不是一次通过的测试（[仓库](https://github.com/confident-ai/deepeval)）。
-- **Agenta** — 适合：提示、评测运行和追踪应共用一个开源界面。注意：托管按钮和你运行的仓库是不同的部署（[仓库](https://github.com/agenta-ai/agenta)）。
+- **Agenta** — 适合：要一个开源工作区，让团队构建 Agent、共享它们，并保留每次运行的追踪与成本记录。注意：托管按钮和你运行的仓库是不同的部署（[仓库](https://github.com/agenta-ai/agenta)）。
 - **LangSmith** — 适合：团队已经在那里调试 LangGraph。注意：实验是否公平只取决于你冻结的数据集（[产品](https://www.langchain.com/langsmith)）。
 - **Braintrust** — 适合：你想把实验和提示演练场当作记录系统。注意：控制面是商业服务（[网站](https://www.braintrust.dev/)）。
 
@@ -3793,14 +3792,14 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想比较模型或提示词**
 → 冻结数据集、工具和预算。使用 **Braintrust**、**Agenta** 或 **LangSmith**，并记下确切的模型快照（核对于 2026-12）。
 - **Braintrust** — 适合：比较应是一次带已保存数据集的实验。注意：中途更换评分器会让这张表失效（[网站](https://www.braintrust.dev/)）。
-- **Agenta** — 适合：你想在一个开源应用里同时有演练场和评测运行。注意：只在演练场集合上赢的提示不是发布（[仓库](https://github.com/agenta-ai/agenta)）。
+- **Agenta** — 适合：团队应在同一个开源工作区里构建并共享 Agent，并保留运行追踪。注意：工作区演示并不是一份冻结的对比数据集（[仓库](https://github.com/agenta-ai/agenta)）。
 - **LangSmith** — 适合：提示已经和 LangGraph 追踪放在一起。注意：保持工具不变，否则你是在比较整套栈（[产品](https://www.langchain.com/langsmith)）。
 - **DeepEval** — 适合：比较发生在拉取请求里，而不是幻灯片上。注意：重复随机运行；一个随机种子只是一个故事（[仓库](https://github.com/confident-ai/deepeval)）。
 
 **我想在自己的任务上测试模型**
 → 建立一套留出的真实案例。公开排行榜的名次不是你的通过率（核对于 2026-12）。
 - **DeepEval** — 适合：基准应和单元测试一起跑。注意：不要在留出集上调提示（[仓库](https://github.com/confident-ai/deepeval)）。
-- **Agenta** — 适合：非作者也需要看到案例和分数。注意：一个很小的演练场集合会美化每一个模型（[仓库](https://github.com/agenta-ai/agenta)）。
+- **Agenta** — 适合：非作者也需要看到这个 Agent 和带追踪的运行记录。注意：一小份工作区演示不能代替留出集（[仓库](https://github.com/agenta-ai/agenta)）。
 - **LangSmith** — 适合：案例是你有权复用的生产追踪。注意：在人加上期望结果之前，一条追踪不是标签（[产品](https://www.langchain.com/langsmith)）。
 - **Braintrust** — 适合：数据集和分数应是你保存的记录。注意：厂商排行榜是另一个数据集（[网站](https://www.braintrust.dev/)）。
 
@@ -3944,16 +3943,16 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | 单一排行榜分数 | 选择编程 Agent | 多个基准加**自有仓库评测** | 测试框架、任务分布和测试质量各不相同；[OpenRouter 2026 年度报告](https://openrouter.ai/state-of-ai/2026)（截至 2026-11-30）亦显示基准排名与真实 token 占比明显分化 |
 | 未打补丁的带浏览器 Agent 框架（如 pydantic-ai-harness <= 0.79.0） | 打开不受信任或受攻击者影响的网页 | **pydantic-ai-harness `0.80.0+`** 配合网络层出站隔离 | 高危 [CVE-2026-148141](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) 允许 `PlaywrightBrowser`/`CDPBrowser` 借重定向、Worker 或 Speculation Rules 绕过出站策略访问回环/内网地址，网络层隔离仍不可省 |
 | SSD KV 缓存宣传降本幅度（如 MFlashKV「便宜 99.4%」） | 估算端到端推理总成本或通用本地部署 | **在目标硬件与推理栈上实测端到端成本** | 99.4% 仅比较每 GB NVMe SSD 与 HBM 存储介质单价；模型权重、实时计算与热缓存仍需 HBM，且强耦合企业级网卡与固态硬盘（[MFlashKV](https://github.com/MiniMax-AI/MFlashKV)） |
-| OpenAI `gpt-5` / `gpt-5-mini` / `gpt-5-nano` / `gpt-5-pro` | 2026-12-11 之后的新 API 构建 | `gpt-5` 用 `gpt-6.2-sol`；`gpt-5-mini` 用 `gpt-6.1-terra`；`gpt-5-nano` 用 `gpt-6-luna`；`gpt-5-pro` 用带 `reasoning.mode: pro` 的 `gpt-6.2-sol` | 关闭日期为 2026-12-11：OpenAI [模型索引](https://developers.openai.com/api/docs/models/all)已标为 Shut down，而[弃用表](https://developers.openai.com/api/docs/deprecations)仍在 Upcoming 中列为 `Deprecated` 并给出上述替代型号 |
-| `o3` / `o3-pro` / `o4-mini` | 在其关闭日期之后继续发起推理调用 | `o3` 用 `gpt-6.2-sol`；`o3-pro` 用带 `reasoning.mode: pro` 的 `gpt-6.2-sol`；`o4-mini` 用 `gpt-5.6-terra` | `o4-mini` 已于 2026-10-23 结束，`o3`/`o3-pro` 关闭日期为 2026-12-11（[模型索引](https://developers.openai.com/api/docs/models/all)已标为 Shut down，[弃用表](https://developers.openai.com/api/docs/deprecations)仍列 `Deprecated`） |
+| OpenAI `gpt-5` / `gpt-5-mini` / `gpt-5-nano` / `gpt-5-pro` | 2026-12-11 之后的新 API 构建 | `gpt-5` 用 `gpt-6.2-sol`；`gpt-5-mini` 用 `gpt-6.1-terra`；`gpt-5-nano` 用 `gpt-6-luna`；`gpt-5-pro` 用带 `reasoning.mode: pro` 的 `gpt-6.2-sol` | 这些 ID 已于 2026-12-11 关闭，并列入 Past deprecations，不再作为 Upcoming 中的 Deprecated。替代型号仍是 gpt-6.2-sol、gpt-6.1-terra、gpt-6-luna，以及带 reasoning.mode pro 的 gpt-6.2-sol（[弃用表](https://developers.openai.com/api/docs/deprecations)） |
+| `o3` / `o3-pro` / `o4-mini` | 在其关闭日期之后继续发起推理调用 | `o3` 用 `gpt-6.2-sol`；`o3-pro` 用带 `reasoning.mode: pro` 的 `gpt-6.2-sol`；`o4-mini` 用 `gpt-5.6-terra` | `o4-mini` 已于 2026-10-23 关闭，列出的替代型号是 gpt-5.6-terra。`o3` 与 `o3-pro` 已于 2026-12-11 关闭，并列入 Past deprecations，不再标为 Deprecated（[弃用表](https://developers.openai.com/api/docs/deprecations)） |
 | `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | 新的 Claude 集成 | **Claude Sonnet 5.5**（`claude-sonnet-5-5`） | 该模型已于 2026-11-30 在 Anthropic 运营平台上退役，那些平台上的请求会失败。它在 Amazon Bedrock（`bedrock-runtime`）上仍作为已弃用模型提供（[弃用说明](https://platform.claude.com/docs/en/about-claude/model-deprecations)） |
 | Claude Cowork Dispatch | 远程或定时 Cowork 任务 | **Claude Cowork**（Web、桌面或移动端云端执行） | 已于 2026-12-11 对所有用户退役；本地定时任务不再运行且 Dispatch 对话与记忆不会自动迁移，桌面端保存选项至少保留 30 天（[更新日志](https://claude.com/changelog/dispatch-is-now-retired)） |
 | `gemini-4-argon` | 新的 Gemini API 构建 | **Gemini 4 Carbon**（`gemini-4-carbon`）或 **Gemini 4 Neon** | Argon 已弃用；从 2026-12-15 起 AI Studio 不再提供，API 请求将按 Carbon 费率路由到 Carbon（[弃用说明](https://aistudio.google.com/docs/deprecations)） |
-| GitHub Copilot 中的 Gemini 3.8 Flash | 2026-12-14 之后的 Copilot Chat、编辑或 Agent 模式 | **Gemini 4 Hydrogen** | GitHub 于 2026-12-14 在所有 Copilot 界面停用 Gemini 3.8 Flash，并建议改用 Hydrogen（[更新日志](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)） |
-| Sora API | 新的视频生成功能 | 受支持的视频 API，如 **Kling 3.0**、Gemini API 上的 **Gemini Omni 1.2 Flash**，或仅在 Gemini Enterprise Agent Platform 上的 **Veo 3.1** | Sora 网页与应用体验于 2026-04-26 结束，Sora API 于 2026-09-24 关闭（[OpenAI 说明](https://help.openai.com/en/articles/20001152-what-you-need-to-know-about-the-sora-app-discontinuation)） |
+| GitHub Copilot 中的 Gemini 3.8 Flash | 2026-12-14 之后的 Copilot Chat、编辑或 Agent 模式 | **Gemini 4 Hydrogen** | GitHub 已于 2026-12-14 在大多数 Copilot 体验中弃用 Gemini 3.8 Flash，并建议改用 Hydrogen（[更新日志](https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/)） |
+| Sora API | 新的视频生成功能 | 受支持的视频 API，如 **Kling 4.5 Preview**（订阅者预览；完整版 4.5 尚未发布）、Gemini API 上的 **Gemini Omni 1.2 Flash**，或仅在 Gemini Enterprise Agent Platform 上的 **Veo 3.1** | Sora 网页与应用体验于 2026-04-26 结束，Sora API 于 2026-09-24 关闭（[OpenAI 说明](https://help.openai.com/en/articles/20001152-what-you-need-to-know-about-the-sora-app-discontinuation)） |
 | 「Llama 5」检查点 | 生产规划 | **Llama 4** 或 **Muse Spark** | Meta 的 `meta-llama` 组织中没有 Llama 5 权重；最新 Llama 上传是 Llama 4，Meta 2026 年产品线是 Muse Spark（[Llama 4 模型卡](https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct)） |
 | 假定存在的 `gemini-3.5-pro` 端点 | 新的 Google 构建 | **Gemini 3.1 Pro** 或 **Gemini 4 Carbon** | 公开 Gemini 模型目录中没有 `gemini-3.5-pro` 端点；已宣布的模型在 Google 正式发布前并不等于可用端点，接入前先核实型号 ID（[模型目录](https://ai.google.dev/gemini-api/docs/models)） |
-| 为新文本转 SQL 服务使用 Vanna | 生产分析 | **Wren AI** 或 **asksql** | Vanna 于 2026-03-29 归档。2026-12-14 的未解决 issue 为 288，社区续作为 asksql（[asksql](https://pypi.org/project/asksql/)） |
+| 为新文本转 SQL 服务使用 Vanna | 生产分析 | **Wren AI** 或 **asksql** | Vanna 于 2026-03-29 归档。2026-12-18 的未解决 issue 为 226，社区续作为 asksql（[asksql](https://pypi.org/project/asksql/)） |
 | n8n 社区版 | 付费托管的自动化服务 | **Temporal** | n8n 的 Sustainable Use License 把使用和修改限制为你自己的内部商业用途，或非商业及个人用途，并且只有在免费且用于非商业目的时，才允许分发该软件或提供给他人（[LICENSE](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)） |
 | 将 Dify 源码用于多租户 SaaS | 白标 Agent 平台 | Dify 商业许可证或宽松许可的运行时 | Dify 修改版 Apache 2.0 许可证禁止未经书面授权运营多租户环境，也禁止移除控制台 Logo（[LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)） |
 | Terraform（BUSL） | 构建竞争的托管 IaC 产品 | **OpenTofu**（MPL-2.0） | IBM 的 Business Source License 适用于 Terraform 1.6.0 及以后版本，禁止以托管或嵌入方式向第三方提供，用以与 IBM 的付费版本竞争（[LICENSE](https://github.com/hashicorp/terraform/blob/main/LICENSE)） |

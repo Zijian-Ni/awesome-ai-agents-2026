@@ -2334,10 +2334,10 @@ Cold-start figures are omitted: results depend on image, region, resources and w
 | Runtime | Purpose | Model access | Scaling | Deployment | License / terms |
 | --- | --- | --- | --- | --- | --- |
 | [Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore/) | Managed agent runtime and tooling | Bedrock + external models | ✅ session isolation, autoscale | AWS managed | Commercial |
-| [Vertex AI Agent Engine](https://cloud.google.com/vertex-ai/generative-ai/docs/agent-engine/overview) | Deploy and operate agents | Gemini + Model Garden | ✅ managed | Google Cloud | Commercial |
-| [Azure AI Foundry Agent Service](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview) | Hosted agents with enterprise controls | Azure OpenAI + catalog | ✅ managed | Azure | Commercial |
+| [Gemini platform Agent Runtime](https://docs.cloud.google.com/gemini/platform/scale) | Deploy and operate agents | Gemini | ✅ managed | Google Cloud | Commercial |
+| [Microsoft Foundry Agent Service](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) | Hosted agents with enterprise controls | Azure OpenAI + catalog | ✅ managed | Azure | Commercial |
 | [Cloudflare Agents](https://github.com/cloudflare/agents) | Stateful agents on Workers | Workers AI + external APIs | ✅ Durable Objects | Cloudflare edge | MIT SDK; service terms |
-| [LangGraph Platform](https://docs.langchain.com/langgraph-platform) | Deploy LangGraph graphs | Any provider | ✅ queue / autoscale | Managed or self-host | Commercial |
+| [LangSmith Agent Server](https://docs.langchain.com/langsmith/deploy-overview) | Deploy LangGraph and other agent frameworks | Any provider | ✅ horizontal scaling | Managed cloud, hybrid, or self-host | Commercial (Plus or Enterprise for cloud) |
 | [Vercel Eve](https://github.com/vercel/eve) | Compiles agent directories into services | Any model | ✅ serverless | Vercel | Apache-2.0 |
 | [E2B](https://github.com/e2b-dev/E2B) | Sandboxed execution hosts | Model-agnostic | ✅ per-sandbox | Managed or self-host | Apache-2.0 |
 | [Modal](https://modal.com/) | Serverless compute for agents | Model-agnostic | ✅ burst GPU / CPU | Managed cloud | Commercial |
@@ -2390,7 +2390,7 @@ Benchmark results require a named model, harness, dataset version and evaluation
 | [Cline](https://github.com/cline/cline) | IDE (VS Code) | Any provider | ✅ | ✅ | ❌ | Free / usage | ✅ |
 | [Aider](https://github.com/Aider-AI/aider) | CLI | Any provider | ✅ | ⚠️ | ❌ | Free / usage | ✅ |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | Cloud / self-host | Any provider | ✅ | ✅ | ✅ | Free / Cloud seats | ✅ |
-| [Devin](https://devin.ai/) | Cloud | Proprietary | ❌ | ✅ | ✅ parallel sessions | Seat + ACU usage | ❌ |
+| [Devin](https://devin.ai/) | Cloud | OpenAI, Claude, Gemini, SpaceXAI, and other frontier models | ❌ | ✅ | ✅ parallel sessions | Free $0; Pro $20/month; Max $200/month; Teams $80/month flat for up to 100 members plus on-demand credits (no per-seat price) | ❌ |
 | [GitHub Copilot](https://github.com/features/copilot) | IDE / CLI / cloud | Multi-model | ❌ | ✅ | ✅ coding agent | Per-seat plans | ❌ |
 | [Kiro](https://kiro.dev/) | IDE | Multi-model | ❌ | ✅ | ⚠️ | Per-seat plans | ❌ |
 | [Amp](https://ampcode.com/) | CLI / IDE | Multi-model | ❌ | ✅ | ⚠️ | Usage-based | ❌ |
@@ -2452,7 +2452,7 @@ Benchmark results require a named model, harness, dataset version and evaluation
 | [Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) | Google | 1M | 64K sync / 1M long decode | $4.00 | $20.00 | Text, image, audio, video | ❌ | Cached input $0.20; not on free tier; 1.25× cache writes start 2027-01-12 |
 | [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $3.00 | $15.00 | Text, image, audio, video | ❌ | Cached input $0.15; long decode up to 1M |
 | [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $1.50 | $7.50 | Text, image, audio, video | ❌ | Flat rate across the context window |
-| [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1.05M | 64K | $0.75 | $3.75 | Text, image, audio, video | ❌ | Intro price through 2026-12-31 |
+| [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K | $0.75 | $3.75 | Text, image, audio, video | ❌ | Intro price through 2026-12-31 |
 | [DeepSeek V4-Pro](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $1.32 / $0.66 | $3.96 / $1.98 | Text | ✅ | Peak / off-peak; cache miss |
 | [DeepSeek V4.1-Flash](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $0.30 / $0.15 | $1.20 / $0.60 | Text, image | ✅ | Peak / off-peak; `deepseek-flash` (1214) |
 | [GLM-5.4](https://docs.z.ai/guides/overview/pricing) | Z.ai | 1M | 128K | $1.40 | $4.40 | Text, image, video, file | ❌ | Cached input $0.26 |
@@ -2513,7 +2513,7 @@ Benchmark tok/s numbers depend on hardware, quantization, batch size and context
 | --- | --- | --- | --- | --- | --- |
 | [Together AI](https://www.together.ai/) | Open-model inference | Per token / GPU-hour | ✅ | ✅ | Commercial |
 | [Fireworks AI](https://fireworks.ai/) | Fast open-model serving | Per token / GPU-hour | ✅ | ✅ | Commercial |
-| [Groq](https://groq.com/) | LPU low-latency inference | Per token | ✅ | ❌ | Commercial |
+| [Groq](https://groq.com/) | LPU low-latency inference | Per token | ✅ | ✅ bare metal, including NVIDIA Groq 3 LPX and Vera Rubin, plus LPU inference | Commercial |
 | [Cerebras](https://www.cerebras.ai/) | Wafer-scale inference | Per token | ✅ | ❌ | Commercial |
 | [Replicate](https://replicate.com/) | Model hosting and fine-tunes | Per second | ⚠️ | ✅ | Commercial |
 | [Baseten](https://www.baseten.co/) | Production model serving | Per minute / token | ✅ | ✅ | Commercial |
@@ -2580,7 +2580,7 @@ Voice-agent frameworks such as LiveKit Agents, Pipecat, Vapi and Retell wrap the
 | [Nano Banana Pro](https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-image) | Hosted | Image generation / editing | — | Provider terms | ✅ current |
 | [gpt-image-2.6-sunburst / gpt-image-2.6-flare](https://developers.openai.com/api/docs/guides/image-generation) | Hosted | Generation and editing | — | Provider terms | ✅ current; `gpt-image-2` deprecated |
 | [Seedream 5.5](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5) | Hosted | Layouts and design | — | Provider terms | ✅ current (5.0 Pro previous) |
-| [FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1) | API / open weights | Generation and reference editing | $0.015–$0.030 / MP | Pro / Dev / Klein differ | ✅ current |
+| [FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1) | API | Generation and reference editing | $0.015–$0.030 / MP | Pro / Dev / Klein differ | ✅ current |
 | [Midjourney V8.1](https://updates.midjourney.com/alpha-changelog-9-2-26/) | Web | Generation and editing | Subscription | Provider terms | ⚠️ V8.2 Edit is alpha |
 | [Ideogram 4.6](https://ideogram.ai/models/4.6-dev/) | Hosted / quantized weights | Typography and layout | — | 4.6 Non-Commercial (<$1M); code Apache-2.0 | ✅ current (4.6 Dev) |
 | [Stable Diffusion 3.5](https://huggingface.co/stabilityai/stable-diffusion-3.5-large) | Open weights | Self-hosted generation | Hardware | Stability AI Community | ⚠️ older |
@@ -2599,7 +2599,7 @@ Voice-agent frameworks such as LiveKit Agents, Pipecat, Vapi and Retell wrap the
 | [Veo 3.1](https://ai.google.dev/gemini-api/docs/veo) | Video with audio | Hosted | ✅ | 4 / 6 / 8s | Gemini API preview shut down 2026-10-22; GA remains on Gemini Enterprise Agent Platform; Gemini API replacement gemini-omni-1.2-flash |
 | [Runway Gen-4.5](https://docs.dev.runwayml.com/guides/models/) | Text / image-to-video | Hosted | ⚠️ | — | ✅ `gen4.5` |
 | [Runway Aleph 2.0](https://docs.dev.runwayml.com/guides/models/) | Video editing | Hosted | ⚠️ | — | ✅ `aleph2` |
-| [Kling VIDEO 3.0](https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be/) | Generation with audio | Hosted | ✅ | — | ✅ consult mode limits |
+| [Kling 4.5 Preview](https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access) | Generation with audio | Hosted | ✅ | 45s | ⚠️ subscriber preview; API for select enterprise; full 4.5 not yet released |
 | [Seedance 2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) | Reference-guided video | Hosted | ✅ | 30s one-shot | ✅ extension is separate |
 | [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) | Video + stereo audio | Open weights | ✅ | 15s / 2K | ⚠️ custom license |
 | [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | Multishot video/audio | Open weights | ✅ | — | ⚠️ custom commercial terms |
@@ -2727,7 +2727,7 @@ Fine-tuning a frontier model is usually not the cheapest way to add knowledge; t
 
 | Tool | Approach | Warehouses | Self-host | Deployment | License |
 | --- | --- | --- | --- | --- | --- |
-| [Wren AI](https://github.com/Canner/WrenAI) | Semantic layer + SQL generation | Postgres, BigQuery, Snowflake, others | ✅ | Cloud / self-host | AGPL-3.0 |
+| [Wren AI](https://github.com/Canner/WrenAI) | Semantic layer + SQL generation | Postgres, BigQuery, Snowflake, others | ✅ | Cloud / self-host | Apache-2.0 (core, sdk, skills, examples, root); docs CC BY 4.0; AGPL-3.0 text is reserved for future modules |
 | [DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | Agentic data app framework | Many via connectors | ✅ | Self-host | MIT |
 | [Dataherald](https://github.com/Dataherald/dataherald) | Enterprise NL-to-SQL | Postgres, Snowflake, BigQuery | ✅ | Self-host / cloud | Apache-2.0 |
 | [SQLGlot](https://github.com/tobymao/sqlglot) | SQL parsing and transpilation | 20+ dialects | ✅ | Library | MIT |
@@ -2779,7 +2779,7 @@ Text-to-SQL quality depends more on schema documentation, curated metrics and te
 | [Open WebUI](https://github.com/open-webui/open-webui) | Self-hosted chat over Ollama and APIs | Web | ✅ | ✅ | Open WebUI License (BSD-3 + branding clause) |
 | [LibreChat](https://github.com/danny-avila/LibreChat) | Multi-provider chat with agents | Web | ✅ | ✅ | MIT |
 | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | Workspace chat + documents + agents | Desktop / web | ✅ | ✅ | MIT |
-| [LobeChat](https://github.com/lobehub/lobe-chat) | Chat UI with plugins and agents | Web / desktop | ✅ | ✅ | Apache-2.0 |
+| [LobeChat](https://github.com/lobehub/lobe-chat) | Chat UI with plugins and agents | Web / desktop | ✅ | ✅ | LobeHub Community License (Apache-2.0 plus extra terms; distributing a derivative work commercially needs a commercial licence) |
 | [Jan](https://github.com/janhq/jan) | Offline desktop assistant | Desktop | ✅ | ⚠️ | Apache-2.0 |
 | [OpenClaw](https://github.com/openclaw/openclaw) | Personal agent runtime with skills | CLI + IM | ✅ | ✅ | MIT |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Agent harness with tools and memory | CLI + messaging | ✅ | ⚠️ | MIT |
@@ -2953,7 +2953,6 @@ Grants of desktop control should be scoped per task; a screenshot-and-click loop
 | [MediaPipe](https://github.com/google-ai-edge/mediapipe) | Cross-platform ML tasks | ✅ | Android / iOS / web | Apache-2.0 | Supported tasks vary by platform |
 | [Core ML](https://developer.apple.com/documentation/coreml) | Model inference on Apple platforms | ✅ | Apple platforms | Proprietary SDK | Convert and test per device |
 | [Google AI Edge](https://developers.google.com/edge) | On-device deployment tooling | ✅ | Android / iOS / web | Apache-2.0 | Choose a supported runtime |
-| [Ollama mobile client](https://ollama.com/) | Mobile app talks to an Ollama server | ❌ server-side | iOS / Android | MIT | Inference runs on the server |
 | [Qualcomm AI Hub](https://aihub.qualcomm.com/) | Model optimization for Snapdragon | ✅ | Snapdragon devices | Commercial terms | Check chipset compatibility |
 | [ExecuTorch](https://github.com/pytorch/executorch) | PyTorch on-device runtime | ✅ | Android / iOS | BSD-3-Clause | Operator and model coverage varies |
 
@@ -2985,7 +2984,7 @@ These are implementation starting points, not benchmark rankings or fixed-price 
 **I want an open-source self-hosted coding agent**
 → Use **OpenHands** for a software-agent platform, **OpenCode** or **goose** for a terminal agent, **Cline** in the editor, or **Aider** for git-centric pair programming; check each licence and where the model call goes (checked 2026-12).
 - **OpenHands** — Pick if: you want a platform you can run yourself, including team workflows. Watch out: self-hosting the UI does not keep data local if the configured model is a hosted API ([repo](https://github.com/OpenHands/OpenHands)).
-- **OpenCode** — Pick if: you want an open terminal coding agent with MCP and a desktop app. Watch out: this is anomalyco/opencode, not the archived opencode-ai/opencode project ([release](https://github.com/anomalyco/opencode/releases/tag/v2.6.3)).
+- **OpenCode** — Pick if: you want an open terminal coding agent with MCP and a desktop app. Watch out: this is anomalyco/opencode, not the archived opencode-ai/opencode project ([release](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)).
 - **goose** — Pick if: you want an Apache-2.0 desktop and CLI agent now hosted by the Agentic AI Foundation. Watch out: extensions and model providers can still send data off the machine ([release](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)).
 - **Cline** — Pick if: the agent should live in the editor and ask before it acts. Watch out: acquired by Replit on 2026-12-16 (stays Apache-2.0, but hosted Cline sign-ups closed and hosted credits/ClinePass end 2027-01-15), and approval prompts only help if people read the diff ([repo](https://github.com/cline/cline)).
 - **Aider** — Pick if: you want terminal pair programming that commits through Git. Watch out: it is Apache-2.0 software, but the model you attach may not be ([repo](https://github.com/Aider-AI/aider)).
@@ -3154,7 +3153,7 @@ These are implementation starting points, not benchmark rankings or fixed-price 
 → Default to **Codex CLI** or **Claude Code** when you already pay that vendor, and to **OpenCode**, **Aider** or **goose** when the agent itself must be open source (checked 2026-12).
 - **Codex CLI** — Pick if: you want OpenAI's terminal agent and can accept Apache-2.0 client code with OpenAI-hosted models. Watch out: `codex cloud` and `codex apply` were removed in rust-v0.175.0 (use `codex exec --cloud`); latest stable is [rust-v0.177.4](https://github.com/openai/codex/releases/tag/rust-v0.177.4).
 - **Claude Code** — Pick if: the terminal session should use the current Claude lineup, including Fable, Opus and Sonnet 5.5. Watch out: the subscription or API key, not the CLI install, decides which model you can call ([docs](https://code.claude.com/docs/en/overview)).
-- **OpenCode** — Pick if: you want one open terminal agent that can point at more than one provider. Watch out: v2.6.x moved the desktop/web app off Electron onto Rune (and keeps v2.5.x's stricter `plugin.use` wildcards for Git/URL plugins), so verify existing plugin configs ([release](https://github.com/anomalyco/opencode/releases/tag/v2.6.3)).
+- **OpenCode** — Pick if: you want one open terminal agent that can point at more than one provider. Watch out: v2.6.x moved the desktop/web app off Electron onto Rune (and keeps v2.5.x's stricter `plugin.use` wildcards for Git/URL plugins), so verify existing plugin configs ([release](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)).
 - **Aider** — Pick if: the session should be a Git-aware pair programmer rather than a long autonomous job. Watch out: it edits the working tree you point it at ([repo](https://github.com/Aider-AI/aider)).
 - **goose** — Pick if: you want a local CLI plus desktop shell with extension recipes. Watch out: a recipe can grant tools beyond the repository ([repo](https://github.com/aaif-goose/goose)).
 
@@ -3223,7 +3222,7 @@ Everyday assistants. A managed account is a different product from a process you
 **I want voice chat on my own computer**
 → Separate local speech models from a hosted realtime API, and test barge-in on your microphone (checked 2026-12).
 - **Qwen3-ASR** — Pick if: speech-to-text should run from Apache-2.0 weights. Watch out: you still need a language model and a TTS model to hold a conversation ([weights](https://huggingface.co/Qwen/Qwen3-ASR-1.7B)).
-- **Qwen3-TTS** — Pick if: speech output should also be Apache-2.0 weights. Watch out: voice design and streaming are separate checkpoints and setups ([weights](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice)).
+- **Qwen3-TTS** — Pick if: speech output should also be Apache-2.0 weights. Watch out: voice design is a separate checkpoint, Qwen3-TTS-12Hz-1.7B-VoiceDesign. This CustomVoice checkpoint itself does both streaming and non-streaming generation ([weights](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice)).
 - **Pipecat** — Pick if: you will wire those models into a local pipeline. Watch out: a local pipeline still calls out if any stage is a hosted API ([repo](https://github.com/pipecat-ai/pipecat)).
 - **GPT-Realtime-2.1** — Pick if: you accept a hosted speech-to-speech model for lower integration work. Watch out: audio leaves the computer ([model](https://developers.openai.com/api/docs/models/gpt-realtime-2.1)).
 
@@ -3477,7 +3476,7 @@ Local means you can point at the process and the disk. A desktop app with a remo
 **I want coding help with no outbound model call**
 → Run **Aider**, **OpenCode** or **goose** against a local server, and disable telemetry before you call the setup private (checked 2026-12).
 - **Aider** — Pick if: you want a terminal git workflow pointed at a local model. Watch out: the default model setting is easy to leave on a hosted API ([repo](https://github.com/Aider-AI/aider)).
-- **OpenCode** — Pick if: you want the current OpenCode project, not the archived older repository. Watch out: v2.6.3 (2026-12-17) runs the native Rust Rune desktop/web rewrite; confirm the binary is `anomalyco/opencode` ([release](https://github.com/anomalyco/opencode/releases/tag/v2.6.3)).
+- **OpenCode** — Pick if: you want the current OpenCode project, not the archived older repository. Watch out: v2.6.4 (2026-12-18) runs the native Rust Rune desktop/web rewrite; confirm the binary is `anomalyco/opencode` ([release](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)).
 - **goose** — Pick if: you want the Apache-2.0 AAIF agent on a local endpoint. Watch out: v1.63.0 is the 2026-12-10 release; extensions can still add network tools ([release](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)).
 - **Ollama** — Pick if: the coding agent should call a model on localhost. Watch out: localhost is not private if the agent also has a web tool ([repo](https://github.com/ollama/ollama)).
 
@@ -3774,7 +3773,7 @@ Measure the complete agent workflow and document evaluator limitations.
 **I want to evaluate agent output quality**
 → Use **DeepEval** or **Agenta** with a rubric, and pair the judge with a deterministic check (checked 2026-12).
 - **DeepEval** — Pick if: you want pytest-style checks in the repo. Watch out: a judge score is not a passing test by itself ([repo](https://github.com/confident-ai/deepeval)).
-- **Agenta** — Pick if: prompts, eval runs and traces should share one open-source UI. Watch out: the hosted button is a different deployment from the repo you run ([repo](https://github.com/agenta-ai/agenta)).
+- **Agenta** — Pick if: you want an open-source workspace where a team builds agents, shares them, and keeps a trace and cost record of each run. Watch out: the hosted button is a different deployment from the repo you run ([repo](https://github.com/agenta-ai/agenta)).
 - **LangSmith** — Pick if: the team already debugs LangGraph there. Watch out: an experiment is only as fair as the dataset you froze ([product](https://www.langchain.com/langsmith)).
 - **Braintrust** — Pick if: you want experiments and a prompt playground as the system of record. Watch out: the control plane is a commercial service ([site](https://www.braintrust.dev/)).
 
@@ -3795,14 +3794,14 @@ Measure the complete agent workflow and document evaluator limitations.
 **I want to compare models or prompts**
 → Freeze the dataset, the tools and the budget. Use **Braintrust**, **Agenta** or **LangSmith** and record the exact model snapshot (checked 2026-12).
 - **Braintrust** — Pick if: the comparison should be an experiment with a saved dataset. Watch out: changing the scorer mid-run invalidates the table ([site](https://www.braintrust.dev/)).
-- **Agenta** — Pick if: you want the playground and the eval run in one open-source app. Watch out: a prompt that only wins on the playground set is not a launch ([repo](https://github.com/agenta-ai/agenta)).
+- **Agenta** — Pick if: the team should build and share the agent in one open-source workspace and keep the run trace. Watch out: a workspace demo is not a frozen comparison dataset ([repo](https://github.com/agenta-ai/agenta)).
 - **LangSmith** — Pick if: the prompts already live next to LangGraph traces. Watch out: hold the tools constant or you are comparing stacks ([product](https://www.langchain.com/langsmith)).
 - **DeepEval** — Pick if: the comparison is a pull request, not a slide. Watch out: repeat stochastic runs; one seed is a story ([repo](https://github.com/confident-ai/deepeval)).
 
 **I want to benchmark models on my tasks**
 → Build a held-out set of real cases. A public leaderboard rank is not your pass rate (checked 2026-12).
 - **DeepEval** — Pick if: the benchmark should run next to unit tests. Watch out: do not tune the prompt on the held-out set ([repo](https://github.com/confident-ai/deepeval)).
-- **Agenta** — Pick if: non-authors need to see the cases and the scores. Watch out: a small playground set will flatter every model ([repo](https://github.com/agenta-ai/agenta)).
+- **Agenta** — Pick if: non-authors need to see the agent and the traced runs. Watch out: a small workspace demo will not stand in for a held-out set ([repo](https://github.com/agenta-ai/agenta)).
 - **LangSmith** — Pick if: the cases are production traces you have permission to reuse. Watch out: a trace is not a label until a person adds the expected outcome ([product](https://www.langchain.com/langsmith)).
 - **Braintrust** — Pick if: the dataset and the score should be the record you keep. Watch out: vendor leaderboards are a different dataset ([site](https://www.braintrust.dev/)).
 
@@ -3946,16 +3945,16 @@ Stay inside one provider only when its admin, region and eval tools are the ones
 | One leaderboard score | Choosing a coding agent | Multiple benchmarks plus **your own repository eval** | Harnesses, task distributions and test quality differ; [OpenRouter's 2026 report](https://openrouter.ai/state-of-ai/2026) (through 2026-11-30) also shows benchmark rank diverging sharply from real token share |
 | Unpatched browser-enabled agent harnesses (e.g. pydantic-ai-harness <= 0.79.0) | Opening untrusted or attacker-influenced pages | **pydantic-ai-harness `0.80.0+`** plus network-level egress isolation | High-severity [CVE-2026-148141](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) allowed `PlaywrightBrowser`/`CDPBrowser` egress bypasses to loopback/private networks via redirects, workers or speculation rules; network isolation remains necessary |
 | SSD-KV-cache headline savings (e.g. MFlashKV "99.4% cheaper") | Sizing total inference cost or general local deployment | **Measure end-to-end on your target hardware and serving stack** | 99.4% compares per-GB NVMe SSD vs HBM storage-media cost only; weights, active compute and hot caches still require HBM, with enterprise NIC/SSD hardware coupling ([MFlashKV](https://github.com/MiniMax-AI/MFlashKV)) |
-| OpenAI `gpt-5` / `gpt-5-mini` / `gpt-5-nano` / `gpt-5-pro` | New API builds after 2026-12-11 | `gpt-6.2-sol` for `gpt-5`; `gpt-6.1-terra` for `gpt-5-mini`; `gpt-6-luna` for `gpt-5-nano`; `gpt-6.2-sol` with `reasoning.mode: pro` for `gpt-5-pro` | Shutdown date is 2026-12-11: OpenAI's [models index](https://developers.openai.com/api/docs/models/all) labels them Shut down while the [deprecations table](https://developers.openai.com/api/docs/deprecations) still lists `Deprecated` under Upcoming with these replacements |
-| `o3` / `o3-pro` / `o4-mini` | Reasoning calls after their shutdown dates | `gpt-6.2-sol` for `o3`; `gpt-6.2-sol` with `reasoning.mode: pro` for `o3-pro`; `gpt-5.6-terra` for `o4-mini` | `o4-mini` ended on 2026-10-23; `o3`/`o3-pro` have shutdown date 2026-12-11 ([models index](https://developers.openai.com/api/docs/models/all) labels them Shut down while [deprecations](https://developers.openai.com/api/docs/deprecations) still lists `Deprecated`) |
+| OpenAI `gpt-5` / `gpt-5-mini` / `gpt-5-nano` / `gpt-5-pro` | New API builds after 2026-12-11 | `gpt-6.2-sol` for `gpt-5`; `gpt-6.1-terra` for `gpt-5-mini`; `gpt-6-luna` for `gpt-5-nano`; `gpt-6.2-sol` with `reasoning.mode: pro` for `gpt-5-pro` | These IDs shut down on 2026-12-11 and are listed under Past deprecations, not as Upcoming Deprecated. Replacements stay gpt-6.2-sol, gpt-6.1-terra, gpt-6-luna, and gpt-6.2-sol with reasoning.mode pro ([deprecations](https://developers.openai.com/api/docs/deprecations)) |
+| `o3` / `o3-pro` / `o4-mini` | Reasoning calls after their shutdown dates | `gpt-6.2-sol` for `o3`; `gpt-6.2-sol` with `reasoning.mode: pro` for `o3-pro`; `gpt-5.6-terra` for `o4-mini` | `o4-mini` shut down on 2026-10-23 and the listed replacement is gpt-5.6-terra. `o3` and `o3-pro` shut down on 2026-12-11 and are under Past deprecations, not still listed as Deprecated ([deprecations](https://developers.openai.com/api/docs/deprecations)) |
 | `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | New Claude integrations | **Claude Sonnet 5.5** (`claude-sonnet-5-5`) | The model retired on Anthropic-operated platforms on 2026-11-30, where requests fail. It remains a deprecated model on Amazon Bedrock (`bedrock-runtime`) ([deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations)) |
 | Claude Cowork Dispatch | Remote or scheduled Cowork tasks | **Claude Cowork** (cloud execution on web, desktop, or mobile) | Retired for everyone on 2026-12-11; scheduled tasks no longer run locally and Dispatch chats/memory do not auto-migrate, though desktop save options remain for at least 30 days ([changelog](https://claude.com/changelog/dispatch-is-now-retired)) |
 | `gemini-4-argon` | New Gemini API builds | **Gemini 4 Carbon** (`gemini-4-carbon`) or **Gemini 4 Neon** | Argon is deprecated; from 2026-12-15 it leaves Google AI Studio and requests route to Carbon at Carbon's rates ([deprecations](https://aistudio.google.com/docs/deprecations)) |
-| Gemini 3.8 Flash in GitHub Copilot | Copilot Chat, edits or agent mode after 2026-12-14 | **Gemini 4 Hydrogen** | GitHub retires Gemini 3.8 Flash across all Copilot surfaces on 2026-12-14 and suggests Hydrogen ([changelog](https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/)) |
-| Sora API | New video-generation features | A supported video API such as **Kling 3.0**, **Gemini Omni 1.2 Flash** on the Gemini API, or **Veo 3.1** only on Gemini Enterprise Agent Platform | The Sora web and app experiences ended 2026-04-26 and the Sora API shut down 2026-09-24 ([OpenAI notice](https://help.openai.com/en/articles/20001152-what-you-need-to-know-about-the-sora-app-discontinuation)) |
+| Gemini 3.8 Flash in GitHub Copilot | Copilot Chat, edits or agent mode after 2026-12-14 | **Gemini 4 Hydrogen** | GitHub deprecated Gemini 3.8 Flash across most Copilot experiences on 2026-12-14 and suggests Hydrogen ([changelog](https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/)) |
+| Sora API | New video-generation features | A supported video API such as **Kling 4.5 Preview** (subscriber preview; full 4.5 not yet released), **Gemini Omni 1.2 Flash** on the Gemini API, or **Veo 3.1** only on Gemini Enterprise Agent Platform | The Sora web and app experiences ended 2026-04-26 and the Sora API shut down 2026-09-24 ([OpenAI notice](https://help.openai.com/en/articles/20001152-what-you-need-to-know-about-the-sora-app-discontinuation)) |
 | A “Llama 5” checkpoint | Production planning | **Llama 4** or **Muse Spark** | Meta's `meta-llama` organisation contains no Llama 5 weights; the newest Llama upload is Llama 4, and Meta's 2026 line is Muse Spark ([Llama 4 model card](https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct)) |
 | An assumed `gemini-3.5-pro` endpoint | New Google builds | **Gemini 3.1 Pro** or **Gemini 4 Carbon** | No `gemini-3.5-pro` endpoint appears in the public Gemini model catalogue; an announced model is not an endpoint until Google ships it, so verify the model ID before wiring it in ([models](https://ai.google.dev/gemini-api/docs/models)) |
-| Vanna for a new text-to-SQL service | Production analytics | **Wren AI** or **asksql** | Vanna was archived on 2026-03-29. Open issues on 2026-12-14 were 288, and asksql is the community continuation ([asksql](https://pypi.org/project/asksql/)) |
+| Vanna for a new text-to-SQL service | Production analytics | **Wren AI** or **asksql** | Vanna was archived on 2026-03-29. Open issues on 2026-12-18 were 226, and asksql is the community continuation ([asksql](https://pypi.org/project/asksql/)) |
 | n8n Community Edition | A paid hosted automation service | **Temporal** | n8n's Sustainable Use License limits use and modification to your own internal business purposes or non-commercial or personal use, and allows you to distribute the software or provide it to others only free of charge for non-commercial purposes ([LICENSE](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)) |
 | Dify source as a multi-tenant SaaS | A white-label agent platform | A commercial Dify license or a permissively licensed runtime | Dify's modified Apache 2.0 license forbids operating a multi-tenant environment without written authorization and forbids removing the console logo ([LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)) |
 | Terraform (BUSL) | Building a competing managed IaC product | **OpenTofu** (MPL-2.0) | IBM's Business Source License for Terraform 1.6.0 or later excludes offering it to third parties on a hosted or embedded basis in competition with IBM's paid versions ([LICENSE](https://github.com/hashicorp/terraform/blob/main/LICENSE)) |
