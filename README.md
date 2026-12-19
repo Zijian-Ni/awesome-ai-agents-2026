@@ -1983,6 +1983,7 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 - [Parloa](https://www.parloa.com/) - Enterprise AI agent management for voice and chat; **2026** introduced Personal Agent Middleware, a governance layer that sits between customers' personal agents and company systems. Usage-based SaaS pricing.
 - [Gorgias AI Agent](https://helpcenter.gorgias.com/en-US/intro-to-ai-agent-for-support-497772) - E-commerce support agent, one per Shopify store, that handles the conversation while existing rules keep doing tagging and routing (**updated September 8, 2026**). Priced per automated interaction.
 - [Cresta Deputy Agent](https://cresta.com/press/cresta-launches-deputy-agent-an-ai-agent-that-keeps-working-long-after-the-customer-hangs-up) - Long-running back-office agent that finishes the operational work after a contact ends — the part of service that real-time agents drop; sits inside Cresta's contact-centre AI stack.
+- [Autotouch AI](https://www.autotouch.ai/) - AI-first sales engagement platform combining Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, and a 6-line AI-native parallel dialer), 2-way Attio and HubSpot sync, and a remote OAuth MCP server ([docs](https://www.autotouch.ai/docs/api/connect-chatgpt-claude), [GitHub](https://github.com/Autotouch-AI/autotouch-mcp)).
 
 ---
 
