@@ -2352,7 +2352,7 @@
 
 | プロトコル | 管理主体 | 用途 | トランスポート | ライセンス | 採用 / 状態 |
 | --- | --- | --- | --- | --- | --- |
-| [MCP](https://modelcontextprotocol.io/) | Agentic AI Foundation | エージェント向けツール・リソース・プロンプト | stdio / ストリーム可能 HTTP | MIT | ✅ 事実上のツール標準；2026-07-28 仕様 |
+| [MCP](https://modelcontextprotocol.io/) | Agentic AI Foundation | エージェント向けツール・リソース・プロンプト | stdio / ストリーム可能 HTTP | MIT; new spec text Apache-2.0 | ✅ 事実上のツール標準；2026-07-28 仕様 |
 | [A2A](https://a2a-protocol.org/) | Linux Foundation | エージェント間のタスク委譲 | HTTP/SSE 上の JSON-RPC 2.0、gRPC、HTTP/REST | Apache-2.0 | ✅ ベンダー横断；1.x |
 | [ACP](https://github.com/agentclientprotocol/agent-client-protocol) | Zed Industries | エディタ ↔ コーディングエージェント | JSON-RPC over stdio | Apache-2.0 | ⚠️ エディタ生態系 |
 | [AGENTS.md](https://agents.md/) | オープンな慣習 | リポジトリ単位のエージェント指示 | Markdown ファイル | オープンな慣習 | ✅ コーディングエージェントが広く読む |
@@ -2406,7 +2406,7 @@
 | [Skyvern](https://github.com/Skyvern-AI/skyvern) | 視覚ベースのブラウザワークフロー | ⚠️ | ✅ Skyvern Cloud | 自前またはクラウド | AGPL-3.0 |
 | [AgentQL](https://github.com/tinyfish-io/agentql) | セマンティック抽出と自動化 | ✅ | ✅ TinyFish | ホスト API | MIT SDK；サービス条件 |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP 経由のアクセシビリティスナップショットと操作 | ✅ ネイティブ | ❌ | ローカルブラウザ | Apache-2.0 |
-| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | MCP 経由の DevTools 検査とデバッグ | ✅ ネイティブ | ❌ | ローカル Chrome | Apache-2.0 |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | MCP 経由の DevTools 検査とデバッグ | ✅ ネイティブ | ❌ | ローカル Chrome | BSD-3-Clause |
 | [OpenCLI](https://github.com/jackwener/OpenCLI) | ログイン済み Chrome の自動化ブリッジ | ✅ | ❌ | ローカル CLI / MCP | Apache-2.0 |
 | [Browserbase](https://www.browserbase.com/) | ヘッドレスブラウザ基盤 | ✅ | ✅ マネージド | クラウドブラウザ | 商用サービス |
 
@@ -2462,7 +2462,7 @@
 | [Arize Phoenix](https://github.com/Arize-ai/phoenix) | OTel/OpenInference トレース | 自前 / マネージド | Elastic-2.0 | ✅ | ✅ | ⚠️ |
 | [Helicone](https://github.com/Helicone/helicone) | ゲートウェイと可観測性 | クラウド / 自前 | Apache-2.0 | ⚠️ | ⚠️ | ⚠️ |
 | [DeepEval](https://github.com/confident-ai/deepeval) | テスト駆動評価ライブラリ | ローカル；ホスト可 | Apache-2.0 | ❌ | ✅ | ❌ |
-| [Agenta](https://github.com/agenta-ai/agenta) | プロンプト実験場 + 評価 | クラウド / 自前 | MIT コア | ⚠️ | ✅ | ✅ |
+| [Agenta](https://github.com/agenta-ai/agenta) | チーム向けエージェントワークスペース | クラウド / 自前 | MIT コア | ⚠️ | ✅ | ✅ |
 | [OpenLLMetry](https://github.com/traceloop/openllmetry) | OTel 計装 | ライブラリ | Apache-2.0 | ✅ | ❌ | ❌ |
 | [Weights & Biases Weave](https://wandb.ai/site/weave/) | トレースと評価 | SaaS / 自前 | 商用 | ⚠️ | ✅ | ⚠️ |
 | [AgentOps](https://www.agentops.ai/) | エージェントセッション分析 | SaaS / 自前 | 商用 | ⚠️ | ✅ | ❌ |
@@ -2527,11 +2527,11 @@
 | **Gemma 4 26B A4B** | 26B / アクティブ 4B | 約 13 GB | — | [google/gemma-4-26B-A4B-it](https://huggingface.co/google/gemma-4-26B-A4B-it) | Apache-2.0 | テキスト、画像 |
 | **Qwen3.8-27B** | 27B | 約 13.5 GB | — | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | Apache-2.0 | テキスト、画像、動画 |
 | **Gemma 4 31B** | 31B | 約 15.5 GB | — | [google/gemma-4-31B-it](https://huggingface.co/google/gemma-4-31B-it) | Apache-2.0 | テキスト、画像 |
-| **Qwen3.6-35B-A3B** | 35B / アクティブ 3B | 約 17.5 GB | — | [Qwen/Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) | Apache-2.0 | テキスト、画像 |
-| **Qwen4-35B-A3B** | 35B / アクティブ 3B | 約 28.5 GB（計 57B） | — | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Apache-2.0 | テキスト、画像、動画 |
+| **Qwen3.6-35B-A3B** | 35B / アクティブ 3B | 約 17.5 GB | — | [Qwen/Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) | Apache-2.0 | テキスト、画像、動画 |
+| **Qwen4-35B-A3B** | 57B（35B MoE + 20B n-gram + 2B MTP）/ アクティブ 3B | 約 28.5 GB（計 57B） | — | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Apache-2.0 | テキスト、画像、動画 |
 | **Llama 3.3 70B** | 70B | 約 35 GB | 128K | [meta-llama/Llama-3.3-70B-Instruct](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) | Llama Community | テキスト |
-| **Mistral Small 4** | 119B / アクティブ 6B | 約 59.5 GB | 256K | [mistralai/Mistral-Small-4-119B-2603](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603) | Apache-2.0 | テキスト、画像 |
-| **Qwen3.8-Flash-Next** | 125B + 51B テーブル + 4B MTP | 約 90 GB | — | [Qwen/Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | Qwen Community 1.0 | テキスト、画像 |
+| **Mistral Small 4** | 119B / アクティブ 6.5B | 約 59.5 GB | 256K | [mistralai/Mistral-Small-4-119B-2603](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603) | Apache-2.0 | テキスト、画像 |
+| **Qwen3.8-Flash-Next** | 125B / アクティブ 6B + 51B n-gram + 4B MTP | 約 90 GB | — | [Qwen/Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | Qwen Community 1.0 | テキスト、画像、動画 |
 | **Qwen3 235B A22B** | 235B / アクティブ 22B | 約 117.5 GB | 128K | [Qwen/Qwen3-235B-A22B](https://huggingface.co/Qwen/Qwen3-235B-A22B) | Apache-2.0 | テキスト |
 | **DeepSeek V4.1-Flash** | 552B バックボーン / プリフィル 8B、デコード 16B アクティブ | 約 382 GB | 1M | [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | MIT | テキスト、画像 |
 | **Amazon Ergo** | 1.1T / アクティブ 55B | 約 550 GB | 1M | [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | Amazon Ergo Open-Weights License | テキスト |
@@ -2908,7 +2908,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | ツール | 用途 | レイヤー | デプロイ | ライセンス | 状態 |
 | --- | --- | --- | --- | --- | --- |
 | [Snyk Agent Scan](https://github.com/snyk/agent-scan) | エージェント、MCP サーバー、スキルの検出とスキャン | 検出 / スキャン | CLI | Apache-2.0 | ✅ 現行 |
-| [LLM Guard](https://github.com/protectai/llm-guard) | 入力/出力のサニタイズ | プロンプトファイアウォール | 自前 | MIT | ✅ |
+| [LLM Guard](https://github.com/protectai/llm-guard) | 入力/出力のサニタイズ | プロンプトファイアウォール | 自前 | MIT | ⚠️ archived 2026-07-09 |
 | [Guardrails AI](https://github.com/guardrails-ai/guardrails) | バリデータと構造化安全検査 | 出力検証 | ライブラリ / サーバー | Apache-2.0 | ✅ |
 | [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | プログラマブルな対話ガードレール | 対話ポリシー | 自前 | Apache-2.0 | ✅ |
 | [Lakera Guard](https://www.lakera.ai/) | プロンプトインジェクション検出 | プロンプトファイアウォール | SaaS | 商用 | ✅ |
@@ -2917,7 +2917,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | [AWS Greenlight](https://aws.amazon.com/) | 自動推論によるポリシー執行 | ポリシーエンジン | AWS プレビュー | 商用 | 🧪 プレビュー |
 | [AWS Continuum](https://aws.amazon.com/) | サプライチェーン、MCP、脅威の統制 | プラットフォーム | AWS マネージド | 商用 | 🧪 preview |
 | [Garak](https://github.com/NVIDIA/garak) | LLM 脆弱性スキャン | レッドチーミング | CLI | Apache-2.0 | ✅ |
-| [PyRIT](https://github.com/Azure/PyRIT) | リスク特定ツールキット | レッドチーミング | ライブラリ | MIT | ✅ |
+| [PyRIT](https://github.com/microsoft/PyRIT) | リスク特定ツールキット | レッドチーミング | ライブラリ | MIT | ✅ |
 | [AgentDojo](https://github.com/ethz-spylab/agentdojo) | エージェント向けプロンプトインジェクション基準 | 評価 | ライブラリ | MIT | ✅ |
 
 検出は防御の一層であり、分離境界でも、悪意ある指示の実行を防ぐ保証でもありません。
@@ -3085,16 +3085,18 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Screenpipe** — 向いている：別のエージェントの文脈として、画面操作をローカルに記録したいとき。注意点：記録はクリックの許可ではない。記憶層として扱い、下流モデルの実行場所を決める（[リポジトリ](https://github.com/screenpipe/screenpipe)）。
 
 **音声対話エージェントを作りたい**
-→ **LiveKit Agents** か **Pipecat** でパイプラインを組み、音声表からリアルタイムモデル、または音声認識と音声合成を別々に選ぶ。遅延、割り込み、電話費用を測る（2026-12 確認）。
+→ **LiveKit Agents** か **Pipecat** でパイプラインを組み、次に **GPT-Live-1.2**（`v1/live/sessions`）、**GPT-Realtime-2.1**（Realtime API）、または **Gemini Live 1** を選ぶ。遅延、割り込み、電話費用を測る（2026-12 確認）。
 - **LiveKit Agents** — 向いている：リアルタイムの音声または動画ルームと、OpenTelemetry 型のトレースが欲しいとき。注意点：1.8.0 でトレースの規約が変わった。既存のダッシュボードは移行メモを見る（[リリース](https://github.com/livekit/agents/releases/tag/livekit-agents%401.8.0)）。
 - **Pipecat** — 向いている：音声モデルと言語モデルを差し替えられる Python パイプラインが欲しいとき。注意点：コードは BSD-2-Clause でも、各音声ベンダーの規約と遅延は別（[リポジトリ](https://github.com/pipecat-ai/pipecat)）。
-- **GPT-Realtime-2.1** — 向いている：三段階のパイプラインではなく、音声入力から音声出力までの一つのモデルが欲しいとき。注意点：ChatGPT の全二重音声とこの API モデルは別製品（[モデル](https://developers.openai.com/api/docs/models/gpt-realtime-2.1)）。
-- **Gemini 4 Live** — 向いている：音声セッションに 2026-12-02 発表の音声対音声モデルを使いたいとき。注意点：12 月 2 日の発表は価格表ではない。Gemini API の料金ページは、有料の音声入力を 100 万トークンあたり $3.00 または 1 分あたり $0.005、有料の音声出力を 100 万トークンあたり $12.00 または 1 分あたり $0.018 と載せている。提供は AI Studio と Gemini Live API 経由（[料金](https://aistudio.google.com/docs/pricing#gemini-4-live)、[発表](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)）。
+- **GPT-Live-1.2** — 向いている：OpenAI の現行の全二重音声 API（ライブ動画を含む）を `v1/live/sessions` で使いたいとき。注意点：これは GPT-Realtime-2.1 ではない。アクティブな音声は 1 分 $0.05、動画付きのアクティブは 1 分 $0.07、スタンバイは 1 分 $0.02（[モデル](https://developers.openai.com/api/docs/models/gpt-live-1.2)）。
+- **GPT-Realtime-2.1** — 向いている：OpenAI の現行 Realtime API の音声対音声モデルが欲しいとき。注意点：API 上の全二重音声は GPT-Live-1.2 であり、この Realtime モデルではない。ChatGPT の消費者向け音声製品は両方とも別である（[モデル](https://developers.openai.com/api/docs/models/gpt-realtime-2.1)）。
+- **Gemini Live 1** — 向いている：新しい Gemini Live セッションを始めるとき。注意点：`gemini-4-live` は停止の告知なく引き続き使える。4 Live カードの有料音声の表示価格は、入力が 100 万トークンあたり $3.00 または 1 分あたり $0.005、出力が 100 万トークンあたり $12.00 または 1 分あたり $0.018 のままである（[モデル](https://aistudio.google.com/docs/models/gemini-4-live)）。
+- **Gemini 4 Live** — 向いている：既存の `BidiGenerateContent` 統合がすでに `gemini-4-live` を使っているとき。注意点：Gemini Live 1（`gemini-live-1`）が推奨の本番 Live モデルであり、`gemini-4-live` に停止の告知はない（[モデル](https://aistudio.google.com/docs/models/gemini-4-live)）。
 
 **マルチエージェントを構築したい**
 → 明示的なグラフは **LangGraph**、引き継ぎは **OpenAI Agents SDK**、構成は **Google Agent Development Kit**、TypeScript は **Mastra**。委任する作業ごとに責任者と停止条件を置く（2026-12 確認）。
 - **LangGraph** — 向いている：再試行、タイムアウト、ツールを呼べる主体をグラフ上で見えるようにしたいとき。注意点：1.3.0 は Python 3.11 以上が必要（[リリース](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0)）。
-- **OpenAI Agents SDK** — 向いている：引き継ぎ、ガードレール、トレースを OpenAI SDK に合わせたいとき。注意点：v1.0.0-alpha.6 はプレリリースで、既定の `max_turns` は無制限。現行安定版は v0.27.0（2026-12-09）（[リリース](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0)）。
+- **OpenAI Agents SDK** — 向いている：引き継ぎ、ガードレール、トレースを OpenAI SDK に合わせたいとき。注意点：v1.0.0-alpha.6 はプレリリースで、既定の `max_turns` は無制限。現行安定版は v0.28.0（2026-12-18）（[リリース](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0)）。
 - **Google Agent Development Kit** — 向いている：ADK 上の Python エージェント、ツール、ワークフローが技術スタックのとき。注意点：2.x の機能線と 1.x の保守線は別リリース（[リポジトリ](https://github.com/google/adk-python)）。
 - **Mastra** — 向いている：ワークフロー、メモリ、トレースを TypeScript にしたいとき。注意点：コアは Apache-2.0 で、エンタープライズ向けディレクトリは別規約（[リポジトリ](https://github.com/mastra-ai/mastra)）。
 - **CrewAI** — 向いている：役割のクルーとイベント駆動フローで設計するとき。注意点：作業ディレクトリの封じ込めと、役割に渡すツールは自分で管理する（[リポジトリ](https://github.com/crewAIInc/crewAI)）。
@@ -3298,7 +3300,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Veo 3.1** — 向いている：Gemini Enterprise Agent Platform で Veo 3.1 GA へのアクセスがすでにあるとき。注意点：Gemini API のプレビュー ID veo-3.1-generate-preview、veo-3.1-fast-generate-preview、veo-3.1-lite-generate-preview は 2026-10-22 に停止し、ガイドのサンプルコードは停止したプレビュー ID をまだ呼んでいる。新しい Gemini API の動画作業は Gemini Omni 1.2 Flash に置く（[ドキュメント](https://aistudio.google.com/docs/veo)）。
 - **HappyWan** — 向いている：より長い単一ショットを含む、ホスト型の参照動画が欲しいとき。注意点：オープンウェイトはなく、45 秒はホスト型シングルショットの上限であり、無制限のタイムラインではない（[ドキュメント](https://docs.qwencloud.com/models/happywan)）。
 - **Runway Gen-4.5** — 向いている：完成は一回の API 呼び出しではなく、制作エディタで行うとき。注意点：OpenAI Videos API の終了日 2026-09-24 は過ぎている。新しい流れを Sora 2 に載せない（[モデル](https://docs.dev.runwayml.com/guides/models/)）。
-- **Seedance 2.5** — 向いている：複数の画像、動画、音声参照を持つ、最長約 30 秒のホスト型ワンショットが欲しいとき。注意点：グローバル API は公式料金表のないプレリリースだった（[記事](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5)）。
+- **Seedance 2.5** — 向いている：複数の画像、動画、音声参照を持つ、最長約 30 秒のホスト型ワンショットが欲しいとき。注意点：Seedance API の公式料金ページは Dreamina-Seedance-2.5 を、480p/720p の入力は動画なしで 100 万トークンあたり $12.84、動画ありで $7.68、1080p は動画なしで $14.04、動画ありで $8.4 と載せている。このページに Seedance 2.6 の価格はない（[料金](https://seed.bytedance.com/en/seedance-enterprise/api)）。
 - **LTX-2.5** — 向いている：自分の機材でマルチショットの動画と音声を作るオープンウェイトが欲しいとき。注意点：ライセンスはそのモデルの商用条件であり、包括的なオープンソース許諾ではない（[重み](https://huggingface.co/Lightricks/LTX-2.5)）。
 
 **生成した音楽やサウンドトラックが欲しい**
@@ -3620,7 +3622,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Claude Fable 5.2** — 向いている：一般提供の Fable モデル `claude-fable-5-2` が欲しいとき。注意点：Mythos 5.2 は同じ能力だが、Anthropic の検証プログラム経由に限られる。思考はオンのままで、強制ツール選択は HTTP 400 を返す（[モデル](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)）。
 - **Claude Opus 5.5** — 向いている：1M の文脈を持つ、現行の Opus 級の既定が欲しいとき。注意点：思考は切れない。このモデルの Fast モードは `speed: "fast"` で一般提供されている。研究プレビューは以前の Claude Opus 5 である（[ドキュメント](https://platform.claude.com/docs/en/build-with-claude/fast-mode)）。
 - **GPT-6.2 Sol** — 向いている：Astra より低い価格で、OpenAI の現行の均衡モデルを複雑な仕事に使いたいとき。注意点：GPT-6.1 Sol はまだ販売されており、この既定ではない。予算を決める前に現行のトークン価格を読む（[ガイド](https://developers.openai.com/api/docs/guides/latest-model)）。
-- **Gemini 4 Carbon** — 向いている：課題が Gemini API 上の長い推論か深い検証であるとき。注意点：Neon と Carbon は有料枠のモデルである。Hydrogen は日常の枠で、Gemini 3.8 Flash は導入期間中、より安い安定端点のままである（[ガイド](https://aistudio.google.com/docs/choosing-a-model)）。
+- **Gemini 4 Carbon** — 向いている：課題が Gemini API 上の長い推論か深い検証であるとき。注意点：Neon と Carbon は有料枠のモデルである。Gemini Helium（`gemini-helium`）が現行の日常枠で、Hydrogen と同じ $1.50/$7.50 であり、アップグレード経路は Hydrogen から Helium である。Hydrogen は引き続き使え、Antigravity の既定にも含まれる。Gemini 3.8 Flash は導入期間中、より安い安定端点のままで、その期間は 2026-12-31 まで続く（[ガイド](https://aistudio.google.com/docs/choosing-a-model)）。
 
 **低コストで大量処理したい**
 → 出力長とキャッシュヒット率で **GPT-6 Luna**、**Gemini 3.8 Flash**、**DeepSeek V4.1-Flash** を測る。DeepSeek のピークは UTC 01:00–04:00 と 06:00–10:00 で、月曜から金曜、中国の祝日を除く。週末とそれらの祝日は終日オフピークである（2026-12 確認）。
@@ -3630,9 +3632,9 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **OpenRouter** — 向いている：一つの鍵で、どの安いモデルが実際にタスクを終えるかを測りたいとき。注意点：ルーターは、失敗した再試行を無料にはしない（[サイト](https://openrouter.ai/)）。
 
 **中国語対応の Agent を作りたい**
-→ **Qwen4-Max**、**Kimi K3**、**DeepSeek V4**、**GLM-5.3-Flash**、**ERNIE 5.1** を候補にし、用語とツールのスキーマを試す（2026-12 確認）。
+→ **Qwen4-Max**、**Kimi K3.1 Pro**、**DeepSeek V4**、**GLM-5.3-Flash**、**ERNIE 5.1** を候補にし、用語とツールのスキーマを試す（2026-12 確認）。
 - **Qwen4-Max** — 向いている：Alibaba の現行で性能が最も高い Qwen モデル `qwen4-max` が欲しいとき。注意点：Qwen3.8 の重みはまだ入手できるが、この旗艦ではない。ホスト型アクセス、ダウンロードできる重み、ライセンスは三つの別の事実である。要件が Apache-2.0 の重みなら Qwen4-35B-A3B を使う（[ドキュメント](https://www.alibabacloud.com/help/en/model-studio/text-generation-model/)）。
-- **Kimi K3** — 向いている：Moonshot の長い文脈のモデルが必要で、カスタムライセンスを受け入れられるとき。注意点：Kimi K3 は MIT でも Apache-2.0 でもない（[重み](https://huggingface.co/moonshotai/Kimi-K3)）。
+- **Kimi K3.1 Pro** — 向いている：Moonshot の現行の長い文脈のオープンウェイトのチェックポイントが必要なとき。注意点：Kimi K3 のモデルカードは `new_version` を `moonshotai/Kimi-K3.1-Pro` にしている。K3 の重みは Hub に残っている。ライセンスはカスタム（`kimi-k3` / other）であり、MIT でも Apache-2.0 でもない（[K3 カード](https://huggingface.co/moonshotai/Kimi-K3)、[K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)）。
 - **DeepSeek V4** — 向いている：エージェントが現行の DeepSeek API を呼び、中国語のツールトレースは自分で試すとき。注意点：Pro と Flash のチェックポイントは異なる。価格ページで id を確認する（[価格](https://api-docs.deepseek.com/quick_start/pricing/)）。
 - **GLM-5.3-Flash** — 向いている：カスタムライセンスの GLM-5.3 ではなく、MIT のマルチモーダル重みが欲しいとき。注意点：Flash と Flash 以外のチェックポイントはライセンスを共有しない（[重み](https://huggingface.co/zai-org/GLM-5.3-Flash)）。
 - **ERNIE 5.1** — 向いている：配備が Baidu のホスト型 ERNIE 端点を使わなければならないとき。注意点：ホスト型の ERNIE 5.1 は、Apache-2.0 の ERNIE 5.5 Flash Preview の重みではない（[記事](https://ernie.baidu.com/blog/posts/ernie-5.1-0508-release/)）。
@@ -3656,7 +3658,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Claude Sonnet 5.5** — 向いている：現行の Sonnet 級コーディングの既定が欲しいとき。注意点：強制ツール選択は HTTP 400 を返す。ツール必須のエージェントは試す（[モデル](https://www.anthropic.com/claude-sonnet-5-5)）。
 - **GPT-6.2 Sol** — 向いている：コーディングを OpenAI API か有料プランの Codex で行い、現行の均衡ティアが欲しいとき。注意点：GPT-6.1 Sol はまだ販売されている。ベンダーのベンチマーク比較は、自分のリポジトリの合格率ではない（[ガイド](https://developers.openai.com/api/docs/guides/latest-model)）。
 - **GPT-6.3 Astra** — 向いている：難しい課題が現行旗艦 gpt-6.3-astra に見合うとき。注意点：GPT-6.2 Astra は同じ標準価格 $8/$40 でまだ販売され、入力はテキストと画像だけで、video_read ツールはない（[6.3 モデル](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[6.2 モデル](https://developers.openai.com/api/docs/models/gpt-6.2-astra)）。
-- **Muse Spark 1.3** — 向いている：すでに Meta Model API か Muse Code を使っているとき。注意点：Spark のオープンウェイトは、ローカルなダウンロードではなく、当時ロードマップと書かれていた（[記事](https://research.meta.ai/blog/introducing-muse-spark-1-3)）。
+- **Muse Spark 1.3** — 向いている：すでに Meta Model API か Muse Code を使っているとき。注意点：Muse Spark Open の重みは公開済みである（総 816B、アクティブ 42B、コンテキスト 1M）。Spark 1.3 は API モデルのままである。このオープン公開はその API チェックポイントではなく、9 月の発表記事にあるロードマップの文は古い（[オープンウェイト](https://research.meta.ai/blog/muse-spark-open)）。
 - **Qwen3.8-27B** — 向いている：コーダーを、自分の管理する機材で動かす必要があるとき。注意点：Apache-2.0 が覆うのはこの重みであり、他のすべての Qwen チェックポイントではない（[重み](https://huggingface.co/Qwen/Qwen3.8-27B)）。
 
 **マルチモーダル理解が必要**
@@ -3667,18 +3669,20 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Inkling** — 向いている：テキスト、画像、音声を受ける大きな Apache-2.0 モデルが必要なとき。注意点：完全なモデルは数千億パラメータであり、16 GB のダウンロードではない（[モデル](https://thinkingmachines.ai/inkling/)）。
 
 **500K token以上の文脈が必要**
-→ **GPT-6.3 Astra**、**Claude Fable 5.2**、**Claude Sonnet 5.5**、**Gemini 3.8 Flash**、**Kimi K3** を比べる。**GPT-6 Astra** は標準価格がより高い 1.05M のモデルのままである。ウィンドウは、プロンプトに残った余地と同じではない（2026-12 確認）。
+→ **GPT-6.3 Astra**、**Claude Fable 5.2**、**Claude Sonnet 5.5**、**Gemini 3.8 Flash**、**Kimi K3.1 Pro** を比べる。**GPT-6 Astra** は標準価格がより高い 1.05M のモデルのままである。ウィンドウは、プロンプトに残った余地と同じではない（2026-12 確認）。
 - **GPT-6.3 Astra** — 向いている：現在の旗艦で、1,050,000 トークンの文脈が欲しいとき。注意点：標準価格は 100 万トークンあたり入力 $8、出力 $40。入力が 272K を超えると標準料金は入力 $16、出力 $60。動画は Responses の `video_read` ツールであり、ネイティブ入力ではない。Pro と Ultrafast は非対応（[モデル](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[ガイド](https://developers.openai.com/api/docs/guides/latest-model)）。
 - **Gemini 3.8 Flash** — 向いている：約 100 万の入力トークンとマルチモーダルなファイルが必要なとき。注意点：出力の上限は入力ウィンドウよりずっと小さい（[モデル](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)）。
 - **Claude Sonnet 5.5** — 向いている：長い仕事がコーディングか文書で、予算が Sonnet 級のコストであるとき。注意点：1M のウィンドウにも、ツール、思考、出力が含まれる（[モデル](https://www.anthropic.com/claude-sonnet-5-5)）。
 - **Claude Fable 5.2** — 向いている：長い文書に、現行の Fable 級モデル claude-fable-5-2 も必要なとき。注意点：Fable 5.1 は 1M のウィンドウのまま販売されており、このモデルではない。文脈は Fable 5.2 のページで確認し、Sonnet の数字を写さない（[モデル](https://platform.claude.com/docs/en/models/fable-5-2/overview)）。
-- **Kimi K3** — 向いている：長い文脈が、Moonshot のオープンウェイトのチェックポイントである必要があるとき。注意点：カスタムライセンスは、大規模なモデル提供事業に追加条件を持つ（[重み](https://huggingface.co/moonshotai/Kimi-K3)）。
+- **Kimi K3.1 Pro** — 向いている：Moonshot の現行の長い文脈のオープンウェイトのチェックポイントが必要なとき。注意点：Kimi K3 のモデルカードは `new_version` を `moonshotai/Kimi-K3.1-Pro` にしている。K3 の重みは Hub に残っている。ライセンスはカスタム（`kimi-k3` / other）であり、MIT でも Apache-2.0 でもない（[K3 カード](https://huggingface.co/moonshotai/Kimi-K3)、[K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)）。
 - **GPT-6 Astra** — 向いている：その長いタスクが、Astra に見せてよい種類のものであるとき。注意点：アクセスと長いプロンプトの追加料金はモデルページにあり、標語の中にはない（[モデル](https://developers.openai.com/api/docs/models/gpt-6-astra)）。
 
 **リアルタイム音声が必要**
-→ 音声対音声は **GPT-Realtime-2.1** か **Gemini 4 Live** を評価する。パイプラインなら **Qwen3-ASR** を **Qwen3-TTS** または **Kokoro-82M** と分ける（2026-12 確認）。
-- **GPT-Realtime-2.1** — 向いている：OpenAI の現行の音声対音声 API モデルが欲しいとき。注意点：ChatGPT の全二重音声と、この API モデルは別の製品である（[モデル](https://developers.openai.com/api/docs/models/gpt-realtime-2.1)）。
-- **Gemini 4 Live** — 向いている：2026-12-02 に発表された、AI Studio と Live API 向けの音声モデルが欲しいとき。注意点：発表は価格表ではない。料金ページの有料音声は、入力が 100 万トークンあたり $3.00 または 1 分あたり $0.005、出力が 100 万トークンあたり $12.00 または 1 分あたり $0.018（[料金](https://aistudio.google.com/docs/pricing#gemini-4-live)、[記事](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)）。
+→ 音声対音声は **GPT-Live-1.2**（`v1/live/sessions`）か **GPT-Realtime-2.1**（Realtime API）、または **Gemini Live 1** を評価する。パイプラインなら **Qwen3-ASR** を **Qwen3-TTS** または **Kokoro-82M** と分ける（2026-12 確認）。
+- **GPT-Live-1.2** — 向いている：OpenAI の現行の全二重音声 API（ライブ動画を含む）を `v1/live/sessions` で使いたいとき。注意点：これは GPT-Realtime-2.1 ではない。アクティブな音声は 1 分 $0.05、動画付きのアクティブは 1 分 $0.07、スタンバイは 1 分 $0.02（[モデル](https://developers.openai.com/api/docs/models/gpt-live-1.2)）。
+- **GPT-Realtime-2.1** — 向いている：OpenAI の現行 Realtime API の音声対音声モデルが欲しいとき。注意点：API 上の全二重音声は GPT-Live-1.2 であり、この Realtime モデルではない。ChatGPT の消費者向け音声製品は両方とも別である（[モデル](https://developers.openai.com/api/docs/models/gpt-realtime-2.1)）。
+- **Gemini Live 1** — 向いている：新しい Gemini Live セッションを始めるとき。注意点：`gemini-4-live` は停止の告知なく引き続き使える。4 Live カードの有料音声の表示価格は、入力が 100 万トークンあたり $3.00 または 1 分あたり $0.005、出力が 100 万トークンあたり $12.00 または 1 分あたり $0.018 のままである（[モデル](https://aistudio.google.com/docs/models/gemini-4-live)）。
+- **Gemini 4 Live** — 向いている：既存の `BidiGenerateContent` 統合がすでに `gemini-4-live` を使っているとき。注意点：Gemini Live 1（`gemini-live-1`）が推奨の本番 Live モデルであり、`gemini-4-live` に停止の告知はない（[モデル](https://aistudio.google.com/docs/models/gemini-4-live)）。
 - **Gemini 3.1 Flash Live** — 向いている：12 月 2 日の発表ではなく、それ以前の Live API プレビューが必要なとき。注意点：プレビューとして扱い、割り込みは自分で試す（[モデル](https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-live-preview)）。
 - **Qwen3-ASR** — 向いている：認識は自分で動かす Apache-2.0 の重みで、返事は別の声にするとき。注意点：このチェックポイントは話し返さない（[重み](https://huggingface.co/Qwen/Qwen3-ASR-1.7B)）。
 - **Kokoro-82M** — 向いている：返事の声が小さく、ローカルで、Apache-2.0 である必要があるとき。注意点：音声認識はしない（[重み](https://huggingface.co/hexgrad/Kokoro-82M)）。
@@ -3696,7 +3700,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Gemini Omni 1.2 Flash** — 向いている：人が会話で、短い同期クリップを直すとき。注意点：ホスト型の既定は最長 15 秒である（[ドキュメント](https://aistudio.google.com/docs/omni)）。
 - **Veo 3.1** — 向いている：Gemini Enterprise Agent Platform で Veo 3.1 GA へのアクセスがすでにあるとき。注意点：Gemini API のプレビュー ID veo-3.1-generate-preview、veo-3.1-fast-generate-preview、veo-3.1-lite-generate-preview は 2026-10-22 に停止した。新しい Gemini API の動画作業は Gemini Omni 1.2 Flash に置く（[ドキュメント](https://aistudio.google.com/docs/veo)）。
 - **HappyWan** — 向いている：より長い単一ショットの、ホスト型参照動画が欲しいとき。注意点：オープンウェイトはない（[ドキュメント](https://docs.qwencloud.com/models/happywan)）。
-- **Seedance 2.5** — 向いている：ブリーフが、最長約 30 秒のホスト型ワンショットであるとき。注意点：グローバル API は公式料金表のないプレリリースだった（[記事](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5)）。
+- **Seedance 2.5** — 向いている：ブリーフが、最長約 30 秒のホスト型ワンショットであるとき。注意点：Seedance API の公式料金ページは Dreamina-Seedance-2.5 を、480p/720p の入力は動画なしで 100 万トークンあたり $12.84、動画ありで $7.68、1080p は動画なしで $14.04、動画ありで $8.4 と載せている。このページに Seedance 2.6 の価格はない（[料金](https://seed.bytedance.com/en/seedance-enterprise/api)）。
 - **MiniMax H3** — 向いている：古い Hailuo の系統ではなく、ネイティブ音声付き動画のオープンウェイトが欲しいとき。注意点：コミュニティライセンスは Apache-2.0 ではなく、Hailuo 2.3 は置き換えられた旗艦である（[重み](https://huggingface.co/MiniMaxAI/MiniMax-H3)）。
 - **LTX-2.5** — 向いている：マルチショットの動画と音声を、自分で運用する機材で動かす必要があるとき。注意点：ライセンスはそのモデル向けの商用条件である（[重み](https://huggingface.co/Lightricks/LTX-2.5)）。
 
@@ -3901,14 +3905,14 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Langfuse** — 向いている：Claude のトレースを、自分で動かすストレージへ出せるべきとき。注意点：Anthropic 自身のコンソールは、このデータベースではない（[リポジトリ](https://github.com/langfuse/langfuse)）。
 
 **Google Geminiエコシステムで構築したい**
-→ **Google Agent Development Kit** を使い、日常のエージェント作業は **Gemini 4 Hydrogen**、より難しい推論は **Gemini 4 Neon** か **Gemini 4 Carbon**。Neon と Carbon の有料枠を確認する（2026-12 確認）。
+→ **Google Agent Development Kit** を使い、日常のエージェント作業は **Gemini Helium**（`gemini-helium`）、より難しい推論は **Gemini 4 Neon** か **Gemini 4 Carbon**。Neon と Carbon の有料枠を確認する。Hydrogen は引き続き使え、Antigravity のマネージドエージェント既定にも含まれる（2026-12 確認）。
 - **Google Agent Development Kit** — 向いている：エージェントのコードを Python の ADK にするとき。注意点：2.x と 1.x の保守ラインは異なる（[リポジトリ](https://github.com/google/adk-python)）。
-- **Gemini 4 Hydrogen** — 向いている：既定を、速い日常のコーディングとエージェントのモデルにするとき。注意点：Gemini 3.8 Flash はまだ安定端点で、導入価格は 2026-12-31 まで続く（[ガイド](https://aistudio.google.com/docs/choosing-a-model)）。
+- **Gemini Helium** — 向いている：既定を、速い日常のコーディングとエージェントのモデル `gemini-helium` にするとき。入力は 100 万トークンあたり $1.50、出力は $7.50。注意点：Gemini 4 Hydrogen は同じ価格でまだ使え、Antigravity のマネージドエージェント既定のままである。モデル選択ガイドのアップグレード経路は Hydrogen から Helium である。Gemini 3.8 Flash はまだ安定端点で、導入価格は 2026-12-31 まで続く（[ガイド](https://aistudio.google.com/docs/choosing-a-model)）。
 - **Gemini 4 Neon** — 向いている：より難しい呼び出しに、Gemini 3.1 Pro Preview からの現行の上位モデルが必要なとき。注意点：Carbon は最も難しい問題の代替で、どちらも有料枠のモデルである（[ガイド](https://aistudio.google.com/docs/choosing-a-model)）。
 - **Gemini Notebook** — 向いている：固定したファイル群の調査ノートをノートに置きたいとき。注意点：ノートは本番エージェントのランタイムではない（[製品](https://notebooklm.google.com/)）。
 
 **中国市場向けに構築したい**
-→ 利用者が実際に届く端点で **Qwen4-Max**、**DeepSeek V4**、**ERNIE 5.1**、**Kimi K3**、**Coze Studio** を比べる（2026-12 確認）。
+→ 利用者が実際に届く端点で **Qwen4-Max**、**DeepSeek V4**、**ERNIE 5.1**、**Kimi K3.1 Pro**、**Coze Studio** を比べる（2026-12 確認）。
 - **Qwen4-Max** — 向いている：製品を Alibaba の現行で性能が最も高い Qwen モデル `qwen4-max` に載せるとき。注意点：モデル名はデータ地域を選ばない。Qwen3.8 の重みもまだ入手できる（[ドキュメント](https://www.alibabacloud.com/help/en/model-studio/text-generation-model/)）。
 - **DeepSeek V4** — 向いている：現行の DeepSeek API を呼び、中国語のツール使用を試すとき。注意点：チェックポイントの id を確認する（[価格](https://api-docs.deepseek.com/quick_start/pricing/)）。
 - **Coze Studio** — 向いている：ビルダーを、チームが自分で動かせる Apache-2.0 のリポジトリにするとき。注意点：Coze.cn（2026-12-11 に TRAE 轻量版 / `lite.trae.cn` へ改称）は別の中国本土向け製品である（[リポジトリ](https://github.com/coze-dev/coze-studio)）。
@@ -3952,7 +3956,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | 4 | **音声アシスタントパイプライン** | LiveKit Agents + Deepgram Flux + Claude Sonnet 5.5 + ElevenLabs Eleven v4 | STT → LLM → TTS を各段で制御する独自音声エージェント |
 | 5 | **ブラウザ自動化** | Browser Use + Stagehand + Claude Sonnet 5.5 + Langfuse | 明示的な再試行・検証・トレースを伴うブラウザ操作 |
 | 6 | **ローカルプライバシースタック** | Ollama + Qwen4-35B-A3B + Open WebUI + Qdrant + n8n | 外部接続とテレメトリを無効化したオフライン対応アシスタント |
-| 7 | **TypeScript エージェント** | Mastra + Vercel AI SDK + Gemini 4 Hydrogen + Qdrant + Langfuse | 高速で低コストなモデル層を使う TypeScript 優先エージェント |
+| 7 | **TypeScript エージェント** | Mastra + Vercel AI SDK + Gemini Helium + Qdrant + Langfuse | Gemini Helium 上の TypeScript 優先エージェント。現行の日常枠で、価格は Hydrogen と同じ $1.50/$7.50 |
 | 8 | **中国市場スタック** | Qwen4-Max API + RAGFlow + Milvus 3.0 + Langfuse | 中国リージョンの接続先で国内モデルと検索基盤を構成 |
 | 9 | **セルフホスト個人アシスタント** | Hermes Agent + vLLM + Qwen4-35B-A3B + Mem0 | 永続メモリとローカル推論を備えた私有の常時稼働アシスタント |
 | 10 | **文書重視 RAG** | Docling + MinerU + LlamaIndex + Qdrant + Claude Haiku 5.5 | スキャン PDF・表・複雑なレイアウトなど単純な分割が破綻する文書 |
