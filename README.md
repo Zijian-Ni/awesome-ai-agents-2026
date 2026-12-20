@@ -2006,6 +2006,7 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 - [Cresta Deputy Agent](https://cresta.com/press/cresta-launches-deputy-agent-an-ai-agent-that-keeps-working-long-after-the-customer-hangs-up) - Long-running back-office agent that finishes the operational work after a contact ends — the part of service that real-time agents drop; sits inside Cresta's contact-centre AI stack.
 
 ---
+- [traxy](https://traxy.ai) - AI GTM engine for B2B teams to find B2B leads, run ICP prospecting via a hosted Streamable HTTP OAuth MCP server (`https://api.traxy.ai/api/v1/mcp`), and execute LinkedIn and email outbound with optional user approval ([plugin repo](https://github.com/traxy-ai/traxy-plugin)).
 
 ## 🛠️ DevOps, SRE & SecOps Agents
 
