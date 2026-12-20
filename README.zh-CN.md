@@ -945,6 +945,7 @@
 - [Graphlit](https://www.graphlit.com/) - 🆕 面向生产级 Agent 的上下文平台：数据摄取、实体抽取与知识图谱，支撑搜索 + RAG。提供 MCP 服务器，可接入 Claude / Cursor / Copilot。
 - [Mem0](https://github.com/mem0ai/mem0) - 面向 AI 应用的持久记忆库，提供 Python 和 TypeScript SDK；Apache-2.0; [v2.2.1](https://github.com/mem0ai/mem0/releases/tag/v2.2.1) (2026-09-25).
 - [Remio](https://remio.ai/) - 本地优先的 AI 记忆与知识库桌面应用（Windows/Mac），面向个人上下文。可解析文件、网页、录音、邮件、消息与图片为本地索引与向量，让 Agent 检索精准上下文，而不必反复 grep 目录或把整篇文档塞进 prompt。本地优先 + BYOK。
+- [ReMynd](https://remyndai.com) - 适用于 macOS 和 Windows 的桌面应用，为你和你的 AI 智能体提供电脑的本地“照片式记忆”（支持本地转录、零数据保留的云端 AI，以及免费的 MCP/CLI 访问）。
 - [Zep](https://github.com/getzep/zep) - AI 助理与 Agent 的长期记忆。注意：开源 Community Edition 已弃用 —— 仓库现托管 Zep Cloud 的 SDK/示例；Zep 活跃的开源项目见 [Graphiti](https://github.com/getzep/graphiti)。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fgetzep%2Fzep&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [agent-memory](https://github.com/Zijian-Ni/agent-memory) - ⚠️ **未经验证**（早期项目）。跨会话上下文持久化的轻量 Agent 记忆框架。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FZijian-Ni%2Fagent-memory&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Graphiti](https://github.com/getzep/graphiti) - 用于智能体记忆的时序知识图谱引擎；最新核心版本 [v0.32.1](https://github.com/getzep/graphiti/releases/tag/v0.32.1)（2026-11-24）。
