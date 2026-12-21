@@ -2465,7 +2465,7 @@ Cold-start figures are omitted: results depend on image, region, resources and w
 | [Devin](https://devin.ai/) | Cloud / desktop | Cognition | Proprietary mix | ❌ | ✅ | Seat + usage |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | Self-host / cloud | Open source | Any provider | ✅ | ✅ | Free core; compute and models separate |
 | [GitHub Copilot](https://github.com/features/copilot) | IDE / CLI / cloud | GitHub | Multi-model | ❌ | ✅ | Per-seat plans |
-| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | CLI | Google | Auto: Gemini 3 preview or Gemini 2.5; Gemini 4 is not a CLI default | ⚠️ | ✅ | Free tier + API |
+| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | CLI | Google | Auto: Gemini 3 preview or Gemini 2.5; Gemini 4 is not a CLI default | ⚠️ | ✅ | Code Assist Standard / Enterprise or Code Assist for GitHub; no free tier (moved 2026-06-18) |
 | [OpenCode](https://github.com/anomalyco/opencode) | CLI | Open source | Any provider | ✅ | ✅ | Free client; provider charges |
 
 Benchmark results require a named model, harness, dataset version and evaluation date; they are not permanent properties of an editor or CLI.
@@ -2644,7 +2644,7 @@ Benchmark tok/s numbers depend on hardware, quantization, batch size and context
 | [Eleven v4](https://elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4) | Speech generation | Hosted | Provider terms | ✅ | ✅ ElevenAgents | Expressive TTS |
 | [Whisper large-v3](https://github.com/openai/whisper) | Speech recognition | Open weights | MIT | ⚠️ via wrappers | ❌ | Offline transcription |
 | [Deepgram Nova-3](https://developers.deepgram.com/docs/models-languages-overview) | Speech recognition | Hosted | Provider terms | ✅ | ✅ Voice Agent API | Aura is separate TTS |
-| [Gemini 4 Live](https://ai.google.dev/gemini-api/docs/live) | Speech-to-speech | Hosted | Provider terms | ✅ | ✅ | Live translation |
+| [Gemini 4 Live](https://ai.google.dev/gemini-api/docs/live) | Speech-to-speech | Hosted | Provider terms | ✅ | ✅ | Voice; translation is gemini-4-live-translate |
 | [GPT-Realtime-2.1](https://developers.openai.com/api/docs/models/gpt-realtime-2.1) | Speech-to-speech | Hosted | Provider terms | ✅ | ✅ | Separate text/audio billing |
 | [Meta Muse Realtime Voice](https://dev.meta.ai/docs/muse-realtime-voice) | Speech-to-speech | Hosted | Provider terms | ✅ | ✅ | $0.02/min session + delegated tokens; 11 languages, 200+ voices, 60-min cap |
 | [Qwen3-ASR](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) | Speech recognition | Open weights | Apache-2.0 | ✅ | ⚠️ | Streaming and offline |
@@ -3077,8 +3077,8 @@ These are implementation starting points, not benchmark rankings or fixed-price 
 **I want an open-source self-hosted coding agent**
 → Use **OpenHands** for a software-agent platform, **OpenCode** or **goose** for a terminal agent, **Cline** in the editor, or **Aider** for git-centric pair programming; check each licence and where the model call goes (checked 2026-12).
 - **OpenHands** — Pick if: you want a platform you can run yourself, including team workflows. Watch out: self-hosting the UI does not keep data local if the configured model is a hosted API ([repo](https://github.com/OpenHands/OpenHands)).
-- **OpenCode** — Pick if: you want an open terminal coding agent with MCP and a desktop app. Watch out: this is anomalyco/opencode, not the archived opencode-ai/opencode project ([release](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)).
-- **goose** — Pick if: you want an Apache-2.0 desktop and CLI agent now hosted by the Agentic AI Foundation. Watch out: extensions and model providers can still send data off the machine ([release](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)).
+- **OpenCode** — Pick if: you want an open terminal coding agent with MCP and a desktop app. Watch out: this is anomalyco/opencode, not the archived opencode-ai/opencode project ([release](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)).
+- **goose** — Pick if: you want an Apache-2.0 desktop and CLI agent now hosted by the Agentic AI Foundation. Watch out: extensions and model providers can still send data off the machine ([release](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)).
 - **Cline** — Pick if: the agent should live in the editor and ask before it acts. Watch out: acquired by Replit on 2026-12-16 (stays Apache-2.0, but hosted Cline sign-ups closed and hosted credits/ClinePass end 2027-01-15), and approval prompts only help if people read the diff ([repo](https://github.com/cline/cline)).
 - **Aider** — Pick if: you want terminal pair programming that commits through Git. Watch out: it is Apache-2.0 software, but the model you attach may not be ([repo](https://github.com/Aider-AI/aider)).
 
@@ -3214,7 +3214,7 @@ These are implementation starting points, not benchmark rankings or fixed-price 
 - **Snyk Agent Scan** — Pick if: you need a CLI pass over agents, MCP servers and skills. Watch out: the output schema is experimental, and a clean scan is not a guarantee ([repo](https://github.com/snyk/agent-scan)).
 - **Garak** — Pick if: you are probing model weaknesses rather than application CVE. Watch out: probes can be unsafe to point at a production key ([repo](https://github.com/NVIDIA/garak)).
 - **PyRIT** — Pick if: you want Microsoft's automated red-team framework against a model you are allowed to test. Watch out: the repo moved to microsoft/PyRIT; old Azure/PyRIT links are historical ([repo](https://github.com/microsoft/PyRIT)).
-- **Codex Security** — Pick if: the task is finding and fixing vulnerabilities in a repository, including the OSS maintainer program. Watch out: it is an application-security agent, not a live-network exploit tool ([docs](https://developers.openai.com/codex/changelog)).
+- **Codex Security** — Pick if: the task is finding and fixing vulnerabilities in a repository, including the OSS maintainer program. Watch out: Codex Security scans code for vulnerabilities, and the same docs' Daybreak Red Team tests a running service and can scan a host. It is an application-security product, not a general exploit framework ([docs](https://developers.openai.com/codex/security)).
 
 **I want a healthcare AI tool (administrative)**
 → Keep clinical judgment with qualified professionals; use scoped retrieval, access control and an audit trail on data the organization has approved (checked 2026-12).
@@ -3246,9 +3246,9 @@ These are implementation starting points, not benchmark rankings or fixed-price 
 
 **I want a terminal coding agent**
 → Default to **Codex CLI** or **Claude Code** when you already pay that vendor, and to **OpenCode**, **Aider** or **goose** when the agent itself must be open source (checked 2026-12).
-- **Codex CLI** — Pick if: you want OpenAI's terminal agent and can accept Apache-2.0 client code with OpenAI-hosted models. Watch out: `codex cloud` and `codex apply` were removed in rust-v0.175.0 (use `codex exec --cloud`); latest stable is [rust-v0.177.4](https://github.com/openai/codex/releases/tag/rust-v0.177.4).
+- **Codex CLI** — Pick if: you want OpenAI's terminal agent and can accept Apache-2.0 client code with OpenAI-hosted models. Watch out: `codex cloud` and `codex apply` were removed in rust-v0.175.0 (use `codex exec --cloud`); latest stable is [rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) (2026-12-17).
 - **Claude Code** — Pick if: the terminal session should use the current Claude lineup, including Fable, Opus and Sonnet 5.5. Watch out: the subscription or API key, not the CLI install, decides which model you can call ([docs](https://code.claude.com/docs/en/overview)).
-- **OpenCode** — Pick if: you want one open terminal agent that can point at more than one provider. Watch out: v2.6.x moved the desktop/web app off Electron onto Rune (and keeps v2.5.x's stricter `plugin.use` wildcards for Git/URL plugins), so verify existing plugin configs ([release](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)).
+- **OpenCode** — Pick if: you want one open terminal agent that can point at more than one provider. Watch out: v2.6.x moved the desktop/web app off Electron onto Rune (and keeps v2.5.x's stricter `plugin.use` wildcards for Git/URL plugins), so verify existing plugin configs ([release](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)).
 - **Aider** — Pick if: the session should be a Git-aware pair programmer rather than a long autonomous job. Watch out: it edits the working tree you point it at ([repo](https://github.com/Aider-AI/aider)).
 - **goose** — Pick if: you want a local CLI plus desktop shell with extension recipes. Watch out: a recipe can grant tools beyond the repository ([repo](https://github.com/aaif-goose/goose)).
 
@@ -3496,7 +3496,7 @@ Put the approval, the budget and the log outside the model. A successful demo is
 - **Snyk Agent Scan** — Pick if: you are reviewing an agent, an MCP server or a skill before it runs. Watch out: the output schema is experimental, and a clean scan is not a guarantee ([repo](https://github.com/snyk/agent-scan)).
 - **Garak** — Pick if: you want an open probe suite against a model you are allowed to test. Watch out: probes are for systems you own or are authorized to test ([repo](https://github.com/NVIDIA/garak)).
 - **PyRIT** — Pick if: the security team wants a Python toolkit for risk identification. Watch out: the project moved to microsoft/PyRIT; do not follow the old Azure path ([repo](https://github.com/microsoft/PyRIT)).
-- **Codex Security** — Pick if: the work is application security review inside the OpenAI coding product. Watch out: it is not a live-network attack tool ([changelog](https://developers.openai.com/codex/changelog)).
+- **Codex Security** — Pick if: the work is application security review inside the OpenAI coding product. Watch out: Codex Security scans code for vulnerabilities, and the same docs' Daybreak Red Team tests a running service and can scan a host. It is an application-security product, not a general exploit framework ([docs](https://developers.openai.com/codex/security)).
 
 ---
 
@@ -3571,8 +3571,8 @@ Local means you can point at the process and the disk. A desktop app with a remo
 **I want coding help with no outbound model call**
 → Run **Aider**, **OpenCode** or **goose** against a local server, and disable telemetry before you call the setup private (checked 2026-12).
 - **Aider** — Pick if: you want a terminal git workflow pointed at a local model. Watch out: the default model setting is easy to leave on a hosted API ([repo](https://github.com/Aider-AI/aider)).
-- **OpenCode** — Pick if: you want the current OpenCode project, not the archived older repository. Watch out: v2.6.4 (2026-12-18) runs the native Rust Rune desktop/web rewrite; confirm the binary is `anomalyco/opencode` ([release](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)).
-- **goose** — Pick if: you want the Apache-2.0 AAIF agent on a local endpoint. Watch out: v1.63.0 is the 2026-12-10 release; extensions can still add network tools ([release](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)).
+- **OpenCode** — Pick if: you want the current OpenCode project, not the archived older repository. Watch out: v2.6.6 (2026-12-20) is the current stable release on the native Rust Rune desktop/web line; confirm the binary is `anomalyco/opencode` ([release](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)).
+- **goose** — Pick if: you want the Apache-2.0 AAIF agent on a local endpoint. Watch out: v1.64.0 is the 2026-12-17 release; extensions can still add network tools ([release](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)).
 - **Ollama** — Pick if: the coding agent should call a model on localhost. Watch out: localhost is not private if the agent also has a web tool ([repo](https://github.com/ollama/ollama)).
 
 **I want on-device inference on a phone or laptop**
@@ -3691,7 +3691,7 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 → **Qwen3.8-27B**, **Gemma 4 31B** and **Muse Glimmer 1.5 (30B)** are workstation candidates after you quantize and measure. Large mixtures such as **DeepSeek V4.1-Flash** need much more aggregate memory (checked 2026-12).
 - **Qwen3.8-27B** — Pick if: one workstation GPU around 24 GB is the machine you have. Watch out: that sizing is the catalogue's class marker, not a measurement of your context length ([weights](https://huggingface.co/Qwen/Qwen3.8-27B)).
 - **Gemma 4 31B** — Pick if: you want the larger Apache-2.0 Gemma instruction model. Watch out: 31B is not the 12B that targets 16 GB cards ([weights](https://huggingface.co/google/gemma-4-31B-it)).
-- **Muse Glimmer 1.5 (30B)** — Pick if: you want Meta's Apache-2.0 ~29.6B local agent/coding model with 1M+ context and QAD INT4/NVFP4 quantization. Watch out: a single consumer GPU is the vendor's target class, audio is unsupported, and `muse-inference` is prerelease-only (`v0.1.0rc6`); still measure yours ([weights](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)).
+- **Muse Glimmer 1.5 (30B)** — Pick if: you want Meta's Apache-2.0 ~29.6B local agent/coding model with 1M+ context and QAD INT4/NVFP4 quantization. Watch out: a single consumer GPU is the vendor's target class, audio is unsupported, and `muse-inference` is prerelease-only (`v0.1.0rc7`, 2026-12-19); there is still no stable GA tag; still measure yours ([weights](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)).
 - **DeepSeek V4.1-Flash** — Pick if: the cluster can hold a hundreds-of-billions backbone, not a laptop. Watch out: the weights table is hundreds of gigabytes; active parameters do not shrink the download ([weights](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)).
 
 **I need a coding model**
@@ -3706,7 +3706,7 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 → **Gemini 3.8 Flash** accepts text, images, audio, video and PDFs and returns text. For local weights, test **Qwen3.8-27B** or **Gemma 4** on your files (checked 2026-12).
 - **Gemini 3.8 Flash** — Pick if: one hosted model must read several media types and answer in text. Watch out: input support is not image or video generation ([model](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)).
 - **Qwen3.8-27B** — Pick if: image and video understanding should run on your GPU. Watch out: audio input is not what this 27B card is for ([weights](https://huggingface.co/Qwen/Qwen3.8-27B)).
-- **Gemma 4** — Pick if: you want Apache-2.0 weights that take text, images and audio in one family. Watch out: pick the size that fits; 12B and 31B are not interchangeable ([weights](https://huggingface.co/google/gemma-4-31B-it)).
+- **Gemma 4** — Pick if: you want Apache-2.0 Gemma weights. Audio input is supported on E2B, E4B, and 12B. Watch out: the linked 31B card is text and image only, with no audio encoder, and 12B and 31B are not interchangeable ([weights](https://huggingface.co/google/gemma-4-31B-it)).
 - **Inkling** — Pick if: you need the large Apache-2.0 model that accepts text, images and audio. Watch out: the full model is hundreds of billions of parameters, not a 16 GB download ([model](https://thinkingmachines.ai/inkling/)).
 
 **I need at least 500K tokens of context**

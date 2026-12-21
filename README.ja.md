@@ -2465,7 +2465,7 @@
 | [Devin](https://devin.ai/) | クラウド / デスクトップ | Cognition | 独自の組み合わせ | ❌ | ✅ | シート + 従量 |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | 自前 / クラウド | オープンソース | 任意のプロバイダ | ✅ | ✅ | コア無料；計算とモデルは別 |
 | [GitHub Copilot](https://github.com/features/copilot) | IDE / CLI / クラウド | GitHub | マルチモデル | ❌ | ✅ | シート単位プラン |
-| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | CLI | Google | Auto：Gemini 3 preview または Gemini 2.5；Gemini 4 は CLI の既定ではない | ⚠️ | ✅ | 無料枠 + API |
+| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | CLI | Google | Auto：Gemini 3 preview または Gemini 2.5；Gemini 4 は CLI の既定ではない | ⚠️ | ✅ | Code Assist Standard / Enterprise または Code Assist for GitHub；無料枠なし（2026-06-18 に移行） |
 | [OpenCode](https://github.com/anomalyco/opencode) | CLI | オープンソース | 任意のプロバイダ | ✅ | ✅ | クライアント無料；プロバイダ課金 |
 
 ベンチマーク結果にはモデル名、ハーネス、データセット版、評価日が必要で、エディタや CLI の恒久的な性質ではありません。
@@ -2644,7 +2644,7 @@ tok/s の値はハードウェア、量子化、バッチサイズ、コンテ�
 | [Eleven v4](https://elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4) | 音声生成 | ホスト | プロバイダ条件 | ✅ | ✅ ElevenAgents | 表現力の高い TTS |
 | [Whisper large-v3](https://github.com/openai/whisper) | 音声認識 | オープンウェイト | MIT | ⚠️ ラッパー経由 | ❌ | オフライン文字起こし |
 | [Deepgram Nova-3](https://developers.deepgram.com/docs/models-languages-overview) | 音声認識 | ホスト | プロバイダ条件 | ✅ | ✅ Voice Agent API | Aura は別系統の TTS |
-| [Gemini 4 Live](https://ai.google.dev/gemini-api/docs/live) | 音声間会話 | ホスト | プロバイダ条件 | ✅ | ✅ | ライブ翻訳 |
+| [Gemini 4 Live](https://ai.google.dev/gemini-api/docs/live) | 音声間会話 | ホスト | プロバイダ条件 | ✅ | ✅ | 音声；翻訳は gemini-4-live-translate |
 | [GPT-Realtime-2.1](https://developers.openai.com/api/docs/models/gpt-realtime-2.1) | 音声間会話 | ホスト | プロバイダ条件 | ✅ | ✅ | テキスト/音声は別課金 |
 | [Meta Muse Realtime Voice](https://dev.meta.ai/docs/muse-realtime-voice) | 音声間会話 | ホスト | プロバイダ条件 | ✅ | ✅ | 接続 $0.02/分＋委任トークン；11 言語・200 超音声・60 分上限 |
 | [Qwen3-ASR](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) | 音声認識 | オープンウェイト | Apache-2.0 | ✅ | ⚠️ | ストリーミングとオフライン |
@@ -3077,8 +3077,8 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **OSS コーディングエージェントをセルフホストしたい**
 → ソフトウェアエージェント基盤は **OpenHands**、端末エージェントは **OpenCode** か **goose**、エディタは **Cline**、Git 中心のペア作業は **Aider**。各ライセンスとモデル要求の送信先を確認する（2026-12 確認）。
 - **OpenHands** — 向いている：チームの作業も含め、自分で動かせる基盤が欲しいとき。注意点：設定したモデルがホスト型 API なら、UI をセルフホストしてもデータはローカルに留まらない（[リポジトリ](https://github.com/OpenHands/OpenHands)）。
-- **OpenCode** — 向いている：MCP とデスクトップアプリ付きのオープンな端末コーディングエージェントが欲しいとき。注意点：anomalyco/opencode であり、アーカイブ済みの opencode-ai/opencode ではない（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)）。
-- **goose** — 向いている：Agentic AI Foundation がホストする Apache-2.0 のデスクトップ兼 CLI エージェントが欲しいとき。注意点：拡張とモデル提供元は依然としてデータを端末外へ送れる（[リリース](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)）。
+- **OpenCode** — 向いている：MCP とデスクトップアプリ付きのオープンな端末コーディングエージェントが欲しいとき。注意点：anomalyco/opencode であり、アーカイブ済みの opencode-ai/opencode ではない（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)）。
+- **goose** — 向いている：Agentic AI Foundation がホストする Apache-2.0 のデスクトップ兼 CLI エージェントが欲しいとき。注意点：拡張とモデル提供元は依然としてデータを端末外へ送れる（[リリース](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)）。
 - **Cline** — 向いている：エージェントをエディタ内に置き、実行前に確認させたいとき。注意点：2026-12-16 に Replit が買収（Apache-2.0 は継続するがホスト版新規登録終了・クレジット／ClinePass は 2027-01-15 まで）、かつ差分とコマンドを人が実際に読まなければ承認プロンプトは機能しない（[リポジトリ](https://github.com/cline/cline)）。
 - **Aider** — 向いている：端末でのペア作業を Git コミットと一緒に進めたいとき。注意点：ソフトは Apache-2.0 でも、接続するモデルは別ライセンスになり得る（[リポジトリ](https://github.com/Aider-AI/aider)）。
 
@@ -3214,7 +3214,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Snyk Agent Scan** — 向いている：エージェント、MCP サーバー、スキルを CLI で一通り検査したいとき。注意点：出力スキーマは実験的で、問題なしは保証ではない（[リポジトリ](https://github.com/snyk/agent-scan)）。
 - **Garak** — 向いている：アプリケーションの CVE ではなく、モデルの弱点を探るとき。注意点：プローブを本番のキーへ向けるのは危険になり得る（[リポジトリ](https://github.com/NVIDIA/garak)）。
 - **PyRIT** — 向いている：テストを許可されたモデルに、Microsoft の自動レッドチーム枠組みを使いたいとき。注意点：リポジトリは microsoft/PyRIT へ移った。古い Azure/PyRIT は過去の場所（[リポジトリ](https://github.com/microsoft/PyRIT)）。
-- **Codex Security** — 向いている：リポジトリの脆弱性を見つけて直す作業で、OSS メンテナー向けプログラムも含むとき。注意点：アプリケーションセキュリティのエージェントであり、実ネットワークへの攻撃ツールではない（[ドキュメント](https://developers.openai.com/codex/changelog)）。
+- **Codex Security** — 向いている：リポジトリの脆弱性を見つけて直す作業で、OSS メンテナー向けプログラムも含むとき。注意点：Codex Security はコードの脆弱性をスキャンし、同じドキュメントの Daybreak Red Team は稼働中のサービスをテストでき、ホストもスキャンできる。アプリケーションセキュリティ製品であり、汎用のエクスプロイトフレームワークではない（[ドキュメント](https://developers.openai.com/codex/security)）。
 
 **医療事務支援 AI を作りたい**
 → 臨床判断は資格のある専門家に残し、組織が承認したデータに対して範囲を限った検索、アクセス制御、監査記録を使う（2026-12 確認）。
@@ -3246,9 +3246,9 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 
 **ターミナルのコーディングエージェントを使いたい**
 → すでにその提供者へ支払っているなら **Codex CLI** か **Claude Code**、エージェント自体をオープンソースにしたいなら **OpenCode**、**Aider**、**goose** を既定にする（2026-12 確認）。
-- **Codex CLI** — 向いている：OpenAI の端末エージェントを使い、Apache-2.0 のクライアントと OpenAI ホストのモデルを受け入れられるとき。注意点：rust-v0.175.0 で `codex cloud` と `codex apply` は削除された（`codex exec --cloud` を使用）；最新安定版は [rust-v0.177.4](https://github.com/openai/codex/releases/tag/rust-v0.177.4)。
+- **Codex CLI** — 向いている：OpenAI の端末エージェントを使い、Apache-2.0 のクライアントと OpenAI ホストのモデルを受け入れられるとき。注意点：rust-v0.175.0 で `codex cloud` と `codex apply` は削除された（`codex exec --cloud` を使用）；最新安定版は [rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0)（2026-12-17）。
 - **Claude Code** — 向いている：端末セッションで現行の Claude（Fable、Opus、Sonnet 5.5 を含む）を使いたいとき。注意点：呼べるモデルは CLI の有無ではなく、契約または API キーで決まる（[ドキュメント](https://code.claude.com/docs/en/overview)）。
-- **OpenCode** — 向いている：複数の提供元を向ける一つのオープンな端末エージェントが欲しいとき。注意点：v2.6.x は Electron から Rune ネイティブデスクトップ／Web へ移行した（v2.5.x の Git・URL 向け `plugin.use` 厳格化も継続）ため既存のプラグイン設定を確認する（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)）。
+- **OpenCode** — 向いている：複数の提供元を向ける一つのオープンな端末エージェントが欲しいとき。注意点：v2.6.x は Electron から Rune ネイティブデスクトップ／Web へ移行した（v2.5.x の Git・URL 向け `plugin.use` 厳格化も継続）ため既存のプラグイン設定を確認する（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)）。
 - **Aider** — 向いている：長い自律ジョブではなく、Git を理解したペアプログラマが欲しいとき。注意点：指定した作業ツリーを編集する（[リポジトリ](https://github.com/Aider-AI/aider)）。
 - **goose** — 向いている：ローカル CLI とデスクトップ、拡張レシピが欲しいとき。注意点：レシピはリポジトリ外のツールを許可し得る（[リポジトリ](https://github.com/aaif-goose/goose)）。
 
@@ -3496,7 +3496,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Snyk Agent Scan** — 向いている：エージェント、MCP サーバー、スキルを動かす前にレビューするとき。注意点：出力スキーマは実験的で、クリーンな検査は保証ではない（[リポジトリ](https://github.com/snyk/agent-scan)）。
 - **Garak** — 向いている：テストを許可されたモデルに、オープンなプローブを向けたいとき。注意点：プローブは、自分が所有するかテストを許可されたシステム向けである（[リポジトリ](https://github.com/NVIDIA/garak)）。
 - **PyRIT** — 向いている：セキュリティチームが、リスク特定のための Python ツールキットを欲しいとき。注意点：プロジェクトは microsoft/PyRIT へ移った。古い Azure の経路を追わない（[リポジトリ](https://github.com/microsoft/PyRIT)）。
-- **Codex Security** — 向いている：作業が OpenAI のコーディング製品の中のアプリケーションセキュリティレビューであるとき。注意点：これは稼働中のネットワークを攻撃する道具ではない（[変更履歴](https://developers.openai.com/codex/changelog)）。
+- **Codex Security** — 向いている：作業が OpenAI のコーディング製品の中のアプリケーションセキュリティレビューであるとき。注意点：Codex Security はコードの脆弱性をスキャンし、同じドキュメントの Daybreak Red Team は稼働中のサービスをテストでき、ホストもスキャンできる。アプリケーションセキュリティ製品であり、汎用のエクスプロイトフレームワークではない（[ドキュメント](https://developers.openai.com/codex/security)）。
 
 ---
 
@@ -3571,8 +3571,8 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **モデルを外へ呼ばずにコーディングの助けが欲しい**
 → **Aider**、**OpenCode**、**goose** をローカルサーバーに向ける。この構成をプライベートと呼ぶ前にテレメトリを切る（2026-12 確認）。
 - **Aider** — 向いている：ローカルモデルを向いた、ターミナルの git ワークフローが欲しいとき。注意点：既定のモデル設定は、ホスト型 API のままになりやすい（[リポジトリ](https://github.com/Aider-AI/aider)）。
-- **OpenCode** — 向いている：アーカイブされた古いリポジトリではなく、現行の OpenCode が欲しいとき。注意点：v2.6.4（2026-12-18）はネイティブ Rust の Rune 刷新版である。バイナリが `anomalyco/opencode` 由来か確認する（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)）。
-- **goose** — 向いている：Apache-2.0 の AAIF エージェントをローカル端点に向けたいとき。注意点：v1.63.0 は 2026-12-10 のリリースである。拡張はネットワークツールを足し得る（[リリース](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)）。
+- **OpenCode** — 向いている：アーカイブされた古いリポジトリではなく、現行の OpenCode が欲しいとき。注意点：v2.6.6（2026-12-20）はネイティブ Rust の Rune デスクトップ／Web 系列の現行安定版である。バイナリが `anomalyco/opencode` 由来か確認する（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)）。
+- **goose** — 向いている：Apache-2.0 の AAIF エージェントをローカル端点に向けたいとき。注意点：v1.64.0 は 2026-12-17 のリリースである。拡張はネットワークツールを足し得る（[リリース](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)）。
 - **Ollama** — 向いている：コーディングエージェントが localhost のモデルを呼ぶとき。注意点：エージェントがウェブツールも持つなら、localhost はプライベートではない（[リポジトリ](https://github.com/ollama/ollama)）。
 
 **スマホかノート PC で端末内推論をしたい**
@@ -3691,7 +3691,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 → 量子化して測った後のワークステーション候補は **Qwen3.8-27B**、**Gemma 4 31B**、**Muse Glimmer 1.5 (30B)**。**DeepSeek V4.1-Flash** のような大きな混合モデルは、はるかに多い合計メモリを要する（2026-12 確認）。
 - **Qwen3.8-27B** — 向いている：手持ちが 24 GB 前後のワークステーション GPU 一枚であるとき。注意点：そのサイズはカタログ上の目安であり、自分の文脈長の測定ではない（[重み](https://huggingface.co/Qwen/Qwen3.8-27B)）。
 - **Gemma 4 31B** — 向いている：より大きい Apache-2.0 の Gemma 指示モデルが欲しいとき。注意点：31B は、16 GB カード向けの 12B ではない（[重み](https://huggingface.co/google/gemma-4-31B-it)）。
-- **Muse Glimmer 1.5 (30B)** — 向いている：1M+ コンテキストと QAD INT4/NVFP4 量子化を備えた Meta の Apache-2.0 約 29.6B ローカルエージェント／コーディングモデルが欲しいとき。注意点：コンシューマ GPU 一枚はベンダーの想定クラスで、音声は非対応、`muse-inference` はプレリリース限定（`v0.1.0rc6`）である。自分の機材は測る（[重み](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)）。
+- **Muse Glimmer 1.5 (30B)** — 向いている：1M+ コンテキストと QAD INT4/NVFP4 量子化を備えた Meta の Apache-2.0 約 29.6B ローカルエージェント／コーディングモデルが欲しいとき。注意点：コンシューマ GPU 一枚はベンダーの想定クラスで、音声は非対応、`muse-inference` はプレリリース限定（`v0.1.0rc7`、2026-12-19）で、安定版の GA タグはまだない。自分の機材は測る（[重み](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)）。
 - **DeepSeek V4.1-Flash** — 向いている：クラスタがノート PC ではなく、数千億規模のバックボーンを載せられるとき。注意点：重みは数百 GB 級である。活性化パラメータはダウンロードを小さくしない（[重み](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)）。
 
 **コーディング用モデルを選びたい**
@@ -3706,7 +3706,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 → **Gemini 3.8 Flash** はテキスト、画像、音声、動画、PDF を受け、テキストを返す。ローカル重みは自分のファイルで **Qwen3.8-27B** か **Gemma 4** を試す（2026-12 確認）。
 - **Gemini 3.8 Flash** — 向いている：一つのホスト型モデルが複数のメディアを読み、テキストで答える必要があるとき。注意点：入力できることは、画像や動画の生成ではない（[モデル](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)）。
 - **Qwen3.8-27B** — 向いている：画像と動画の理解を自分の GPU で動かしたいとき。注意点：音声入力は、この 27B のモデルカードの用途ではない（[重み](https://huggingface.co/Qwen/Qwen3.8-27B)）。
-- **Gemma 4** — 向いている：テキスト、画像、音声を一つのファミリーで受ける Apache-2.0 の重みが欲しいとき。注意点：載るサイズを選ぶ。12B と 31B は交換できない（[重み](https://huggingface.co/google/gemma-4-31B-it)）。
+- **Gemma 4** — 向いている：Apache-2.0 の Gemma 重みが欲しいとき。音声入力は E2B、E4B、12B で対応する。注意点：リンク先の 31B カードはテキストと画像のみで、音声エンコーダはなく、12B と 31B は交換できない（[重み](https://huggingface.co/google/gemma-4-31B-it)）。
 - **Inkling** — 向いている：テキスト、画像、音声を受ける大きな Apache-2.0 モデルが必要なとき。注意点：完全なモデルは数千億パラメータであり、16 GB のダウンロードではない（[モデル](https://thinkingmachines.ai/inkling/)）。
 
 **500K token以上の文脈が必要**

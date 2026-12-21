@@ -3,6 +3,13 @@
 **Awesome AI Agents 2026** 的所有重要变更都记录于此。
 格式：`YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2026-12-21 (Desk audit) — Codex CLI rust-v0.179.0、OpenCode v2.6.6、goose v1.64.0、muse-inference v0.1.0rc7、Gemma 4 音频、Codex Security、Gemini CLI 费用与 Gemini 4 Live 备注
+
+**~变更**
+
+- **场景指南** — Codex CLI 稳定版指针为 [rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0)（2026-12-17）。rust-v0.175.0 移除 `codex cloud` 与 `codex apply` 的说明保留。OpenCode 的发布链接改为 [v2.6.6](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)（2026-12-20），即原生 Rust Rune 线的当前稳定版。v2.6.x 的 Rune 说明和已归档仓库警告保留。goose 的链接改为 [v1.64.0](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)（2026-12-17）。Apache-2.0 与 AAIF 表述保留。`muse-inference` 仍仅为预发布 [v0.1.0rc7](https://github.com/meta-models/muse-inference/releases/tag/v0.1.0rc7)（2026-12-19），尚无稳定 GA 标签。Apache-2.0、规模、上下文和不支持音频的条款保留。Gemma 4 的音频输入支持 E2B、E4B 和 12B。所链接的 31B 卡片只有文本和图像，没有音频编码器（[卡片](https://huggingface.co/google/gemma-4-31B-it/raw/main/README.md)）。Codex Security 扫描代码中的漏洞，同一文档里的 Daybreak Red Team 会测试正在运行的服务，并且可以扫描主机。它是应用安全产品，不是通用漏洞利用框架（[文档](https://developers.openai.com/codex/security)）。
+- **对比表** — Gemini CLI 的费用单元格为 Code Assist Standard / Enterprise 或 Code Assist for GitHub，无免费额度（已于 2026-06-18 迁移）。默认模型单元格未改（[README](https://github.com/google-gemini/gemini-cli)）。Gemini 4 Live 的备注为语音，语音到语音翻译对应 `gemini-4-live-translate`。可用性未改（[Live API](https://aistudio.google.com/docs/live-api)，[模型](https://aistudio.google.com/docs/models/gemini-4-live)）。
+
 ### 2026-12-21 — 日常更新：NVIDIA NOCA、Google Research Model Specializer、OpenAI `EIM1` 事件与失对齐报告中心、美国参议院 `S. 6088` 时间线转正、Claude 个人理财（Beta + 隐私模式）、收录 ClickHouse Loom（PR #178）、OpenHack、Xibe、OpenBMB PilotDeck 与 StaffDeck、DeepSeek DeepJIT、北京人形 `TG-WGI-RSI` / `Pelican-Sim 2.0`、MIT CSAIL 权重空间编程、Meta/杜克多智能体奖励黑客研究及 `llama.cpp` `v1.2.0` / `b13563` 核准 (en/zh/ja)
 
 目录在每种语言中从 1,722 条增至 1,736 条（跨 Agent 记忆、Agent 安全、本地 LLM 运行时、微调/Agent 强化学习、编程 Agent、具身智能、仿真/世界模型、桌面操控、个人 Agent、企业平台、金融 Agent 与 AI 研究工具共 +14 条），同步更新 11 项既有条目及稳定版/预发布指针、新增/更新 3 条 **2026 AI 时间线**（`2026-12-18`、`2026-12-20`、`2026-12-21`）及三语更新日志。Stage 2 直接补齐 Scout C 缺失的中文生态与 GitHub PR/Issue 覆盖——按 EN/ZH-CN/JA 严格同步收录社区开放 **PR #178**（**ClickHouse Loom**，致谢 `@zlareb1`）、确认 **0 个开放 Issue**，并新发现收录 **OpenBMB PilotDeck**（`v2026.12.21`）、**OpenBMB StaffDeck** 与 **DeepSeek DeepJIT**；同时直接经 GitHub `/releases/latest` 裁定 Scout A 与 Scout B 的 `llama.cpp` 冲突（确认稳定版为 2026-12-16 的 **`v1.2.0`**，含 `ggml v1.3.0` 与 `--ui-agent` 弃用，并与 2026-12-21 滚动预发布 **`b13563`** 并列）。决策台 / 对比表 / 场景指南 / 反推荐保持不动，交由每日 desk-audit 流水线维护。

@@ -2463,7 +2463,7 @@
 | [Devin](https://devin.ai/) | 云 / 桌面 | Cognition | 专有混合 | ❌ | ✅ | 席位 + 用量 |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | 自托管 / 云 | 开源 | 任意供应商 | ✅ | ✅ | 核心免费；算力与模型另计 |
 | [GitHub Copilot](https://github.com/features/copilot) | IDE / CLI / 云 | GitHub | 多模型 | ❌ | ✅ | 按席位套餐 |
-| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | CLI | Google | Auto：Gemini 3 preview 或 Gemini 2.5；Gemini 4 不是 CLI 默认 | ⚠️ | ✅ | 免费额度 + API |
+| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | CLI | Google | Auto：Gemini 3 preview 或 Gemini 2.5；Gemini 4 不是 CLI 默认 | ⚠️ | ✅ | Code Assist Standard / Enterprise 或 Code Assist for GitHub；无免费额度（已于 2026-06-18 迁移） |
 | [OpenCode](https://github.com/anomalyco/opencode) | CLI | 开源 | 任意供应商 | ✅ | ✅ | 客户端免费；供应商计费 |
 
 基准结果必须注明具体模型、评测工具、数据集版本与评测日期；它们不是编辑器或 CLI 的永久属性。
@@ -2642,7 +2642,7 @@ tok/s 基准取决于硬件、量化、批大小与上下文长度；请对确�
 | [Eleven v4](https://elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4) | 语音生成 | 托管 | 供应商条款 | ✅ | ✅ ElevenAgents | 表现力强的 TTS |
 | [Whisper large-v3](https://github.com/openai/whisper) | 语音识别 | 开放权重 | MIT | ⚠️ 经封装 | ❌ | 离线转写 |
 | [Deepgram Nova-3](https://developers.deepgram.com/docs/models-languages-overview) | 语音识别 | 托管 | 供应商条款 | ✅ | ✅ Voice Agent API | Aura 是独立 TTS |
-| [Gemini 4 Live](https://ai.google.dev/gemini-api/docs/live) | 语音到语音 | 托管 | 供应商条款 | ✅ | ✅ | 实时翻译 |
+| [Gemini 4 Live](https://ai.google.dev/gemini-api/docs/live) | 语音到语音 | 托管 | 供应商条款 | ✅ | ✅ | 语音；翻译是 gemini-4-live-translate |
 | [GPT-Realtime-2.1](https://developers.openai.com/api/docs/models/gpt-realtime-2.1) | 语音到语音 | 托管 | 供应商条款 | ✅ | ✅ | 文本/音频分开计费 |
 | [Meta Muse Realtime Voice](https://dev.meta.ai/docs/muse-realtime-voice) | 语音到语音 | 托管 | 供应商条款 | ✅ | ✅ | 会话 $0.02/分钟 + 委派 token；11 语种、200+ 音色、60 分钟上限 |
 | [Qwen3-ASR](https://huggingface.co/Qwen/Qwen3-ASR-1.7B) | 语音识别 | 开放权重 | Apache-2.0 | ✅ | ⚠️ | 流式与离线 |
@@ -3075,8 +3075,8 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想自行托管开源编程智能体**
 → 软件智能体平台用 **OpenHands**，终端智能体用 **OpenCode** 或 **goose**，编辑器里用 **Cline**，以 Git 为中心的结对编程用 **Aider**；逐个核对许可以及模型请求发往何处（核对于 2026-12）。
 - **OpenHands** — 适合：要一个可以自己运行的平台，包括团队工作流。注意：如果配置的模型是托管 API，自托管界面并不等于数据留在本地（[仓库](https://github.com/OpenHands/OpenHands)）。
-- **OpenCode** — 适合：要一个带 MCP 和桌面应用的开源终端编程智能体。注意：这是 anomalyco/opencode，不是已归档的 opencode-ai/opencode（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)）。
-- **goose** — 适合：要一个现由 Agentic AI Foundation 托管的 Apache-2.0 桌面和 CLI 智能体。注意：扩展和模型提供商仍可能把数据送出本机（[发布](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)）。
+- **OpenCode** — 适合：要一个带 MCP 和桌面应用的开源终端编程智能体。注意：这是 anomalyco/opencode，不是已归档的 opencode-ai/opencode（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)）。
+- **goose** — 适合：要一个现由 Agentic AI Foundation 托管的 Apache-2.0 桌面和 CLI 智能体。注意：扩展和模型提供商仍可能把数据送出本机（[发布](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)）。
 - **Cline** — 适合：智能体应待在编辑器里，并在行动前征得同意。注意：已于 2026-12-16 被 Replit 收购（维持 Apache-2.0 开源，但托管账号停招且积分/ClinePass 至 2027-01-15 截止），且批准提示仅在人工认真审查差异时有效（[仓库](https://github.com/cline/cline)）。
 - **Aider** — 适合：要在终端里结对编程，并通过 Git 提交。注意：软件是 Apache-2.0，你接入的模型未必是（[仓库](https://github.com/Aider-AI/aider)）。
 
@@ -3212,7 +3212,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **Snyk Agent Scan** — 适合：需要对智能体、MCP 服务器和技能做一次 CLI 扫描。注意：输出结构仍是实验性的，扫描干净不是保证（[仓库](https://github.com/snyk/agent-scan)）。
 - **Garak** — 适合：你在探测模型弱点，而不是应用 CVE。注意：把探针指向生产密钥可能不安全（[仓库](https://github.com/NVIDIA/garak)）。
 - **PyRIT** — 适合：要对你被允许测试的模型使用微软的自动化红队框架。注意：仓库已迁到 microsoft/PyRIT，旧的 Azure/PyRIT 链接是历史地址（[仓库](https://github.com/microsoft/PyRIT)）。
-- **Codex Security** — 适合：任务是在仓库里发现并修复漏洞，包括面向开源维护者的计划。注意：它是应用安全智能体，不是针对真实网络的利用工具（[文档](https://developers.openai.com/codex/changelog)）。
+- **Codex Security** — 适合：任务是在仓库里发现并修复漏洞，包括面向开源维护者的计划。注意：Codex Security 扫描代码中的漏洞，同一文档里的 Daybreak Red Team 会测试正在运行的服务，并且可以扫描主机。它是应用安全产品，不是通用漏洞利用框架（[文档](https://developers.openai.com/codex/security)）。
 
 **我想构建医疗行政辅助工具**
 → 临床判断留给有资格的专业人员；只在机构已批准的数据上使用范围受限的检索、访问控制和审计轨迹（核对于 2026-12）。
@@ -3244,9 +3244,9 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 
 **我想使用终端编程智能体**
 → 已经购买该厂商服务时，默认用 **Codex CLI** 或 **Claude Code**；智能体本身必须开源时，用 **OpenCode**、**Aider** 或 **goose**（核对于 2026-12）。
-- **Codex CLI** — 适合：要用 OpenAI 的终端智能体，并能接受 Apache-2.0 客户端配合 OpenAI 托管模型。注意：rust-v0.175.0 移除了 `codex cloud` 和 `codex apply`（改用 `codex exec --cloud`）；最新稳定版为 [rust-v0.177.4](https://github.com/openai/codex/releases/tag/rust-v0.177.4)。
+- **Codex CLI** — 适合：要用 OpenAI 的终端智能体，并能接受 Apache-2.0 客户端配合 OpenAI 托管模型。注意：rust-v0.175.0 移除了 `codex cloud` 和 `codex apply`（改用 `codex exec --cloud`）；最新稳定版为 [rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0)（2026-12-17）。
 - **Claude Code** — 适合：终端会话要用当前 Claude 阵容，包括 Fable、Opus 和 Sonnet 5.5。注意：能调用哪个模型取决于订阅或 API 密钥，而不是是否装了 CLI（[文档](https://code.claude.com/docs/en/overview)）。
-- **OpenCode** — 适合：要一个可以指向多个提供商的开源终端智能体。注意：v2.6.x 已弃用 Electron 切换至 Rune 原生桌面/网页端（并延续 v2.5.x 对 Git/URL 插件更严格的 `plugin.use` 通配符规则），迁移前请核对旧插件配置（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)）。
+- **OpenCode** — 适合：要一个可以指向多个提供商的开源终端智能体。注意：v2.6.x 已弃用 Electron 切换至 Rune 原生桌面/网页端（并延续 v2.5.x 对 Git/URL 插件更严格的 `plugin.use` 通配符规则），迁移前请核对旧插件配置（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)）。
 - **Aider** — 适合：会话应是了解 Git 的结对程序员，而不是长时间自主任务。注意：它会修改你指定的工作区（[仓库](https://github.com/Aider-AI/aider)）。
 - **goose** — 适合：要本地 CLI 加桌面外壳，并用扩展配方。注意：配方可能授予仓库以外的工具（[仓库](https://github.com/aaif-goose/goose)）。
 
@@ -3494,7 +3494,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **Snyk Agent Scan** — 适合：你要在智能体、MCP 服务或技能运行之前审查它。注意：输出模式是实验性的，扫描干净不是保证（[仓库](https://github.com/snyk/agent-scan)）。
 - **Garak** — 适合：你想用一套开放的探测来测试你有权测试的模型。注意：探测只用于你拥有或获授权测试的系统（[仓库](https://github.com/NVIDIA/garak)）。
 - **PyRIT** — 适合：安全团队想要一个用于风险识别的 Python 工具包。注意：项目已迁到 microsoft/PyRIT；不要再沿用旧的 Azure 路径（[仓库](https://github.com/microsoft/PyRIT)）。
-- **Codex Security** — 适合：工作是 OpenAI 编程产品里的应用安全审查。注意：它不是针对现网的攻击工具（[更新日志](https://developers.openai.com/codex/changelog)）。
+- **Codex Security** — 适合：工作是 OpenAI 编程产品里的应用安全审查。注意：Codex Security 扫描代码中的漏洞，同一文档里的 Daybreak Red Team 会测试正在运行的服务，并且可以扫描主机。它是应用安全产品，不是通用漏洞利用框架（[文档](https://developers.openai.com/codex/security)）。
 
 ---
 
@@ -3569,8 +3569,8 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想要编程帮助且不向外调用模型**
 → 让 **Aider**、**OpenCode** 或 **goose** 连接本地服务；在你把这套环境称为私有之前，先关掉遥测（核对于 2026-12）。
 - **Aider** — 适合：你想要一个指向本地模型的终端 git 工作流。注意：默认的模型设置很容易仍指向托管 API（[仓库](https://github.com/Aider-AI/aider)）。
-- **OpenCode** — 适合：你想要当前的 OpenCode 项目，而不是更早那个已归档的仓库。注意：v2.6.4（2026-12-18）采用 Rune 原生 Rust 桌面/网页架构；请确认二进制来自 `anomalyco/opencode`（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)）。
-- **goose** — 适合：你想要 Apache-2.0 的 AAIF 智能体，并指向本地端点。注意：v1.63.0 是 2026-12-10 的发布；扩展仍可能加上网络工具（[发布](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)）。
+- **OpenCode** — 适合：你想要当前的 OpenCode 项目，而不是更早那个已归档的仓库。注意：v2.6.6（2026-12-20）是原生 Rust Rune 桌面/网页线的当前稳定版；请确认二进制来自 `anomalyco/opencode`（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)）。
+- **goose** — 适合：你想要 Apache-2.0 的 AAIF 智能体，并指向本地端点。注意：v1.64.0 是 2026-12-17 的发布；扩展仍可能加上网络工具（[发布](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)）。
 - **Ollama** — 适合：编程智能体应调用本机上的模型。注意：如果智能体还有网页工具，localhost 并不等于私有（[仓库](https://github.com/ollama/ollama)）。
 
 **我想在手机或笔记本电脑上做端侧推理**
@@ -3689,7 +3689,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 → 量化并实测之后，**Qwen3.8-27B**、**Gemma 4 31B** 和 **Muse Glimmer 1.5 (30B)** 是工作站候选。**DeepSeek V4.1-Flash** 这类大混合模型需要多得多的总内存（核对于 2026-12）。
 - **Qwen3.8-27B** — 适合：你的机器是一块约 24 GB 的工作站 GPU。注意：这个尺寸是目录里的量级标记，不是你的上下文长度的实测（[权重](https://huggingface.co/Qwen/Qwen3.8-27B)）。
 - **Gemma 4 31B** — 适合：你想要更大的 Apache-2.0 Gemma 指令模型。注意：31B 不是面向 16 GB 显卡的那个 12B（[权重](https://huggingface.co/google/gemma-4-31B-it)）。
-- **Muse Glimmer 1.5 (30B)** — 适合：你想要 Meta 的 Apache-2.0 ~29.6B 本地智能体与编程模型，带 1M+ 上下文与 QAD INT4/NVFP4 量化。注意：单块消费级 GPU 是厂商的目标量级、不支持音频且 `muse-inference` 仅为预发布（`v0.1.0rc6`）；仍要测量你的机器（[权重](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)）。
+- **Muse Glimmer 1.5 (30B)** — 适合：你想要 Meta 的 Apache-2.0 ~29.6B 本地智能体与编程模型，带 1M+ 上下文与 QAD INT4/NVFP4 量化。注意：单块消费级 GPU 是厂商的目标量级、不支持音频，且 `muse-inference` 仅为预发布（`v0.1.0rc7`，2026-12-19），仍无稳定 GA 标签；仍要测量你的机器（[权重](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)）。
 - **DeepSeek V4.1-Flash** — 适合：集群能放下数千亿参数的骨干，而不是一台笔记本。注意：权重量级是数百 GB；激活参数不会把下载变小（[权重](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)）。
 
 **我需要编程模型**
@@ -3704,7 +3704,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 → **Gemini 3.8 Flash** 接受文本、图像、音频、视频和 PDF，并返回文本。本地权重则在你的文件上测试 **Qwen3.8-27B** 或 **Gemma 4**（核对于 2026-12）。
 - **Gemini 3.8 Flash** — 适合：一个托管模型必须阅读多种媒体并返回文本。注意：能接受输入不等于能生成图像或视频（[模型](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)）。
 - **Qwen3.8-27B** — 适合：图像和视频理解应在你的 GPU 上运行。注意：音频输入不是这个 27B 模型卡的用途（[权重](https://huggingface.co/Qwen/Qwen3.8-27B)）。
-- **Gemma 4** — 适合：你想要一个 Apache-2.0 家族，能接受文本、图像和音频。注意：选放得下的尺寸；12B 和 31B 不能互换（[权重](https://huggingface.co/google/gemma-4-31B-it)）。
+- **Gemma 4** — 适合：你想要 Apache-2.0 的 Gemma 权重。音频输入支持 E2B、E4B 和 12B。注意：所链接的 31B 卡片只有文本和图像，没有音频编码器，而且 12B 和 31B 不能互换（[权重](https://huggingface.co/google/gemma-4-31B-it)）。
 - **Inkling** — 适合：你需要接受文本、图像和音频的大型 Apache-2.0 模型。注意：完整模型是数千亿参数，不是一个 16 GB 的下载（[模型](https://thinkingmachines.ai/inkling/)）。
 
 **我需要至少500K token上下文**
