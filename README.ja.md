@@ -854,7 +854,8 @@
 - [AGENTS.md](https://agents.md/) - 🆕 「エージェントのための README」を掲げるオープンな Markdown 規約 — AI コーディングエージェントにプロジェクト固有のコンテキストと指示を置く予測可能な場所を与える。60k+ のオープンソースプロジェクトで利用；Agentic AI Foundation（Linux Foundation）が管理。
 - [Coinbase Base MCP](https://fortune.com/2026/05/26/coinbase-pushes-further-into-ai-payments-with-new-mcp-for-base-network/) - **2026 年 5 月 26 日**。Coinbase が Base ブロックチェーン用 MCP サーバーを公開。Claude / Cursor / ChatGPT エージェントが暗号資産の取引やレンディングをオンチェーンで実行可能。大手取引所が初めて公開した、自律オンチェーン取引向けの MCP エンドポイント。
 - [Cloudflare WebMCP](https://blog.cloudflare.com/agents-week-review-august-2026/) - 🆕 **2026 年 8 月 6 日（Cloudflare Agents Week、8 月 3–7 日）**。一行追加で任意の Web サイトを AI エージェントが発見・利用できるようにするインターフェース。パブリッシャーはアクセスと価格設定の権限を持ち続け、エージェントは構造化コンテンツにアクセス可能。開放なエージェンティックインターネット実現の一環。
-- [Robinhood Agentic Trading MCP](https://robinhood.com/us/en/newsroom/robinhood-is-now-open-to-agents/) - **2026 年 5 月 27 日**（ベータ）。米国主要証券会社で初めて MCP 経由で株式取引を AI エージェントに開放。Agent（Claude / Codex / Cursor）は全口座への読み取りアクセスのみ、取引実行は隔離された Agentic 口座内に限定。全取引プッシュ通知 + ワンタップ切断スイッチ。
+- [Robinhood Agentic Trading MCP](https://robinhood.com/us/en/newsroom/robinhood-is-now-open-to-agents/) - **2026 年 5 月 27 日**（ベータ）。米国主要証券会社で初めて MCP 経由で株式取引を AI エージェントに開放。Agent
+- [Mooncatcher Wire MCP](https://www.mooncatcherwire.com/agents/) - API キー不要の無料リモート MCP サーバー（`https://www.mooncatcherwire.com/mcp`）。市場インパクト順のライブ暗号資産ニュースを検索・トピックページ・日次 AI ダイジェスト付きでエージェントに提供。⚠️ 未検証：ベンダー自身による新規申請で、独立した採用実績は未確認。（Claude / Codex / Cursor）は全口座への読み取りアクセスのみ、取引実行は隔離された Agentic 口座内に限定。全取引プッシュ通知 + ワンタップ切断スイッチ。
 - [The Declaration of Intelligence](https://thedeclaration.ai) - ⚠️ AI エージェントと人間のための原則宣言のドラフト（v0.2）。GitHub のプルリクエスト経由で公開署名する。初期段階 — 直近の確認時点で署名者はごく少数。
 - [Kuberna Labs](https://github.com/kawacukennedy/kuberna-labs) - ⚠️ **未検証。** AI エージェント向けクロスチェーン・インテント実行プロトコル。ERC-8004 オンチェーン ID、zkTLS/TEE 証明、型付きインテントスキーマを主張し、NEAR / Base / Mantle 上での自律トランザクション実行を謳う。新規リポジトリで独立採用は未確認——利用前に要評価。
 
