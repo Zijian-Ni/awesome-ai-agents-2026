@@ -855,6 +855,7 @@
 - [Coinbase Base MCP](https://fortune.com/2026/05/26/coinbase-pushes-further-into-ai-payments-with-new-mcp-for-base-network/) - **2026 年 5 月 26 日**。Coinbase 为 Base 公链发布 MCP 服务器，让 Claude / Cursor / ChatGPT Agent 直接执行加密资产交易与借贷。首个交易所级、面向链上自动化的 MCP 端点。
 - [Cloudflare WebMCP](https://blog.cloudflare.com/agents-week-review-august-2026/) - 🆕 **2026 年 8 月 6 日（Cloudflare Agents Week，8 月 3–7 日）**。一行代码让任意网站可被 AI Agent 发现和使用，发布者保留访问控制权， Agent 获得结构化内容访问。是 Cloudflare 开放代理互联网（可读、可发现、可调用、可支付）愿景的一部分。
 - [Robinhood Agentic Trading MCP](https://robinhood.com/us/en/newsroom/robinhood-is-now-open-to-agents/) - **2026 年 5 月 27 日**（beta）。首家通过 MCP 把股票交易开放给 AI Agent 的美国券商：Agent（Claude / Codex / Cursor）对账户只读，仅可在专门隔离的 Agentic 账户内交易；每笔交易推送，一键断开。
+- [Mooncatcher Wire MCP](https://www.mooncatcherwire.com/agents/) - 免费远程 MCP 服务器（`https://www.mooncatcherwire.com/mcp`，无需 API key），让 Agent 读取按市场影响排序的实时加密新闻，并提供搜索、主题页与每日 AI 摘要。⚠️ 未验证：厂商自行提交，尚无独立采用证据。
 - [The Declaration of Intelligence](https://thedeclaration.ai) - ⚠️ 面向 AI Agent 与人类的原则宣言草案（v0.2），通过 GitHub Pull Request 公开签署。早期阶段 —— 最近核查时仅有少量签名方。
 - [Kuberna Labs](https://github.com/kawacukennedy/kuberna-labs) - ⚠️ **未验证。** 面向 AI Agent 的跨链意图执行协议，声称支持 ERC-8004 链上身份、zkTLS/TEE 证明与类型化意图模式，可在 NEAR、Base、Mantle 上自主执行交易并附可验证执行证明。新仓库，独立采用情况未经验证——仅供参考，使用前请自行评估。
 
