@@ -1,6 +1,4 @@
 <div align="center">
-A
-  - [Mooncatcher Wire MCP](https://www.mooncatcherwire.com/agents/) - 免费远程 MCP 服务器（`https://www.mooncatcherwire.com/mcp`，无需 API key），让 Agent 读取按市场影响排序的实时加密新闻，并提供搜索、主题页与每日 AI 摘要。⚠️ 未验证：厂商自行提交，尚无独立采用证据。I 摘要。⚠️ 未验证：厂商自行提交，尚无独立采用证据。
 
 # 🤖 Awesome AI Agents 2026 · 中文版
 
