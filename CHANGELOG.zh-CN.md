@@ -3,6 +3,14 @@
 **Awesome AI Agents 2026** 的所有重要变更都记录于此。
 格式：`YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2026-12-22 (Desk audit) — OpenAI Agents SDK v0.29.0、OpenCode v2.6.7、Claude Opus 5.6 与 Sonnet 5.6 默认、WebMCP 报告、Gemini Helium 输出、Azure Document Intelligence、Bedrock Gateway 与 Fin
+
+**~变更**
+
+- **场景指南** — OpenAI Agents SDK 的稳定版指针为 [v0.29.0](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0)（2026-12-21）。v1.0.0-alpha.6 的说明保留。把 v2.6.6 称为当前稳定版的 OpenCode 指针改为原生 Rust Rune 线上的 [v2.6.7](https://github.com/anomalyco/opencode/releases/tag/v2.6.7)（2026-12-22）。v2.6.x 的 Rune 说明和已归档仓库警告保留。把当前 Opus 级默认称为 Claude Opus 5.5 的行改为 Claude Opus 5.6，与 Opus 5.5 同价（[公告](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)，[概览](https://platform.claude.com/docs/en/about-claude/models/overview)）。把当前 Sonnet 级默认或当前阵容称为 Sonnet 5.5 的行改为 Claude Sonnet 5.6，每 token 价格与 Sonnet 5.5 相同。Claude Code 的阵容句写为 Fable、Opus 5.6 和 Sonnet 5.6。
+- **对比表** — WebMCP 的产品链接改为 [2026 年 12 月 18 日 Draft Community Group Report](https://webmachinelearning.github.io/webmcp/)。状态用语保留。Gemini Helium 的最大输出为默认 65,536、最多 1,048,576（[模型](https://aistudio.google.com/docs/models/gemini-helium)）。价格列和 `gemini-helium` 保留。Azure AI Document Intelligence 现已纳入 Foundry Tools 中的 Azure Content Understanding（[产品页](https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence)）。Amazon Bedrock Gateway 的托管单元格为 AWS 托管（[Bedrock](https://aws.amazon.com/bedrock/)）。Intercom Fin 的产品链接为 [https://fin.ai/](https://fin.ai/)。
+- **反推荐** — 已退役的 `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` 的「改用」单元格为 Claude Sonnet 5.6（`claude-sonnet-5-6`）（[弃用说明](https://platform.claude.com/docs/en/about-claude/model-deprecations)）。原因单元格保留。
+
 ### 2026-12-22 (PM) — 晚间更新：Kimi K3.2 Flash、SubQ Savant 1.5、Anthropic Model 8 限速试点与 Opus 5.6 数据留存/Defense Access、JFrog/Vero LeaderboardCoup、`pymilvus 3.0.6` 投毒、FLI 冬季 AI 安全指数、美众议院 331–0 通过 `S. 6088`、Google Antigravity Mobile、SolidCraft、ServiceNow CSP、Box MCP 文件上传、groundcover Investigations、OpenHands 加入 micro1、Amazon × Instinct 与 Mercari × Muse MCP、n8n `3.7.4` 核准及稳定版锁定 (en/zh/ja)
 
 目录在每种语言中从 1,758 条增至 1,770 条（跨基础模型、智能体协议、工具与 API 集成、Agent 安全、手机 Agent、DevOps/SRE/SecOps、AI 研究工具与中国 AI 生态共 +12 条，并在基础大模型下新增 **Subquadratic** 1 个三级小节），同步更新 18 项既有条目及稳定版/预发布指针、更新/新增 2 条 **2026 AI 时间线**（`2026-12-20`、`2026-12-22（晚间）`）及三语更新日志。Stage 2 直接补齐 Scout C 缺失的中文生态与 GitHub PR/Issue 覆盖（实时确认 **0 个开放 PR、0 个开放 Issue**；核查中文开发者平台、科技媒体及中国前沿实验室 GitHub 组织），通过官方确认的 `milvus-io/pymilvus#4037` 一手坐实 **`pymilvus 3.0.6`** 供应链投毒事件（从暂缓升格收录至 `## 🛡️ Agent 安全`），一手核实 Vero Security 12/22 关于 `LeaderboardCoup` macOS/Linux 回传的跟进分析，并经 GitHub `/releases/latest` 裁定 **n8n** 冲突（确认 `n8n@3.7.4` 已为 `prerelease=false` 稳定版，而 `n8n@3.8.0` 为预发布、`n8n@2.50.18` 领衔 2.x 维护线）。场景指南 / 对比表 / 技术栈食谱 / 反推荐保持不动交由每日 desk-audit 流水线维护（已标记 OpenHands 加入 micro1、Opus 5.6 数据留存/Defense Access 与 SGLang `v1.0.1` 待下次审查）。

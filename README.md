@@ -2442,7 +2442,7 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 | [AGENTS.md](https://agents.md/) | Open convention | Repo-level agent instructions | Markdown file | Open convention | ✅ widely read by coding agents |
 | [AP2](https://ap2-protocol.org/) | Google + partners | Agent payments and mandates | HTTP + signed mandates | Apache-2.0 | 🧪 pilot |
 | [x402](https://github.com/coinbase/x402) | Coinbase | HTTP 402 machine payments | HTTP header | Apache-2.0 | ⚠️ agent-commerce niche |
-| [WebMCP](https://blog.cloudflare.com/agents-week-review-august-2026/) | W3C community | Expose site actions to browser agents | Browser API | W3C draft | 🧪 early draft |
+| [WebMCP](https://webmachinelearning.github.io/webmcp/) | W3C community | Expose site actions to browser agents | Browser API | W3C draft | 🧪 early draft |
 | [WAG](https://claude.com/resources/articles/workload-authorization-grant) | Anthropic + IETF draft | Scoped workload authorization | OAuth-based | IETF draft | 🧪 beta |
 
 ---
@@ -2588,7 +2588,7 @@ Benchmark results require a named model, harness, dataset version and evaluation
 | [Claude Haiku 5.5](https://platform.claude.com/docs/en/models/overview) | Anthropic | 1M | 128K | $0.10 | $0.50 | Text, image | ❌ | Prompts ≤100K; $0.50/$2.50 above |
 | [Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) | Google | 1M | 64K sync / 1M long decode | $4.00 | $20.00 | Text, image, audio, video | ❌ | Cached input $0.20; not on free tier; 1.25× cache writes start 2027-01-12 |
 | [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $3.00 | $15.00 | Text, image, audio, video | ❌ | Cached input $0.15; long decode up to 1M |
-| [Gemini Helium](https://aistudio.google.com/docs/models/gemini-helium) | Google | 1M | 64K sync (card: 128K) / 1M long decode | $1.50 | $7.50 | Text, image, audio, video, docs | ❌ | Succeeds Hydrogen; implicit cache $0.075 (no explicit cache); no Live API |
+| [Gemini Helium](https://aistudio.google.com/docs/models/gemini-helium) | Google | 1M | 65,536 default / up to 1,048,576 | $1.50 | $7.50 | Text, image, audio, video, docs | ❌ | Succeeds Hydrogen; implicit cache $0.075 (no explicit cache); no Live API |
 | [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $1.50 | $7.50 | Text, image, audio, video | ❌ | Flat rate across the context window |
 | [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K | $0.75 | $3.75 | Text, image, audio, video | ❌ | Intro price through 2026-12-31 |
 | [DeepSeek V4-Pro](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $1.32 / $0.66 | $3.96 / $1.98 | Text | ✅ | Peak / off-peak; cache miss |
@@ -2675,7 +2675,7 @@ Benchmark tok/s numbers depend on hardware, quantization, batch size and context
 | [Kong AI Gateway](https://docs.konghq.com/gateway/latest/ai-gateway/) | ✅ | ✅ | ✅ | Self-host / Konnect | Apache-2.0 core |
 | [Helicone](https://github.com/Helicone/helicone) | ⚠️ proxy | ✅ | ✅ | Cloud / self-host | Apache-2.0 |
 | [Bifrost](https://github.com/maximhq/bifrost) | ✅ | ✅ | ✅ | Self-host | Apache-2.0 |
-| [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ smart routing | ✅ | ✅ | AWS managed (gated preview) | Commercial |
+| [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ smart routing | ✅ | ✅ | AWS managed | Commercial |
 | [Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway) | ✅ | ⚠️ | ✅ | Kubernetes | Apache-2.0 |
 | [Traefik AI Gateway](https://doc.traefik.io/traefik/) | ⚠️ | ❌ | ✅ | Self-host | MIT |
 
@@ -2786,7 +2786,7 @@ Voice-agent frameworks such as LiveKit Agents, Pipecat, Vapi and Retell wrap the
 | [Marker](https://github.com/datalab-to/marker) | PDF, images | Markdown / JSON | ✅ | Local / API | Apache-2.0 |
 | [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | Images, PDF | Text, tables + layout (VL-1.8) | ✅ (VL-1.8) | Local | Apache-2.0 |
 | [Tesseract](https://github.com/tesseract-ocr/tesseract) | Images, PDF | Text | ❌ | Local | Apache-2.0 |
-| [Azure AI Document Intelligence](https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence) | PDF, images | Fields / Markdown | ✅ | Azure | Commercial |
+| [Azure AI Document Intelligence (now part of Azure Content Understanding in Foundry Tools)](https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence) | PDF, images | Fields / Markdown | ✅ | Azure | Commercial |
 | [Amazon Textract](https://aws.amazon.com/textract/) | PDF, images | Text / forms / tables | ✅ | AWS | Commercial |
 | [Reducto](https://reducto.ai/) | PDF, complex layouts | Structured JSON | ✅ | Hosted API | Commercial |
 
@@ -2882,7 +2882,7 @@ Text-to-SQL quality depends more on schema documentation, curated metrics and te
 
 | Platform | Agent type | Channels | Human handoff | Deployment | License |
 | --- | --- | --- | --- | --- | --- |
-| [Intercom Fin](https://www.intercom.com/fin) | Support resolution agent | Chat, email, messenger | ✅ | SaaS | Commercial |
+| [Intercom Fin](https://fin.ai/) | Support resolution agent | Chat, email, messenger | ✅ | SaaS | Commercial |
 | [Zendesk AI](https://www.zendesk.com/service/ai/) | Support + triage agents | Chat, email, voice | ✅ | SaaS | Commercial |
 | [Salesforce Agentforce](https://www.salesforce.com/agentforce/) | Service and sales agents | Omnichannel | ✅ | SaaS | Commercial |
 | [Sierra](https://sierra.ai/) | Brand support agents | Chat, voice | ✅ | SaaS | Commercial |
@@ -3122,7 +3122,7 @@ These are implementation starting points, not benchmark rankings or fixed-price 
 **I want an open-source self-hosted coding agent**
 → Use **OpenHands** for a software-agent platform, **OpenCode** or **goose** for a terminal agent, **Cline** in the editor, or **Aider** for git-centric pair programming; check each licence and where the model call goes (checked 2026-12).
 - **OpenHands** — Pick if: you want a platform you can run yourself, including team workflows. Watch out: self-hosting the UI does not keep data local if the configured model is a hosted API ([repo](https://github.com/OpenHands/OpenHands)).
-- **OpenCode** — Pick if: you want an open terminal coding agent with MCP and a desktop app. Watch out: this is anomalyco/opencode, not the archived opencode-ai/opencode project ([release](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)).
+- **OpenCode** — Pick if: you want an open terminal coding agent with MCP and a desktop app. Watch out: this is anomalyco/opencode, not the archived opencode-ai/opencode project ([release](https://github.com/anomalyco/opencode/releases/tag/v2.6.7)).
 - **goose** — Pick if: you want an Apache-2.0 desktop and CLI agent now hosted by the Agentic AI Foundation. Watch out: extensions and model providers can still send data off the machine ([release](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)).
 - **Cline** — Pick if: the agent should live in the editor and ask before it acts. Watch out: acquired by Replit on 2026-12-16 (stays Apache-2.0, but hosted Cline sign-ups closed and hosted credits/ClinePass end 2027-01-15), and approval prompts only help if people read the diff ([repo](https://github.com/cline/cline)).
 - **Aider** — Pick if: you want terminal pair programming that commits through Git. Watch out: it is Apache-2.0 software, but the model you attach may not be ([repo](https://github.com/Aider-AI/aider)).
@@ -3182,7 +3182,7 @@ These are implementation starting points, not benchmark rankings or fixed-price 
 **I want a multi-agent orchestration system**
 → Choose **LangGraph** for an explicit graph, **OpenAI Agents SDK** for handoffs, **Google Agent Development Kit** for composition, or **Mastra** for TypeScript; name an owner and a stop condition for every delegated task (checked 2026-12).
 - **LangGraph** — Pick if: retries, timeouts and who may call a tool must be visible in the graph. Watch out: 1.3.0 requires Python 3.11 or newer ([release](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0)).
-- **OpenAI Agents SDK** — Pick if: handoffs, guardrails and tracing should follow the OpenAI SDK. Watch out: v1.0.0-alpha.6 is a prerelease whose default `max_turns` is unlimited; the current stable release is v0.28.0 (2026-12-18) ([release](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0)).
+- **OpenAI Agents SDK** — Pick if: handoffs, guardrails and tracing should follow the OpenAI SDK. Watch out: v1.0.0-alpha.6 is a prerelease whose default `max_turns` is unlimited; the current stable release is v0.29.0 (2026-12-21) ([release](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0)).
 - **Google Agent Development Kit** — Pick if: the stack is Python agents, tools and workflows on the ADK line. Watch out: 2.x features and the 1.x maintenance line are not the same release ([repo](https://github.com/google/adk-python)).
 - **Mastra** — Pick if: workflows, memory and traces should be TypeScript. Watch out: core is Apache-2.0 and enterprise directories use separate terms ([repo](https://github.com/mastra-ai/mastra)).
 - **CrewAI** — Pick if: the design is a crew of roles plus event-driven flows. Watch out: you own containment of the working directory and whatever tools a role is given ([repo](https://github.com/crewAIInc/crewAI)).
@@ -3292,7 +3292,7 @@ These are implementation starting points, not benchmark rankings or fixed-price 
 **I want a terminal coding agent**
 → Default to **Codex CLI** or **Claude Code** when you already pay that vendor, and to **OpenCode**, **Aider** or **goose** when the agent itself must be open source (checked 2026-12).
 - **Codex CLI** — Pick if: you want OpenAI's terminal agent and can accept Apache-2.0 client code with OpenAI-hosted models. Watch out: `codex cloud` and `codex apply` were removed in rust-v0.175.0 (use `codex exec --cloud`); latest stable is [rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) (2026-12-17).
-- **Claude Code** — Pick if: the terminal session should use the current Claude lineup, including Fable, Opus and Sonnet 5.5. Watch out: the subscription or API key, not the CLI install, decides which model you can call ([docs](https://code.claude.com/docs/en/overview)).
+- **Claude Code** — Pick if: the terminal session should use the current Claude lineup, including Fable, Opus 5.6 and Sonnet 5.6. Watch out: the subscription or API key, not the CLI install, decides which model you can call ([docs](https://code.claude.com/docs/en/overview)).
 - **OpenCode** — Pick if: you want one open terminal agent that can point at more than one provider. Watch out: v2.6.x moved the desktop/web app off Electron onto Rune (and keeps v2.5.x's stricter `plugin.use` wildcards for Git/URL plugins), so verify existing plugin configs ([release](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)).
 - **Aider** — Pick if: the session should be a Git-aware pair programmer rather than a long autonomous job. Watch out: it edits the working tree you point it at ([repo](https://github.com/Aider-AI/aider)).
 - **goose** — Pick if: you want a local CLI plus desktop shell with extension recipes. Watch out: a recipe can grant tools beyond the repository ([repo](https://github.com/aaif-goose/goose)).
@@ -3616,7 +3616,7 @@ Local means you can point at the process and the disk. A desktop app with a remo
 **I want coding help with no outbound model call**
 → Run **Aider**, **OpenCode** or **goose** against a local server, and disable telemetry before you call the setup private (checked 2026-12).
 - **Aider** — Pick if: you want a terminal git workflow pointed at a local model. Watch out: the default model setting is easy to leave on a hosted API ([repo](https://github.com/Aider-AI/aider)).
-- **OpenCode** — Pick if: you want the current OpenCode project, not the archived older repository. Watch out: v2.6.6 (2026-12-20) is the current stable release on the native Rust Rune desktop/web line; confirm the binary is `anomalyco/opencode` ([release](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)).
+- **OpenCode** — Pick if: you want the current OpenCode project, not the archived older repository. Watch out: v2.6.7 (2026-12-22) is the current stable release on the native Rust Rune desktop/web line; confirm the binary is `anomalyco/opencode` ([release](https://github.com/anomalyco/opencode/releases/tag/v2.6.7)).
 - **goose** — Pick if: you want the Apache-2.0 AAIF agent on a local endpoint. Watch out: v1.64.0 is the 2026-12-17 release; extensions can still add network tools ([release](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)).
 - **Ollama** — Pick if: the coding agent should call a model on localhost. Watch out: localhost is not private if the agent also has a web tool ([repo](https://github.com/ollama/ollama)).
 
@@ -3703,10 +3703,10 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 *Usage context ([OpenRouter State of AI 2026](https://openrouter.ai/state-of-ai/2026), OpenRouter traffic through 2026-11-30, not the whole market): agentic API keys sent 79% of November tokens (up from 19% in Dec 2025), open weights reached 78% of tokens while closed models took nearly three-quarters of spend, blended paid token price fell 84% primarily via caching, and coding-model token leadership rotated weekly.*
 
 **I need a model for complex multi-step reasoning**
-→ Compare **GPT-6.3 Astra** and **Claude Fable 5.2** on your tasks; **Claude Opus 5.5**, **GPT-6.2 Sol** and **Gemini 4 Carbon** are the other current tradeoffs (checked 2026-12).
+→ Compare **GPT-6.3 Astra** and **Claude Fable 5.2** on your tasks; **Claude Opus 5.6**, **GPT-6.2 Sol** and **Gemini 4 Carbon** are the other current tradeoffs (checked 2026-12).
 - **GPT-6.3 Astra** — Pick if: the task is the hardest reasoning, coding or computer use. Watch out: GPT-6.2 Astra is the previous flagship and is still sold at the same $8/$40 standard price with text and image only. GPT-6.3 Astra adds native audio and the Responses video_read tool, plus persistent mode up to 24 hours; video is not an input modality ([6.3 model](https://developers.openai.com/api/docs/models/gpt-6.3-astra), [6.2 model](https://developers.openai.com/api/docs/models/gpt-6.2-astra), [guide](https://developers.openai.com/api/docs/guides/latest-model)).
 - **Claude Fable 5.2** — Pick if: you want the generally available Fable model, `claude-fable-5-2`. Watch out: Mythos 5.2 has the same capabilities through Anthropic verification programs only, thinking stays on, and forced tool choice returns HTTP 400 ([model](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)).
-- **Claude Opus 5.5** — Pick if: you want the current Opus-class default with a 1M context. Watch out: thinking cannot be turned off. Fast mode on this model is generally available with `speed: "fast"`; the research preview is the previous Claude Opus 5 ([docs](https://platform.claude.com/docs/en/build-with-claude/fast-mode)).
+- **Claude Opus 5.6** — Pick if: you want the current Opus-class default with a 1M context. Watch out: Opus 5.6 is available at the same price as Opus 5.5 ([model](https://www.anthropic.com/claude/opus)).
 - **GPT-6.2 Sol** — Pick if: you want OpenAI's current balanced model for complex work at a lower price than Astra. Watch out: GPT-6.1 Sol is still sold and is not this default; read the current token price before you budget ([guide](https://developers.openai.com/api/docs/guides/latest-model)).
 - **Gemini 4 Carbon** — Pick if: the job is long-horizon reasoning or deep verification on the Gemini API. Watch out: Neon and Carbon are paid-tier models. Gemini Helium (`gemini-helium`) is the current everyday tier at the same $1.50/$7.50 as Hydrogen, and the upgrade path is Hydrogen to Helium. Hydrogen remains available, including as the Antigravity default. Gemini 3.8 Flash remains a cheaper stable endpoint through its introductory window, which runs through 2026-12-31 ([guide](https://aistudio.google.com/docs/choosing-a-model)).
 
@@ -3740,8 +3740,8 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 - **DeepSeek V4.1-Flash** — Pick if: the cluster can hold a hundreds-of-billions backbone, not a laptop. Watch out: the weights table is hundreds of gigabytes; active parameters do not shrink the download ([weights](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)).
 
 **I need a coding model**
-→ Baseline **Claude Sonnet 5.5** or **GPT-6.2 Sol**, then spend **GPT-6.3 Astra** or **Claude Fable 5.2** only on the harder tasks (checked 2026-12).
-- **Claude Sonnet 5.5** — Pick if: you want the current Sonnet-class coding default. Watch out: forced tool choice returns HTTP 400, so test any agent that requires a tool ([model](https://www.anthropic.com/claude-sonnet-5-5)).
+→ Baseline **Claude Sonnet 5.6** or **GPT-6.2 Sol**, then spend **GPT-6.3 Astra** or **Claude Fable 5.2** only on the harder tasks (checked 2026-12).
+- **Claude Sonnet 5.6** — Pick if: you want the current Sonnet-class coding default. Watch out: Sonnet 5.6 is priced the same per token as Sonnet 5.5 ([model](https://www.anthropic.com/claude/sonnet)).
 - **GPT-6.2 Sol** — Pick if: coding runs through the OpenAI API or Codex on a paid plan and you want the current balanced tier. Watch out: GPT-6.1 Sol is still sold; vendor benchmark comparisons are not your repository's pass rate ([guide](https://developers.openai.com/api/docs/guides/latest-model)).
 - **GPT-6.3 Astra** — Pick if: the hard tasks justify the current flagship, gpt-6.3-astra. Watch out: GPT-6.2 Astra remains sold at the same $8/$40 standard price with text and image input only, and it has no video_read tool ([6.3 model](https://developers.openai.com/api/docs/models/gpt-6.3-astra), [6.2 model](https://developers.openai.com/api/docs/models/gpt-6.2-astra)).
 - **Muse Spark 1.3** — Pick if: you are already on the Meta Model API or Muse Code. Watch out: Muse Spark Open weights are released (816B total, 42B active, 1M context). Spark 1.3 remains the API model. The open release is not that API checkpoint, and the September launch post's roadmap sentence is out of date ([open weights](https://research.meta.ai/blog/muse-spark-open)).
@@ -3755,7 +3755,7 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 - **Inkling** — Pick if: you need the large Apache-2.0 model that accepts text, images and audio. Watch out: the full model is hundreds of billions of parameters, not a 16 GB download ([model](https://thinkingmachines.ai/inkling/)).
 
 **I need at least 500K tokens of context**
-→ Compare **GPT-6.3 Astra**, **Claude Fable 5.2**, **Claude Sonnet 5.5**, **Gemini 3.8 Flash** and **Kimi K3.1 Pro**. **GPT-6 Astra** remains a 1.05M model at a higher standard price. The window is not the same as the room left for your prompt (checked 2026-12).
+→ Compare **GPT-6.3 Astra**, **Claude Fable 5.2**, **Claude Sonnet 5.6**, **Gemini 3.8 Flash** and **Kimi K3.1 Pro**. **GPT-6 Astra** remains a 1.05M model at a higher standard price. The window is not the same as the room left for your prompt (checked 2026-12).
 - **GPT-6.3 Astra** — Pick if: you want the current flagship with a 1,050,000-token context. Watch out: standard price is $8 input and $40 output per 1M tokens; above 272K input the standard rates are $16 input and $60 output; video is the Responses `video_read` tool, not a native input; Pro and Ultrafast are not supported ([model](https://developers.openai.com/api/docs/models/gpt-6.3-astra), [guide](https://developers.openai.com/api/docs/guides/latest-model)).
 - **Gemini 3.8 Flash** — Pick if: you need about a million input tokens and multimodal files. Watch out: output is capped far below the input window ([model](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)).
 - **Claude Sonnet 5.5** — Pick if: the long job is coding or a document and Sonnet-class cost is the budget. Watch out: a 1M window still includes the tools, the thinking and the output ([model](https://www.anthropic.com/claude-sonnet-5-5)).
@@ -3983,10 +3983,10 @@ Stay inside one provider only when its admin, region and eval tools are the ones
 - **E2B** — Pick if: tool code should run in a sandbox rather than on the API host. Watch out: minutes and egress are a separate bill ([repo](https://github.com/e2b-dev/E2B)).
 
 **I want to build within the Anthropic Claude ecosystem**
-→ Use **Claude Code** or the Claude API with **Claude Sonnet 5.5**, **Claude Opus 5.5** or **Claude Fable 5.2**, and trace with **Langfuse** (checked 2026-12).
+→ Use **Claude Code** or the Claude API with **Claude Sonnet 5.6**, **Claude Opus 5.6** or **Claude Fable 5.2**, and trace with **Langfuse** (checked 2026-12).
 - **Claude Code** — Pick if: the work is a repository and the developer lives in the terminal or an IDE. Watch out: it is not a permission boundary by itself ([docs](https://code.claude.com/docs/en/overview)).
-- **Claude Sonnet 5.5** — Pick if: most turns should be the current Sonnet-class model. Watch out: forced tool choice returns HTTP 400 ([model](https://www.anthropic.com/claude-sonnet-5-5)).
-- **Claude Opus 5.5** — Pick if: harder turns need the current Opus-class model. Watch out: thinking stays on ([model](https://www.anthropic.com/claude-opus-5-5)).
+- **Claude Sonnet 5.6** — Pick if: most turns should be the current Sonnet-class model. Watch out: Sonnet 5.6 is priced the same per token as Sonnet 5.5 ([model](https://www.anthropic.com/claude/sonnet)).
+- **Claude Opus 5.6** — Pick if: harder turns need the current Opus-class model. Watch out: Opus 5.6 is available at the same price as Opus 5.5 ([model](https://www.anthropic.com/claude/opus)).
 - **Claude Fable 5.2** — Pick if: the top of the ladder should be the generally available Fable model, `claude-fable-5-2`. Watch out: Mythos 5.2 is the same capability with verification-program access, thinking stays on, and forced tool choice returns HTTP 400 ([model](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)).
 - **Langfuse** — Pick if: Claude traces should be exportable to storage you run. Watch out: Anthropic's own console is not this database ([repo](https://github.com/langfuse/langfuse)).
 
@@ -4089,7 +4089,7 @@ Stay inside one provider only when its admin, region and eval tools are the ones
 | SSD-KV-cache headline savings (e.g. MFlashKV "99.4% cheaper") | Sizing total inference cost or general local deployment | **Measure end-to-end on your target hardware and serving stack** | 99.4% compares per-GB NVMe SSD vs HBM storage-media cost only; weights, active compute and hot caches still require HBM, with enterprise NIC/SSD hardware coupling ([MFlashKV](https://github.com/MiniMax-AI/MFlashKV)) |
 | OpenAI `gpt-5` / `gpt-5-mini` / `gpt-5-nano` / `gpt-5-pro` | New API builds after 2026-12-11 | `gpt-6.2-sol` for `gpt-5`; `gpt-6.1-terra` for `gpt-5-mini`; `gpt-6-luna` for `gpt-5-nano`; `gpt-6.2-sol` with `reasoning.mode: pro` for `gpt-5-pro` | These IDs shut down on 2026-12-11 and are listed under Past deprecations, not as Upcoming Deprecated. Replacements stay gpt-6.2-sol, gpt-6.1-terra, gpt-6-luna, and gpt-6.2-sol with reasoning.mode pro ([deprecations](https://developers.openai.com/api/docs/deprecations)) |
 | `o3` / `o3-pro` / `o4-mini` | Reasoning calls after their shutdown dates | `gpt-6.2-sol` for `o3`; `gpt-6.2-sol` with `reasoning.mode: pro` for `o3-pro`; `gpt-5.6-terra` for `o4-mini` | `o4-mini` shut down on 2026-10-23 and the listed replacement is gpt-5.6-terra. `o3` and `o3-pro` shut down on 2026-12-11 and are under Past deprecations, not still listed as Deprecated ([deprecations](https://developers.openai.com/api/docs/deprecations)) |
-| `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | New Claude integrations | **Claude Sonnet 5.5** (`claude-sonnet-5-5`) | The model retired on Anthropic-operated platforms on 2026-11-30, where requests fail. It remains a deprecated model on Amazon Bedrock (`bedrock-runtime`) ([deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations)) |
+| `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | New Claude integrations | **Claude Sonnet 5.6** (`claude-sonnet-5-6`) | The model retired on Anthropic-operated platforms on 2026-11-30, where requests fail. It remains a deprecated model on Amazon Bedrock (`bedrock-runtime`) ([deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations)) |
 | Claude Cowork Dispatch | Remote or scheduled Cowork tasks | **Claude Cowork** (cloud execution on web, desktop, or mobile) | Retired for everyone on 2026-12-11; scheduled tasks no longer run locally and Dispatch chats/memory do not auto-migrate, though desktop save options remain for at least 30 days ([changelog](https://claude.com/changelog/dispatch-is-now-retired)) |
 | `gemini-4-argon` | New Gemini API builds | **Gemini 4 Carbon** (`gemini-4-carbon`) or **Gemini 4 Neon** | Argon is deprecated; from 2026-12-15 it leaves Google AI Studio and requests route to Carbon at Carbon's rates ([deprecations](https://aistudio.google.com/docs/deprecations)) |
 | Gemini 3.8 Flash in GitHub Copilot | Copilot Chat, edits or agent mode after 2026-12-14 | **Gemini 4 Hydrogen** | GitHub deprecated Gemini 3.8 Flash across most Copilot experiences on 2026-12-14 and suggests Hydrogen ([changelog](https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/)) |

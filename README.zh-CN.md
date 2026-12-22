@@ -2440,7 +2440,7 @@
 | [AGENTS.md](https://agents.md/) | 开放约定 | 仓库级 Agent 指令 | Markdown 文件 | 开放约定 | ✅ 编程 Agent 广泛读取 |
 | [AP2](https://ap2-protocol.org/) | Google + 合作伙伴 | Agent 支付与授权 | HTTP + 签名授权 | Apache-2.0 | 🧪 试点 |
 | [x402](https://github.com/coinbase/x402) | Coinbase | HTTP 402 机器支付 | HTTP 头 | Apache-2.0 | ⚠️ Agent 商务细分 |
-| [WebMCP](https://blog.cloudflare.com/agents-week-review-august-2026/) | W3C 社区 | 向浏览器 Agent 暴露站点操作 | 浏览器 API | W3C 草案 | 🧪 早期草案 |
+| [WebMCP](https://webmachinelearning.github.io/webmcp/) | W3C 社区 | 向浏览器 Agent 暴露站点操作 | 浏览器 API | W3C 草案 | 🧪 早期草案 |
 | [WAG](https://claude.com/resources/articles/workload-authorization-grant) | Anthropic + IETF 草案 | 限定范围的工作负载授权 | 基于 OAuth | IETF 草案 | 🧪 beta |
 
 ---
@@ -2586,7 +2586,7 @@
 | [Claude Haiku 5.5](https://platform.claude.com/docs/en/models/overview) | Anthropic | 1M | 128K | $0.10 | $0.50 | 文本、图像 | ❌ | 提示词 ≤100K；超出为 $0.50/$2.50 |
 | [Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) | Google | 1M | 64K sync / 1M long decode | $4.00 | $20.00 | 文本、图像、音频、视频 | ❌ | 缓存输入 $0.20；不在免费档；2027-01-12 起缓存写入按 1.25× 计费 |
 | [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $3.00 | $15.00 | 文本、图像、音频、视频 | ❌ | 缓存输入 $0.15；最长解码 1M |
-| [Gemini Helium](https://aistudio.google.com/docs/models/gemini-helium) | Google | 1M | 64K sync（模型卡 128K）/ 1M long decode | $1.50 | $7.50 | 文本、图像、音频、视频、文档 | ❌ | 接棒 Hydrogen；隐式缓存 $0.075（无显式缓存）；不支持 Live API |
+| [Gemini Helium](https://aistudio.google.com/docs/models/gemini-helium) | Google | 1M | 65,536 默认 / 最多 1,048,576 | $1.50 | $7.50 | 文本、图像、音频、视频、文档 | ❌ | 接棒 Hydrogen；隐式缓存 $0.075（无显式缓存）；不支持 Live API |
 | [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $1.50 | $7.50 | 文本、图像、音频、视频 | ❌ | 全上下文统一费率 |
 | [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K | $0.75 | $3.75 | 文本、图像、音频、视频 | ❌ | 优惠价至 2026-12-31 |
 | [DeepSeek V4-Pro](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $1.32 / $0.66 | $3.96 / $1.98 | 文本 | ✅ | 高峰 / 低谷；缓存未命中 |
@@ -2673,7 +2673,7 @@ tok/s 基准取决于硬件、量化、批大小与上下文长度；请对确�
 | [Kong AI Gateway](https://docs.konghq.com/gateway/latest/ai-gateway/) | ✅ | ✅ | ✅ | 自托管 / Konnect | Apache-2.0 核心 |
 | [Helicone](https://github.com/Helicone/helicone) | ⚠️ 代理 | ✅ | ✅ | 云 / 自托管 | Apache-2.0 |
 | [Bifrost](https://github.com/maximhq/bifrost) | ✅ | ✅ | ✅ | 自托管 | Apache-2.0 |
-| [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ 智能路由 | ✅ | ✅ | AWS 托管（门控预览） | 商业 |
+| [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ 智能路由 | ✅ | ✅ | AWS 托管 | 商业 |
 | [Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway) | ✅ | ⚠️ | ✅ | Kubernetes | Apache-2.0 |
 | [Traefik AI Gateway](https://doc.traefik.io/traefik/) | ⚠️ | ❌ | ✅ | 自托管 | MIT |
 
@@ -2784,7 +2784,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [Marker](https://github.com/datalab-to/marker) | PDF、图片 | Markdown / JSON | ✅ | 本地 / API | Apache-2.0 |
 | [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 图片、PDF | 文本、表格 + 版面（VL-1.8） | ✅（VL-1.8） | 本地 | Apache-2.0 |
 | [Tesseract](https://github.com/tesseract-ocr/tesseract) | 图片、PDF | 文本 | ❌ | 本地 | Apache-2.0 |
-| [Azure AI Document Intelligence](https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence) | PDF、图片 | 字段 / Markdown | ✅ | Azure | 商业 |
+| [Azure AI Document Intelligence（现已纳入 Foundry Tools 中的 Azure Content Understanding）](https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence) | PDF、图片 | 字段 / Markdown | ✅ | Azure | 商业 |
 | [Amazon Textract](https://aws.amazon.com/textract/) | PDF、图片 | 文本 / 表单 / 表格 | ✅ | AWS | 商业 |
 | [Reducto](https://reducto.ai/) | PDF、复杂版面 | 结构化 JSON | ✅ | 托管 API | 商业 |
 
@@ -2880,7 +2880,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 
 | 平台 | Agent 类型 | 渠道 | 人工接管 | 部署 | 许可证 |
 | --- | --- | --- | --- | --- | --- |
-| [Intercom Fin](https://www.intercom.com/fin) | 工单解决 Agent | 聊天、邮件、Messenger | ✅ | SaaS | 商业 |
+| [Intercom Fin](https://fin.ai/) | 工单解决 Agent | 聊天、邮件、Messenger | ✅ | SaaS | 商业 |
 | [Zendesk AI](https://www.zendesk.com/service/ai/) | 支持 + 分诊 Agent | 聊天、邮件、语音 | ✅ | SaaS | 商业 |
 | [Salesforce Agentforce](https://www.salesforce.com/agentforce/) | 服务与销售 Agent | 全渠道 | ✅ | SaaS | 商业 |
 | [Sierra](https://sierra.ai/) | 品牌支持 Agent | 聊天、语音 | ✅ | SaaS | 商业 |
@@ -3120,7 +3120,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想自行托管开源编程智能体**
 → 软件智能体平台用 **OpenHands**，终端智能体用 **OpenCode** 或 **goose**，编辑器里用 **Cline**，以 Git 为中心的结对编程用 **Aider**；逐个核对许可以及模型请求发往何处（核对于 2026-12）。
 - **OpenHands** — 适合：要一个可以自己运行的平台，包括团队工作流。注意：如果配置的模型是托管 API，自托管界面并不等于数据留在本地（[仓库](https://github.com/OpenHands/OpenHands)）。
-- **OpenCode** — 适合：要一个带 MCP 和桌面应用的开源终端编程智能体。注意：这是 anomalyco/opencode，不是已归档的 opencode-ai/opencode（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)）。
+- **OpenCode** — 适合：要一个带 MCP 和桌面应用的开源终端编程智能体。注意：这是 anomalyco/opencode，不是已归档的 opencode-ai/opencode（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.6.7)）。
 - **goose** — 适合：要一个现由 Agentic AI Foundation 托管的 Apache-2.0 桌面和 CLI 智能体。注意：扩展和模型提供商仍可能把数据送出本机（[发布](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)）。
 - **Cline** — 适合：智能体应待在编辑器里，并在行动前征得同意。注意：已于 2026-12-16 被 Replit 收购（维持 Apache-2.0 开源，但托管账号停招且积分/ClinePass 至 2027-01-15 截止），且批准提示仅在人工认真审查差异时有效（[仓库](https://github.com/cline/cline)）。
 - **Aider** — 适合：要在终端里结对编程，并通过 Git 提交。注意：软件是 Apache-2.0，你接入的模型未必是（[仓库](https://github.com/Aider-AI/aider)）。
@@ -3180,7 +3180,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想构建多智能体编排系统**
 → 显式图用 **LangGraph**，交接用 **OpenAI Agents SDK**，组合用 **Google Agent Development Kit**，TypeScript 用 **Mastra**；每个委派任务都要有负责人和停止条件（核对于 2026-12）。
 - **LangGraph** — 适合：重试、超时以及谁可以调用工具都必须在图里看得见。注意：1.3.0 需要 Python 3.11 或更新版本（[发布](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0)）。
-- **OpenAI Agents SDK** — 适合：交接、护栏和追踪应跟随 OpenAI SDK。注意：v1.0.0-alpha.6 是预发布版，默认 `max_turns` 不设上限；当前稳定版为 v0.28.0（2026-12-18）（[发布](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0)）。
+- **OpenAI Agents SDK** — 适合：交接、护栏和追踪应跟随 OpenAI SDK。注意：v1.0.0-alpha.6 是预发布版，默认 `max_turns` 不设上限；当前稳定版为 v0.29.0（2026-12-21）（[发布](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0)）。
 - **Google Agent Development Kit** — 适合：技术栈是 ADK 上的 Python 智能体、工具和工作流。注意：2.x 功能线与 1.x 维护线不是同一条发布（[仓库](https://github.com/google/adk-python)）。
 - **Mastra** — 适合：工作流、记忆和追踪应该用 TypeScript。注意：核心是 Apache-2.0，企业目录使用另外的条款（[仓库](https://github.com/mastra-ai/mastra)）。
 - **CrewAI** — 适合：设计是一组角色加上事件驱动的流程。注意：工作目录的约束，以及每个角色拿到的工具，都要你来管（[仓库](https://github.com/crewAIInc/crewAI)）。
@@ -3290,7 +3290,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想使用终端编程智能体**
 → 已经购买该厂商服务时，默认用 **Codex CLI** 或 **Claude Code**；智能体本身必须开源时，用 **OpenCode**、**Aider** 或 **goose**（核对于 2026-12）。
 - **Codex CLI** — 适合：要用 OpenAI 的终端智能体，并能接受 Apache-2.0 客户端配合 OpenAI 托管模型。注意：rust-v0.175.0 移除了 `codex cloud` 和 `codex apply`（改用 `codex exec --cloud`）；最新稳定版为 [rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0)（2026-12-17）。
-- **Claude Code** — 适合：终端会话要用当前 Claude 阵容，包括 Fable、Opus 和 Sonnet 5.5。注意：能调用哪个模型取决于订阅或 API 密钥，而不是是否装了 CLI（[文档](https://code.claude.com/docs/en/overview)）。
+- **Claude Code** — 适合：终端会话要用当前 Claude 阵容，包括 Fable、Opus 5.6 和 Sonnet 5.6。注意：能调用哪个模型取决于订阅或 API 密钥，而不是是否装了 CLI（[文档](https://code.claude.com/docs/en/overview)）。
 - **OpenCode** — 适合：要一个可以指向多个提供商的开源终端智能体。注意：v2.6.x 已弃用 Electron 切换至 Rune 原生桌面/网页端（并延续 v2.5.x 对 Git/URL 插件更严格的 `plugin.use` 通配符规则），迁移前请核对旧插件配置（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)）。
 - **Aider** — 适合：会话应是了解 Git 的结对程序员，而不是长时间自主任务。注意：它会修改你指定的工作区（[仓库](https://github.com/Aider-AI/aider)）。
 - **goose** — 适合：要本地 CLI 加桌面外壳，并用扩展配方。注意：配方可能授予仓库以外的工具（[仓库](https://github.com/aaif-goose/goose)）。
@@ -3614,7 +3614,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想要编程帮助且不向外调用模型**
 → 让 **Aider**、**OpenCode** 或 **goose** 连接本地服务；在你把这套环境称为私有之前，先关掉遥测（核对于 2026-12）。
 - **Aider** — 适合：你想要一个指向本地模型的终端 git 工作流。注意：默认的模型设置很容易仍指向托管 API（[仓库](https://github.com/Aider-AI/aider)）。
-- **OpenCode** — 适合：你想要当前的 OpenCode 项目，而不是更早那个已归档的仓库。注意：v2.6.6（2026-12-20）是原生 Rust Rune 桌面/网页线的当前稳定版；请确认二进制来自 `anomalyco/opencode`（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)）。
+- **OpenCode** — 适合：你想要当前的 OpenCode 项目，而不是更早那个已归档的仓库。注意：v2.6.7（2026-12-22）是原生 Rust Rune 桌面/网页线的当前稳定版；请确认二进制来自 `anomalyco/opencode`（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.6.7)）。
 - **goose** — 适合：你想要 Apache-2.0 的 AAIF 智能体，并指向本地端点。注意：v1.64.0 是 2026-12-17 的发布；扩展仍可能加上网络工具（[发布](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)）。
 - **Ollama** — 适合：编程智能体应调用本机上的模型。注意：如果智能体还有网页工具，localhost 并不等于私有（[仓库](https://github.com/ollama/ollama)）。
 
@@ -3701,10 +3701,10 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 *用量背景（[OpenRouter State of AI 2026](https://openrouter.ai/state-of-ai/2026)，仅反映截至 2026-11-30 的 OpenRouter 平台流量，非全市场份额）：Agent 类 API Key 在 11 月发送了 79% 的 token（2025 年 12 月为 19%）；开放权重占 token 的 78%，但闭源模型仍占近四分之三消费额；付费混合单价下降 84%（主要受缓存驱动）；编程模型的 token 领先者几乎每周轮换。*
 
 **我需要处理复杂多步推理的模型**
-→ 在自己的任务上比较 **GPT-6.3 Astra** 和 **Claude Fable 5.2**；**Claude Opus 5.5**、**GPT-6.2 Sol** 和 **Gemini 4 Carbon** 是其余当前的取舍（核对于 2026-12）。
+→ 在自己的任务上比较 **GPT-6.3 Astra** 和 **Claude Fable 5.2**；**Claude Opus 5.6**、**GPT-6.2 Sol** 和 **Gemini 4 Carbon** 是其余当前的取舍（核对于 2026-12）。
 - **GPT-6.3 Astra** — 适合：任务是最难的推理、编程或计算机使用。注意：GPT-6.2 Astra 是上一款旗舰，仍以相同的标准价 $8/$40 在售，输入只有文本和图像。GPT-6.3 Astra 增加原生音频和 Responses 的 video_read 工具，以及最长 24 小时的持久模式；视频不是输入模态（[6.3 模型](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[6.2 模型](https://developers.openai.com/api/docs/models/gpt-6.2-astra)、[指南](https://developers.openai.com/api/docs/guides/latest-model)）。
 - **Claude Fable 5.2** — 适合：你想要普遍可用的 Fable 模型 `claude-fable-5-2`。注意：Mythos 5.2 具有相同能力，但只能通过 Anthropic 的核验计划使用；思考保持开启，强制工具选择会返回 HTTP 400（[模型](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)）。
-- **Claude Opus 5.5** — 适合：你想要当前的 Opus 级默认模型，上下文为 1M。注意：思考不能关闭。这个模型上的 Fast 模式可通过 `speed: "fast"` 普遍使用；研究预览是以前的 Claude Opus 5（[文档](https://platform.claude.com/docs/en/build-with-claude/fast-mode)）。
+- **Claude Opus 5.6** — 适合：你想要当前的 Opus 级默认模型，上下文为 1M。注意：Opus 5.6 与 Opus 5.5 同价（[模型](https://www.anthropic.com/claude/opus)）。
 - **GPT-6.2 Sol** — 适合：你想要 OpenAI 当前的均衡模型，用比 Astra 更低的价格做复杂工作。注意：GPT-6.1 Sol 仍在售，并不是这个默认；做预算之前先读当前 token 价格（[指南](https://developers.openai.com/api/docs/guides/latest-model)）。
 - **Gemini 4 Carbon** — 适合：任务是 Gemini API 上的长程推理或深度核验。注意：Neon 和 Carbon 都是付费档。Gemini Helium（`gemini-helium`）是当前的日常档，价格与 Hydrogen 相同，为 $1.50/$7.50，升级路径是从 Hydrogen 到 Helium。Hydrogen 仍然可用，包括作为 Antigravity 的默认。Gemini 3.8 Flash 在介绍期内仍是更便宜的稳定端点，介绍期持续到 2026-12-31（[指南](https://aistudio.google.com/docs/choosing-a-model)）。
 
@@ -3738,8 +3738,8 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **DeepSeek V4.1-Flash** — 适合：集群能放下数千亿参数的骨干，而不是一台笔记本。注意：权重量级是数百 GB；激活参数不会把下载变小（[权重](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)）。
 
 **我需要编程模型**
-→ 以 **Claude Sonnet 5.5** 或 **GPT-6.2 Sol** 为基线，只把更难的任务交给 **GPT-6.3 Astra** 或 **Claude Fable 5.2**（核对于 2026-12）。
-- **Claude Sonnet 5.5** — 适合：你想要当前的 Sonnet 级编程默认模型。注意：强制工具选择会返回 HTTP 400，因此要测试任何必须调用工具的智能体（[模型](https://www.anthropic.com/claude-sonnet-5-5)）。
+→ 以 **Claude Sonnet 5.6** 或 **GPT-6.2 Sol** 为基线，只把更难的任务交给 **GPT-6.3 Astra** 或 **Claude Fable 5.2**（核对于 2026-12）。
+- **Claude Sonnet 5.6** — 适合：你想要当前的 Sonnet 级编程默认模型。注意：Sonnet 5.6 与 Sonnet 5.5 的每 token 价格相同（[模型](https://www.anthropic.com/claude/sonnet)）。
 - **GPT-6.2 Sol** — 适合：编程走 OpenAI API 或付费计划上的 Codex，并且你要当前的均衡档。注意：GPT-6.1 Sol 仍在售；厂商的基准比较不是你的仓库的通过率（[指南](https://developers.openai.com/api/docs/guides/latest-model)）。
 - **GPT-6.3 Astra** — 适合：难题值得使用当前旗舰 gpt-6.3-astra。注意：GPT-6.2 Astra 仍以相同的标准价 $8/$40 在售，输入只有文本和图像，并且没有 video_read 工具（[6.3 模型](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[6.2 模型](https://developers.openai.com/api/docs/models/gpt-6.2-astra)）。
 - **Muse Spark 1.3** — 适合：你已经在用 Meta Model API 或 Muse Code。注意：Muse Spark Open 的权重已经发布（总参数 816B，激活 42B，上下文 1M）。Spark 1.3 仍是 API 模型。这次开放发布不是那个 API 检查点，9 月发布文里的路线图句子已经过时（[开放权重](https://research.meta.ai/blog/muse-spark-open)）。
@@ -3753,7 +3753,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **Inkling** — 适合：你需要接受文本、图像和音频的大型 Apache-2.0 模型。注意：完整模型是数千亿参数，不是一个 16 GB 的下载（[模型](https://thinkingmachines.ai/inkling/)）。
 
 **我需要至少500K token上下文**
-→ 比较 **GPT-6.3 Astra**、**Claude Fable 5.2**、**Claude Sonnet 5.5**、**Gemini 3.8 Flash** 和 **Kimi K3.1 Pro**。**GPT-6 Astra** 仍是上下文 1.05M 的模型，标准价格更高。窗口不等于提示词还剩下的空间（核对于 2026-12）。
+→ 比较 **GPT-6.3 Astra**、**Claude Fable 5.2**、**Claude Sonnet 5.6**、**Gemini 3.8 Flash** 和 **Kimi K3.1 Pro**。**GPT-6 Astra** 仍是上下文 1.05M 的模型，标准价格更高。窗口不等于提示词还剩下的空间（核对于 2026-12）。
 - **GPT-6.3 Astra** — 适合：你想要当前旗舰，上下文为 1,050,000 token。注意：标准价格是每百万 token 输入 $8、输出 $40；输入超过 272K 时标准费率为输入 $16、输出 $60；视频是 Responses 的 `video_read` 工具，不是原生输入；不支持 Pro 和 Ultrafast（[模型](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[指南](https://developers.openai.com/api/docs/guides/latest-model)）。
 - **Gemini 3.8 Flash** — 适合：你需要大约一百万输入 token，以及多模态文件。注意：输出上限远低于输入窗口（[模型](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)）。
 - **Claude Sonnet 5.5** — 适合：长任务是编程或文档，预算是 Sonnet 这一档的成本。注意：1M 窗口仍然包括工具、思考和输出（[模型](https://www.anthropic.com/claude-sonnet-5-5)）。
@@ -3981,10 +3981,10 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **E2B** — 适合：工具代码应在沙箱里跑，而不是在 API 主机上。注意：时长和出站流量是另一张账单（[仓库](https://github.com/e2b-dev/E2B)）。
 
 **我想在Anthropic Claude生态构建**
-→ 使用 **Claude Code** 或 Claude API，模型选 **Claude Sonnet 5.5**、**Claude Opus 5.5** 或 **Claude Fable 5.2**，并用 **Langfuse** 追踪（核对于 2026-12）。
+→ 使用 **Claude Code** 或 Claude API，模型选 **Claude Sonnet 5.6**、**Claude Opus 5.6** 或 **Claude Fable 5.2**，并用 **Langfuse** 追踪（核对于 2026-12）。
 - **Claude Code** — 适合：工作是一个仓库，开发者在终端或 IDE 里。注意：它本身不是权限边界（[文档](https://code.claude.com/docs/en/overview)）。
-- **Claude Sonnet 5.5** — 适合：大多数回合应使用当前的 Sonnet 级模型。注意：强制工具选择会返回 HTTP 400（[模型](https://www.anthropic.com/claude-sonnet-5-5)）。
-- **Claude Opus 5.5** — 适合：更难的回合需要当前的 Opus 级模型。注意：思考保持开启（[模型](https://www.anthropic.com/claude-opus-5-5)）。
+- **Claude Sonnet 5.6** — 适合：大多数回合应使用当前的 Sonnet 级模型。注意：Sonnet 5.6 与 Sonnet 5.5 的每 token 价格相同（[模型](https://www.anthropic.com/claude/sonnet)）。
+- **Claude Opus 5.6** — 适合：更难的回合需要当前的 Opus 级模型。注意：Opus 5.6 与 Opus 5.5 同价（[模型](https://www.anthropic.com/claude/opus)）。
 - **Claude Fable 5.2** — 适合：阶梯的顶端应是普遍可用的 Fable 模型 `claude-fable-5-2`。注意：Mythos 5.2 是同一能力，但需要核验计划的访问；思考保持开启，强制工具选择会返回 HTTP 400（[模型](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)）。
 - **Langfuse** — 适合：Claude 的追踪应能导出到你运行的存储。注意：Anthropic 自己的控制台不是这个数据库（[仓库](https://github.com/langfuse/langfuse)）。
 
@@ -4087,7 +4087,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | SSD KV 缓存宣传降本幅度（如 MFlashKV「便宜 99.4%」） | 估算端到端推理总成本或通用本地部署 | **在目标硬件与推理栈上实测端到端成本** | 99.4% 仅比较每 GB NVMe SSD 与 HBM 存储介质单价；模型权重、实时计算与热缓存仍需 HBM，且强耦合企业级网卡与固态硬盘（[MFlashKV](https://github.com/MiniMax-AI/MFlashKV)） |
 | OpenAI `gpt-5` / `gpt-5-mini` / `gpt-5-nano` / `gpt-5-pro` | 2026-12-11 之后的新 API 构建 | `gpt-5` 用 `gpt-6.2-sol`；`gpt-5-mini` 用 `gpt-6.1-terra`；`gpt-5-nano` 用 `gpt-6-luna`；`gpt-5-pro` 用带 `reasoning.mode: pro` 的 `gpt-6.2-sol` | 这些 ID 已于 2026-12-11 关闭，并列入 Past deprecations，不再作为 Upcoming 中的 Deprecated。替代型号仍是 gpt-6.2-sol、gpt-6.1-terra、gpt-6-luna，以及带 reasoning.mode pro 的 gpt-6.2-sol（[弃用表](https://developers.openai.com/api/docs/deprecations)） |
 | `o3` / `o3-pro` / `o4-mini` | 在其关闭日期之后继续发起推理调用 | `o3` 用 `gpt-6.2-sol`；`o3-pro` 用带 `reasoning.mode: pro` 的 `gpt-6.2-sol`；`o4-mini` 用 `gpt-5.6-terra` | `o4-mini` 已于 2026-10-23 关闭，列出的替代型号是 gpt-5.6-terra。`o3` 与 `o3-pro` 已于 2026-12-11 关闭，并列入 Past deprecations，不再标为 Deprecated（[弃用表](https://developers.openai.com/api/docs/deprecations)） |
-| `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | 新的 Claude 集成 | **Claude Sonnet 5.5**（`claude-sonnet-5-5`） | 该模型已于 2026-11-30 在 Anthropic 运营平台上退役，那些平台上的请求会失败。它在 Amazon Bedrock（`bedrock-runtime`）上仍作为已弃用模型提供（[弃用说明](https://platform.claude.com/docs/en/about-claude/model-deprecations)） |
+| `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | 新的 Claude 集成 | **Claude Sonnet 5.6**（`claude-sonnet-5-6`） | 该模型已于 2026-11-30 在 Anthropic 运营平台上退役，那些平台上的请求会失败。它在 Amazon Bedrock（`bedrock-runtime`）上仍作为已弃用模型提供（[弃用说明](https://platform.claude.com/docs/en/about-claude/model-deprecations)） |
 | Claude Cowork Dispatch | 远程或定时 Cowork 任务 | **Claude Cowork**（Web、桌面或移动端云端执行） | 已于 2026-12-11 对所有用户退役；本地定时任务不再运行且 Dispatch 对话与记忆不会自动迁移，桌面端保存选项至少保留 30 天（[更新日志](https://claude.com/changelog/dispatch-is-now-retired)） |
 | `gemini-4-argon` | 新的 Gemini API 构建 | **Gemini 4 Carbon**（`gemini-4-carbon`）或 **Gemini 4 Neon** | Argon 已弃用；从 2026-12-15 起 AI Studio 不再提供，API 请求将按 Carbon 费率路由到 Carbon（[弃用说明](https://aistudio.google.com/docs/deprecations)） |
 | GitHub Copilot 中的 Gemini 3.8 Flash | 2026-12-14 之后的 Copilot Chat、编辑或 Agent 模式 | **Gemini 4 Hydrogen** | GitHub 已于 2026-12-14 在大多数 Copilot 体验中弃用 Gemini 3.8 Flash，并建议改用 Hydrogen（[更新日志](https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/)） |

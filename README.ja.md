@@ -2442,7 +2442,7 @@
 | [AGENTS.md](https://agents.md/) | オープンな慣習 | リポジトリ単位のエージェント指示 | Markdown ファイル | オープンな慣習 | ✅ コーディングエージェントが広く読む |
 | [AP2](https://ap2-protocol.org/) | Google + パートナー | エージェント決済と委任 | HTTP + 署名付き委任 | Apache-2.0 | 🧪 パイロット |
 | [x402](https://github.com/coinbase/x402) | Coinbase | HTTP 402 機械決済 | HTTP ヘッダ | Apache-2.0 | ⚠️ エージェント商取引のニッチ |
-| [WebMCP](https://blog.cloudflare.com/agents-week-review-august-2026/) | W3C コミュニティ | サイト操作をブラウザエージェントへ公開 | ブラウザ API | W3C ドラフト | 🧪 初期ドラフト |
+| [WebMCP](https://webmachinelearning.github.io/webmcp/) | W3C コミュニティ | サイト操作をブラウザエージェントへ公開 | ブラウザ API | W3C ドラフト | 🧪 初期ドラフト |
 | [WAG](https://claude.com/resources/articles/workload-authorization-grant) | Anthropic + IETF ドラフト | 範囲限定のワークロード認可 | OAuth ベース | IETF ドラフト | 🧪 beta |
 
 ---
@@ -2588,7 +2588,7 @@
 | [Claude Haiku 5.5](https://platform.claude.com/docs/en/models/overview) | Anthropic | 1M | 128K | $0.10 | $0.50 | テキスト、画像 | ❌ | プロンプト ≤100K；超過時 $0.50/$2.50 |
 | [Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) | Google | 1M | 64K sync / 1M long decode | $4.00 | $20.00 | テキスト、画像、音声、動画 | ❌ | キャッシュ入力 $0.20；無料枠対象外；2027-01-12 よりキャッシュ書込 1.25× |
 | [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $3.00 | $15.00 | テキスト、画像、音声、動画 | ❌ | キャッシュ入力 $0.15；最大 1M デコード |
-| [Gemini Helium](https://aistudio.google.com/docs/models/gemini-helium) | Google | 1M | 64K sync（カード 128K）/ 1M long decode | $1.50 | $7.50 | テキスト、画像、音声、動画、文書 | ❌ | Hydrogen 後継；暗黙キャッシュ $0.075（明示キャッシュ非対応）；Live API 非対応 |
+| [Gemini Helium](https://aistudio.google.com/docs/models/gemini-helium) | Google | 1M | 65,536 既定 / 最大 1,048,576 | $1.50 | $7.50 | テキスト、画像、音声、動画、文書 | ❌ | Hydrogen 後継；暗黙キャッシュ $0.075（明示キャッシュ非対応）；Live API 非対応 |
 | [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $1.50 | $7.50 | テキスト、画像、音声、動画 | ❌ | コンテキスト全体で均一料金 |
 | [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K | $0.75 | $3.75 | テキスト、画像、音声、動画 | ❌ | 2026-12-31 までの導入価格 |
 | [DeepSeek V4-Pro](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $1.32 / $0.66 | $3.96 / $1.98 | テキスト | ✅ | ピーク / オフピーク；キャッシュミス |
@@ -2675,7 +2675,7 @@ tok/s の値はハードウェア、量子化、バッチサイズ、コンテ�
 | [Kong AI Gateway](https://docs.konghq.com/gateway/latest/ai-gateway/) | ✅ | ✅ | ✅ | 自前 / Konnect | Apache-2.0 コア |
 | [Helicone](https://github.com/Helicone/helicone) | ⚠️ プロキシ | ✅ | ✅ | クラウド / 自前 | Apache-2.0 |
 | [Bifrost](https://github.com/maximhq/bifrost) | ✅ | ✅ | ✅ | 自前 | Apache-2.0 |
-| [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ スマートルーティング | ✅ | ✅ | AWS マネージド（ゲート付きプレビュー） | 商用 |
+| [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ スマートルーティング | ✅ | ✅ | AWS マネージド | 商用 |
 | [Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway) | ✅ | ⚠️ | ✅ | Kubernetes | Apache-2.0 |
 | [Traefik AI Gateway](https://doc.traefik.io/traefik/) | ⚠️ | ❌ | ✅ | 自前 | MIT |
 
@@ -2786,7 +2786,7 @@ LiveKit Agents、Pipecat、Vapi、Retell などの音声エージェント基盤
 | [Marker](https://github.com/datalab-to/marker) | PDF、画像 | Markdown / JSON | ✅ | ローカル / API | Apache-2.0 |
 | [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 画像、PDF | テキスト・表 + レイアウト（VL-1.8） | ✅（VL-1.8） | ローカル | Apache-2.0 |
 | [Tesseract](https://github.com/tesseract-ocr/tesseract) | 画像、PDF | テキスト | ❌ | ローカル | Apache-2.0 |
-| [Azure AI Document Intelligence](https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence) | PDF、画像 | フィールド / Markdown | ✅ | Azure | 商用 |
+| [Azure AI Document Intelligence（現在は Foundry Tools の Azure Content Understanding の一部）](https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence) | PDF、画像 | フィールド / Markdown | ✅ | Azure | 商用 |
 | [Amazon Textract](https://aws.amazon.com/textract/) | PDF、画像 | テキスト / フォーム / 表 | ✅ | AWS | 商用 |
 | [Reducto](https://reducto.ai/) | PDF、複雑なレイアウト | 構造化 JSON | ✅ | ホスト API | 商用 |
 
@@ -2882,7 +2882,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 
 | プラットフォーム | エージェント種別 | チャネル | 有人引き継ぎ | デプロイ | ライセンス |
 | --- | --- | --- | --- | --- | --- |
-| [Intercom Fin](https://www.intercom.com/fin) | 問い合わせ解決エージェント | チャット、メール、メッセンジャー | ✅ | SaaS | 商用 |
+| [Intercom Fin](https://fin.ai/) | 問い合わせ解決エージェント | チャット、メール、メッセンジャー | ✅ | SaaS | 商用 |
 | [Zendesk AI](https://www.zendesk.com/service/ai/) | サポート + トリアージ | チャット、メール、音声 | ✅ | SaaS | 商用 |
 | [Salesforce Agentforce](https://www.salesforce.com/agentforce/) | サービス / セールスエージェント | オムニチャネル | ✅ | SaaS | 商用 |
 | [Sierra](https://sierra.ai/) | ブランドサポートエージェント | チャット、音声 | ✅ | SaaS | 商用 |
@@ -3122,7 +3122,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **OSS コーディングエージェントをセルフホストしたい**
 → ソフトウェアエージェント基盤は **OpenHands**、端末エージェントは **OpenCode** か **goose**、エディタは **Cline**、Git 中心のペア作業は **Aider**。各ライセンスとモデル要求の送信先を確認する（2026-12 確認）。
 - **OpenHands** — 向いている：チームの作業も含め、自分で動かせる基盤が欲しいとき。注意点：設定したモデルがホスト型 API なら、UI をセルフホストしてもデータはローカルに留まらない（[リポジトリ](https://github.com/OpenHands/OpenHands)）。
-- **OpenCode** — 向いている：MCP とデスクトップアプリ付きのオープンな端末コーディングエージェントが欲しいとき。注意点：anomalyco/opencode であり、アーカイブ済みの opencode-ai/opencode ではない（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)）。
+- **OpenCode** — 向いている：MCP とデスクトップアプリ付きのオープンな端末コーディングエージェントが欲しいとき。注意点：anomalyco/opencode であり、アーカイブ済みの opencode-ai/opencode ではない（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.6.7)）。
 - **goose** — 向いている：Agentic AI Foundation がホストする Apache-2.0 のデスクトップ兼 CLI エージェントが欲しいとき。注意点：拡張とモデル提供元は依然としてデータを端末外へ送れる（[リリース](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)）。
 - **Cline** — 向いている：エージェントをエディタ内に置き、実行前に確認させたいとき。注意点：2026-12-16 に Replit が買収（Apache-2.0 は継続するがホスト版新規登録終了・クレジット／ClinePass は 2027-01-15 まで）、かつ差分とコマンドを人が実際に読まなければ承認プロンプトは機能しない（[リポジトリ](https://github.com/cline/cline)）。
 - **Aider** — 向いている：端末でのペア作業を Git コミットと一緒に進めたいとき。注意点：ソフトは Apache-2.0 でも、接続するモデルは別ライセンスになり得る（[リポジトリ](https://github.com/Aider-AI/aider)）。
@@ -3182,7 +3182,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **マルチエージェントを構築したい**
 → 明示的なグラフは **LangGraph**、引き継ぎは **OpenAI Agents SDK**、構成は **Google Agent Development Kit**、TypeScript は **Mastra**。委任する作業ごとに責任者と停止条件を置く（2026-12 確認）。
 - **LangGraph** — 向いている：再試行、タイムアウト、ツールを呼べる主体をグラフ上で見えるようにしたいとき。注意点：1.3.0 は Python 3.11 以上が必要（[リリース](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0)）。
-- **OpenAI Agents SDK** — 向いている：引き継ぎ、ガードレール、トレースを OpenAI SDK に合わせたいとき。注意点：v1.0.0-alpha.6 はプレリリースで、既定の `max_turns` は無制限。現行安定版は v0.28.0（2026-12-18）（[リリース](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0)）。
+- **OpenAI Agents SDK** — 向いている：引き継ぎ、ガードレール、トレースを OpenAI SDK に合わせたいとき。注意点：v1.0.0-alpha.6 はプレリリースで、既定の `max_turns` は無制限。現行安定版は v0.29.0（2026-12-21）（[リリース](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0)）。
 - **Google Agent Development Kit** — 向いている：ADK 上の Python エージェント、ツール、ワークフローが技術スタックのとき。注意点：2.x の機能線と 1.x の保守線は別リリース（[リポジトリ](https://github.com/google/adk-python)）。
 - **Mastra** — 向いている：ワークフロー、メモリ、トレースを TypeScript にしたいとき。注意点：コアは Apache-2.0 で、エンタープライズ向けディレクトリは別規約（[リポジトリ](https://github.com/mastra-ai/mastra)）。
 - **CrewAI** — 向いている：役割のクルーとイベント駆動フローで設計するとき。注意点：作業ディレクトリの封じ込めと、役割に渡すツールは自分で管理する（[リポジトリ](https://github.com/crewAIInc/crewAI)）。
@@ -3292,7 +3292,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **ターミナルのコーディングエージェントを使いたい**
 → すでにその提供者へ支払っているなら **Codex CLI** か **Claude Code**、エージェント自体をオープンソースにしたいなら **OpenCode**、**Aider**、**goose** を既定にする（2026-12 確認）。
 - **Codex CLI** — 向いている：OpenAI の端末エージェントを使い、Apache-2.0 のクライアントと OpenAI ホストのモデルを受け入れられるとき。注意点：rust-v0.175.0 で `codex cloud` と `codex apply` は削除された（`codex exec --cloud` を使用）；最新安定版は [rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0)（2026-12-17）。
-- **Claude Code** — 向いている：端末セッションで現行の Claude（Fable、Opus、Sonnet 5.5 を含む）を使いたいとき。注意点：呼べるモデルは CLI の有無ではなく、契約または API キーで決まる（[ドキュメント](https://code.claude.com/docs/en/overview)）。
+- **Claude Code** — 向いている：端末セッションで現行の Claude（Fable、Opus 5.6、Sonnet 5.6 を含む）を使いたいとき。注意点：呼べるモデルは CLI の有無ではなく、契約または API キーで決まる（[ドキュメント](https://code.claude.com/docs/en/overview)）。
 - **OpenCode** — 向いている：複数の提供元を向ける一つのオープンな端末エージェントが欲しいとき。注意点：v2.6.x は Electron から Rune ネイティブデスクトップ／Web へ移行した（v2.5.x の Git・URL 向け `plugin.use` 厳格化も継続）ため既存のプラグイン設定を確認する（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)）。
 - **Aider** — 向いている：長い自律ジョブではなく、Git を理解したペアプログラマが欲しいとき。注意点：指定した作業ツリーを編集する（[リポジトリ](https://github.com/Aider-AI/aider)）。
 - **goose** — 向いている：ローカル CLI とデスクトップ、拡張レシピが欲しいとき。注意点：レシピはリポジトリ外のツールを許可し得る（[リポジトリ](https://github.com/aaif-goose/goose)）。
@@ -3616,7 +3616,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **モデルを外へ呼ばずにコーディングの助けが欲しい**
 → **Aider**、**OpenCode**、**goose** をローカルサーバーに向ける。この構成をプライベートと呼ぶ前にテレメトリを切る（2026-12 確認）。
 - **Aider** — 向いている：ローカルモデルを向いた、ターミナルの git ワークフローが欲しいとき。注意点：既定のモデル設定は、ホスト型 API のままになりやすい（[リポジトリ](https://github.com/Aider-AI/aider)）。
-- **OpenCode** — 向いている：アーカイブされた古いリポジトリではなく、現行の OpenCode が欲しいとき。注意点：v2.6.6（2026-12-20）はネイティブ Rust の Rune デスクトップ／Web 系列の現行安定版である。バイナリが `anomalyco/opencode` 由来か確認する（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)）。
+- **OpenCode** — 向いている：アーカイブされた古いリポジトリではなく、現行の OpenCode が欲しいとき。注意点：v2.6.7（2026-12-22）はネイティブ Rust の Rune デスクトップ／Web 系列の現行安定版である。バイナリが `anomalyco/opencode` 由来か確認する（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.6.7)）。
 - **goose** — 向いている：Apache-2.0 の AAIF エージェントをローカル端点に向けたいとき。注意点：v1.64.0 は 2026-12-17 のリリースである。拡張はネットワークツールを足し得る（[リリース](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)）。
 - **Ollama** — 向いている：コーディングエージェントが localhost のモデルを呼ぶとき。注意点：エージェントがウェブツールも持つなら、localhost はプライベートではない（[リポジトリ](https://github.com/ollama/ollama)）。
 
@@ -3703,10 +3703,10 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 *利用傾向の参考（[OpenRouter State of AI 2026](https://openrouter.ai/state-of-ai/2026)、2026-11-30 までの OpenRouter トラフィック集計であり市場全体ではない）：エージェント系 API キーが 11 月のトークン量の 79% を占め（2025 年 12 月は 19%）、オープンウェイトがトークンの 78% を占める一方、支出の約 4 分の 3 はクローズドモデルに集中。有料混合単価はキャッシュ主導で 84% 下落し、コーディング向けトークン首位モデルは毎週入れ替わった。*
 
 **複雑な多段階推論を処理したい**
-→ 自分の課題で **GPT-6.3 Astra** と **Claude Fable 5.2** を比べる。他の現行のトレードオフは **Claude Opus 5.5**、**GPT-6.2 Sol**、**Gemini 4 Carbon**（2026-12 確認）。
+→ 自分の課題で **GPT-6.3 Astra** と **Claude Fable 5.2** を比べる。他の現行のトレードオフは **Claude Opus 5.6**、**GPT-6.2 Sol**、**Gemini 4 Carbon**（2026-12 確認）。
 - **GPT-6.3 Astra** — 向いている：課題が最も難しい推論、コーディング、コンピュータ使用であるとき。注意点：GPT-6.2 Astra は前の旗艦で、同じ標準価格 $8/$40、入力はテキストと画像だけでまだ販売されている。GPT-6.3 Astra はネイティブ音声と Responses の video_read ツール、および最長 24 時間の Persistent モードを加える。動画は入力モダリティではない（[6.3 モデル](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[6.2 モデル](https://developers.openai.com/api/docs/models/gpt-6.2-astra)、[ガイド](https://developers.openai.com/api/docs/guides/latest-model)）。
 - **Claude Fable 5.2** — 向いている：一般提供の Fable モデル `claude-fable-5-2` が欲しいとき。注意点：Mythos 5.2 は同じ能力だが、Anthropic の検証プログラム経由に限られる。思考はオンのままで、強制ツール選択は HTTP 400 を返す（[モデル](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)）。
-- **Claude Opus 5.5** — 向いている：1M の文脈を持つ、現行の Opus 級の既定が欲しいとき。注意点：思考は切れない。このモデルの Fast モードは `speed: "fast"` で一般提供されている。研究プレビューは以前の Claude Opus 5 である（[ドキュメント](https://platform.claude.com/docs/en/build-with-claude/fast-mode)）。
+- **Claude Opus 5.6** — 向いている：1M の文脈を持つ、現行の Opus 級の既定が欲しいとき。注意点：Opus 5.6 は Opus 5.5 と同じ価格で利用できる（[モデル](https://www.anthropic.com/claude/opus)）。
 - **GPT-6.2 Sol** — 向いている：Astra より低い価格で、OpenAI の現行の均衡モデルを複雑な仕事に使いたいとき。注意点：GPT-6.1 Sol はまだ販売されており、この既定ではない。予算を決める前に現行のトークン価格を読む（[ガイド](https://developers.openai.com/api/docs/guides/latest-model)）。
 - **Gemini 4 Carbon** — 向いている：課題が Gemini API 上の長い推論か深い検証であるとき。注意点：Neon と Carbon は有料枠のモデルである。Gemini Helium（`gemini-helium`）が現行の日常枠で、Hydrogen と同じ $1.50/$7.50 であり、アップグレード経路は Hydrogen から Helium である。Hydrogen は引き続き使え、Antigravity の既定にも含まれる。Gemini 3.8 Flash は導入期間中、より安い安定端点のままで、その期間は 2026-12-31 まで続く（[ガイド](https://aistudio.google.com/docs/choosing-a-model)）。
 
@@ -3740,8 +3740,8 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **DeepSeek V4.1-Flash** — 向いている：クラスタがノート PC ではなく、数千億規模のバックボーンを載せられるとき。注意点：重みは数百 GB 級である。活性化パラメータはダウンロードを小さくしない（[重み](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)）。
 
 **コーディング用モデルを選びたい**
-→ 基線は **Claude Sonnet 5.5** か **GPT-6.2 Sol**。より難しい課題だけを **GPT-6.3 Astra** か **Claude Fable 5.2** に出す（2026-12 確認）。
-- **Claude Sonnet 5.5** — 向いている：現行の Sonnet 級コーディングの既定が欲しいとき。注意点：強制ツール選択は HTTP 400 を返す。ツール必須のエージェントは試す（[モデル](https://www.anthropic.com/claude-sonnet-5-5)）。
+→ 基線は **Claude Sonnet 5.6** か **GPT-6.2 Sol**。より難しい課題だけを **GPT-6.3 Astra** か **Claude Fable 5.2** に出す（2026-12 確認）。
+- **Claude Sonnet 5.6** — 向いている：現行の Sonnet 級コーディングの既定が欲しいとき。注意点：Sonnet 5.6 は Sonnet 5.5 と同じトークン単価である（[モデル](https://www.anthropic.com/claude/sonnet)）。
 - **GPT-6.2 Sol** — 向いている：コーディングを OpenAI API か有料プランの Codex で行い、現行の均衡ティアが欲しいとき。注意点：GPT-6.1 Sol はまだ販売されている。ベンダーのベンチマーク比較は、自分のリポジトリの合格率ではない（[ガイド](https://developers.openai.com/api/docs/guides/latest-model)）。
 - **GPT-6.3 Astra** — 向いている：難しい課題が現行旗艦 gpt-6.3-astra に見合うとき。注意点：GPT-6.2 Astra は同じ標準価格 $8/$40 でまだ販売され、入力はテキストと画像だけで、video_read ツールはない（[6.3 モデル](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[6.2 モデル](https://developers.openai.com/api/docs/models/gpt-6.2-astra)）。
 - **Muse Spark 1.3** — 向いている：すでに Meta Model API か Muse Code を使っているとき。注意点：Muse Spark Open の重みは公開済みである（総 816B、アクティブ 42B、コンテキスト 1M）。Spark 1.3 は API モデルのままである。このオープン公開はその API チェックポイントではなく、9 月の発表記事にあるロードマップの文は古い（[オープンウェイト](https://research.meta.ai/blog/muse-spark-open)）。
@@ -3755,7 +3755,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Inkling** — 向いている：テキスト、画像、音声を受ける大きな Apache-2.0 モデルが必要なとき。注意点：完全なモデルは数千億パラメータであり、16 GB のダウンロードではない（[モデル](https://thinkingmachines.ai/inkling/)）。
 
 **500K token以上の文脈が必要**
-→ **GPT-6.3 Astra**、**Claude Fable 5.2**、**Claude Sonnet 5.5**、**Gemini 3.8 Flash**、**Kimi K3.1 Pro** を比べる。**GPT-6 Astra** は標準価格がより高い 1.05M のモデルのままである。ウィンドウは、プロンプトに残った余地と同じではない（2026-12 確認）。
+→ **GPT-6.3 Astra**、**Claude Fable 5.2**、**Claude Sonnet 5.6**、**Gemini 3.8 Flash**、**Kimi K3.1 Pro** を比べる。**GPT-6 Astra** は標準価格がより高い 1.05M のモデルのままである。ウィンドウは、プロンプトに残った余地と同じではない（2026-12 確認）。
 - **GPT-6.3 Astra** — 向いている：現在の旗艦で、1,050,000 トークンの文脈が欲しいとき。注意点：標準価格は 100 万トークンあたり入力 $8、出力 $40。入力が 272K を超えると標準料金は入力 $16、出力 $60。動画は Responses の `video_read` ツールであり、ネイティブ入力ではない。Pro と Ultrafast は非対応（[モデル](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[ガイド](https://developers.openai.com/api/docs/guides/latest-model)）。
 - **Gemini 3.8 Flash** — 向いている：約 100 万の入力トークンとマルチモーダルなファイルが必要なとき。注意点：出力の上限は入力ウィンドウよりずっと小さい（[モデル](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)）。
 - **Claude Sonnet 5.5** — 向いている：長い仕事がコーディングか文書で、予算が Sonnet 級のコストであるとき。注意点：1M のウィンドウにも、ツール、思考、出力が含まれる（[モデル](https://www.anthropic.com/claude-sonnet-5-5)）。
@@ -3983,10 +3983,10 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **E2B** — 向いている：ツールのコードを API ホストではなくサンドボックスで動かすとき。注意点：時間と外向き通信は別の請求である（[リポジトリ](https://github.com/e2b-dev/E2B)）。
 
 **Anthropic Claudeエコシステムで構築したい**
-→ **Claude Code** か Claude API を使い、モデルは **Claude Sonnet 5.5**、**Claude Opus 5.5**、**Claude Fable 5.2**、トレースは **Langfuse**（2026-12 確認）。
+→ **Claude Code** か Claude API を使い、モデルは **Claude Sonnet 5.6**、**Claude Opus 5.6**、**Claude Fable 5.2**、トレースは **Langfuse**（2026-12 確認）。
 - **Claude Code** — 向いている：仕事がリポジトリで、開発者がターミナルか IDE にいるとき。注意点：それ自体は権限の境界ではない（[ドキュメント](https://code.claude.com/docs/en/overview)）。
-- **Claude Sonnet 5.5** — 向いている：ほとんどのターンを現行の Sonnet 級にするとき。注意点：強制ツール選択は HTTP 400 を返す（[モデル](https://www.anthropic.com/claude-sonnet-5-5)）。
-- **Claude Opus 5.5** — 向いている：より難しいターンに、現行の Opus 級が必要なとき。注意点：思考はオンのままである（[モデル](https://www.anthropic.com/claude-opus-5-5)）。
+- **Claude Sonnet 5.6** — 向いている：ほとんどのターンを現行の Sonnet 級にするとき。注意点：Sonnet 5.6 は Sonnet 5.5 と同じトークン単価である（[モデル](https://www.anthropic.com/claude/sonnet)）。
+- **Claude Opus 5.6** — 向いている：より難しいターンに、現行の Opus 級が必要なとき。注意点：Opus 5.6 は Opus 5.5 と同じ価格で利用できる（[モデル](https://www.anthropic.com/claude/opus)）。
 - **Claude Fable 5.2** — 向いている：階段の最上段を、一般提供の Fable モデル `claude-fable-5-2` にするとき。注意点：Mythos 5.2 は同じ能力だが、検証プログラムのアクセスが必要である。思考はオンのままで、強制ツール選択は HTTP 400 を返す（[モデル](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)）。
 - **Langfuse** — 向いている：Claude のトレースを、自分で動かすストレージへ出せるべきとき。注意点：Anthropic 自身のコンソールは、このデータベースではない（[リポジトリ](https://github.com/langfuse/langfuse)）。
 
@@ -4089,7 +4089,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | SSD KV キャッシュの見出し削減率（例：MFlashKV の「99.4% 安価」） | 推論総コストの見積りや一般的なローカル運用 | **対象ハードウェアと推論スタックでのエンドツーエンド実測** | 99.4% は GB 当たり NVMe SSD と HBM の媒体単価比較であり、重み・演算・ホットキャッシュには依然 HBM が必要で、企業向け NIC/SSD との強い結合を伴う（[MFlashKV](https://github.com/MiniMax-AI/MFlashKV)） |
 | OpenAI `gpt-5` / `gpt-5-mini` / `gpt-5-nano` / `gpt-5-pro` | 2026-12-11 以降の新規 API 構築 | `gpt-5` は `gpt-6.2-sol`；`gpt-5-mini` は `gpt-6.1-terra`；`gpt-5-nano` は `gpt-6-luna`；`gpt-5-pro` は `reasoning.mode: pro` の `gpt-6.2-sol` | これらの ID は 2026-12-11 に停止し、Past deprecations に載っており、Upcoming の Deprecated ではない。代替は gpt-6.2-sol、gpt-6.1-terra、gpt-6-luna、および reasoning.mode pro の gpt-6.2-sol のままである（[非推奨表](https://developers.openai.com/api/docs/deprecations)） |
 | `o3` / `o3-pro` / `o4-mini` | 停止日以降の推論呼び出し | `o3` は `gpt-6.2-sol`；`o3-pro` は `reasoning.mode: pro` の `gpt-6.2-sol`；`o4-mini` は `gpt-5.6-terra` | `o4-mini` は 2026-10-23 に停止し、記載の代替は gpt-5.6-terra である。`o3` と `o3-pro` は 2026-12-11 に停止し、Past deprecations にあり、Deprecated とはもう記載されていない（[非推奨表](https://developers.openai.com/api/docs/deprecations)） |
-| `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | 新しい Claude 統合 | **Claude Sonnet 5.5**（`claude-sonnet-5-5`） | このモデルは 2026-11-30 に Anthropic 運用基盤で退役し、そこではリクエストが失敗する。Amazon Bedrock（`bedrock-runtime`）では非推奨モデルとして残る（[非推奨](https://platform.claude.com/docs/en/about-claude/model-deprecations)） |
+| `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | 新しい Claude 統合 | **Claude Sonnet 5.6**（`claude-sonnet-5-6`） | このモデルは 2026-11-30 に Anthropic 運用基盤で退役し、そこではリクエストが失敗する。Amazon Bedrock（`bedrock-runtime`）では非推奨モデルとして残る（[非推奨](https://platform.claude.com/docs/en/about-claude/model-deprecations)） |
 | Claude Cowork Dispatch | リモートまたは定期実行の Cowork タスク | **Claude Cowork**（Web・デスクトップ・モバイルからのクラウド実行） | 2026-12-11 に全ユーザー向けに終了；ローカル定期タスクは実行されず Dispatch のチャット・メモリは自動移行されないが、デスクトップ保存設定は最低 30 日間維持（[変更履歴](https://claude.com/changelog/dispatch-is-now-retired)） |
 | `gemini-4-argon` | 新しい Gemini API 構築 | **Gemini 4 Carbon**（`gemini-4-carbon`）または **Gemini 4 Neon** | Argon は非推奨。2026-12-15 から AI Studio で選択できなくなり、API リクエストは Carbon の料金で Carbon にルーティングされる（[非推奨](https://aistudio.google.com/docs/deprecations)） |
 | GitHub Copilot の Gemini 3.8 Flash | 2026-12-14 以降の Copilot Chat・編集・エージェントモード | **Gemini 4 Hydrogen** | GitHub は 2026-12-14 に大半の Copilot 体験で Gemini 3.8 Flash を非推奨にし、Hydrogen を勧めている（[変更履歴](https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/)） |
