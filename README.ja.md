@@ -2542,12 +2542,12 @@
 
 | エージェント | 提供面 | 提供元 | 既定モデル | ローカルモデル | MCP | 課金モデル |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE / デスクトップ | Anthropic | 推奨既定は Opus 5.5；Fable 5.2 は明示選択であり、アカウント既定ではない | ❌ | ✅ | プランまたは API 従量 |
+| [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE / デスクトップ | Anthropic | Pro、Max、Ultra、Team と Anthropic API では Opus 5.6；Enterprise は許可されるまで Opus 5.5；Microsoft Foundry の既定は Sonnet 5.6；Fable 5.2 は明示選択 | ❌ | ✅ | プランまたは API 従量 |
 | [Codex CLI](https://github.com/openai/codex) | CLI / IDE / クラウド | OpenAI | 表示されていれば GPT-6.3 Astra；日常のコーディングは GPT-6.2 Sol | ⚠️ プロバイダ経由 | ✅ | クライアントは OSS；モデルは別課金 |
 | [Cursor](https://www.cursor.com/) | IDE / CLI / クラウド | Anysphere | マルチモデルルータ | ❌ | ✅ | サブスク + 従量 |
 | [Cline](https://github.com/cline/cline) | IDE | オープンソース | 任意のプロバイダ | ✅ | ✅ | クライアント無料；プロバイダ課金 |
 | [Aider](https://github.com/Aider-AI/aider) | CLI | オープンソース | 任意のプロバイダ | ✅ | ⚠️ | クライアント無料；プロバイダ課金 |
-| [Devin](https://devin.ai/) | クラウド / デスクトップ | Cognition | 独自の組み合わせ | ❌ | ✅ | シート + 従量 |
+| [Devin](https://devin.ai/) | クラウド / デスクトップ | Cognition | 独自の組み合わせ | ❌ | ✅ | Free $0；Pro $20/month；Max $200/month；Teams $80/month の定額（最大 100 名、オンデマンドクレジット付き） |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | 自前 / クラウド | オープンソース | 任意のプロバイダ | ✅ | ✅ | コア無料；計算とモデルは別 |
 | [GitHub Copilot](https://github.com/features/copilot) | IDE / CLI / クラウド | GitHub | マルチモデル | ❌ | ✅ | シート単位プラン |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | CLI | Google | Auto：Gemini 3 preview または Gemini 2.5；Gemini 4 は CLI の既定ではない | ⚠️ | ✅ | Code Assist Standard / Enterprise または Code Assist for GitHub；無料枠なし（2026-06-18 に移行） |
@@ -2561,7 +2561,7 @@
 
 | エージェント | 種別 | モデル | ローカルモデル | MCP | バックグラウンド | 価格 | オープンソース |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE / デスクトップ | Claude Opus 5.5、Fable 5.2、Sonnet 5.5 | ❌ | ✅ | ✅ クラウドタスク | Pro / Max / API | ❌ |
+| [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE / デスクトップ | Claude Opus 5.6（Enterprise の既定は許可されるまで Opus 5.5）、Fable 5.2、Sonnet 5.6 | ❌ | ✅ | ✅ クラウドタスク | Pro / Max / API | ❌ |
 | [Codex CLI](https://github.com/openai/codex) | CLI / クラウド | GPT-6.3 Astra、GPT-6.2 Sol、GPT-6.1 Terra | ⚠️ ゲートウェイ経由 | ✅ | ✅ Codex クラウド | ChatGPT プラン / API | ✅ クライアント |
 | [Cursor](https://www.cursor.com/) | IDE / CLI / クラウド | フロンティアモデルのルータ | ❌ | ✅ | ✅ クラウドエージェント | 無料 / Pro / チーム | ❌ |
 | [Cline](https://github.com/cline/cline) | IDE（VS Code） | 任意のプロバイダ | ✅ | ✅ | ❌ | 無料 / 従量 | ✅ |
@@ -2717,7 +2717,7 @@ tok/s の値はハードウェア、量子化、バッチサイズ、コンテ�
 | [Kong AI Gateway](https://docs.konghq.com/gateway/latest/ai-gateway/) | ✅ | ✅ | ✅ | 自前 / Konnect | Apache-2.0 コア |
 | [Helicone](https://github.com/Helicone/helicone) | ⚠️ プロキシ | ✅ | ✅ | クラウド / 自前 | Apache-2.0 |
 | [Bifrost](https://github.com/maximhq/bifrost) | ✅ | ✅ | ✅ | 自前 | Apache-2.0 |
-| [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ スマートルーティング | ✅ | ✅ | AWS マネージド | 商用 |
+| [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ スマートルーティング | ✅ | ✅ | AWS マネージド；プレビューリリース（アクセス申請フォーム） | 商用 |
 | [Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway) | ✅ | ⚠️ | ✅ | Kubernetes | Apache-2.0 |
 | [Traefik AI Gateway](https://doc.traefik.io/traefik/) | ⚠️ | ❌ | ✅ | 自前 | MIT |
 
@@ -2809,7 +2809,7 @@ LiveKit Agents、Pipecat、Vapi、Retell などの音声エージェント基盤
 | [Qdrant](https://github.com/qdrant/qdrant) | フィルタとハイブリッド検索 | ✅ | 自前 / クラウド | ✅ | Apache-2.0 |
 | [Weaviate](https://github.com/weaviate/weaviate) | キーワード + ベクター検索 | ✅ | 自前 / クラウド | ✅ | BSD-3-Clause |
 | [Pinecone](https://www.pinecone.io/) | マネージドベクター DB | ✅ | マネージド | ✅ | 商用サービス |
-| [Chroma](https://github.com/chroma-core/chroma) | 埋め込みデータベース | ⚠️ | ローカル / サーバー / クラウド | ✅ | Apache-2.0 |
+| [Chroma](https://github.com/chroma-core/chroma) | 埋め込みデータベース | ⚠️ | ローカル / サーバー | ❌ Chroma Cloud の読込は 2026-12-22 に停止 | Apache-2.0 |
 | [Milvus](https://github.com/milvus-io/milvus) | 分散ベクター DB | ✅ | 自前 / クラウド | ✅ Zilliz | Apache-2.0 |
 | [pgvector](https://github.com/pgvector/pgvector) | Postgres ベクター拡張 | ⚠️ Postgres FTS 経由 | Postgres | ✅ 多数 | PostgreSQL |
 | [FAISS](https://github.com/facebookresearch/faiss) | 類似検索ライブラリ | ❌ | 組み込み | ❌ | MIT |
@@ -3243,7 +3243,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **ChatGPT** — 向いている：OpenAI のプランでアプリ、ファイル、定期作業を使うマネージド助手が欲しいとき。注意点：ChatGPT のプランと API は別製品で、機能はプランで異なる（[製品](https://chatgpt.com/)）。
 - **Claude** — 向いている：長い文書、プロジェクト、接続ツールが日常の作業であるとき。注意点：コネクタの有無はプランと管理者で決まり、宣伝ページだけでは決まらない（[製品](https://claude.ai/)）。
 - **Perplexity** — 向いている：ほとんどの質問に、今のウェブ出典を付けたいとき。注意点：引用はポインタであり、その文を出典が支えている保証ではない（[製品](https://www.perplexity.ai/)）。
-- **Gemini Spark** — 向いている：Gemini アプリ内で、Google アカウントのデータに渡って動くマネージドエージェントが欲しいとき。注意点：含まれる階層は変わっている。発表記事ではなく現行の Gemini プランを確認（[製品](https://gemini.google/overview/agent/spark/)）。
+- **Gemini Task** — 向いている：Gemini アプリ内で、Google アカウントのデータに渡って動くマネージドエージェントが欲しいとき。注意点：spark の URL は今は Gemini Task を説明しており、18 歳以上の利用者に 190 の国と地域で無料、EEA、スイス、英国、ナイジェリアでは利用できない（[製品](https://gemini.google/overview/agent/spark/)）。
 - **Microsoft 365 Copilot Autopilot** — 向いている：助手を Microsoft 365 に置き、Teams、Outlook、ファイルにまたがらせ、そのテナントで Autopilot（旧称 Scout）が有効なとき。注意点：2026 年 9 月 25 日時点で、Autopilot はプライベートプレビューへ拡大中だった。記事は、Autopilot がユーザーのサブスクリプションライセンスとは別の従量課金で動くと書いている（[発表](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)）。
 
 **RAG アプリを作りたい**
@@ -3257,7 +3257,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **財務分析エージェントを作りたい**
 → 許可されたデータ、状態付きフロー、隔離した計算を使う。タイムスタンプを残し、人が数値に依存する前に一つずつ照合する（2026-12 確認）。
 - **LangGraph** — 向いている：ポジション、基準日、ツール失敗を明示的な状態にしたいとき。注意点：流暢な計算は照合ではない（[リポジトリ](https://github.com/langchain-ai/langgraph)）。
-- **QuickBooks** — 向いている：帳簿がすでに QuickBooks にあり、書き込みのたびに人が承認するとき。注意点：Claude のプラグインは変更を提案できる。記帳には利用者の承認が必要（[ガイド](https://support.claude.com/en/articles/18795823-use-intuit-quickbooks-in-claude)）。
+- **QuickBooks** — 向いている：帳簿がすでに QuickBooks にあり、書き込みのたびに人が承認するとき。注意点：Claude のプラグインは総勘定元帳に書き込め、Always allow、Auto、Skip の各モードは毎回確認せずに記帳できるので、変更ごとの承認を維持する（[ガイド](https://support.claude.com/en/articles/18795823-use-intuit-quickbooks-in-claude)）。
 - **WrenAI** — 向いている：一度定義できる名前を持つウェアハウス指標への質問であるとき。注意点：セマンティック層があっても、生成された数値を取引に使って安全にはならない（[リポジトリ](https://github.com/Canner/WrenAI)）。
 - **LlamaIndex** — 向いている：保管した届出、方針、表計算を引用する作業のとき。注意点：数値を変える修正版を検索が落とすことがある（[リポジトリ](https://github.com/run-llama/llama_index)）。
 
@@ -3315,7 +3315,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **GitHub Copilot** — 向いている：レビューコメントを GitHub 上、Actions の隣に置きたいとき。注意点：レビューエージェントは、人と同じように未テストの分岐を落とすことがある（[機能](https://github.com/features/copilot)）。
 - **Cursor** — 向いている：レビュー担当がすでに Cursor を使い、PR 上でエージェントに言及できるとき。注意点：クラウドのレビューはノート PC の外で動く（[変更履歴](https://cursor.com/changelog)）。
 - **Claude Code** — 向いている：レビューを著者と同じ Claude のハーネスで行いたいとき。注意点：ハーネスが同じでも差分を読む必要は残る（[ドキュメント](https://code.claude.com/docs/en/overview)）。
-- **Devin** — 向いている：大きな作業がすでに積み上げ PR に分かれ、マージ前の確認が欲しいとき。注意点：積み上げ PR でも下流のリベースと人間の責任者は必要（[説明](https://devin.ai/blog/introducing-pr-stacks)）。
+- **Devin** — 向いている：大きな作業がすでに積み上げ PR に分かれ、マージ前の確認が欲しいとき。注意点：Devin は影響を受ける下流 PR を自動でリベースし、衝突が本当の判断であるときだけ人に尋ねるので、スタックには引き続き人間の責任者が必要（[説明](https://devin.ai/blog/introducing-pr-stacks)）。
 
 **SNS・コンテンツ制作エージェントを作りたい**
 → **n8n** か **Dify** で下書き、素材、レビューをつなぎ、公開ボタンは生成器の外に置く（2026-12 確認）。
@@ -3368,7 +3368,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 
 **メールとカレンダーの助手が欲しい**
 → 使っているメールボックスにすでにある助手を優先し、送信や予約の前に確認を必須にする（2026-12 確認）。
-- **Gemini Spark** — 向いている：メールとカレンダーが Google Workspace で、Gemini アプリのマネージドエージェントが欲しいとき。注意点：触れてよい範囲は階層と管理者設定で決まる（[製品](https://gemini.google/overview/agent/spark/)）。
+- **Gemini Task** — 向いている：メールとカレンダーが Google Workspace で、Gemini アプリのマネージドエージェントが欲しいとき。注意点：spark の URL は今は Gemini Task を説明しており、18 歳以上の利用者に 190 の国と地域で無料、EEA、スイス、英国、ナイジェリアでは利用できない（[製品](https://gemini.google/overview/agent/spark/)）。
 - **Microsoft 365 Copilot Autopilot** — 向いている：メールボックスが Microsoft 365 で、そのテナントで Autopilot（旧称 Scout）が有効なとき。注意点：2026 年 9 月 25 日の発表は、その月末のプライベートプレビューとまだ書いており、2026 年 6 月の紹介はテナント有効化を保証しない（[発表](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)）。
 - **Claude** — 向いている：メール作業が下書きで、送信は人が行うとき。注意点：コネクタは、自分で決めた確認なしに送ってよい許可ではない（[製品](https://claude.ai/)）。
 - **n8n** — 向いている：別の助手を買うよりルールを描きたいとき。注意点：メールを送れるフローには承認ノードが必要で、ライセンスは fair-code（[ライセンス](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)）。
@@ -3451,7 +3451,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Canva Cora** — 向いている：成果物は一つのキャプションではなく、編集できるキャンペーンであるとき。注意点：使えるかどうかは Canva 自身の展開に従う（[ニュース](https://www.canva.com/newsroom/news/cora-ai-creative-partner/)）。
 - **ChatGPT** — 向いている：ブリーフ、ファイル、その後の画像への引き渡しがすでに ChatGPT にあるとき。注意点：キャンバスとスライドのツールの有無はプランで決まる（[製品](https://chatgpt.com/)）。
 - **Claude** — 向いている：素材メモが長く、Claude のプロジェクトに残すべきとき。注意点：スライドの下書きは図表を作ることがある。数字は一つずつ確認する（[製品](https://claude.ai/)）。
-- **Gemini Spark** — 向いている：ブリーフがすでに Google Workspace にあり、マネージドエージェントがそこから下書きできるとき。注意点：開いてよい範囲は階層と管理者設定で決まる（[製品](https://gemini.google/overview/agent/spark/)）。
+- **Gemini Task** — 向いている：ブリーフがすでに Google Workspace にあり、マネージドエージェントがそこから下書きできるとき。注意点：spark の URL は今は Gemini Task を説明しており、18 歳以上の利用者に 190 の国と地域で無料、EEA、スイス、英国、ナイジェリアでは利用できない（[製品](https://gemini.google/overview/agent/spark/)）。
 
 **文書を音声のブリーフィングにしたい**
 → 先に要約し、自分のマシンでは **Qwen3-TTS** か **Kokoro-82M** で読む。ホスト型の声でよければ **Eleven v4**（2026-12 確認）。

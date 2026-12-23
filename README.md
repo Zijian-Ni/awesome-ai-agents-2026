@@ -2542,12 +2542,12 @@ Cold-start figures are omitted: results depend on image, region, resources and w
 
 | Agent | Surface | Ownership | Default models | Local models | MCP | Cost model |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE / desktop | Anthropic | Opus 5.5 recommended default; Fable 5.2 is opt-in, not an account default | ❌ | ✅ | Plan or API usage |
+| [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE / desktop | Anthropic | Opus 5.6 on Pro, Max, Ultra, Team, and the Anthropic API; Enterprise stays Opus 5.5 until allowed; Microsoft Foundry defaults to Sonnet 5.6; Fable 5.2 is opt-in | ❌ | ✅ | Plan or API usage |
 | [Codex CLI](https://github.com/openai/codex) | CLI / IDE / cloud | OpenAI | GPT-6.3 Astra if listed; GPT-6.2 Sol for everyday coding | ⚠️ via providers | ✅ | Open client; model billed separately |
 | [Cursor](https://www.cursor.com/) | IDE / CLI / cloud | Anysphere | Multi-model router | ❌ | ✅ | Subscription + usage |
 | [Cline](https://github.com/cline/cline) | IDE | Open source | Any provider | ✅ | ✅ | Free client; provider charges |
 | [Aider](https://github.com/Aider-AI/aider) | CLI | Open source | Any provider | ✅ | ⚠️ | Free client; provider charges |
-| [Devin](https://devin.ai/) | Cloud / desktop | Cognition | Proprietary mix | ❌ | ✅ | Seat + usage |
+| [Devin](https://devin.ai/) | Cloud / desktop | Cognition | Proprietary mix | ❌ | ✅ | Free $0; Pro $20/month; Max $200/month; Teams $80/month flat for up to 100 members plus on-demand credits |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | Self-host / cloud | Open source | Any provider | ✅ | ✅ | Free core; compute and models separate |
 | [GitHub Copilot](https://github.com/features/copilot) | IDE / CLI / cloud | GitHub | Multi-model | ❌ | ✅ | Per-seat plans |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | CLI | Google | Auto: Gemini 3 preview or Gemini 2.5; Gemini 4 is not a CLI default | ⚠️ | ✅ | Code Assist Standard / Enterprise or Code Assist for GitHub; no free tier (moved 2026-06-18) |
@@ -2561,7 +2561,7 @@ Benchmark results require a named model, harness, dataset version and evaluation
 
 | Agent | Type | Models | Local models | MCP | Background agents | Pricing | Open source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE / desktop | Claude Opus 5.5, Fable 5.2, Sonnet 5.5 | ❌ | ✅ | ✅ cloud tasks | Pro / Max / API | ❌ |
+| [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE / desktop | Claude Opus 5.6 (Enterprise default remains Opus 5.5 until allowed), Fable 5.2, Sonnet 5.6 | ❌ | ✅ | ✅ cloud tasks | Pro / Max / API | ❌ |
 | [Codex CLI](https://github.com/openai/codex) | CLI / cloud | GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra | ⚠️ via gateways | ✅ | ✅ Codex cloud | ChatGPT plan / API | ✅ client |
 | [Cursor](https://www.cursor.com/) | IDE / CLI / cloud | Router across frontier models | ❌ | ✅ | ✅ cloud agents | Free / Pro / Teams | ❌ |
 | [Cline](https://github.com/cline/cline) | IDE (VS Code) | Any provider | ✅ | ✅ | ❌ | Free / usage | ✅ |
@@ -2717,7 +2717,7 @@ Benchmark tok/s numbers depend on hardware, quantization, batch size and context
 | [Kong AI Gateway](https://docs.konghq.com/gateway/latest/ai-gateway/) | ✅ | ✅ | ✅ | Self-host / Konnect | Apache-2.0 core |
 | [Helicone](https://github.com/Helicone/helicone) | ⚠️ proxy | ✅ | ✅ | Cloud / self-host | Apache-2.0 |
 | [Bifrost](https://github.com/maximhq/bifrost) | ✅ | ✅ | ✅ | Self-host | Apache-2.0 |
-| [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ smart routing | ✅ | ✅ | AWS managed | Commercial |
+| [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ smart routing | ✅ | ✅ | AWS managed; preview release (access form) | Commercial |
 | [Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway) | ✅ | ⚠️ | ✅ | Kubernetes | Apache-2.0 |
 | [Traefik AI Gateway](https://doc.traefik.io/traefik/) | ⚠️ | ❌ | ✅ | Self-host | MIT |
 
@@ -2809,7 +2809,7 @@ Voice-agent frameworks such as LiveKit Agents, Pipecat, Vapi and Retell wrap the
 | [Qdrant](https://github.com/qdrant/qdrant) | Filtering and hybrid retrieval | ✅ | Self-host / cloud | ✅ | Apache-2.0 |
 | [Weaviate](https://github.com/weaviate/weaviate) | Keyword + vector search | ✅ | Self-host / cloud | ✅ | BSD-3-Clause |
 | [Pinecone](https://www.pinecone.io/) | Managed vector database | ✅ | Managed | ✅ | Commercial service |
-| [Chroma](https://github.com/chroma-core/chroma) | Embedding database | ⚠️ | Local / server / cloud | ✅ | Apache-2.0 |
+| [Chroma](https://github.com/chroma-core/chroma) | Embedding database | ⚠️ | Local / server | ❌ Chroma Cloud reads disabled 2026-12-22 | Apache-2.0 |
 | [Milvus](https://github.com/milvus-io/milvus) | Distributed vector database | ✅ | Self-host / cloud | ✅ Zilliz | Apache-2.0 |
 | [pgvector](https://github.com/pgvector/pgvector) | Postgres vector extension | ⚠️ via Postgres FTS | Postgres | ✅ many | PostgreSQL |
 | [FAISS](https://github.com/facebookresearch/faiss) | Similarity-search library | ❌ | Embedded | ❌ | MIT |
@@ -3243,7 +3243,7 @@ These are implementation starting points, not benchmark rankings or fixed-price 
 - **ChatGPT** — Pick if: you want a managed assistant with apps, files and scheduled work under an OpenAI plan. Watch out: ChatGPT plans and the API are separate products, and features differ by plan ([product](https://chatgpt.com/)).
 - **Claude** — Pick if: long documents, projects and connected tools are the daily work. Watch out: connector availability follows the plan and the admin, not the marketing page alone ([product](https://claude.ai/)).
 - **Perplexity** — Pick if: most questions need a current web source attached. Watch out: a citation is a pointer, not a guarantee the source supports the sentence ([product](https://www.perplexity.ai/)).
-- **Gemini Spark** — Pick if: you want a managed agent inside the Gemini app that can work across Google account data. Watch out: which tier includes it has changed, so check the current Gemini plan rather than a launch post ([product](https://gemini.google/overview/agent/spark/)).
+- **Gemini Task** — Pick if: you want a managed agent inside the Gemini app that can work across Google account data. Watch out: the spark URL now documents Gemini Task, free for users 18 and older in 190 countries and territories, and unavailable in the EEA, Switzerland, the United Kingdom, and Nigeria ([product](https://gemini.google/overview/agent/spark/)).
 - **Microsoft 365 Copilot Autopilot** — Pick if: the assistant should live in Microsoft 365 across Teams, Outlook and files, and Autopilot, previously called Scout, is enabled for that tenant. Watch out: as of 25 September 2026, Autopilot was expanding to private preview. The post says Autopilot runs on usage-based billing, separate from the user subscription licence ([announcement](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)).
 
 **I want to build a RAG application**
@@ -3257,7 +3257,7 @@ These are implementation starting points, not benchmark rankings or fixed-price 
 **I want a financial analysis agent**
 → Use an authorized data source, a stateful workflow and sandboxed math; keep timestamps and reconcile every figure before a person relies on it (checked 2026-12).
 - **LangGraph** — Pick if: positions, as-of dates and tool failures must be explicit state. Watch out: fluent arithmetic is not a reconciliation ([repo](https://github.com/langchain-ai/langgraph)).
-- **QuickBooks** — Pick if: the books already live in QuickBooks and a person approves each write. Watch out: the Claude plugin can propose changes; committing them still needs the user's approval ([guide](https://support.claude.com/en/articles/18795823-use-intuit-quickbooks-in-claude)).
+- **QuickBooks** — Pick if: the books already live in QuickBooks and a person approves each write. Watch out: the Claude plugin can write the ledger, and Always allow, Auto, or Skip mode can commit without asking each time, so keep per-change approval on ([guide](https://support.claude.com/en/articles/18795823-use-intuit-quickbooks-in-claude)).
 - **WrenAI** — Pick if: the questions are warehouse metrics with names you can define once. Watch out: a semantic layer does not make a generated number safe to trade on ([repo](https://github.com/Canner/WrenAI)).
 - **LlamaIndex** — Pick if: the job is citing filings, policies and spreadsheets you stored. Watch out: retrieval can miss the amendment that changes the figure ([repo](https://github.com/run-llama/llama_index)).
 
@@ -3315,7 +3315,7 @@ These are implementation starting points, not benchmark rankings or fixed-price 
 - **GitHub Copilot** — Pick if: review comments should sit on GitHub next to Actions. Watch out: a review agent can miss an untested branch the same way a person can ([features](https://github.com/features/copilot)).
 - **Cursor** — Pick if: the reviewer is already in Cursor and can mention the agent on the PR. Watch out: cloud review runs off the laptop ([changelog](https://cursor.com/changelog)).
 - **Claude Code** — Pick if: the review should use the same Claude harness as the author. Watch out: sharing a harness does not remove the need to read the diff ([docs](https://code.claude.com/docs/en/overview)).
-- **Devin** — Pick if: large work is already split into stacked PRs that need a pass before merge. Watch out: stacked PRs still need the downstream rebase and a human owner ([notes](https://devin.ai/blog/introducing-pr-stacks)).
+- **Devin** — Pick if: large work is already split into stacked PRs that need a pass before merge. Watch out: Devin rebases affected downstream PRs automatically and asks a person only when a conflict is a real decision, so a stack still needs a human owner ([notes](https://devin.ai/blog/introducing-pr-stacks)).
 
 **I want a social media / content creation agent**
 → Use **n8n** or **Dify** to connect drafting, assets and review, and keep the publish button outside the generator (checked 2026-12).
@@ -3368,7 +3368,7 @@ Everyday assistants. A managed account is a different product from a process you
 
 **I want an email and calendar assistant**
 → Prefer the assistant that already sits in the mailbox you use, and require a confirmation before it sends or books (checked 2026-12).
-- **Gemini Spark** — Pick if: mail and calendar are Google Workspace and you want a managed agent in the Gemini app. Watch out: tier and admin settings decide what it may touch ([product](https://gemini.google/overview/agent/spark/)).
+- **Gemini Task** — Pick if: mail and calendar are Google Workspace and you want a managed agent in the Gemini app. Watch out: the spark URL now documents Gemini Task, free for users 18 and older in 190 countries and territories, and unavailable in the EEA, Switzerland, the United Kingdom, and Nigeria ([product](https://gemini.google/overview/agent/spark/)).
 - **Microsoft 365 Copilot Autopilot** — Pick if: the mailbox is Microsoft 365 and Autopilot, previously called Scout, is enabled for that tenant. Watch out: the 25 September 2026 announcement still described private preview at the end of that month, and tenant enablement is not guaranteed by the June 2026 introduction ([announcement](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)).
 - **Claude** — Pick if: the mailbox work is drafting and the send still needs a person. Watch out: a connector is not permission to send without the confirmation you set ([product](https://claude.ai/)).
 - **n8n** — Pick if: you would rather draw the rule than buy another assistant. Watch out: a workflow that can send mail needs an approval node, and the licence is fair-code ([licence](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)).
@@ -3451,7 +3451,7 @@ These picks are for making assets. A vendor demo is not a licence to use a real 
 - **Canva Cora** — Pick if: the output should be an editable campaign, not a single caption. Watch out: availability follows Canva's own rollout ([news](https://www.canva.com/newsroom/news/cora-ai-creative-partner/)).
 - **ChatGPT** — Pick if: the brief, files and later image handoff already live in ChatGPT. Watch out: the plan decides which canvas and slide tools exist ([product](https://chatgpt.com/)).
 - **Claude** — Pick if: the source notes are long and should stay in a Claude project. Watch out: a slide draft can still invent a chart; check every number ([product](https://claude.ai/)).
-- **Gemini Spark** — Pick if: the brief is already in Google Workspace and a managed agent may draft from it. Watch out: tier and admin settings decide what it may open ([product](https://gemini.google/overview/agent/spark/)).
+- **Gemini Task** — Pick if: the brief is already in Google Workspace and a managed agent may draft from it. Watch out: the spark URL now documents Gemini Task, free for users 18 and older in 190 countries and territories, and unavailable in the EEA, Switzerland, the United Kingdom, and Nigeria ([product](https://gemini.google/overview/agent/spark/)).
 
 **I want a spoken briefing of a document**
 → Summarize first, then speak with **Qwen3-TTS** or **Kokoro-82M** on your machine, or **Eleven v4** if a hosted voice is acceptable (checked 2026-12).

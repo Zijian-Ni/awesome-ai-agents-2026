@@ -2540,12 +2540,12 @@
 
 | Agent | 形态 | 归属 | 默认模型 | 本地模型 | MCP | 计费模式 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE / 桌面 | Anthropic | 推荐默认是 Opus 5.5；Fable 5.2 需显式选择，不是账号默认 | ❌ | ✅ | 套餐或 API 用量 |
+| [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE / 桌面 | Anthropic | Pro、Max、Ultra、Team 与 Anthropic API 上为 Opus 5.6；Enterprise 在获准前仍为 Opus 5.5；Microsoft Foundry 默认为 Sonnet 5.6；Fable 5.2 需显式选择 | ❌ | ✅ | 套餐或 API 用量 |
 | [Codex CLI](https://github.com/openai/codex) | CLI / IDE / 云 | OpenAI | 若列出则用 GPT-6.3 Astra；日常编程用 GPT-6.2 Sol | ⚠️ 经供应商 | ✅ | 客户端开源；模型另计费 |
 | [Cursor](https://www.cursor.com/) | IDE / CLI / 云 | Anysphere | 多模型路由 | ❌ | ✅ | 订阅 + 用量 |
 | [Cline](https://github.com/cline/cline) | IDE | 开源 | 任意供应商 | ✅ | ✅ | 客户端免费；供应商计费 |
 | [Aider](https://github.com/Aider-AI/aider) | CLI | 开源 | 任意供应商 | ✅ | ⚠️ | 客户端免费；供应商计费 |
-| [Devin](https://devin.ai/) | 云 / 桌面 | Cognition | 专有混合 | ❌ | ✅ | 席位 + 用量 |
+| [Devin](https://devin.ai/) | 云 / 桌面 | Cognition | 专有混合 | ❌ | ✅ | Free $0；Pro $20/month；Max $200/month；Teams $80/month 固定价，最多 100 名成员，另加按需额度 |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | 自托管 / 云 | 开源 | 任意供应商 | ✅ | ✅ | 核心免费；算力与模型另计 |
 | [GitHub Copilot](https://github.com/features/copilot) | IDE / CLI / 云 | GitHub | 多模型 | ❌ | ✅ | 按席位套餐 |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | CLI | Google | Auto：Gemini 3 preview 或 Gemini 2.5；Gemini 4 不是 CLI 默认 | ⚠️ | ✅ | Code Assist Standard / Enterprise 或 Code Assist for GitHub；无免费额度（已于 2026-06-18 迁移） |
@@ -2559,7 +2559,7 @@
 
 | Agent | 类型 | 模型 | 本地模型 | MCP | 后台 Agent | 定价 | 开源 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE / 桌面 | Claude Opus 5.5、Fable 5.2、Sonnet 5.5 | ❌ | ✅ | ✅ 云任务 | Pro / Max / API | ❌ |
+| [Claude Code](https://code.claude.com/docs/en/overview) | CLI / IDE / 桌面 | Claude Opus 5.6（Enterprise 在获准前默认仍为 Opus 5.5）、Fable 5.2、Sonnet 5.6 | ❌ | ✅ | ✅ 云任务 | Pro / Max / API | ❌ |
 | [Codex CLI](https://github.com/openai/codex) | CLI / 云 | GPT-6.3 Astra、GPT-6.2 Sol、GPT-6.1 Terra | ⚠️ 经网关 | ✅ | ✅ Codex 云 | ChatGPT 套餐 / API | ✅ 客户端 |
 | [Cursor](https://www.cursor.com/) | IDE / CLI / 云 | 前沿模型路由 | ❌ | ✅ | ✅ 云 Agent | 免费 / Pro / 团队 | ❌ |
 | [Cline](https://github.com/cline/cline) | IDE（VS Code） | 任意供应商 | ✅ | ✅ | ❌ | 免费 / 用量 | ✅ |
@@ -2715,7 +2715,7 @@ tok/s 基准取决于硬件、量化、批大小与上下文长度；请对确�
 | [Kong AI Gateway](https://docs.konghq.com/gateway/latest/ai-gateway/) | ✅ | ✅ | ✅ | 自托管 / Konnect | Apache-2.0 核心 |
 | [Helicone](https://github.com/Helicone/helicone) | ⚠️ 代理 | ✅ | ✅ | 云 / 自托管 | Apache-2.0 |
 | [Bifrost](https://github.com/maximhq/bifrost) | ✅ | ✅ | ✅ | 自托管 | Apache-2.0 |
-| [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ 智能路由 | ✅ | ✅ | AWS 托管 | 商业 |
+| [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ 智能路由 | ✅ | ✅ | AWS 托管；预览版（访问申请表） | 商业 |
 | [Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway) | ✅ | ⚠️ | ✅ | Kubernetes | Apache-2.0 |
 | [Traefik AI Gateway](https://doc.traefik.io/traefik/) | ⚠️ | ❌ | ✅ | 自托管 | MIT |
 
@@ -2807,7 +2807,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [Qdrant](https://github.com/qdrant/qdrant) | 过滤与混合检索 | ✅ | 自托管 / 云 | ✅ | Apache-2.0 |
 | [Weaviate](https://github.com/weaviate/weaviate) | 关键词 + 向量搜索 | ✅ | 自托管 / 云 | ✅ | BSD-3-Clause |
 | [Pinecone](https://www.pinecone.io/) | 托管向量数据库 | ✅ | 托管 | ✅ | 商业服务 |
-| [Chroma](https://github.com/chroma-core/chroma) | 嵌入数据库 | ⚠️ | 本地 / 服务 / 云 | ✅ | Apache-2.0 |
+| [Chroma](https://github.com/chroma-core/chroma) | 嵌入数据库 | ⚠️ | 本地 / 服务 | ❌ Chroma Cloud 读已于 2026-12-22 停止 | Apache-2.0 |
 | [Milvus](https://github.com/milvus-io/milvus) | 分布式向量数据库 | ✅ | 自托管 / 云 | ✅ Zilliz | Apache-2.0 |
 | [pgvector](https://github.com/pgvector/pgvector) | Postgres 向量扩展 | ⚠️ 经 Postgres FTS | Postgres | ✅ 多家 | PostgreSQL |
 | [FAISS](https://github.com/facebookresearch/faiss) | 相似度检索库 | ❌ | 嵌入式 | ❌ | MIT |
@@ -3241,7 +3241,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **ChatGPT** — 适合：要一个托管助手，在 OpenAI 套餐下使用应用、文件和定时工作。注意：ChatGPT 套餐和 API 是不同产品，功能因套餐而异（[产品](https://chatgpt.com/)）。
 - **Claude** — 适合：日常工作是长文档、项目和已连接的工具。注意：连接器是否可用取决于套餐和管理员，不能只看宣传页（[产品](https://claude.ai/)）。
 - **Perplexity** — 适合：大多数问题都需要附上当前网页来源。注意：引用只是指针，不能保证来源支持那句话（[产品](https://www.perplexity.ai/)）。
-- **Gemini Spark** — 适合：要在 Gemini 应用里使用能访问 Google 账号数据的托管智能体。注意：包含它的档位变过，应核对当前 Gemini 套餐而不是发布稿（[产品](https://gemini.google/overview/agent/spark/)）。
+- **Gemini Task** — 适合：要在 Gemini 应用里使用能访问 Google 账号数据的托管智能体。注意：spark 链接现已说明 Gemini Task，对 18 岁及以上用户在 190 个国家和地区免费，且不在欧洲经济区、瑞士、英国和尼日利亚提供（[产品](https://gemini.google/overview/agent/spark/)）。
 - **Microsoft 365 Copilot Autopilot** — 适合：助手应待在 Microsoft 365 里，覆盖 Teams、Outlook 和文件，并且该租户已启用 Autopilot（原名 Scout）。注意：截至 2026 年 9 月 25 日，Autopilot 仍在扩大到私人预览。博文写明 Autopilot 按用量计费，与用户订阅许可分开（[公告](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)）。
 
 **我想构建 RAG 应用**
@@ -3255,7 +3255,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想构建财务分析智能体**
 → 使用授权数据源、有状态工作流和沙箱计算；保留时间戳，并在有人依赖数字之前逐项核对（核对于 2026-12）。
 - **LangGraph** — 适合：头寸、截止日期和工具失败必须是显式状态。注意：流畅的算术不是核对（[仓库](https://github.com/langchain-ai/langgraph)）。
-- **QuickBooks** — 适合：账已经在 QuickBooks 里，并且每次写入都有人批准。注意：Claude 插件可以提议修改；真正入账仍需要用户批准（[指南](https://support.claude.com/en/articles/18795823-use-intuit-quickbooks-in-claude)）。
+- **QuickBooks** — 适合：账已经在 QuickBooks 里，并且每次写入都有人批准。注意：Claude 插件可以写入总账，而且 Always allow、Auto 或 Skip 模式可以不经逐次询问就入账，所以保持逐项批准（[指南](https://support.claude.com/en/articles/18795823-use-intuit-quickbooks-in-claude)）。
 - **WrenAI** — 适合：问题是可以一次定义名称的数仓指标。注意：语义层不会让生成的数字安全到可以拿去交易（[仓库](https://github.com/Canner/WrenAI)）。
 - **LlamaIndex** — 适合：工作是为你存档的申报、政策和表格提供引用。注意：检索可能漏掉改变数字的修订版（[仓库](https://github.com/run-llama/llama_index)）。
 
@@ -3313,7 +3313,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **GitHub Copilot** — 适合：评审意见应出现在 GitHub 上、紧挨着 Actions。注意：评审智能体可能漏掉未测试的分支，人和它一样会漏（[功能页](https://github.com/features/copilot)）。
 - **Cursor** — 适合：评审者已经在用 Cursor，并能在 PR 上提到智能体。注意：云端评审不在笔记本上运行（[更新日志](https://cursor.com/changelog)）。
 - **Claude Code** — 适合：评审应使用与作者相同的 Claude 框架。注意：共用框架并不能省掉阅读差异（[文档](https://code.claude.com/docs/en/overview)）。
-- **Devin** — 适合：大块工作已经拆成堆叠 PR，合并前需要走一遍。注意：堆叠 PR 仍需要下游变基和一位负责人（[说明](https://devin.ai/blog/introducing-pr-stacks)）。
+- **Devin** — 适合：大块工作已经拆成堆叠 PR，合并前需要走一遍。注意：Devin 会自动变基受影响的下游 PR，只在冲突是真正的决定时才询问人，所以栈仍需要一位负责人（[说明](https://devin.ai/blog/introducing-pr-stacks)）。
 
 **我想构建社交媒体或内容创作智能体**
 → 用 **n8n** 或 **Dify** 连接起草、素材和审阅，并把发布按钮留在生成器之外（核对于 2026-12）。
@@ -3366,7 +3366,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 
 **我想要邮件和日历助手**
 → 优先使用已经在你所用邮箱里的助手，并在它发送或预订之前要求确认（核对于 2026-12）。
-- **Gemini Spark** — 适合：邮件和日历在 Google Workspace，并且你想要 Gemini 应用里的托管智能体。注意：它能碰什么取决于档位和管理员设置（[产品](https://gemini.google/overview/agent/spark/)）。
+- **Gemini Task** — 适合：邮件和日历在 Google Workspace，并且你想要 Gemini 应用里的托管智能体。注意：spark 链接现已说明 Gemini Task，对 18 岁及以上用户在 190 个国家和地区免费，且不在欧洲经济区、瑞士、英国和尼日利亚提供（[产品](https://gemini.google/overview/agent/spark/)）。
 - **Microsoft 365 Copilot Autopilot** — 适合：邮箱是 Microsoft 365，并且该租户已启用 Autopilot（原名 Scout）。注意：2026 年 9 月 25 日的公告仍把私人预览写在当月末，2026 年 6 月的介绍并不能保证租户已启用（[公告](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)）。
 - **Claude** — 适合：邮箱工作是起草，发送仍需要人。注意：连接器不等于可以不经你设定的确认就发送（[产品](https://claude.ai/)）。
 - **n8n** — 适合：你宁愿画出规则，也不想再买一个助手。注意：能发邮件的工作流需要批准节点，许可是 fair-code（[许可](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)）。
@@ -3449,7 +3449,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **Canva Cora** — 适合：产出应是可编辑的营销物料，而不是一条配文。注意：可用性跟随 Canva 自己的发布节奏（[新闻](https://www.canva.com/newsroom/news/cora-ai-creative-partner/)）。
 - **ChatGPT** — 适合：简报、文件和之后的图像交接已经在 ChatGPT 里。注意：画布和幻灯片工具是否存在取决于套餐（[产品](https://chatgpt.com/)）。
 - **Claude** — 适合：素材笔记很长，并且应留在 Claude 项目里。注意：幻灯片草稿仍可能编造图表；核对每一个数字（[产品](https://claude.ai/)）。
-- **Gemini Spark** — 适合：简报已经在 Google Workspace 里，托管智能体可以从中起草。注意：它能打开什么取决于档位和管理员设置（[产品](https://gemini.google/overview/agent/spark/)）。
+- **Gemini Task** — 适合：简报已经在 Google Workspace 里，托管智能体可以从中起草。注意：spark 链接现已说明 Gemini Task，对 18 岁及以上用户在 190 个国家和地区免费，且不在欧洲经济区、瑞士、英国和尼日利亚提供（[产品](https://gemini.google/overview/agent/spark/)）。
 
 **我想把一份文档听成口头简报**
 → 先写摘要，再在本机用 **Qwen3-TTS** 或 **Kokoro-82M** 朗读；可以接受托管声音时用 **Eleven v4**（核对于 2026-12）。
