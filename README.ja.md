@@ -1311,6 +1311,7 @@
 - [OpenRouter](https://openrouter.ai/) - 複数ベンダーの前に一つのエンドポイントを置くホステッド推論 API。自前プロセスではなくベンダー横断で使う；[**Verified ZDR**](https://openrouter.ai/blog/announcements/verified-zdr/)（2026-12-21 GA、初日 127 モデル対応）で四半期ごとの独立ゼロデータ保持監査を導入（初回監査プロバイダーは Modal、Vertex・Bedrock・OpenAI は Stripe のベンダーセキュリティ評価経由）。
 - [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/changelog/) - ⚡ モデルプロバイダの前に置くプロキシ。[変更履歴](https://developers.cloudflare.com/ai-gateway/changelog/)（**2026年12月4日**）は、誰がどのモデルを呼べるかと支出上限のポリシーを追加。**2026年12月2日**に書かれたマルチプロバイダルーティングは、**2026年12月9日**以降に作るゲートウェイで既定オン。
 - [Kong AI Proxy](https://docs.konghq.com/plugins/ai-proxy/) - Kong Gateway のプラグイン。ドキュメントは、標準化された数種の OpenAI リクエスト形式を受け、設定したプロバイダ向けに変換し、応答を戻すと説明する。
+- [MartLLM](https://martllm.com/) - 画像・動画・音楽・音声モデルを、単一の OpenAI 互換 API とホスト型 MCP サーバー経由で提供する前払い制マーケット。quote 呼び出しは実行前に次のリクエストの上限費用を返す。
 - [Vercel AI Gateway](https://vercel.com/docs/ai-gateway/models-and-providers) - ホステッドな統一モデル API。ドキュメントはプロバイダのルーティング、フォールバック、認証不要の公開モデル一覧 `https://ai-gateway.vercel.sh/v1/models` を説明する。
 - [ロリポップ！AIゲートウェイ byGMOペパボ](https://prtimes.jp/main/html/rd/p/000005635.000000136.html) - 🆕 🇯🇵 **2026年12月21日（商用国産マネージド AI ゲートウェイ）**。GMO ペパボ提供の単一 API キー型 AI ゲートウェイ。Sakana AI・SB Intuitions・フィックスターズ・Preferred Networks（`PLaMo 3.1 Prime`）の国産 AI モデル／推論サービスへ順次対応。
 

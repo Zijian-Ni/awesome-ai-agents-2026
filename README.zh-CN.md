@@ -1312,6 +1312,7 @@
 - [OpenRouter](https://openrouter.ai/) - 托管的多供应商推理 API。适合要一个端点对接多家模型厂商、而不是自己跑进程的场景；[**Verified ZDR**](https://openrouter.ai/blog/announcements/verified-zdr/)（2026-12-21 GA，首发覆盖 127 款模型）引入季度独立零数据留存审计（Modal 为首家完成审计供应商；Vertex、Bedrock 与 OpenAI 通过 Stripe 供应商安全评估）。
 - [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/changelog/) - ⚡ 放在模型供应商前面的代理。[更新日志](https://developers.cloudflare.com/ai-gateway/changelog/)（**2026 年 12 月 4 日**）加入了谁可以调用哪些模型、以及花费上限的策略。**2026 年 12 月 2 日**记录的多供应商路由，从 **2026 年 12 月 9 日**起对新建网关默认开启。
 - [Kong AI Proxy](https://docs.konghq.com/plugins/ai-proxy/) - Kong Gateway 插件。文档说明它接受几种标准化的 OpenAI 请求格式，翻译成所配置供应商的格式，再把响应翻译回来。
+- [MartLLM](https://martllm.com/) - 一个预付费的图像、视频、音乐与语音模型市场，通过单一 OpenAI 兼容接口和托管的 MCP 服务器提供，调用 quote 会先返回下一次请求的最高费用，然后才执行。
 - [Vercel AI Gateway](https://vercel.com/docs/ai-gateway/models-and-providers) - 托管的统一模型 API。文档描述了供应商路由、回退，以及无需认证的公开模型列表 `https://ai-gateway.vercel.sh/v1/models`。
 - [GMO Pepabo Lolipop! AI Gateway](https://prtimes.jp/main/html/rd/p/000005635.000000136.html) - 🆕 🇯🇵 **2026-12-21（专有托管日本 AI 网关）**。GMO Pepabo 推出的单一 API Key 日本本土托管 AI 网关，陆续接入 Sakana AI、SB Intuitions、Fixstars 与 Preferred Networks（`PLaMo 3.1 Prime`）等日本国产主权 AI 模型与推理服务。
 
