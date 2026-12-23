@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Last Updated](https://img.shields.io/badge/Last%20Updated-December%2023%2C%202026-blue.svg)](#)
-[![Resources](https://img.shields.io/badge/Resources-1800%2B-orange.svg)](#)
+[![Resources](https://img.shields.io/badge/Resources-1810%2B-orange.svg)](#)
 [![Categories](https://img.shields.io/badge/Categories-38-purple.svg)](#)
 [![Audited](https://img.shields.io/badge/Spam_Audited-2026--12--23-success.svg)](#️-ステータス凡例)
 [![English](https://img.shields.io/badge/Lang-English-informational.svg)](README.md)
@@ -1088,6 +1088,7 @@
 
 *エージェントが生成したコードや shell コマンドをホストを危険にさらさず実行するセキュアなランタイム。エージェントを自由に動かす段階で必須となる重要インフラ。*
 
+- [Anona Compute](https://compute.anonalabs.com) - ⚠️ **Unverified**（ベンダー自身による投稿。第三者による採用実績はまだありません）。E2B SDK で利用できる AI エージェント向けのホスト型 KVM microVM サンドボックスで、メモリを保持した一時停止/再開、フォーク、ライブビュー付きデスクトップテンプレート、CLI、MCP サーバーを提供（[Apache-2.0 の SDK と CLI](https://github.com/anonalabs/anona-compute-sdk)）。
 - [Context Mode](https://github.com/mksglu/context-mode) - 🆕 11 種のコーディングエージェントに対応し、ツール出力をコンテキストウィンドウ外へ隔離する無料ローカルサンドボックス＆ SQLite FTS5 検索プラグイン（[v2.2.20](https://github.com/mksglu/context-mode/releases/tag/v2.2.20)、2026-12-13、不要ストア掃除修正；有料の Context Mode Gateway とは別）；**Elastic License 2.0（ELv2・非 OSI のソース公開ライセンス。第三者向けホスト/マネージド提供を禁止）**、40K+ stars。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fmksglu%2Fcontext-mode&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [HP Wolf for AI](https://www.hp.com/us-en/newsroom/press-releases/2026/hp-wolf-security-amplify-news.html) - 🆕 **2026年12月9日（HP Amplify）**。商用 Windows x64 PC 上で OS 下層のハードウェア強制マイクロ VM によりローカル自律 AI エージェントを隔離し、シャドー AI 可視化と未承認ツール遮断を行う商用製品。ローカルエージェント CLI 向けの無料 [HP Wolf for AI Community Edition](https://www.hpwolf.com/en/wolf-for-ai-community-edition/) が 2026 年 12 月公開、商用エンタープライズ版は 2027 年予定。
 - [Strands Box (AWS)](https://github.com/strands-agents/box) - 🆕 **2026年12月1日（開発者プレビュー）**。OS レベルの分離と Dogwood ポリシーエンジンを組み合わせ、ハーネス外でエージェントの行動を許可・拒否する Apache-2.0 オープンソースサンドボックス（[発表](https://aws.amazon.com/blogs/opensource/introducing-strands-box-ai-agent-sandboxes-powered-by-dogwood/)）。 ![GitHub stars](https://img.shields.io/github/stars/strands-agents/box?style=flat-square)

@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Last Updated](https://img.shields.io/badge/Last%20Updated-December%2023%2C%202026-blue.svg)](#)
-[![Resources](https://img.shields.io/badge/Resources-1800%2B-orange.svg)](#)
+[![Resources](https://img.shields.io/badge/Resources-1810%2B-orange.svg)](#)
 [![Categories](https://img.shields.io/badge/Categories-38-purple.svg)](#)
 [![Audited](https://img.shields.io/badge/Spam_Audited-2026--12--23-success.svg)](#️-status-legend)
 [![Chinese](https://img.shields.io/badge/Lang-中文-red.svg)](README.zh-CN.md)
@@ -1085,6 +1085,7 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 
 *Secure runtimes that let agents execute generated code and shell commands without compromising the host. Critical infrastructure once you let an agent off the leash.*
 
+- [Anona Compute](https://compute.anonalabs.com) - ⚠️ **Unverified** (vendor submission; no independent adoption documented yet). Hosted KVM microVM sandboxes for AI agents that work with the E2B SDK, with memory-preserving pause/resume, fork, desktop templates with live view, a CLI and an MCP server ([Apache-2.0 SDKs and CLI](https://github.com/anonalabs/anona-compute-sdk)).
 - [Context Mode](https://github.com/mksglu/context-mode) - 🆕 Free local sandbox and SQLite FTS5 search plugin ([v2.2.20](https://github.com/mksglu/context-mode/releases/tag/v2.2.20), 2026-12-13, fixing dead-project store sweep) keeping tool output out of coding-agent context windows across 11 coding agents (separate from paid Context Mode Gateway); **Elastic License 2.0 (ELv2, non-OSI source-available — forbids offering as a third-party hosted/managed service)**, 40K+ stars. ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fmksglu%2Fcontext-mode&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [HP Wolf for AI](https://www.hp.com/us-en/newsroom/press-releases/2026/hp-wolf-security-amplify-news.html) - 🆕 **December 9, 2026 (HP Amplify)**. Proprietary hardware-enforced micro-VM containment below the OS for isolating local autonomous AI agents alongside shadow AI visibility and unapproved-tool blocking on commercial Windows x64 PCs; free [HP Wolf for AI Community Edition](https://www.hpwolf.com/en/wolf-for-ai-community-edition/) launched December 2026 for local agent CLIs, with the commercial enterprise tier planned for 2027.
 - [Strands Box (AWS)](https://github.com/strands-agents/box) - 🆕 **December 1, 2026 (developer preview)**. Apache-2.0 open-source agent sandbox pairing OS-level isolation with the Dogwood policy engine to allow or deny agent actions outside the harness ([announcement](https://aws.amazon.com/blogs/opensource/introducing-strands-box-ai-agent-sandboxes-powered-by-dogwood/)). ![GitHub stars](https://img.shields.io/github/stars/strands-agents/box?style=flat-square)
@@ -4568,7 +4569,7 @@ This list is released under [MIT License](LICENSE).
 
 **⭐ If you find this list useful, please give it a star! ⭐**
 
-*1800+ resources across 38 categories — from foundation models to agent protocols, agent economy, and generative AI.*
+*1810+ resources across 38 categories — from foundation models to agent protocols, agent economy, and generative AI.*
 
 Made with ❤️ by [Zijian Ni](https://github.com/Zijian-Ni)
 

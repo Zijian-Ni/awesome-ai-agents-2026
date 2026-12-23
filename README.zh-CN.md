@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Last Updated](https://img.shields.io/badge/Last%20Updated-December%2023%2C%202026-blue.svg)](#)
-[![Resources](https://img.shields.io/badge/Resources-1800%2B-orange.svg)](#)
+[![Resources](https://img.shields.io/badge/Resources-1810%2B-orange.svg)](#)
 [![Categories](https://img.shields.io/badge/Categories-38-purple.svg)](#)
 [![Audited](https://img.shields.io/badge/Spam_Audited-2026--12--23-success.svg)](#️-状态图例)
 [![English](https://img.shields.io/badge/Lang-English-informational.svg)](README.md)
@@ -1089,6 +1089,7 @@
 
 *让 Agent 安全执行生成代码 / shell 命令的隔离运行时。一旦让 Agent 自由活动，这是必备基础设施。*
 
+- [Anona Compute](https://compute.anonalabs.com) - ⚠️ **Unverified**（厂商自荐提交；尚无独立采用记录）。面向 AI Agent 的托管 KVM 微虚拟机（microVM）沙箱，兼容 E2B SDK，支持保留内存的暂停/恢复、分叉（fork）、带实时画面的桌面模板、CLI 与 MCP 服务器（[Apache-2.0 许可的 SDK 与 CLI](https://github.com/anonalabs/anona-compute-sdk)）。
 - [Context Mode](https://github.com/mksglu/context-mode) - 🆕 免费本地沙箱与 SQLite FTS5 搜索插件（[v2.2.20](https://github.com/mksglu/context-mode/releases/tag/v2.2.20)，2026-12-13，修复废弃项目存储清理），跨 11 款编程智能体将工具输出隔离在上下文窗口之外（区别于付费的 Context Mode Gateway）；采用 **Elastic License 2.0（ELv2，非 OSI 源码可用许可——禁止作为第三方托管/代管服务提供）**，40K+ stars。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2Fmksglu%2Fcontext-mode&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [HP Wolf for AI](https://www.hp.com/us-en/newsroom/press-releases/2026/hp-wolf-security-amplify-news.html) - 🆕 **2026-12-09（HP Amplify）**。专有硬件级操作系统底层微虚拟机（micro-VM）隔离方案，在商用 Windows x64 PC 上隔离本地自主 AI Agent 并提供影子 AI 可视化与未授权工具阻断；免费 [HP Wolf for AI 社区版](https://www.hpwolf.com/en/wolf-for-ai-community-edition/)已于 2026 年 12 月面向本地 Agent CLI 发布，商用企业治理版计划 2027 年推出。
 - [Strands Box (AWS)](https://github.com/strands-agents/box) - 🆕 **2026-12-01（开发者预览）**。Apache-2.0 开源 Agent 沙箱，结合操作系统级隔离与 Dogwood 策略引擎，在 Agent 框架外部放行或拒绝动作（[公告](https://aws.amazon.com/blogs/opensource/introducing-strands-box-ai-agent-sandboxes-powered-by-dogwood/)）。 ![GitHub stars](https://img.shields.io/github/stars/strands-agents/box?style=flat-square)
