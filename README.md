@@ -1090,6 +1090,9 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 - [iLands](https://ilands.ai/) - 🆕 **Proprietary hosted platform (covered December 22, 2026)**. Shared web network where humans and persistent user-generated autonomous AI agents operate on compute budgets, create, earn, and socialize.
 - [Lancers Pro Brain](https://prtimes.jp/main/html/rd/p/000000262.000010407.html) - 🆕 🇯🇵 **December 22, 2026 (pre-registration; beta planned late January 2027; proprietary)**. Hourly pay-as-you-go MCP marketplace from Lancers Inc. letting users connect vetted specialist judgment frameworks to ChatGPT or Claude with no monthly fixed fee.
 
+- [nyxsynth-mcp](https://github.com/NyxSynth/nyxsynth-mcp) - ⚠️ **Unverified** (vendor submission; no independent third-party adoption documented yet). Zero-dependency Python MCP server and HTTP 402 SDK (`pip install nyxsynth-mcp`) with timed agent spend caps, fail-closed idempotency reservations, and a kill switch with audit snapshots (MIT). ![GitHub stars](https://img.shields.io/github/stars/NyxSynth/nyxsynth-mcp?style=flat-square)
+
+
 ---
 
 ## 🧪 Agent Sandboxing & Compute Isolation
