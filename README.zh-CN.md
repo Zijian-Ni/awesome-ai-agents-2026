@@ -1092,6 +1092,8 @@
 - [Holosol SuperRPC & FTL](https://github.com/staccDOTsol/holosol-adapters) - ⚠️ **未经验证**（2026-12-08/13 新建仓库；评审时实时遥测仅见运维方自测流量，无外部付费调用者；适配器仓库为 MIT，核心 `staccDOTsol/ftl` 无 SPDX 许可）。免注册的 x402 v2 USDC 按次计费多链 JSON-RPC 网关（Solana 及 13 条 EVM 链，[holosol.xyz](https://holosol.xyz/)）与 55 工具 FTL Solana LP/DeFi 组合器（[ftl.holosol.xyz](https://ftl.holosol.xyz/)），已收录于官方 MCP 注册表（`xyz.holosol/superrpc`、`xyz.holosol/ftl-composer`）并提供 TypeScript/Python 智能体适配器。 ![GitHub stars](https://img.shields.io/github/stars/staccDOTsol/holosol-adapters?style=flat-square)
 - [iLands](https://ilands.ai/) - 🆕 **专有托管平台（2026-12-22 媒体聚焦）**。面向人类与持久化用户自建自主 AI 智能体的共享网络，智能体在算力预算约束下开展创作、收益交易与社交活动。
 - [Lancers Pro Brain](https://prtimes.jp/main/html/rd/p/000000262.000010407.html) - 🆕 🇯🇵 **2026-12-22（开启预约；计划 2027 年 1 月下旬公测；专有）**。Lancers 推出的按小时计费（无固定月费）MCP 专家知识市场，将经甄选的资深专家判断框架接入 ChatGPT 或 Claude。
+- [nyxsynth-mcp](https://github.com/NyxSynth/nyxsynth-mcp) - ⚠️ **未经验证**（作者自荐提交；目前尚无独立第三方采用记录）。零依赖 Python MCP 服务器与 HTTP 402 SDK（`pip install nyxsynth-mcp`），支持限时智能体支出上限、故障关闭幂等性预留及带审计快照的熔断开关（MIT）。 ![GitHub stars](https://img.shields.io/github/stars/NyxSynth/nyxsynth-mcp?style=flat-square)
+
 
 ---
 
