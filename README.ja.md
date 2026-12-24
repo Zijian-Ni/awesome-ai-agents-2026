@@ -1092,6 +1092,7 @@
 - [Holosol SuperRPC & FTL](https://github.com/staccDOTsol/holosol-adapters) - ⚠️ **未検証**（2026-12-08/13 作成の新規リポジトリ；レビュー時のライブ計測は運営側の自社トラフィックのみで外部有料呼出なし；アダプターは MIT だが中核の `staccDOTsol/ftl` は SPDX ライセンス未指定）。サインアップ不要の x402 v2 USDC 従量課金 JSON-RPC ゲートウェイ（Solana および 13 の EVM チェーン、[holosol.xyz](https://holosol.xyz/)）と 55 ツールの FTL Solana LP/DeFi コンポーザー（[ftl.holosol.xyz](https://ftl.holosol.xyz/)）。公式 MCP レジストリ登録済み（`xyz.holosol/superrpc`、`xyz.holosol/ftl-composer`）で TypeScript/Python アダプターを同梱。 ![GitHub stars](https://img.shields.io/github/stars/staccDOTsol/holosol-adapters?style=flat-square)
 - [iLands](https://ilands.ai/) - 🆕 **商用ホスト型プラットフォーム（2026年12月22日報道）**。人間と永続的なユーザー生成自律 AI エージェントが計算資源予算のもとで創作・収益取引・交流を行う共有ネットワーク。
 - [Lancers Pro Brain](https://prtimes.jp/main/html/rd/p/000000262.000010407.html) - 🆕 🇯🇵 **2026年12月22日（先行登録開始；2027年1月下旬ベータ予定；商用）**。ランサーズが提供する月額固定費なし・1 時間単位従量制の MCP マーケットプレイス。厳選トッププロの判断基準を ChatGPT や Claude に接続可能。
+- [nyxsynth-mcp](https://github.com/NyxSynth/nyxsynth-mcp) - ⚠️ **未検証**（開発元による自己申請；現時点で独立した第三者採用実績は未確認）。依存関係ゼロの Python MCP サーバーおよび HTTP 402 SDK（`pip install nyxsynth-mcp`）。時間制限付きエージェント支出上限、フェイルクローズ型べき等性予約、監査スナップショット付きキルスイッチを提供（MIT）。 ![GitHub stars](https://img.shields.io/github/stars/NyxSynth/nyxsynth-mcp?style=flat-square)
 
 ---
 
