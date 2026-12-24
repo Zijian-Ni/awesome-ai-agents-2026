@@ -3,6 +3,13 @@
 **Awesome AI Agents 2026** 的所有重要变更都记录于此。
 格式：`YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2026-12-24 (Desk audit) — SGLang v1.0.1、OpenAI Agents SDK v0.30.0、Claude 5.6 最大输出、Cohere Embed 5、LM Studio iOS 与 Weaviate 许可
+
+**~变更**
+
+- **场景指南** — SGLang 的注意现在写明 Latest 发布是 v1.0.1（发布页写 22 Dec，页面没有印年份；GitHub API published_at 2026-12-22T05:08:06Z）。从 0.5 系列升级会移除已弃用标志，以及管理路由需要 admin API key 的警告保留（[发布列表](https://github.com/sgl-project/sglang/releases)，[v1.0.1](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)）。OpenAI Agents SDK 的注意现在写明 v1.0.0-alpha.7 是预发布版，Codex 仍然没有默认的模型调用上限，Classic 仍然默认十轮，当前稳定版为 v0.30.0（2026-12-24）（[v0.30.0](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0)，[v1.0.0-alpha.7](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7)）。问题原文未改。
+- **对比表** — Claude Opus 5.6 与 Claude Sonnet 5.6 的最大输出为 128K；价格、上下文、模态以及 Sonnet 的 “Free 默认” 注记保留（[Opus 5.6](https://platform.claude.com/docs/en/models/opus-5-6/overview)，[模型总览](https://platform.claude.com/docs/en/models/overview)）。Cohere 嵌入行现为 Cohere Embed 5（`embed-v5.0-pro` / `embed-v5.0-fast`），维度 256–2048，仍为 128K 与多模态（[文档](https://docs.cohere.com/docs/cohere-embed)）。LM Studio 平台为 macOS / Windows / Linux / iOS（[网站](https://lmstudio.ai/)）。Weaviate 许可单元格为 BSD-3-Clause 或 Weaviate License（[LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE)）。
+
 ### 2026-12-24 — 晨间更新：腾讯 Hy4.1 Flash 开放权重、蚂蚁集团 Agent-Venus、OpenAI 声音生成 / Animating Worlds / EIM1 续篇、Gemini Helium for cyber、通用汽车 OnStar AI Assistant、Bedrock AgentCore 第三方护栏、Palo Alto Networks 拟收购 Terra Security、QUICK MCP GA、VPJ CIERTO MCP、富士通 Kozuchi PHOTON、NSSOL NSDevia、Android AppFunctions、Vercel `skills.sh` 安全公告、JFrog *Agent Takeout*、OpenRouter MPP、Devin Neon 路由、高星 GitHub 遗漏补录与稳定版锁定 (en/zh/ja)
 
 目录在每种语言中从 1,819 条增至 1,838 条（跨基础模型、多模态 AI、工具与 API 集成、Agent 安全、本地 LLM 运行时、提示词编程、编程 Agent、桌面操控、浏览器 Agent、语音与多模态 Agent、手机 Agent、企业平台、DevOps/SRE/SecOps、AI 研究工具与中国 AI 生态共 +19 条，并在基础大模型下新增 **蚂蚁集团（inclusionAI）** 1 个三级小节），同步更新 24 项既有条目及稳定版/预发布指针、更新/新增 3 条 **2026 AI 时间线**（`2026-11-10`、`2026-12-04`、`2026-12-24`）及三语更新日志。Stage 2 直接补齐 Scout C 缺失的中文生态与 GitHub PR/Issue 覆盖——实时确认 **0 个开放 PR、0 个开放 Issue**，核查 15 个中国前沿实验室 GitHub 组织以及 ModelScope、V2EX、量子位 RSS、36氪 RSS、Kimi API Markdown 文档（`platform.kimi.ai/docs/pricing/chat.md`）、DeepSeek 更新日志、`docs.z.ai/llms.txt` 与腾讯云开发者社区（确认 **腾讯 Hy4.1 Flash** 已在 Hugging Face 与魔搭公开发布权重、**腾讯 QClaw** 已于 12/24 00:00 北京时间正式停运并引导迁移至 WorkBuddy、**Kimi K3.2 Flash** 公开 API 仍未上线）——并一手核实此前暂缓的 **MCP Ruby SDK `v1.14.0`**、**Strands `typescript/v1.30.0`** 发行说明以及 **OpenClaw `v2026.12.19`** 完整更新日志。决策台对比表、场景指南、技术栈食谱与反推荐维持不动，继续交由每日 desk-audit 流水线维护。

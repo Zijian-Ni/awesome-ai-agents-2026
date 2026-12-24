@@ -2655,8 +2655,8 @@ Benchmark results require a named model, harness, dataset version and evaluation
 | [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra) | OpenAI | 1.05M | 128K | $1.00 | $5.00 | Text, image | ❌ | Cached input $0.05; prompts above 272K use 2× input/cache and 1.5× output |
 | [GPT-6 Luna](https://developers.openai.com/api/docs/models/gpt-6-luna) | OpenAI | 1.05M | 128K | $0.10 | $0.50 | Text, image | ❌ | Throughput and cost tier |
 | [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $8.00 | $40.00 | Text, image | ❌ | Always-on adaptive thinking; 30-day retention |
-| [Claude Opus 5.6](https://www.anthropic.com/claude/opus) | Anthropic | 1M | Not restated | $4.00 | $20.00 | Text, image | ❌ | Always-on thinking; cache read $0.20/M; GCP fast mode $8/$40; Enterprise off by default |
-| [Claude Sonnet 5.6](https://www.anthropic.com/claude/sonnet) | Anthropic | 1M | Not restated | $2.00 | $10.00 | Text, image | ❌ | Always-on thinking; Free default; up to 95% cache savings; Enterprise off by default |
+| [Claude Opus 5.6](https://www.anthropic.com/claude/opus) | Anthropic | 1M | 128K | $4.00 | $20.00 | Text, image | ❌ | Always-on thinking; cache read $0.20/M; GCP fast mode $8/$40; Enterprise off by default |
+| [Claude Sonnet 5.6](https://www.anthropic.com/claude/sonnet) | Anthropic | 1M | 128K | $2.00 | $10.00 | Text, image | ❌ | Always-on thinking; Free default; up to 95% cache savings; Enterprise off by default |
 | [Claude Opus 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $4.00 | $20.00 | Text, image | ❌ | Thinking always on; Fast mode available |
 | [Claude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $2.00 | $10.00 | Text, image | ❌ | Cache reads $0.10/M |
 | [Claude Haiku 5.5](https://platform.claude.com/docs/en/models/overview) | Anthropic | 1M | 128K | $0.10 | $0.50 | Text, image | ❌ | Prompts ≤100K; $0.50/$2.50 above |
@@ -2708,7 +2708,7 @@ Budget additional space for quantization scales, unquantized tensors, runtime bu
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | GGML / GGUF | CPU + CUDA / Metal / Vulkan | ✅ `llama-server` | Embeddable, batch | MIT |
 | [vLLM](https://github.com/vllm-project/vllm) | PagedAttention, CUDA / ROCm | Linux GPU | ✅ | High-throughput server | Apache-2.0 |
 | [SGLang](https://github.com/sgl-project/sglang) | RadixAttention | Linux GPU | ✅ | High-throughput server | Apache-2.0 |
-| [LM Studio](https://lmstudio.ai/) | llama.cpp / MLX | macOS / Windows / Linux | ✅ | Desktop + local server | Proprietary freeware |
+| [LM Studio](https://lmstudio.ai/) | llama.cpp / MLX | macOS / Windows / Linux / iOS | ✅ | Desktop + local server | Proprietary freeware |
 | [MLX](https://github.com/ml-explore/mlx) | Metal | Apple silicon | ⚠️ via wrappers | Library | MIT |
 | [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | TensorRT | NVIDIA GPU | ✅ | Compiled serving | Apache-2.0, plus NVIDIA Software License Agreement on listed kernels |
 | [LocalAI](https://github.com/mudler/LocalAI) | llama.cpp, vLLM, others | CPU / GPU | ✅ | Self-host gateway | MIT |
@@ -2839,7 +2839,7 @@ Voice-agent frameworks such as LiveKit Agents, Pipecat, Vapi and Retell wrap the
 | Database | Purpose | Hybrid search | Deployment | Managed cloud | License |
 | --- | --- | --- | --- | --- | --- |
 | [Qdrant](https://github.com/qdrant/qdrant) | Filtering and hybrid retrieval | ✅ | Self-host / cloud | ✅ | Apache-2.0 |
-| [Weaviate](https://github.com/weaviate/weaviate) | Keyword + vector search | ✅ | Self-host / cloud | ✅ | BSD-3-Clause |
+| [Weaviate](https://github.com/weaviate/weaviate) | Keyword + vector search | ✅ | Self-host / cloud | ✅ | BSD-3-Clause or Weaviate License |
 | [Pinecone](https://www.pinecone.io/) | Managed vector database | ✅ | Managed | ✅ | Commercial service |
 | [Chroma](https://github.com/chroma-core/chroma) | Embedding database | ⚠️ | Local / server | ❌ Chroma Cloud reads disabled 2026-12-22 | Apache-2.0 |
 | [Milvus](https://github.com/milvus-io/milvus) | Distributed vector database | ✅ | Self-host / cloud | ✅ Zilliz | Apache-2.0 |
@@ -3045,7 +3045,7 @@ Product names and framework licences do not establish compliance: verify the cho
 | Model | Dimensions | Input limit | Input | Deployment | Matryoshka | License |
 | --- | --- | --- | --- | --- | --- | --- |
 | [text-embedding-3-large / small](https://developers.openai.com/api/docs/guides/embeddings) | 3072 / 1536 | 8192 | Text | Hosted | ✅ | Provider terms |
-| [Cohere Embed v4](https://docs.cohere.com/docs/cohere-embed) | 256–1536 | 128K | Multimodal | Hosted | ✅ | Provider terms |
+| [Cohere Embed 5](https://docs.cohere.com/docs/cohere-embed) | 256–2048 | 128K | Multimodal | Hosted | ✅ | Provider terms |
 | [Gemini Embedding 2](https://ai.google.dev/gemini-api/docs/embeddings) | 128–3072 | 8192 | Multimodal | Hosted | ✅ | Provider terms |
 | [BGE-M3](https://huggingface.co/BAAI/bge-m3) | 1024 | 8192 | Text | Open weights | ❌ | MIT |
 | [Jina Embeddings v4](https://huggingface.co/jinaai/jina-embeddings-v4) | 128–2048 | 32768 | Multimodal | Open weights | ✅ | Qwen Research License |
@@ -3256,7 +3256,7 @@ These are implementation starting points, not benchmark rankings or fixed-price 
 **I want a multi-agent orchestration system**
 → Choose **LangGraph** for an explicit graph, **OpenAI Agents SDK** for handoffs, **Google Agent Development Kit** for composition, or **Mastra** for TypeScript; name an owner and a stop condition for every delegated task (checked 2026-12).
 - **LangGraph** — Pick if: retries, timeouts and who may call a tool must be visible in the graph. Watch out: 1.3.0 requires Python 3.11 or newer ([release](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0)).
-- **OpenAI Agents SDK** — Pick if: handoffs, guardrails and tracing should follow the OpenAI SDK. Watch out: v1.0.0-alpha.6 is a prerelease whose default `max_turns` is unlimited; the current stable release is v0.29.0 (2026-12-21) ([release](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0)).
+- **OpenAI Agents SDK** — Pick if: handoffs, guardrails and tracing should follow the OpenAI SDK. Watch out: v1.0.0-alpha.7 is a prerelease; Codex still has no default limit on model calls, and Classic still defaults to ten turns. The current stable release is v0.30.0 (2026-12-24) ([release](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0)).
 - **Google Agent Development Kit** — Pick if: the stack is Python agents, tools and workflows on the ADK line. Watch out: 2.x features and the 1.x maintenance line are not the same release ([repo](https://github.com/google/adk-python)).
 - **Mastra** — Pick if: workflows, memory and traces should be TypeScript. Watch out: core is Apache-2.0 and enterprise directories use separate terms ([repo](https://github.com/mastra-ai/mastra)).
 - **CrewAI** — Pick if: the design is a crew of roles plus event-driven flows. Watch out: you own containment of the working directory and whatever tools a role is given ([repo](https://github.com/crewAIInc/crewAI)).
@@ -3587,7 +3587,7 @@ Put the approval, the budget and the log outside the model. A successful demo is
 - **Ollama** — Pick if: applications only need an OpenAI-compatible local endpoint. Watch out: a model you pull is still subject to that model's licence ([repo](https://github.com/ollama/ollama)).
 - **llama.cpp** — Pick if: the server should run a GGUF on the hardware you already have. Watch out: quantization changes quality; measure it ([repo](https://github.com/ggml-org/llama.cpp)).
 - **vLLM** — Pick if: several internal apps need throughput on a GPU server. Watch out: v0.35.0 (2026-12-08) moved release images to Python 3.14 / CUDA 13.2.1 / ROCm 10.1, so verify GPU driver compatibility before upgrading ([release](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)).
-- **SGLang** — Pick if: you want a serving stack with structured generation and the models it already integrates. Watch out: the Latest release is v1.0.0 (04 Dec on the release page; the page does not print a year). Upgrading from the 0.5 line, including v0.5.19, removes flags deprecated in 0.5 and admin routes need an admin API key ([release](https://github.com/sgl-project/sglang/releases/tag/v1.0.0)).
+- **SGLang** — Pick if: you want a serving stack with structured generation and the models it already integrates. Watch out: the Latest release is v1.0.1 (22 Dec on the release page; the page does not print a year; GitHub API published_at 2026-12-22T05:08:06Z). Upgrading from the 0.5 line, including v0.5.19, removes flags deprecated in 0.5 and admin routes need an admin API key ([release](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)).
 
 **I want a gateway that routes models and caps spend**
 → Enforce the budget before the model call: **Bifrost** if you self-host the gateway, **Amazon Bedrock Gateway** if the account is AWS (checked 2026-12).

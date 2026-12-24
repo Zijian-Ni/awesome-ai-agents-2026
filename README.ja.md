@@ -2655,8 +2655,8 @@
 | [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra) | OpenAI | 1.05M | 128K | $1.00 | $5.00 | テキスト、画像 | ❌ | キャッシュ入力 $0.05；272K 超のプロンプトは入力/キャッシュ 2 倍、出力 1.5 倍 |
 | [GPT-6 Luna](https://developers.openai.com/api/docs/models/gpt-6-luna) | OpenAI | 1.05M | 128K | $0.10 | $0.50 | テキスト、画像 | ❌ | スループットとコストの階層 |
 | [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $8.00 | $40.00 | テキスト、画像 | ❌ | 常時適応型思考；30 日保持 |
-| [Claude Opus 5.6](https://www.anthropic.com/claude/opus) | Anthropic | 1M | 未再掲 | $4.00 | $20.00 | テキスト、画像 | ❌ | 思考常時有効；キャッシュ読取 $0.20/M；GCP Fast $8/$40；Enterprise 既定オフ |
-| [Claude Sonnet 5.6](https://www.anthropic.com/claude/sonnet) | Anthropic | 1M | 未再掲 | $2.00 | $10.00 | テキスト、画像 | ❌ | 思考常時有効；Free 既定；キャッシュ最大 95% 割引；Enterprise 既定オフ |
+| [Claude Opus 5.6](https://www.anthropic.com/claude/opus) | Anthropic | 1M | 128K | $4.00 | $20.00 | テキスト、画像 | ❌ | 思考常時有効；キャッシュ読取 $0.20/M；GCP Fast $8/$40；Enterprise 既定オフ |
+| [Claude Sonnet 5.6](https://www.anthropic.com/claude/sonnet) | Anthropic | 1M | 128K | $2.00 | $10.00 | テキスト、画像 | ❌ | 思考常時有効；Free 既定；キャッシュ最大 95% 割引；Enterprise 既定オフ |
 | [Claude Opus 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $4.00 | $20.00 | テキスト、画像 | ❌ | 思考は常時有効；Fast モードは利用可能 |
 | [Claude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $2.00 | $10.00 | テキスト、画像 | ❌ | キャッシュ読み取り $0.10/M |
 | [Claude Haiku 5.5](https://platform.claude.com/docs/en/models/overview) | Anthropic | 1M | 128K | $0.10 | $0.50 | テキスト、画像 | ❌ | プロンプト ≤100K；超過時 $0.50/$2.50 |
@@ -2708,7 +2708,7 @@
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | GGML / GGUF | CPU + CUDA / Metal / Vulkan | ✅ `llama-server` | 組み込み・バッチ | MIT |
 | [vLLM](https://github.com/vllm-project/vllm) | PagedAttention、CUDA / ROCm | Linux GPU | ✅ | 高スループットサーバー | Apache-2.0 |
 | [SGLang](https://github.com/sgl-project/sglang) | RadixAttention | Linux GPU | ✅ | 高スループットサーバー | Apache-2.0 |
-| [LM Studio](https://lmstudio.ai/) | llama.cpp / MLX | macOS / Windows / Linux | ✅ | デスクトップ + ローカルサーバー | プロプライエタリ無償 |
+| [LM Studio](https://lmstudio.ai/) | llama.cpp / MLX | macOS / Windows / Linux / iOS | ✅ | デスクトップ + ローカルサーバー | プロプライエタリ無償 |
 | [MLX](https://github.com/ml-explore/mlx) | Metal | Apple シリコン | ⚠️ ラッパー経由 | ライブラリ | MIT |
 | [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | TensorRT | NVIDIA GPU | ✅ | コンパイル型配信 | Apache-2.0、および列挙されたカーネルに対する NVIDIA Software License Agreement |
 | [LocalAI](https://github.com/mudler/LocalAI) | llama.cpp、vLLM ほか | CPU / GPU | ✅ | 自前ゲートウェイ | MIT |
@@ -2839,7 +2839,7 @@ LiveKit Agents、Pipecat、Vapi、Retell などの音声エージェント基盤
 | データベース | 用途 | ハイブリッド検索 | デプロイ | マネージドクラウド | ライセンス |
 | --- | --- | --- | --- | --- | --- |
 | [Qdrant](https://github.com/qdrant/qdrant) | フィルタとハイブリッド検索 | ✅ | 自前 / クラウド | ✅ | Apache-2.0 |
-| [Weaviate](https://github.com/weaviate/weaviate) | キーワード + ベクター検索 | ✅ | 自前 / クラウド | ✅ | BSD-3-Clause |
+| [Weaviate](https://github.com/weaviate/weaviate) | キーワード + ベクター検索 | ✅ | 自前 / クラウド | ✅ | BSD-3-Clause または Weaviate License |
 | [Pinecone](https://www.pinecone.io/) | マネージドベクター DB | ✅ | マネージド | ✅ | 商用サービス |
 | [Chroma](https://github.com/chroma-core/chroma) | 埋め込みデータベース | ⚠️ | ローカル / サーバー | ❌ Chroma Cloud の読込は 2026-12-22 に停止 | Apache-2.0 |
 | [Milvus](https://github.com/milvus-io/milvus) | 分散ベクター DB | ✅ | 自前 / クラウド | ✅ Zilliz | Apache-2.0 |
@@ -3046,7 +3046,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | モデル | 次元 | 入力上限 | 入力 | デプロイ | Matryoshka | ライセンス |
 | --- | --- | --- | --- | --- | --- | --- |
 | [text-embedding-3-large / small](https://developers.openai.com/api/docs/guides/embeddings) | 3072 / 1536 | 8192 | テキスト | ホスト | ✅ | プロバイダ条件 |
-| [Cohere Embed v4](https://docs.cohere.com/docs/cohere-embed) | 256–1536 | 128K | マルチモーダル | ホスト | ✅ | プロバイダ条件 |
+| [Cohere Embed 5](https://docs.cohere.com/docs/cohere-embed) | 256–2048 | 128K | マルチモーダル | ホスト | ✅ | プロバイダ条件 |
 | [Gemini Embedding 2](https://ai.google.dev/gemini-api/docs/embeddings) | 128–3072 | 8192 | マルチモーダル | ホスト | ✅ | プロバイダ条件 |
 | [BGE-M3](https://huggingface.co/BAAI/bge-m3) | 1024 | 8192 | テキスト | オープンウェイト | ❌ | MIT |
 | [Jina Embeddings v4](https://huggingface.co/jinaai/jina-embeddings-v4) | 128–2048 | 32768 | マルチモーダル | オープンウェイト | ✅ | Qwen Research License |
@@ -3256,7 +3256,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **マルチエージェントを構築したい**
 → 明示的なグラフは **LangGraph**、引き継ぎは **OpenAI Agents SDK**、構成は **Google Agent Development Kit**、TypeScript は **Mastra**。委任する作業ごとに責任者と停止条件を置く（2026-12 確認）。
 - **LangGraph** — 向いている：再試行、タイムアウト、ツールを呼べる主体をグラフ上で見えるようにしたいとき。注意点：1.3.0 は Python 3.11 以上が必要（[リリース](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0)）。
-- **OpenAI Agents SDK** — 向いている：引き継ぎ、ガードレール、トレースを OpenAI SDK に合わせたいとき。注意点：v1.0.0-alpha.6 はプレリリースで、既定の `max_turns` は無制限。現行安定版は v0.29.0（2026-12-21）（[リリース](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0)）。
+- **OpenAI Agents SDK** — 向いている：引き継ぎ、ガードレール、トレースを OpenAI SDK に合わせたいとき。注意点：v1.0.0-alpha.7 はプレリリースである。Codex にはモデル呼び出しの既定上限がまだなく、Classic は引き続き既定で十ターンである。現行安定版は v0.30.0（2026-12-24）（[リリース](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0)）。
 - **Google Agent Development Kit** — 向いている：ADK 上の Python エージェント、ツール、ワークフローが技術スタックのとき。注意点：2.x の機能線と 1.x の保守線は別リリース（[リポジトリ](https://github.com/google/adk-python)）。
 - **Mastra** — 向いている：ワークフロー、メモリ、トレースを TypeScript にしたいとき。注意点：コアは Apache-2.0 で、エンタープライズ向けディレクトリは別規約（[リポジトリ](https://github.com/mastra-ai/mastra)）。
 - **CrewAI** — 向いている：役割のクルーとイベント駆動フローで設計するとき。注意点：作業ディレクトリの封じ込めと、役割に渡すツールは自分で管理する（[リポジトリ](https://github.com/crewAIInc/crewAI)）。
@@ -3587,7 +3587,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Ollama** — 向いている：アプリが OpenAI 互換のローカル端点だけを必要とするとき。注意点：取得したモデルは、そのモデル自身のライセンスに従う（[リポジトリ](https://github.com/ollama/ollama)）。
 - **llama.cpp** — 向いている：サーバーが、今ある機材で GGUF を動かすとき。注意点：量子化は品質を変える。測る（[リポジトリ](https://github.com/ggml-org/llama.cpp)）。
 - **vLLM** — 向いている：複数の内部アプリが GPU サーバー上のスループットを必要とするとき。注意点：v0.35.0（2026-12-08）はリリースイメージを Python 3.14 / CUDA 13.2.1 / ROCm 10.1 に移行しており、アップグレード前に GPU ドライバー互換性を確認する必要がある（[リリース](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)）。
-- **SGLang** — 向いている：構造化生成と、すでに統合されたモデルを持つサービングが欲しいとき。注意点：Latest リリースは v1.0.0 である（リリースページは 04 Dec と書き、年は印字されていない）。0.5 系（v0.5.19 を含む）からのアップグレードは、0.5 で非推奨になったフラグを削除し、管理ルートには admin API キーが必要である（[リリース](https://github.com/sgl-project/sglang/releases/tag/v1.0.0)）。
+- **SGLang** — 向いている：構造化生成と、すでに統合されたモデルを持つサービングが欲しいとき。注意点：Latest リリースは v1.0.1 である（リリースページは 22 Dec と書き、年は印字されていない；GitHub API published_at 2026-12-22T05:08:06Z）。0.5 系（v0.5.19 を含む）からのアップグレードは、0.5 で非推奨になったフラグを削除し、管理ルートには admin API キーが必要である（[リリース](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)）。
 
 **モデルを振り分け、支出に上限を付けるゲートウェイが欲しい**
 → モデル呼び出しの前に予算を適用する。ゲートウェイを自分で置くなら **Bifrost**、アカウントが AWS なら **Amazon Bedrock Gateway**（2026-12 確認）。

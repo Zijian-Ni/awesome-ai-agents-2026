@@ -2653,8 +2653,8 @@
 | [GPT-6.1 Terra](https://developers.openai.com/api/docs/models/gpt-6.1-terra) | OpenAI | 1.05M | 128K | $1.00 | $5.00 | 文本、图像 | ❌ | 缓存输入 $0.05；超过 272K 的提示词按 2 倍输入/缓存与 1.5 倍输出计费 |
 | [GPT-6 Luna](https://developers.openai.com/api/docs/models/gpt-6-luna) | OpenAI | 1.05M | 128K | $0.10 | $0.50 | 文本、图像 | ❌ | 吞吐与成本档 |
 | [Claude Fable 5.2](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $8.00 | $40.00 | 文本、图像 | ❌ | 常开自适应思考；30 天数据保留 |
-| [Claude Opus 5.6](https://www.anthropic.com/claude/opus) | Anthropic | 1M | 未重申 | $4.00 | $20.00 | 文本、图像 | ❌ | 思考常开；缓存读取 $0.20/M；GCP Fast 模式 $8/$40；Enterprise 默认关闭 |
-| [Claude Sonnet 5.6](https://www.anthropic.com/claude/sonnet) | Anthropic | 1M | 未重申 | $2.00 | $10.00 | 文本、图像 | ❌ | 思考常开；Free 默认；缓存最高省 95%；Enterprise 默认关闭 |
+| [Claude Opus 5.6](https://www.anthropic.com/claude/opus) | Anthropic | 1M | 128K | $4.00 | $20.00 | 文本、图像 | ❌ | 思考常开；缓存读取 $0.20/M；GCP Fast 模式 $8/$40；Enterprise 默认关闭 |
+| [Claude Sonnet 5.6](https://www.anthropic.com/claude/sonnet) | Anthropic | 1M | 128K | $2.00 | $10.00 | 文本、图像 | ❌ | 思考常开；Free 默认；缓存最高省 95%；Enterprise 默认关闭 |
 | [Claude Opus 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $4.00 | $20.00 | 文本、图像 | ❌ | 思考常开；Fast 模式可用 |
 | [Claude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $2.00 | $10.00 | 文本、图像 | ❌ | 缓存读取 $0.10/M |
 | [Claude Haiku 5.5](https://platform.claude.com/docs/en/models/overview) | Anthropic | 1M | 128K | $0.10 | $0.50 | 文本、图像 | ❌ | 提示词 ≤100K；超出为 $0.50/$2.50 |
@@ -2706,7 +2706,7 @@
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | GGML / GGUF | CPU + CUDA / Metal / Vulkan | ✅ `llama-server` | 可嵌入、批处理 | MIT |
 | [vLLM](https://github.com/vllm-project/vllm) | PagedAttention、CUDA / ROCm | Linux GPU | ✅ | 高吞吐服务 | Apache-2.0 |
 | [SGLang](https://github.com/sgl-project/sglang) | RadixAttention | Linux GPU | ✅ | 高吞吐服务 | Apache-2.0 |
-| [LM Studio](https://lmstudio.ai/) | llama.cpp / MLX | macOS / Windows / Linux | ✅ | 桌面 + 本地服务 | 专有免费软件 |
+| [LM Studio](https://lmstudio.ai/) | llama.cpp / MLX | macOS / Windows / Linux / iOS | ✅ | 桌面 + 本地服务 | 专有免费软件 |
 | [MLX](https://github.com/ml-explore/mlx) | Metal | Apple 芯片 | ⚠️ 经封装 | 库 | MIT |
 | [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | TensorRT | NVIDIA GPU | ✅ | 编译式服务 | Apache-2.0，另加列明内核上的 NVIDIA Software License Agreement |
 | [LocalAI](https://github.com/mudler/LocalAI) | llama.cpp、vLLM 等 | CPU / GPU | ✅ | 自托管网关 | MIT |
@@ -2837,7 +2837,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | 数据库 | 用途 | 混合检索 | 部署 | 托管云 | 许可证 |
 | --- | --- | --- | --- | --- | --- |
 | [Qdrant](https://github.com/qdrant/qdrant) | 过滤与混合检索 | ✅ | 自托管 / 云 | ✅ | Apache-2.0 |
-| [Weaviate](https://github.com/weaviate/weaviate) | 关键词 + 向量搜索 | ✅ | 自托管 / 云 | ✅ | BSD-3-Clause |
+| [Weaviate](https://github.com/weaviate/weaviate) | 关键词 + 向量搜索 | ✅ | 自托管 / 云 | ✅ | BSD-3-Clause 或 Weaviate License |
 | [Pinecone](https://www.pinecone.io/) | 托管向量数据库 | ✅ | 托管 | ✅ | 商业服务 |
 | [Chroma](https://github.com/chroma-core/chroma) | 嵌入数据库 | ⚠️ | 本地 / 服务 | ❌ Chroma Cloud 读已于 2026-12-22 停止 | Apache-2.0 |
 | [Milvus](https://github.com/milvus-io/milvus) | 分布式向量数据库 | ✅ | 自托管 / 云 | ✅ Zilliz | Apache-2.0 |
@@ -3044,7 +3044,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | 模型 | 维度 | 输入上限 | 输入 | 部署 | Matryoshka | 许可证 |
 | --- | --- | --- | --- | --- | --- | --- |
 | [text-embedding-3-large / small](https://developers.openai.com/api/docs/guides/embeddings) | 3072 / 1536 | 8192 | 文本 | 托管 | ✅ | 供应商条款 |
-| [Cohere Embed v4](https://docs.cohere.com/docs/cohere-embed) | 256–1536 | 128K | 多模态 | 托管 | ✅ | 供应商条款 |
+| [Cohere Embed 5](https://docs.cohere.com/docs/cohere-embed) | 256–2048 | 128K | 多模态 | 托管 | ✅ | 供应商条款 |
 | [Gemini Embedding 2](https://ai.google.dev/gemini-api/docs/embeddings) | 128–3072 | 8192 | 多模态 | 托管 | ✅ | 供应商条款 |
 | [BGE-M3](https://huggingface.co/BAAI/bge-m3) | 1024 | 8192 | 文本 | 开放权重 | ❌ | MIT |
 | [Jina Embeddings v4](https://huggingface.co/jinaai/jina-embeddings-v4) | 128–2048 | 32768 | 多模态 | 开放权重 | ✅ | Qwen Research License |
@@ -3254,7 +3254,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想构建多智能体编排系统**
 → 显式图用 **LangGraph**，交接用 **OpenAI Agents SDK**，组合用 **Google Agent Development Kit**，TypeScript 用 **Mastra**；每个委派任务都要有负责人和停止条件（核对于 2026-12）。
 - **LangGraph** — 适合：重试、超时以及谁可以调用工具都必须在图里看得见。注意：1.3.0 需要 Python 3.11 或更新版本（[发布](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0)）。
-- **OpenAI Agents SDK** — 适合：交接、护栏和追踪应跟随 OpenAI SDK。注意：v1.0.0-alpha.6 是预发布版，默认 `max_turns` 不设上限；当前稳定版为 v0.29.0（2026-12-21）（[发布](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0)）。
+- **OpenAI Agents SDK** — 适合：交接、护栏和追踪应跟随 OpenAI SDK。注意：v1.0.0-alpha.7 是预发布版；Codex 仍然没有默认的模型调用上限，Classic 仍然默认十轮。当前稳定版为 v0.30.0（2026-12-24）（[发布](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0)）。
 - **Google Agent Development Kit** — 适合：技术栈是 ADK 上的 Python 智能体、工具和工作流。注意：2.x 功能线与 1.x 维护线不是同一条发布（[仓库](https://github.com/google/adk-python)）。
 - **Mastra** — 适合：工作流、记忆和追踪应该用 TypeScript。注意：核心是 Apache-2.0，企业目录使用另外的条款（[仓库](https://github.com/mastra-ai/mastra)）。
 - **CrewAI** — 适合：设计是一组角色加上事件驱动的流程。注意：工作目录的约束，以及每个角色拿到的工具，都要你来管（[仓库](https://github.com/crewAIInc/crewAI)）。
@@ -3585,7 +3585,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **Ollama** — 适合：应用只需要一个兼容 OpenAI 的本地端点。注意：你拉取的模型仍受该模型自己的许可约束（[仓库](https://github.com/ollama/ollama)）。
 - **llama.cpp** — 适合：服务器应在你已有的硬件上跑 GGUF。注意：量化会改变质量；要实测（[仓库](https://github.com/ggml-org/llama.cpp)）。
 - **vLLM** — 适合：多个内部应用需要 GPU 服务器上的吞吐。注意：v0.35.0（2026-12-08）已将发行镜像迁至 Python 3.14 / CUDA 13.2.1 / ROCm 10.1，升级前请核对 GPU 驱动兼容性（[发布](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)）。
-- **SGLang** — 适合：你想要一个带结构化生成、并且已经集成了你要用的模型的服务栈。注意：Latest 发布是 v1.0.0（发布页写 04 Dec，页面没有印年份）。从 0.5 系列（含 v0.5.19）升级会移除在 0.5 中弃用的标志，管理路由需要 admin API key（[发布](https://github.com/sgl-project/sglang/releases/tag/v1.0.0)）。
+- **SGLang** — 适合：你想要一个带结构化生成、并且已经集成了你要用的模型的服务栈。注意：Latest 发布是 v1.0.1（发布页写 22 Dec，页面没有印年份；GitHub API published_at 2026-12-22T05:08:06Z）。从 0.5 系列（含 v0.5.19）升级会移除在 0.5 中弃用的标志，管理路由需要 admin API key（[发布](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)）。
 
 **我想要能路由模型并封顶花费的网关**
 → 在模型调用之前执行预算：自托管网关用 **Bifrost**，账户在 AWS 用 **Amazon Bedrock Gateway**（核对于 2026-12）。
