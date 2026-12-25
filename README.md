@@ -1351,6 +1351,8 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 - [GMO Pepabo Lolipop! AI Gateway](https://prtimes.jp/main/html/rd/p/000005635.000000136.html) - 🆕 🇯🇵 **December 21, 2026 (proprietary managed Japanese AI gateway)**. Single-API-key domestic AI gateway by GMO Pepabo sequentially adding sovereign Japanese models and inference services from Sakana AI, SB Intuitions, Fixstars, and Preferred Networks (`PLaMo 3.1 Prime`).
 - [Databricks Unity Gateway Insights](https://learn.microsoft.com/en-us/azure/databricks/release-notes/unity-gateway/) - 🆕 🧪 **November 17, 2026 (Beta; proprietary Databricks / Azure Databricks feature)**. Genie-generated usage and token-waste analytics reports over sampled sessions in the Unity Gateway unified trace table to audit how teams use AI agents and identify wasted tokens.
 
+- [9RouterX](https://github.com/yanstd888/9routerx) - Self-hosted single-binary Go LLM gateway and token saver with an embedded dashboard, routing coding agents across 416 provider entries and 248 free models with OpenAI/Anthropic/Gemini translation ([docs](https://9routerx.yanstd.dev/)). ![GitHub stars](https://img.shields.io/github/stars/yanstd888/9routerx?style=flat-square)
+
 ## 🎯 Fine-tuning, Post-training & Agent RL
 
 *Libraries and hosted APIs that fine-tune open-weight models or train agents with reinforcement learning.*
