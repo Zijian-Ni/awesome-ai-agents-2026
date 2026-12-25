@@ -2547,7 +2547,7 @@
 | [ACP](https://github.com/agentclientprotocol/agent-client-protocol) | Zed Industries | エディタ ↔ コーディングエージェント | JSON-RPC over stdio | Apache-2.0 | ⚠️ エディタ生態系 |
 | [AGENTS.md](https://agents.md/) | オープンな慣習 | リポジトリ単位のエージェント指示 | Markdown ファイル | オープンな慣習 | ✅ コーディングエージェントが広く読む |
 | [AP2](https://ap2-protocol.org/) | Google + パートナー | エージェント決済と委任 | HTTP + 署名付き委任 | Apache-2.0 | 🧪 パイロット |
-| [x402](https://github.com/coinbase/x402) | Coinbase | HTTP 402 機械決済 | HTTP ヘッダ | Apache-2.0 | ⚠️ エージェント商取引のニッチ |
+| [x402](https://github.com/x402-foundation/x402) | x402 Foundation | HTTP 402 機械決済 | HTTP ヘッダ | Apache-2.0 | ⚠️ エージェント商取引のニッチ |
 | [WebMCP](https://webmachinelearning.github.io/webmcp/) | W3C コミュニティ | サイト操作をブラウザエージェントへ公開 | ブラウザ API | W3C ドラフト | 🧪 初期ドラフト |
 | [WAG](https://claude.com/resources/articles/workload-authorization-grant) | Anthropic + IETF ドラフト | 範囲限定のワークロード認可 | OAuth ベース | IETF ドラフト | 🧪 beta |
 
@@ -2782,7 +2782,7 @@ tok/s の値はハードウェア、量子化、バッチサイズ、コンテ�
 | [Helicone](https://github.com/Helicone/helicone) | ⚠️ プロキシ | ✅ | ✅ | クラウド / 自前 | Apache-2.0 |
 | [Bifrost](https://github.com/maximhq/bifrost) | ✅ | ✅ | ✅ | 自前 | Apache-2.0 |
 | [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ スマートルーティング | ✅ | ✅ | AWS マネージド；プレビューリリース（アクセス申請フォーム） | 商用 |
-| [Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway) | ✅ | ⚠️ | ✅ | Kubernetes | Apache-2.0 |
+| [Agent Router](https://github.com/theagentrouter/agent-router) (formerly Envoy AI Gateway) | ✅ | ⚠️ | ✅ | Kubernetes | Apache-2.0 |
 | [Traefik AI Gateway](https://doc.traefik.io/traefik/) | ⚠️ | ❌ | ✅ | 自前 | MIT |
 
 ---
@@ -2845,7 +2845,7 @@ LiveKit Agents、Pipecat、Vapi、Retell などの音声エージェント基盤
 | [Runway Aleph 2.0](https://docs.dev.runwayml.com/guides/models/) | 動画編集 | ホスト | ⚠️ | — | ✅ `aleph2` |
 | [Kling 4.5 Preview](https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access) | 音声付き生成 | ホスト | ✅ | 45s | ⚠️ 購読者プレビュー；一部企業向け API；完全版 4.5 は未公開 |
 | [Seedance 2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) | 参照ガイド動画 | ホスト | ✅ | 30s ワンショット | ✅ 延長は別機能 |
-| [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) | 動画 + ステレオ音声 | オープンウェイト | ✅ | 15s / 2K | ⚠️ 独自ライセンス |
+| [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) | 動画 + ステレオ音声 | オープンウェイト | ✅ | 15s; 公開ウェイトは 768p（2K 再生成モジュールはオープンソースではない） | ⚠️ 独自ライセンス |
 | [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | マルチショット動画/音声 | オープンウェイト | ✅ | — | ⚠️ 独自の商用条件 |
 | [HappyWan](https://docs.qwencloud.com/models/happywan) | 参照動画 + 延長 | ホスト | ⚠️ | 45s ワンショット | ✅ 480P–1080P |
 
@@ -3496,9 +3496,9 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **LTX-2.5** — 向いている：自分の機材でマルチショットの動画と音声を作るオープンウェイトが欲しいとき。注意点：ライセンスはそのモデルの商用条件であり、包括的なオープンソース許諾ではない（[重み](https://huggingface.co/Lightricks/LTX-2.5)）。
 
 **生成した音楽やサウンドトラックが欲しい**
-→ Gemini API の曲は **Lyria 4**（または **Lyria 3.5**）、ホスト型スタジオは **Suno v5.5**、小さめのオープンウェイトで足りるときは **Stable Audio 3.0**（2026-12-15 確認）。
+→ Gemini API の曲は **Lyria 4**（または **Lyria 3.5**）、ホスト型スタジオは **Suno v6.1**、小さめのオープンウェイトで足りるときは **Stable Audio 3.0**（2026-12-25 確認）。
 - **Lyria 4** — 向いている：Gemini API で 48 kHz フル楽曲（約 45 秒〜5 分）・マルチターン編集・SynthID/C2PA 付記を使いたいとき。注意点：有料層専用で 1 曲／編集ターンあたり $0.10（無料枠なし）、またリアルタイムの `lyria-realtime-exp` / `BidiGenerateMusic` Live Music API は 2026-12-15 に自動転送なしで終了済み（[モデル](https://aistudio.google.com/docs/models/lyria-4)、[非推奨情報](https://aistudio.google.com/docs/deprecations)）。
-- **Suno v5.5** — 向いている：ボーカル、ブラウザの DAW、検証済みの声が欲しいとき。注意点：カスタムの声には Suno の検証が必要である。次の版という噂はリリースではない（[記事](https://suno.com/blog/v5-5)）。
+- **Suno v6.1** — 向いている：ボーカル、ブラウザのスタジオ、検証済みの声が欲しいとき。注意点：カスタムの声には Suno の検証が必要である。v6.1 は 2026年12月14日の記事にある購読者向けモデルで、v6 を土台にしている。この項目は v5.5 の生成が停止したとは書いていない（[v6.1](https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration)）。
 - **Eleven Music** — 向いている：音楽を ElevenLabs の音声エージェントや文字起こしの流れの横に置きたいとき。注意点：音楽生成とライブ文字起こしは、同じサイト上の別製品である（[サイト](https://elevenlabs.io/)）。
 - **Stable Audio 3.0** — 向いている：中または小のオープンウェイトで足り、Stability のライセンスを満たせるとき。注意点：Large とオープンウェイトのサイズは、同じ配備権を共有しない（[製品](https://stability.ai/stable-audio)）。
 
@@ -3506,7 +3506,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 → 指示による編集と参照画像があるモデルを優先する。**Nano Banana 3**、**GPT-Image-2.6**、**Midjourney V8.2 Edit**（2026-12 確認）。
 - **Nano Banana 3** — 向いている：Gemini API でマスク、レイヤー、高い出力解像度が必要なとき。注意点：公式の価格表では、画像出力はテキスト出力と別に課金される（[価格](https://ai.google.dev/gemini-api/docs/pricing)）。
 - **GPT-Image-2.6** — 向いている：編集がマークアップ誘導か、OpenAI API の中に留める必要があるとき。注意点：`gpt-image-2` と `gpt-image-2-2026-04-21` は Deprecated で、停止日は February 10, 2027。推奨の置き換えは `gpt-image-2.6-sunburst` または `gpt-image-2.6-flare`（[非推奨一覧](https://developers.openai.com/api/docs/deprecations)）。
-- **Midjourney V8.2 Edit** — 向いている：作り手がすでに Midjourney の alpha サイトで作業し、参照を最大四つ渡せるとき。注意点：V8.2 Edit は alpha である。主生成モデルは引き続き V8.1（[変更履歴](https://updates.midjourney.com/alpha-changelog-9-2-26/)）。
+- **Midjourney V8.2 Edit** — 向いている：作り手がすでに Midjourney で作業し、参照を最大四つ渡せるとき。注意点：V9 は 2026年12月9日から既定の生成器であり、V9 画像の編集は V8.2 Edit Model を使う。V8.1 は現在の既定ではない（[バージョン](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version)）。
 - **FLUX 3.1** — 向いている：速い API 編集が欲しく、すでに Black Forest Labs のアカウントがあるとき。注意点：FLUX.2 のオープンウェイト版は、ホスト型 3.1 API と条件が異なる（[記事](https://bfl.ai/blog/flux-3-1)）。
 - **Seedream 5.5** — 向いている：同じ商品写真が長い編集の連鎖に耐える必要があるとき。注意点：複数ラウンドの一貫性はベンダーの主張である。自分の商品写真で確認する（[記事](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5)）。
 
@@ -3885,7 +3885,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **GPT-Image-2.6** — 向いている：SVG や短い GIF を含め、画像を OpenAI API に残すとき。注意点：`gpt-image-2` と `gpt-image-2-2026-04-21` は Deprecated で、停止日は February 10, 2027。推奨の置き換えは `gpt-image-2.6-sunburst` または `gpt-image-2.6-flare`（[非推奨一覧](https://developers.openai.com/api/docs/deprecations)）。
 - **Seedream 5.5** — 向いている：画像を何ラウンドも編集するとき。注意点：これは画像のファミリーであり、Seedance の動画ではない（[記事](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5)）。
 - **FLUX 3.1** — 向いている：2026 年 12 月の Black Forest Labs 静止画 API が欲しいとき。注意点：ホスト型 3.1 の価格は、FLUX.2 オープンウェイトの条件ではない（[記事](https://bfl.ai/blog/flux-3-1)）。
-- **Midjourney V8.2 Edit** — 向いている：作り手が alpha サイトにいて、仕事が指示による編集であるとき。注意点：これは alpha である。主生成器は V8.1 のまま（[変更履歴](https://updates.midjourney.com/alpha-changelog-9-2-26/)）。
+- **Midjourney V8.2 Edit** — 向いている：仕事が Midjourney 内の指示による編集で、参照を最大四つ渡せるとき。注意点：V9 は 2026年12月9日から既定の生成器であり、V9 画像の編集は V8.2 Edit Model を使う。V8.1 は現在の既定ではない（[バージョン](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version)）。
 
 **動画生成・編集が必要**
 → Gemini API 上の対話的な修正は **Gemini Omni 1.2 Flash**、重みを自分で動かすときは **LTX-2.5**。Veo 3.1 プレビューで新しい Gemini API の流れを始めず、退役した OpenAI Videos API にも新しい流れを載せない（2026-12 確認）。
@@ -3907,9 +3907,9 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Inkling** — 向いている：Thinking Machines のカードにある Apache-2.0 の許諾が要件であるとき。注意点：Kimi K3、MiniMax M3、Llama は別の条件である。このラベルをそれらへ流用しない（[モデル](https://thinkingmachines.ai/inkling/)）。
 
 **埋め込みと再ランキングが必要**
-→ 埋め込みは自分の GPU の **Qwen3-Embedding** か、**Cohere Embed v4**、**Gemini Embedding 2**、**Voyage 4** のようなホスト型を使い、その後で候補を再ランクする（2026-12 確認）。
+→ 埋め込みは自分の GPU の **Qwen3-Embedding** か、**Cohere Embed 5**、**Gemini Embedding 2**、**Voyage 4** のようなホスト型を使い、その後で候補を再ランクする（2026-12-25 確認）。
 - **Qwen3-Embedding** — 向いている：ベクトルが、自分で動かす Apache-2.0 の重みである必要があるとき。注意点：0.6B、4B、8B は次元も品質も異なる（[重み](https://huggingface.co/Qwen/Qwen3-Embedding-8B)）。
-- **Cohere Embed v4** — 向いている：ホスト型のマルチモーダル埋め込みが欲しく、自分のコーパスで採点するとき。注意点：プロバイダーの条件と、頼むベクトルサイズは請求の一部である（[ドキュメント](https://docs.cohere.com/docs/cohere-embed)）。
+- **Cohere Embed 5** — 向いている：現行のホスト型マルチモーダル系列（`embed-v5.0-pro` または `embed-v5.0-fast`）が欲しく、自分のコーパスで採点するとき。注意点：プロバイダーの条件と、頼むベクトルサイズは請求の一部である。`embed-v4.0` は今も載っているが、最新の系列ではない（[ドキュメント](https://docs.cohere.com/docs/cohere-embed)）。
 - **Gemini Embedding 2** — 向いている：残りのスタックがすでに Gemini にあるとき。注意点：そのベクトルを、再索引なしに別ファミリーの索引と混ぜない（[ドキュメント](https://ai.google.dev/gemini-api/docs/embeddings)）。
 - **Voyage 4** — 向いている：ホスト型のテキストまたはコード埋め込みが欲しく、再ランクは別に行うとき。注意点：Voyage 4 Nano がオープンウェイトの姉妹である。ホスト型の名前はそのファイルではない（[ドキュメント](https://docs.voyageai.com/docs/embeddings)）。
 

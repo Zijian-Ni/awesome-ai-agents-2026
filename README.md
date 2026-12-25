@@ -2547,7 +2547,7 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 | [ACP](https://github.com/agentclientprotocol/agent-client-protocol) | Zed Industries | Editor ↔ coding-agent protocol | JSON-RPC over stdio | Apache-2.0 | ⚠️ editor ecosystem |
 | [AGENTS.md](https://agents.md/) | Open convention | Repo-level agent instructions | Markdown file | Open convention | ✅ widely read by coding agents |
 | [AP2](https://ap2-protocol.org/) | Google + partners | Agent payments and mandates | HTTP + signed mandates | Apache-2.0 | 🧪 pilot |
-| [x402](https://github.com/coinbase/x402) | Coinbase | HTTP 402 machine payments | HTTP header | Apache-2.0 | ⚠️ agent-commerce niche |
+| [x402](https://github.com/x402-foundation/x402) | x402 Foundation | HTTP 402 machine payments | HTTP header | Apache-2.0 | ⚠️ agent-commerce niche |
 | [WebMCP](https://webmachinelearning.github.io/webmcp/) | W3C community | Expose site actions to browser agents | Browser API | W3C draft | 🧪 early draft |
 | [WAG](https://claude.com/resources/articles/workload-authorization-grant) | Anthropic + IETF draft | Scoped workload authorization | OAuth-based | IETF draft | 🧪 beta |
 
@@ -2782,7 +2782,7 @@ Benchmark tok/s numbers depend on hardware, quantization, batch size and context
 | [Helicone](https://github.com/Helicone/helicone) | ⚠️ proxy | ✅ | ✅ | Cloud / self-host | Apache-2.0 |
 | [Bifrost](https://github.com/maximhq/bifrost) | ✅ | ✅ | ✅ | Self-host | Apache-2.0 |
 | [Amazon Bedrock Gateway](https://aws.amazon.com/bedrock/) | ✅ smart routing | ✅ | ✅ | AWS managed; preview release (access form) | Commercial |
-| [Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway) | ✅ | ⚠️ | ✅ | Kubernetes | Apache-2.0 |
+| [Agent Router](https://github.com/theagentrouter/agent-router) (formerly Envoy AI Gateway) | ✅ | ⚠️ | ✅ | Kubernetes | Apache-2.0 |
 | [Traefik AI Gateway](https://doc.traefik.io/traefik/) | ⚠️ | ❌ | ✅ | Self-host | MIT |
 
 ---
@@ -2845,7 +2845,7 @@ Voice-agent frameworks such as LiveKit Agents, Pipecat, Vapi and Retell wrap the
 | [Runway Aleph 2.0](https://docs.dev.runwayml.com/guides/models/) | Video editing | Hosted | ⚠️ | — | ✅ `aleph2` |
 | [Kling 4.5 Preview](https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access) | Generation with audio | Hosted | ✅ | 45s | ⚠️ subscriber preview; API for select enterprise; full 4.5 not yet released |
 | [Seedance 2.5](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) | Reference-guided video | Hosted | ✅ | 30s one-shot | ✅ extension is separate |
-| [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) | Video + stereo audio | Open weights | ✅ | 15s / 2K | ⚠️ custom license |
+| [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3) | Video + stereo audio | Open weights | ✅ | 15s; released weights 768p (2K regenerate module not open-sourced) | ⚠️ custom license |
 | [LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | Multishot video/audio | Open weights | ✅ | — | ⚠️ custom commercial terms |
 | [HappyWan](https://docs.qwencloud.com/models/happywan) | Reference video + extension | Hosted | ⚠️ | 45s single-shot | ✅ 480P–1080P |
 
@@ -3496,9 +3496,9 @@ These picks are for making assets. A vendor demo is not a licence to use a real 
 - **LTX-2.5** — Pick if: you want open weights for multishot video and audio on hardware you run. Watch out: the licence is commercial and model-specific, not a blanket open-source grant ([weights](https://huggingface.co/Lightricks/LTX-2.5)).
 
 **I want generated music or a soundtrack**
-→ Use **Lyria 4** (or **Lyria 3.5**) for a Gemini API song, **Suno v5.5** for a hosted studio, and **Stable Audio 3.0** when a smaller open-weight variant is enough (checked 2026-12-15).
+→ Use **Lyria 4** (or **Lyria 3.5**) for a Gemini API song, **Suno v6.1** for a hosted studio, and **Stable Audio 3.0** when a smaller open-weight variant is enough (checked 2026-12-25).
 - **Lyria 4** — Pick if: you want 48 kHz full-length songs (~45s–5 min) with multi-turn editing and SynthID/C2PA via the Gemini API. Watch out: paid tier only at $0.10 per song/edit turn (no free tier), and the realtime `lyria-realtime-exp` / `BidiGenerateMusic` Live Music API was shut down on 2026-12-15 with no automatic rerouting ([model](https://aistudio.google.com/docs/models/lyria-4), [deprecations](https://aistudio.google.com/docs/deprecations)).
-- **Suno v5.5** — Pick if: you want vocals, a browser DAW and a voice you have verified. Watch out: a custom voice still needs Suno's verification, and a rumor of a later version is not a release ([post](https://suno.com/blog/v5-5)).
+- **Suno v6.1** — Pick if: you want vocals, a browser studio and a voice you have verified. Watch out: a custom voice still needs Suno's verification. v6.1 is the subscriber model in the December 14, 2026 post and builds on v6. This bullet does not say v5.5 generation is shut off ([v6.1](https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration)).
 - **Eleven Music** — Pick if: music sits next to an ElevenLabs voice agent or transcript pipeline. Watch out: music generation and live transcription are different products on the same site ([site](https://elevenlabs.io/)).
 - **Stable Audio 3.0** — Pick if: a medium or small open-weight model is enough and you can meet the Stability licence. Watch out: Large and the open-weight sizes do not share one deployment right ([product](https://stability.ai/stable-audio)).
 
@@ -3506,7 +3506,7 @@ These picks are for making assets. A vendor demo is not a licence to use a real 
 → Prefer a model with instruction edits and reference images: **Nano Banana 3**, **GPT-Image-2.6** or **Midjourney V8.2 Edit** (checked 2026-12).
 - **Nano Banana 3** — Pick if: you need masks, layers or a high output resolution through the Gemini API. Watch out: image output is priced separately from text output on the official card ([pricing](https://ai.google.dev/gemini-api/docs/pricing)).
 - **GPT-Image-2.6** — Pick if: the edit is markup-guided or must stay inside the OpenAI API. Watch out: `gpt-image-2` and `gpt-image-2-2026-04-21` are Deprecated, with shutdown date February 10, 2027; the recommended replacement is `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare` ([deprecations](https://developers.openai.com/api/docs/deprecations)).
-- **Midjourney V8.2 Edit** — Pick if: artists already work on the Midjourney alpha site and can supply up to four references. Watch out: V8.2 Edit is alpha; the main generator is still V8.1 ([changelog](https://updates.midjourney.com/alpha-changelog-9-2-26/)).
+- **Midjourney V8.2 Edit** — Pick if: artists already work in Midjourney and can supply up to four references. Watch out: V9 has been the default generator since December 9, 2026, and edits on V9 images use the V8.2 Edit Model. V8.1 is not the current default ([version](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version)).
 - **FLUX 3.1** — Pick if: you want a fast API edit and already have a Black Forest Labs account. Watch out: FLUX.2 open-weight variants have different terms from the hosted 3.1 API ([post](https://bfl.ai/blog/flux-3-1)).
 - **Seedream 5.5** — Pick if: the same product photo must survive a long chain of edits. Watch out: consistency across rounds is the vendor's claim; check it on your own packshots ([post](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5)).
 
@@ -3885,7 +3885,7 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 - **GPT-Image-2.6** — Pick if: the image stays in the OpenAI API, including SVG or a short GIF. Watch out: `gpt-image-2` and `gpt-image-2-2026-04-21` are Deprecated, with shutdown date February 10, 2027; the recommended replacement is `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare` ([deprecations](https://developers.openai.com/api/docs/deprecations)).
 - **Seedream 5.5** — Pick if: the picture will be edited across many rounds. Watch out: it is the image family, not Seedance video ([post](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5)).
 - **FLUX 3.1** — Pick if: you want the December 2026 Black Forest Labs still-image API. Watch out: hosted 3.1 prices are not the FLUX.2 open-weight terms ([post](https://bfl.ai/blog/flux-3-1)).
-- **Midjourney V8.2 Edit** — Pick if: artists are on the alpha site and the job is an instruction edit. Watch out: it is alpha; the main generator remains V8.1 ([changelog](https://updates.midjourney.com/alpha-changelog-9-2-26/)).
+- **Midjourney V8.2 Edit** — Pick if: the job is an instruction edit inside Midjourney, with up to four references. Watch out: V9 has been the default generator since December 9, 2026, and edits on V9 images use the V8.2 Edit Model. V8.1 is not the current default ([version](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version)).
 
 **I need video generation or editing**
 → Use **Gemini Omni 1.2 Flash** for conversational edits on the Gemini API, and **LTX-2.5** when you must run weights yourself. Do not start a new Gemini API pipeline on Veo 3.1 preview, and do not plan a new pipeline on the retired OpenAI Videos API (checked 2026-12).
@@ -3907,9 +3907,9 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 - **Inkling** — Pick if: the Apache-2.0 grant on the Thinking Machines card is the requirement. Watch out: Kimi K3, MiniMax M3 and Llama are different terms; do not borrow this label for them ([model](https://thinkingmachines.ai/inkling/)).
 
 **I need embeddings and reranking**
-→ Embed with **Qwen3-Embedding** on your GPU or a hosted model such as **Cohere Embed v4**, **Gemini Embedding 2** or **Voyage 4**, then rerank the candidates (checked 2026-12).
+→ Embed with **Qwen3-Embedding** on your GPU or a hosted model such as **Cohere Embed 5**, **Gemini Embedding 2** or **Voyage 4**, then rerank the candidates (checked 2026-12-25).
 - **Qwen3-Embedding** — Pick if: the vectors must be Apache-2.0 weights you run. Watch out: 0.6B, 4B and 8B are different dimensions and quality ([weights](https://huggingface.co/Qwen/Qwen3-Embedding-8B)).
-- **Cohere Embed v4** — Pick if: you want a hosted multimodal embedding and will score it on your corpus. Watch out: provider terms and the vector size you request are part of the bill ([docs](https://docs.cohere.com/docs/cohere-embed)).
+- **Cohere Embed 5** — Pick if: you want the current hosted multimodal family (`embed-v5.0-pro` or `embed-v5.0-fast`) and will score it on your corpus. Watch out: provider terms and the vector size you request are part of the bill. `embed-v4.0` is still listed and is not the latest family ([docs](https://docs.cohere.com/docs/cohere-embed)).
 - **Gemini Embedding 2** — Pick if: the rest of the stack is already on Gemini. Watch out: do not mix its vectors with another family's index without a reindex ([docs](https://ai.google.dev/gemini-api/docs/embeddings)).
 - **Voyage 4** — Pick if: you want a hosted text or code embedding and will rerank separately. Watch out: Voyage 4 Nano is the open-weight sibling; the hosted names are not that file ([docs](https://docs.voyageai.com/docs/embeddings)).
 
