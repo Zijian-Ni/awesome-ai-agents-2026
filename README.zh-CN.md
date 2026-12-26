@@ -3157,7 +3157,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [Open Interpreter](https://github.com/openinterpreter/open-interpreter) | 面向低成本模型的编程智能体；计算机使用是 QA 技能 | Shell + 代码 | 本地 | Apache-2.0 | macOS、Linux、Windows 上的原生 OS 沙箱 |
 | [UFO](https://github.com/microsoft/UFO) | Windows 应用自动化 | Windows UI Automation | 本地 | MIT | 仅 Windows |
 | [Screenpipe](https://github.com/screenpipe/screenpipe) | 屏幕录制与上下文 | 屏幕捕获 | 本地 | 商业许可（见仓库 LICENSE.md） | 仅录制层 |
-| [Microsoft Sico](https://www.microsoft.com/) | GUI 定位模型 | 模型 | 本地 / API | 以模型卡为准 | 研究预览 |
+| [Microsoft Sico](https://www.microsoft.com/) | GUI 定位模型 | 模型 | 本地 / API | 以模型卡为准 | 2026-12-04 已发布 |
 
 桌面控制应按任务限定范围；截图-点击循环能读到用户可见的一切内容。
 
@@ -3647,7 +3647,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 → 简单的本地 API 用 **Ollama**，CPU 或较小 GPU 用 **llama.cpp**，多个应用需要连续批处理时用 **vLLM** 或 **SGLang**（核对于 2026-12）。
 - **Ollama** — 适合：应用只需要一个兼容 OpenAI 的本地端点。注意：你拉取的模型仍受该模型自己的许可约束（[仓库](https://github.com/ollama/ollama)）。
 - **llama.cpp** — 适合：服务器应在你已有的硬件上跑 GGUF。注意：量化会改变质量；要实测（[仓库](https://github.com/ggml-org/llama.cpp)）。
-- **vLLM** — 适合：多个内部应用需要 GPU 服务器上的吞吐。注意：v0.36.0（2026-12-25）默认发行镜像基于 Python 3.14 / CUDA 13.2 / ROCm 10.1，升级前请核对 GPU 驱动兼容性（[发布](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)）。
+- **vLLM** — 适合：多个内部应用需要 GPU 服务器上的吞吐。注意：v0.36.0（2026-12-25）的默认发行镜像基于 Python 3.14 / CUDA 13.2，ROCm 10.1 镜像另行发布，升级前请核对 GPU 驱动兼容性（[发布](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)）。
 - **SGLang** — 适合：你想要一个带结构化生成、并且已经集成了你要用的模型的服务栈。注意：Latest 发布是 v1.0.1（发布页写 22 Dec，页面没有印年份；GitHub API published_at 2026-12-22T05:08:06Z）。从 0.5 系列（含 v0.5.19）升级会移除在 0.5 中弃用的标志，管理路由需要 admin API key（[发布](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)）。
 
 **我想要能路由模型并封顶花费的网关**
@@ -4221,7 +4221,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | 尚未发布的模型名称 | 生产依赖规划 | **你能获取权重或调用 API** 的模型 | 核实官方模型卡和实际访问权限 |
 | 单一排行榜分数 | 选择编程 Agent | 多个基准加**自有仓库评测** | 测试框架、任务分布和测试质量各不相同；[OpenRouter 2026 年度报告](https://openrouter.ai/state-of-ai/2026)（截至 2026-11-30）亦显示基准排名与真实 token 占比明显分化 |
 | 未打补丁的带浏览器 Agent 框架（如 pydantic-ai-harness <= 0.79.0） | 打开不受信任或受攻击者影响的网页 | **pydantic-ai-harness `0.80.0+`** 配合网络层出站隔离 | 高危 [CVE-2026-148141](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) 允许 `PlaywrightBrowser`/`CDPBrowser` 借重定向、Worker 或 Speculation Rules 绕过出站策略访问回环/内网地址，网络层隔离仍不可省 |
-| SSD KV 缓存宣传降本幅度（如 MFlashKV「便宜 99.4%」） | 估算端到端推理总成本或通用本地部署 | **在目标硬件与推理栈上实测端到端成本** | 99.4% 仅比较每 GB NVMe SSD 与 HBM 存储介质单价；模型权重、实时计算与热缓存仍需 HBM，且强耦合企业级网卡与固态硬盘（[MFlashKV](https://github.com/MiniMax-AI/MFlashKV)） |
+| SSD-KV 标题降本（MFlashKV 论文中 DRAM 与 SSD 的成本比） | 估算端到端推理总成本或通用本地部署 | **在目标硬件与推理栈上实测端到端成本** | 论文写明主机 DRAM 大约比 SSD 贵 22 倍，同时热 KV 仍留在 GPU HBM。论文没有给出每 GB NVMe 相对 HBM 便宜 99.4% 的数字。请在自己的技术栈上测量端到端成本（[论文](https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf)）。 |
 | OpenAI `gpt-5` / `gpt-5-mini` / `gpt-5-nano` / `gpt-5-pro` | 2026-12-11 之后的新 API 构建 | `gpt-5` 用 `gpt-6.2-sol`；`gpt-5-mini` 用 `gpt-6.1-terra`；`gpt-5-nano` 用 `gpt-6-luna`；`gpt-5-pro` 用带 `reasoning.mode: pro` 的 `gpt-6.2-sol` | 这些 ID 已于 2026-12-11 关闭，并列入 Past deprecations，不再作为 Upcoming 中的 Deprecated。替代型号仍是 gpt-6.2-sol、gpt-6.1-terra、gpt-6-luna，以及带 reasoning.mode pro 的 gpt-6.2-sol（[弃用表](https://developers.openai.com/api/docs/deprecations)） |
 | `o3` / `o3-pro` / `o4-mini` | 在其关闭日期之后继续发起推理调用 | `o3` 用 `gpt-6.2-sol`；`o3-pro` 用带 `reasoning.mode: pro` 的 `gpt-6.2-sol`；`o4-mini` 用 `gpt-5.6-terra` | `o4-mini` 已于 2026-10-23 关闭，列出的替代型号是 gpt-5.6-terra。`o3` 与 `o3-pro` 已于 2026-12-11 关闭，并列入 Past deprecations，不再标为 Deprecated（[弃用表](https://developers.openai.com/api/docs/deprecations)） |
 | `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | 新的 Claude 集成 | **Claude Sonnet 5.6**（`claude-sonnet-5-6`） | 该模型已于 2026-11-30 在 Anthropic 运营平台上退役，那些平台上的请求会失败。它在 Amazon Bedrock（`bedrock-runtime`）上仍作为已弃用模型提供（[弃用说明](https://platform.claude.com/docs/en/about-claude/model-deprecations)） |

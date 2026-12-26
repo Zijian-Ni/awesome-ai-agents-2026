@@ -3,6 +3,14 @@
 **Awesome AI Agents 2026** 的所有重要变更都记录于此。
 格式：`YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2026-12-26 (Desk audit) — vLLM 的 ROCm 镜像、Microsoft Sico 发布日期与 MFlashKV 成本比
+
+**~变更**
+
+- **场景指南** — 把本地模型提供给多个应用的 vLLM 注意项仍写 v0.36.0（2026-12-25）。默认 Docker 镜像是 Python 3.14 / CUDA 13.2（`vllm/vllm-openai:v0.36.0`）；ROCm 10.1 镜像另行发布（`vllm/vllm-openai-rocm:v0.36.0`）。驱动警告和发布链接保留（[发布](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)）。英文问题原文未改。
+- **对比表** — Microsoft Sico 的边界单元格改为 2026-12-04 已发布。模型卡印有该发布日期，且未称该模型为研究预览（[模型卡](https://huggingface.co/microsoft/Sico-GUI-9B)）。产品链接未改。
+- **反推荐** — MFlashKV 一行不再引用每 GB NVMe 相对 HBM 便宜 99.4% 的说法。论文写明主机 DRAM 大约比 SSD 贵 22 倍，热 KV 仍留在 GPU HBM，且没有写出 99.4%（[论文](https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf)）。
+
 ### 2026-12-26 — 晨间更新：蚂蚁集团 `Ling-3.3-flash` 正式发布与 API 定价、Cohere 与 Aleph Alpha 合并完成、PageIndex、OpenID `AAuth`、日本数字厅「源内」智能体对话里程碑、微软《Behind the prompts》、Anthropic《主动隐瞒信息》、LMMs-Lab Astra 分析、Google 供应链 ADK/MCP、腾讯云 Agent Runtime、`n8n Werk`、`Ling-Harness`、Agnes Harness、`FlashCUA`、阿里 `HappyShrimp 2.0`、美团小美、智源 `BrainToken`、`t3os`、Sage Agent、vLLM `v0.36.0`、OpenClaw `v2026.12.21`、Qwen Code `v0.32.0`、MCP Servers `v2.10.0` 及稳定版锁定 (en/zh/ja)
 
 目录在每种语言中从 1,882 条增至 1,898 条（跨多模态音频/音乐、智能体协议、智能体框架、Agent 沙箱、Agent 安全、RAG 与知识库、编程 Agent、桌面操控、个人 AI Agent、企业级平台、数据分析 Agent、科学/医疗 Agent 与 AI 研究工具共 +16 条），同步更新 18 项既有条目及稳定版/预发布指针、1 处场景指南版本锁定（`vLLM v0.36.0`）、更新 4 条并新增 1 条 **2026 AI 时间线**（`2026-04-24`、`2026-12-22（深夜）`、`2026-12-23`、`2026-12-25（晚间）`、`2026-12-26`）及三语更新日志。实时 GitHub 队列核查确认 **0 个开放 PR、0 个开放 Issue**。一手复核直接证实蚂蚁集团 12/26 `Ling-3.3-flash` 百灵开放平台定价（`developer.ant-ling.com` 人民币 `¥2.20 / ¥8.80 / ¥0.22` 每百万 token）、Cohere 与 Aleph Alpha 12/23 业务合并完成（同步修正 4/24 时间线表述并保持融资承诺分列）、Reverse API Engineer `v0.19.0` 及 `12K+` stars、`modelcontextprotocol/servers` `v2.10.0`（`GHSA-wmqp-mjqx-wrvr`）及仓库 `LICENSE` 中的 MIT 转 Apache-2.0 说明，并在 TLS 断开站点（`help.aliyun.com`、`gitcode.com`）替换为链接检查全绿的一手 URL（`developer.aliyun.com/article/1805855`、`github.com/openJiuwen-ai/jiuwenswarm/pull/9463`、`arxiv.org/abs/2610.22915v2`）。对比表、技术栈食谱与反推荐保持不动，交由每日 desk-audit 流水线维护。

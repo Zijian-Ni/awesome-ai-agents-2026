@@ -3159,7 +3159,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | [Open Interpreter](https://github.com/openinterpreter/open-interpreter) | 低コストモデル向けのコーディングエージェント。コンピュータ操作は QA スキル | シェル + コード | ローカル | Apache-2.0 | macOS、Linux、Windows のネイティブ OS サンドボックス |
 | [UFO](https://github.com/microsoft/UFO) | Windows アプリ自動化 | Windows UI Automation | ローカル | MIT | Windows のみ |
 | [Screenpipe](https://github.com/screenpipe/screenpipe) | 画面録画とコンテキスト | 画面キャプチャ | ローカル | 商用ライセンス（リポジトリの LICENSE.md を参照） | 録画レイヤーのみ |
-| [Microsoft Sico](https://www.microsoft.com/) | GUI グラウンディングモデル | モデル | ローカル / API | モデルカード参照 | 研究プレビュー |
+| [Microsoft Sico](https://www.microsoft.com/) | GUI グラウンディングモデル | モデル | ローカル / API | モデルカード参照 | 2026-12-04 公開 |
 
 デスクトップ制御はタスク単位で範囲を限定してください。スクリーンショットとクリックのループは、ユーザーが見えるものをすべて読み取れます。
 
@@ -3649,7 +3649,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 → 簡単なローカル API は **Ollama**、CPU か小さめの GPU は **llama.cpp**、複数アプリが連続バッチを必要とするときは **vLLM** か **SGLang**（2026-12 確認）。
 - **Ollama** — 向いている：アプリが OpenAI 互換のローカル端点だけを必要とするとき。注意点：取得したモデルは、そのモデル自身のライセンスに従う（[リポジトリ](https://github.com/ollama/ollama)）。
 - **llama.cpp** — 向いている：サーバーが、今ある機材で GGUF を動かすとき。注意点：量子化は品質を変える。測る（[リポジトリ](https://github.com/ggml-org/llama.cpp)）。
-- **vLLM** — 向いている：複数の内部アプリが GPU サーバー上のスループットを必要とするとき。注意点：v0.36.0（2026-12-25）の既定リリースイメージは Python 3.14 / CUDA 13.2 / ROCm 10.1 基盤であり、アップグレード前に GPU ドライバー互換性を確認する必要がある（[リリース](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)）。
+- **vLLM** — 向いている：複数の内部アプリが GPU サーバー上のスループットを必要とするとき。注意点：v0.36.0（2026-12-25）の既定リリースイメージは Python 3.14 / CUDA 13.2 で、ROCm 10.1 イメージは別に公開される。アップグレード前に GPU ドライバー互換性を確認する必要がある（[リリース](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)）。
 - **SGLang** — 向いている：構造化生成と、すでに統合されたモデルを持つサービングが欲しいとき。注意点：Latest リリースは v1.0.1 である（リリースページは 22 Dec と書き、年は印字されていない；GitHub API published_at 2026-12-22T05:08:06Z）。0.5 系（v0.5.19 を含む）からのアップグレードは、0.5 で非推奨になったフラグを削除し、管理ルートには admin API キーが必要である（[リリース](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)）。
 
 **モデルを振り分け、支出に上限を付けるゲートウェイが欲しい**
@@ -4223,7 +4223,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | 未公開のモデル名 | 本番依存関係の計画 | **自分が重みや API にアクセスできる**モデル | 公式モデルカードと実際の利用権限を確認する |
 | 一つのランキングの点数 | コーディングエージェント選定 | 複数のベンチマークと**自前のリポジトリ評価** | ハーネス、課題分布、テスト品質は異なる。[OpenRouter 2026 年次報告](https://openrouter.ai/state-of-ai/2026)（2026-11-30 時点）でもベンチマーク順位と実トークン比率の乖離が顕著 |
 | 未修正のブラウザ内蔵エージェントハーネス（例：pydantic-ai-harness <= 0.79.0） | 信頼できないページや攻撃者制御ページの閲覧 | **pydantic-ai-harness `0.80.0+`** とネットワーク層エグレス隔離 | 高深刻度 [CVE-2026-148141](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) ではリダイレクト・Worker・Speculation Rules 経由で `PlaywrightBrowser`/`CDPBrowser` のエグレス制限を迂回しローカル／内部網へ到達可能であり、ネットワーク層隔離が引き続き必須 |
-| SSD KV キャッシュの見出し削減率（例：MFlashKV の「99.4% 安価」） | 推論総コストの見積りや一般的なローカル運用 | **対象ハードウェアと推論スタックでのエンドツーエンド実測** | 99.4% は GB 当たり NVMe SSD と HBM の媒体単価比較であり、重み・演算・ホットキャッシュには依然 HBM が必要で、企業向け NIC/SSD との強い結合を伴う（[MFlashKV](https://github.com/MiniMax-AI/MFlashKV)） |
+| SSD-KV の見出し上の削減（MFlashKV 論文の DRAM 対 SSD コスト比） | 推論総コストの見積りや一般的なローカル運用 | **対象ハードウェアと推論スタックでのエンドツーエンド実測** | 論文は、ホスト DRAM が SSD より約 22 倍高価で、ホット KV は GPU の HBM に残すと述べている。GB あたりの NVMe 対 HBM の 99.4% という数字は述べていない。自分のスタックでエンドツーエンドのコストを測ること（[論文](https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf)）。 |
 | OpenAI `gpt-5` / `gpt-5-mini` / `gpt-5-nano` / `gpt-5-pro` | 2026-12-11 以降の新規 API 構築 | `gpt-5` は `gpt-6.2-sol`；`gpt-5-mini` は `gpt-6.1-terra`；`gpt-5-nano` は `gpt-6-luna`；`gpt-5-pro` は `reasoning.mode: pro` の `gpt-6.2-sol` | これらの ID は 2026-12-11 に停止し、Past deprecations に載っており、Upcoming の Deprecated ではない。代替は gpt-6.2-sol、gpt-6.1-terra、gpt-6-luna、および reasoning.mode pro の gpt-6.2-sol のままである（[非推奨表](https://developers.openai.com/api/docs/deprecations)） |
 | `o3` / `o3-pro` / `o4-mini` | 停止日以降の推論呼び出し | `o3` は `gpt-6.2-sol`；`o3-pro` は `reasoning.mode: pro` の `gpt-6.2-sol`；`o4-mini` は `gpt-5.6-terra` | `o4-mini` は 2026-10-23 に停止し、記載の代替は gpt-5.6-terra である。`o3` と `o3-pro` は 2026-12-11 に停止し、Past deprecations にあり、Deprecated とはもう記載されていない（[非推奨表](https://developers.openai.com/api/docs/deprecations)） |
 | `claude-sonnet-4-5` / `claude-sonnet-4-5-20250929` | 新しい Claude 統合 | **Claude Sonnet 5.6**（`claude-sonnet-5-6`） | このモデルは 2026-11-30 に Anthropic 運用基盤で退役し、そこではリクエストが失敗する。Amazon Bedrock（`bedrock-runtime`）では非推奨モデルとして残る（[非推奨](https://platform.claude.com/docs/en/about-claude/model-deprecations)） |

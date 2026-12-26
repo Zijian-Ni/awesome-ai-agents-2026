@@ -3,6 +3,14 @@
 **Awesome AI Agents 2026** に関する主な変更はすべてここに記録しています。
 形式: `YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2026-12-26 (Desk audit) — vLLM の ROCm イメージ、Microsoft Sico の公開日、MFlashKV のコスト比
+
+**~変更**
+
+- **シナリオガイド** — ローカルモデルを複数アプリへ配る vLLM の注意点は、引き続き v0.36.0（2026-12-25）と書く。既定の Docker イメージは Python 3.14 / CUDA 13.2（`vllm/vllm-openai:v0.36.0`）で、ROCm 10.1 イメージは別に公開される（`vllm/vllm-openai-rocm:v0.36.0`）。ドライバー警告とリリース URL は残す（[リリース](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)）。英語の質問文は変えていない。
+- **比較表** — Microsoft Sico の境界セルは 2026-12-04 公開である。モデルカードはその公開日を印字し、研究プレビューとは書いていない（[モデルカード](https://huggingface.co/microsoft/Sico-GUI-9B)）。製品 URL は変えていない。
+- **アンチピック** — MFlashKV の行は、GB あたりの NVMe 対 HBM で 99.4% 安い、という引用をやめた。論文はホスト DRAM が SSD より約 22 倍高価で、ホット KV は GPU の HBM に残ると述べ、99.4% とは書いていない（[論文](https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf)）。
+
 ### 2026-12-26 — 朝のリフレッシュ：Ant Group `Ling-3.3-flash` 公式発表＆API 料金、Cohere–Aleph Alpha 統合完了、PageIndex、OpenID `AAuth`、デジタル庁「源内」エージェントチャット実績、Microsoft『Behind the prompts』、Anthropic『Active concealment』、LMMs-Lab Astra 解析、Google サプライチェーン ADK/MCP、Tencent Cloud Agent Runtime、`n8n Werk`、`Ling-Harness`、Agnes Harness、`FlashCUA`、Alibaba `HappyShrimp 2.0`、美団 小美、BAAI `BrainToken`、`t3os`、Sage Agent、vLLM `v0.36.0`、OpenClaw `v2026.12.21`、Qwen Code `v0.32.0`、MCP Servers `v2.10.0`＆安定版ピン更新 (en/zh/ja)
 
 カタログは各言語で 1,882 件から 1,898 件へ拡大し（マルチモーダル音声・音楽、エージェントプロトコル、エージェントフレームワーク、エージェントサンドボックス、エージェントセキュリティ、RAG＆ナレッジ、コーディングエージェント、Computer Use、パーソナル AI、エンタープライズ基盤、データ・分析エージェント、科学／医療エージェント、AI 研究ツールの計 +16 件）、あわせて既存 18 項目の更新および安定版／プレリリース指標反映、シナリオガイド 1 箇所のピン更新（`vLLM v0.36.0`）、**2026 年 AI タイムライン** 4 行更新・1 行新設（`2026-04-24`・`2026-12-22（深夜）`・`2026-12-23`・`2026-12-25（夜）`・`2026-12-26`）、3 言語変更履歴を同期更新しました。ライブ GitHub キュー確認では **オープン PR 0 件・オープン Issue 0 件**を確認。一次確認により Ant Group 12/26 の `Ling-3.3-flash` Ling Studio 料金（`developer.ant-ling.com` 人民元 `¥2.20 / ¥8.80 / ¥0.22` / 1M）、Cohere＆Aleph Alpha の 12/23 事業統合完了（4/24 タイムライン表記修正・資金コミットメント分離維持）、Reverse API Engineer `v0.19.0`＆`12K+` stars、`modelcontextprotocol/servers` `v2.10.0`（`GHSA-wmqp-mjqx-wrvr`）＆リポジトリ `LICENSE` の MIT→Apache-2.0 移行表記を直接検証し、TLS 切断サイト（`help.aliyun.com`・`gitcode.com`）についてはリンクチェック正常な一次 URL（`developer.aliyun.com/article/1805855`・`github.com/openJiuwen-ai/jiuwenswarm/pull/9463`・`arxiv.org/abs/2610.22915v2`）を採用しました。比較表・スタックレシピ・アンチピックは日次 desk-audit パイプラインに委ね未編集のまま維持しました。
