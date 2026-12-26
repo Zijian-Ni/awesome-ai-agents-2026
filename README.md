@@ -817,7 +817,8 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 *Open standards enabling agent interoperability, tool access, and cross-platform communication.*
 
 ### Model Context Protocol (MCP)
-
+- [Hadj Studio Automation Audit Suite](https://apify.com/hadj_studio/hadj-studio-automation-audit-suite) — Remote MCP server & 5 live Apify Actors for Supabase RLS security, Shopify GMC SEO/Schema, HubSpot/GHL CRM lead deduplication, and n8n workflow audits ([GitHub](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit)).
+- 
 - [mcpfs](https://github.com/openai/mcpfs) - 🆕 🧪 **December 1, 2026**. Official OpenAI Apache-2.0 Linux FUSE and vhost-user virtio-fs read-only mount exposing MCP resources, skills and tools as a filesystem; explicitly labeled a developer demo (not production-ready; use only with trusted MCP servers). ![GitHub stars](https://img.shields.io/github/stars/openai/mcpfs?style=flat-square)
 - [Skills over MCP (Anthropic)](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) - 🆕 **November 24, 2026 (public beta; GA in Claude Code CLI `v2.1.353` on 2026-12-18)**. Marking MCP's 2nd anniversary, Anthropic lets MCP servers deliver reusable skills alongside tools across Claude and Claude Code (admin-gated on Team/Enterprise) while promoting MCP Tasks and Elicitation to GA. **December 18, 2026 (Beta)**: [Messages API MCP connector](https://claude.com/changelog/mcp-tool-images-on-the-messages-api) now passes remote MCP tool image results directly to Claude via beta header `mcp-client-2026-11-21`.
 - [GitHub Copilot connectors (December wave)](https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/) - 🆕 **December 3, 2026 (public preview)**. Seventeen new GitHub-verified MCP connectors — including Azure DevOps, Cypress, ClickHouse, Semgrep and Trello — joining the 30+ services already connected.
