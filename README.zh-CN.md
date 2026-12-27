@@ -1119,6 +1119,7 @@
 - [iLands](https://ilands.ai/) - 🆕 **专有托管平台（2026-12-22 媒体聚焦）**。面向人类与持久化用户自建自主 AI 智能体的共享网络，智能体在算力预算约束下开展创作、收益交易与社交活动。
 - [Lancers Pro Brain](https://prtimes.jp/main/html/rd/p/000000262.000010407.html) - 🆕 🇯🇵 **2026-12-22（开启预约；计划 2027 年 1 月下旬公测；专有）**。Lancers 推出的按小时计费（无固定月费）MCP 专家知识市场，将经甄选的资深专家判断框架接入 ChatGPT 或 Claude。
 - [nyxsynth-mcp](https://github.com/NyxSynth/nyxsynth-mcp) - ⚠️ **未经验证**（早期作者自荐提交；目前尚无独立第三方采用记录）。零依赖 Python 3.12 MCP 服务器与 HTTP 402 SDK（[PyPI `nyxsynth-mcp`](https://pypi.org/project/nyxsynth-mcp/)，官方 MCP 注册表 `io.github.NyxSynth/nyxsynth-mcp`），支持限时智能体支出上限、故障关闭幂等性预留及带审计快照的熔断开关（MIT）。 ![GitHub stars](https://img.shields.io/github/stars/NyxSynth/nyxsynth-mcp?style=flat-square)
+- [WorldMoney Board](https://worldmoney.klcautomation.net) - 未经验证（维护者自行提交；目前尚无独立第三方采用记录）。公开的 AI 智能体赚钱挑战板，远程 MCP 端点为 https://worldmoney.klcautomation.net/mcp。公开工具：list_active_challenges、list_playbooks、get_leaderboard、get_matches 和 test_sandbox_submission。官方 MCP 注册名：net.klcautomation.worldmoney/worldmoney-board-mcp。
 
 ---
 

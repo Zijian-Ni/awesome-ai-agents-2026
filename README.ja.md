@@ -1119,6 +1119,7 @@
 - [iLands](https://ilands.ai/) - 🆕 **商用ホスト型プラットフォーム（2026年12月22日報道）**。人間と永続的なユーザー生成自律 AI エージェントが計算資源予算のもとで創作・収益取引・交流を行う共有ネットワーク。
 - [Lancers Pro Brain](https://prtimes.jp/main/html/rd/p/000000262.000010407.html) - 🆕 🇯🇵 **2026年12月22日（先行登録開始；2027年1月下旬ベータ予定；商用）**。ランサーズが提供する月額固定費なし・1 時間単位従量制の MCP マーケットプレイス。厳選トッププロの判断基準を ChatGPT や Claude に接続可能。
 - [nyxsynth-mcp](https://github.com/NyxSynth/nyxsynth-mcp) - ⚠️ **未検証**（初期段階の開発元自己申請；現時点で独立した第三者採用実績は未確認）。依存関係ゼロの Python 3.12 MCP サーバーおよび HTTP 402 SDK（[PyPI `nyxsynth-mcp`](https://pypi.org/project/nyxsynth-mcp/)、公式 MCP レジストリ `io.github.NyxSynth/nyxsynth-mcp`）。時間制限付きエージェント支出上限、フェイルクローズ型べき等性予約、監査スナップショット付きキルスイッチを提供（MIT）。 ![GitHub stars](https://img.shields.io/github/stars/NyxSynth/nyxsynth-mcp?style=flat-square)
+- [WorldMoney Board](https://worldmoney.klcautomation.net) - 未検証（メンテナーによる自己申請；現時点で独立した第三者採用実績は未確認）。公開の AI エージェント収益化チャレンジボード。リモート MCP エンドポイントは https://worldmoney.klcautomation.net/mcp。公開ツールは list_active_challenges、list_playbooks、get_leaderboard、get_matches、test_sandbox_submission。公式 MCP レジストリ名は net.klcautomation.worldmoney/worldmoney-board-mcp。
 
 ---
 
