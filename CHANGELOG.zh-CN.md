@@ -3,6 +3,19 @@
 **Awesome AI Agents 2026** 的所有重要变更都记录于此。
 格式：`YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2026-12-28（来源核实）— 腾讯 Hy4.1 Flash 价格与 AI 网关 (en/zh/ja)
+
+定向核实此前暂缓的两项腾讯资料，三语同步更新：新增网关的两处目录条目（托管网关、中国 AI 生态），更新 Hy4.1 Flash 的两处既有条目。决策台、调度、脚本与工作流不变。
+
+**+新增**
+
+- **腾讯云 AI 网关** — 2026-12-28 核实[官方产品页](https://cloud.tencent.com/product/cngw)、[官方概述](https://cloud.tencent.com/document/product/1826/134801)、[AI Registry / A2A 配额](https://cloud.tencent.com/document/product/1826/140905)、[实例费用](https://cloud.tencent.com/document/product/1826/140910)及 [TokenHub 接入](https://cloud.tencent.com/document/product/1826/137592)。专有托管网关；具体全球上线日期及宣传的节省幅度仍未核实。
+
+**~更新**
+
+- **腾讯 Hy4.1 Flash** — [TokenHub 官方在线价目表](https://cloud.tencent.com/document/product/1823/130055)于 2026-12-24 更新，2026-12-28 核实：`hy4-flash`，广州和新加坡，每百万 Token 输入 ¥0.50、输出 ¥2.00、缓存命中输入 ¥0.02。托管价格与非 OSI 权重许可证分开表述。
+- **待核实线索** — 两项官方来源缺口已补足；百度小搭及其他暂缓线索仍待进一步一手资料。
+
 ### 2026-12-27（晨间）— 晨间更新：Vercel AI Gateway Auto Routing 与 Kimi K3.2 Flash 路由、OpenRouter `:tee` 与金丝雀/透明度、SB Intuitions `Sarashina3.2v embedding` / `Sarashina3.2 TTS` / `JamC-QA-V2`、ElevenLabs Voice Design v4 / Lipsync / Dubbing v2.5、Snowflake CoWork、SAP 与 Pigment 收购谈判、`Alma`、`Blood Browser v0.1.7`、`openSkydive v0.3.3`、`Pascal Editor`、`AWS Labs AI-DLC`、`AWS SDPM v0.22.0`、USENIX Security '26 简历提示注入研究、Manifold `GitSpawn`、InfoQ 2026 架构趋势、`AI Engineering from Scratch`、社区 PR #190（`IPtorch`）与 PR #191（`Soloknuckle`）、阿里 `open-code-review v1.15.3`、Kimi Code `2.11.1`/`1.8.1` 及滚动指针更新 (en/zh/ja)
 
 目录在每种语言中从 1,913 条增至 1,929 条（跨基础模型、多模态 AI、智能体框架、Agent IDE、工具与 API 集成、Agent 安全、提示词编程、编程 Agent、基准与排行榜、桌面操控、浏览器与 Web 智能体、企业级平台、金融/法律智能体与学习资源共 +16 条），同步更新 16 项既有条目及稳定版/预发布指针、更新 1 条并新增 1 条 **2026 AI 时间线**（`2026-12-22（晚间）`、`2026-12-27（晨间）`）及三语更新日志。Stage 2 直接补齐 Scout C 因启动失败缺失的中文生态与 GitHub PR/Issue 覆盖——审核并接纳唯一开放社区 PR **#190**（`@NimoRotem` 提交的 **IPtorch**，由 Nebula Innovations, LLC 运营的按 Token 计费机械专利检索助手，实测其免密钥远程 Streamable HTTP MCP 端点 `https://iptorch.com/mcp/open` 响应正常；按 EN/ZH-CN/JA 严格同步收录并标注 `⚠️ 未经验证`，写明早期厂商提交与多列表并行投递情况），确认 **0 个开放 Issue**；并核查 20 个中国前沿实验室 GitHub 组织、12 个中国 Hugging Face 组织、量子位/36氪 RSS、V2EX、模力方舟（Gitee AI）、魔搭、DeepSeek/Kimi/Z.ai/蚂蚁百灵/ByteDance Seed/MiniMax/Qwen 文档以及腾讯云/百度智能云一手页面，捕获两项 2026-12-27 最新稳定版发布（**阿里 `open-code-review v1.15.3`** 与 **月之暗面 `Kimi Code` CLI `2.11.1` / Desktop `1.8.1`**），同时继续将缺一手确认的线索（**百度小搭**、**腾讯云 AI 网关**与 **腾讯 Hy4.1 Flash TokenHub 官方定价**）严格保留在待核实清单。Stage 2 亦直接核实 **`awslabs/aidlc-workflows`** 稳定版 `v2.12.0` 与 **`context-dot-dev/blood-browser`** `v0.1.7` 及 README 载明的 26 MB 体积，并暂缓细分营销提示词包 `sergebulaev/linkedin-skills` 与政策倡导站 `osaidefense.org`。决策台对比表、场景指南、技术栈食谱与反推荐保持不动，交由每日 desk-audit 流水线维护。

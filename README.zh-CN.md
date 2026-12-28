@@ -6,8 +6,8 @@
 [![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FZijian-Ni%2Fawesome-ai-agents-2026&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)](https://github.com/Zijian-Ni/awesome-ai-agents-2026)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-December%2027%2C%202026-blue.svg)](#)
-[![Resources](https://img.shields.io/badge/Resources-1920%2B-orange.svg)](#)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-December%2028%2C%202026-blue.svg)](#)
+[![Resources](https://img.shields.io/badge/Resources-1930%2B-orange.svg)](#)
 [![Categories](https://img.shields.io/badge/Categories-38-purple.svg)](#)
 [![Audited](https://img.shields.io/badge/Spam_Audited-2026--12--27-success.svg)](#️-状态图例)
 [![English](https://img.shields.io/badge/Lang-English-informational.svg)](README.md)
@@ -73,7 +73,7 @@
 | [🛡️ Agent 安全](#️-agent-安全) | Prompt 注入防御与护栏 | 115+ |
 | [🔍 RAG 与知识库](#-rag-与知识库) | 检索增强生成系统 | 25+ |
 | [⚙️ 本地 LLM 运行时](#️-本地-llm-运行时与推理服务) | 开源权重的运行时与推理服务 | 40+ |
-| [🚦 LLM 网关](#-llm-网关路由与成本控制) | 网关、路由与花费控制 | 20+ |
+| [🚦 LLM 网关](#-llm-网关路由与成本控制) | 网关、路由与花费控制 | 25+ |
 | [🎯 微调与 Agent RL](#-微调后训练与-agent-强化学习) | 微调、后训练与 Agent 强化学习 | 25+ |
 | [🧩 提示词编程](#-提示词编程与结构化输出) | 提示词语言与 JSON Schema 输出 | 25+ |
 | [📄 文档 AI 与 OCR](#-文档-aiocr-与解析) | PDF、OCR 与文档解析 | 15+ |
@@ -98,7 +98,7 @@
 | [📊 Agent 评估与可观测性](#-agent-评估与可观测性) | 测试、监控与基准评测 | 45+ |
 | [🔬 AI 研究工具](#-ai-研究工具) | AI / ML 研究与实验工具 | 45+ |
 | [📚 学习资源](#-学习资源) | 论文、课程与教程 | 45+ |
-| [🇨🇳 中国 AI 生态](#-中国-ai-生态) | 中国团队的主要项目 | 60+ |
+| [🇨🇳 中国 AI 生态](#-中国-ai-生态) | 中国团队的主要项目 | 65+ |
 | [📝 横向对比表](#-横向对比表) | 横向对比表 | — |
 | [🗺️ 场景指南 — 我应该用什么…](#️-场景指南--我应该用什么) | 场景到工具的精选映射 | 117 |
 | [📋 技术栈食谱 — 精选工具组合](#-技术栈食谱--精选工具组合) | 精选的多工具组合 | 23 |
@@ -576,7 +576,7 @@
 ### Tencent (Hunyuan) 🇨🇳
 
 - [腾讯混元 Hy ASR 3.0](https://cloud.tencent.com/document/product/1093/135476) - 🆕 🇨🇳 **2026-12-14（托管 API；[arXiv:2611.14908](https://arxiv.org/abs/2611.14908)）**。腾讯云实时流式语音识别大模型 PaaS 引擎（`Hy-ASR-3.0-preview`；免费 20 路并发、≤5 分钟 16k 单声道 PCM、支持热词/问答/摘要外部上下文；无开放权重），覆盖普通话、英语及汉语多方言（腾讯云文档列出 20 种方言，技术报告说明支持含粤语在内的 13 个汉语方言组；单价因一手计费表未完整核对暂略）。
-- [Tencent Hy4.1 Flash](https://huggingface.co/tencent/Hy4.1-flash) - 🆕 🇨🇳 **2026-12-22 至 12-24（非 OSI `tencent-hy-license` 开放权重）**。高性价比多模态图文到文本 MoE，**骨干参数 155.5B**（另含 **63.5B** Engram、**0.43B** ViT 与 **0.85B** DFly2.1 草稿模型）、**激活文本 11.3B + 视觉 0.43B**、1,048,576 上下文，采用混合稀疏/滑动窗口注意力、LatentMoE（512 专家选 16）与工具调用词元（[ModelScope](https://modelscope.cn/models/Tencent-Hunyuan/Hy4.1-flash)、[GitHub](https://github.com/Tencent-Hunyuan/Hy4.1-flash)、[GGUF](https://huggingface.co/AngelSlim/Hy4.1-flash-GGUF)）；遵循 [**Tencent Hy License v1.0**](https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE)（衍生自 Apache-2.0 并附带第 10 条 MaaS 商业条款——明示**并非** Apache-2.0；模型卡亦注明合成中期训练可能影响少样本评测分数）。
+- [Tencent Hy4.1 Flash](https://huggingface.co/tencent/Hy4.1-flash) - 🆕 🇨🇳 **2026-12-22 至 12-24（非 OSI `tencent-hy-license` 开放权重）**。高性价比多模态图文到文本 MoE，**骨干参数 155.5B**（另含 **63.5B** Engram、**0.43B** ViT 与 **0.85B** DFly2.1 草稿模型）、**激活文本 11.3B + 视觉 0.43B**、1,048,576 上下文，采用混合稀疏/滑动窗口注意力、LatentMoE（512 专家选 16）与工具调用词元（[ModelScope](https://modelscope.cn/models/Tencent-Hunyuan/Hy4.1-flash)、[GitHub](https://github.com/Tencent-Hunyuan/Hy4.1-flash)、[GGUF](https://huggingface.co/AngelSlim/Hy4.1-flash-GGUF)）；遵循 [**Tencent Hy License v1.0**](https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE)（衍生自 Apache-2.0 并附带第 10 条 MaaS 商业条款——明示**并非** Apache-2.0；模型卡亦注明合成中期训练可能影响少样本评测分数）。[TokenHub 在线后付费价目表](https://cloud.tencent.com/document/product/1823/130055)（广州、新加坡；模型 ID `hy4-flash`；2026-12-28 核实）：每百万 Token 输入 ¥0.50、输出 ¥2.00、缓存命中输入 ¥0.02。
 - [Tencent Hy4](https://huggingface.co/tencent/Hy4) - 🆕 🇨🇳 **2026 年 11 月（开放权重）**。腾讯混元多模态旗舰 MoE，**总参数 770B / 激活 49B**（另含 1.23B ViT 与 3.3B DFly2 草稿器），1M 上下文，BF16 存储约 1.55 TB；遵循自定义 **Tencent Hy License**（非 OSI 开源；[GitHub](https://github.com/Tencent-Hunyuan/Hy4)）。预览别名 `hy4-preview` 已于 **2026-12-07**（北京时间）下线，未迁移调用自动按 `hy4` 费率切至 `hy4`（[云开发公告](https://docs.cloudbase.net/changelog/updates/hy4-preview-offline)）。
 - [Tencent Hy4 flash](https://huggingface.co/tencent/Hy4-flash) - 🆕 🇨🇳 **2026-11-16 至 11-18（开放权重；[研究主页](https://hy.tencent.com/research/hy4-flash)）**。高性价比多模态 MoE，**总参数 224B（含 64B Engram）/ 激活 12B**（BF16 safetensors 约 220.25B），原生 1M 上下文；采用非 OSI **Tencent Hy License v1.0**（衍生自 Apache-2.0，年营收超 5,000 万美元或月活超 1 亿的 MaaS 业务需另行书面授权）。已登陆 [Fireworks 无服务器托管](https://fireworks.ai/blog/hy4-flash-on-fireworks)（11/25；每百万 $0.07/$0.003/$0.281，首发 512K 上下文），Fireworks SII 报告其在 CorporateBench/金融场景具性价比优势，但在 HealthBench Professional（16/18）与 DeepSWE（19/22）排名靠后。
 - [Hunyuan Hy3](https://huggingface.co/tencent/Hy3) - Apache-2.0 开放权重 MoE，面向推理和工具使用，提供官方检查点与部署说明。
@@ -1385,6 +1385,7 @@
 
 ### 托管网关
 
+- [腾讯云 AI 网关（云原生智能网关）](https://cloud.tencent.com/product/cngw) - 🇨🇳 **专有托管云服务（2026-12-28 官方文档核实）**。支持多模型统一接入、协议适配和智能路由、MCP 工具注册与发现，以及 Agent 治理和 [AI Registry / A2A 对端配额](https://cloud.tencent.com/document/product/1826/140905)；[AI 网关概述](https://cloud.tencent.com/document/product/1826/134801)。[网关实例费用](https://cloud.tencent.com/document/product/1826/140910)与 [TokenHub 模型推理](https://cloud.tencent.com/document/product/1826/137592)分开计费。具体全球上线日期及宣传的节省幅度尚未独立核实。
 - [Claude Auto 模型路由器（Beta）](https://claude.com/changelog/auto-model-router-beta) - 🆕 🧪 **2026-12-14（Beta，仅限符合条件的 Claude Enterprise 组织；非 API 路由器）**。由管理员在统一 Claude 体验中启用的自动路由器，依据新对话首条消息自动选择 Claude Haiku 5.5、Sonnet 5.5 或 Opus 5.5 及推理努力等级；按实际所选模型的标准费率计费（成本影响因场景而异，成员仍可手动切换模型）。
 - [QueryPie AI Gateway（MCP 网关）](https://www.querypie.com/en/aip/mcp-gateway) - 🆕 **2026-12-11（GA，商业专有企业平台）**。集中式企业级 MCP 与 LLM 网关，提供穿透防火墙内网的 Smart Edge Tunneling、面向 Cursor / Claude Desktop / Windsurf 的本地 MCP 代理预设、组织细粒度 MCP 权限管控、审计日志与 DLP。
 - [OpenRouter](https://openrouter.ai/) - 托管的多供应商推理 API。适合要一个端点对接多家模型厂商、而不是自己跑进程的场景；[**Verified ZDR**](https://openrouter.ai/blog/announcements/verified-zdr/)（2026-12-21 GA，首发覆盖 127 款模型）引入季度独立零数据留存审计（Modal 为首家完成审计供应商；Vertex、Bedrock 与 OpenAI 通过 Stripe 供应商安全评估），[**`:tee` 机密加密推理**](https://openrouter.ai/blog/announcements/tee-encrypted-inference/)（2026-12-21 GA，首发覆盖 NEAR AI、Cohere、Tinfoil 与 Chutes 16 款模型；推理运营商不可见明文，但 OpenRouter 封装前仍可见明文、非端到端加密）及同日发布的[**供应商金丝雀探测**](https://openrouter.ai/blog/announcements/provider-canary-testing/)与[**供应商安全透明度页**](https://openrouter.ai/blog/announcements/provider-security-transparency/)（披露子处理方与数据中心区域、渗透测试日期及安全审计），[**智能体额度充值（MPP）**](https://openrouter.ai/docs/guides/features/agent-credit-purchases)（2026-12-22 GA）允许持有 `billing:write` 管理密钥的智能体询价并经 Machine Payments Protocol 自动充值（最低 `$5`；Tempo 默认费率 5% 上限 `$10K`，Link 5.5% 最低 `$0.80`）。
@@ -2521,6 +2522,7 @@
 - [bili-cli（`bili-agent`）](https://github.com/kukemc/bili-cli) - 非官方 MIT 许可哔哩哔哩 Agent 命令行工具（[PyPI `v1.4.0`](https://pypi.org/project/bili-agent/)），提供全 JSON 输出、80+ 命令、17 工具 MCP 服务器并为 18 款编程/个人 Agent 自动安装技能（仅操作用户自有账号，明确不支持多账号控制与验证码绕过）。 ![GitHub stars](https://img.shields.io/github/stars/kukemc/bili-cli?style=flat-square)
 - [Trae](https://www.trae.ai/) - 字节跳动的专有 AI IDE 与全链路 AI 开发平台（[trae.cn](https://www.trae.cn/)）；**2026-12-14** 全量上线桌面端与网页端融合的全新 **Agent 模式 / Agent Team**，单窗口统筹多项目与多角色 Agent 及 Agent Flow 自动化，并可随时切换 IDE 模式精细调试。
 - [CoderPlan](https://coderplan.ai/) - 面向中国开发者的统一 LLM API 网关（Claude / OpenAI / Gemini，一行配置支持 Claude Code），按量付费，支持支付宝 & 微信支付。
+- [腾讯云 AI 网关（云原生智能网关）](https://cloud.tencent.com/product/cngw) - 🇨🇳 **专有托管云服务（2026-12-28 官方文档核实）**。支持多模型统一接入、协议适配和智能路由、MCP 工具注册与发现，以及 Agent 治理和 [AI Registry / A2A 对端配额](https://cloud.tencent.com/document/product/1826/140905)；[AI 网关概述](https://cloud.tencent.com/document/product/1826/134801)。[网关实例费用](https://cloud.tencent.com/document/product/1826/140910)与 [TokenHub 模型推理](https://cloud.tencent.com/document/product/1826/137592)分开计费。具体全球上线日期及宣传的节省幅度尚未独立核实。
 - [Cherry Studio](https://github.com/CherryHQ/cherry-studio) - 中文开发者圈装机量最高的开源桌面 LLM 客户端，多提供商 + 知识库。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FCherryHQ%2Fcherry-studio&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Kimi Code CLI](https://github.com/MoonshotAI/kimi-code) - **2026 年 6 月 6 日（CLI `2.11.1` 与 Desktop `1.8.1`，2026-12-27）**。Moonshot AI 的 MIT 开源编程 Agent，覆盖 CLI、Desktop 与 VS Code，支持隔离上下文子 Agent、`kimi acp` 轮次中插话引导、实验性 `auto_review` 审批、脚本批量调度的实验性 Tower 多智能体模式、MCP、Skills、Plugins、Hooks 与 ACP（**2026-12-21**：向旧版 Andante 与 Plus 及以上套餐上线 `k3.2-flash`，见[更新说明](https://www.kimi.com/code/docs/en/kimi-code/whats-new.html)；Kimi Code Plan 原定 2026-12-18 20:00 UTC+8 下线 `k3`/`k3-256k` 的时点已过，截至 2026-12-18 晚间 UTC 官方文档仍标注“即将下线”）。 ![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FMoonshotAI%2Fkimi-code&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
 - [Qwen Code](https://github.com/QwenLM/qwen-code) - 阿里 Qwen 团队的 Apache-2.0 终端编程 Agent —— Agent 团队、自动记忆、IDE 集成、多提供商（OpenAI / Anthropic / Gemini / Qwen）；稳定版 [v0.32.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0)（2026-12-26；破坏性变更 `#22323`：Serve 不再逐轮复制 Skills 而直接从安装路径运行，保留相对导入、发现、权限与 Hooks，配套 [`sdk-typescript-v0.1.62`](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.62) 与 [`desktop-v0.32.0`](https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.32.0)；2026-12-25 另发可选预发布 [`bun-aot-preview-v0.31.1`](https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1) 提供 Linux glibc 与已签名 macOS arm64 的 Bun 1.5.0 AOT 包，不替代 npm、Node 独立包或 Windows Node.js；**请跳过 `v0.30.8`**，见[已知故障](https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8)：缺失 Managed JAR `#21542` 及本地数据库重置 `#21543`）。![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FQwenLM%2Fqwen-code&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)
@@ -2537,7 +2539,7 @@
 - [Agent-Venus（`Agent-Venus-35BA3B` 与 `Agent-Venus-125BA6B`）](https://huggingface.co/inclusionAI/Agent-Venus-35BA3B) - 🆕 🇨🇳 **2026-12-22 至 12-23（开放权重；[arXiv:2612.39625](https://arxiv.org/abs/2612.39625)）**。蚂蚁集团 Venus Team 多模态 MoE 智能体微调模型（`Agent-Venus-35BA3B` Apache-2.0；[`Agent-Venus-125BA6B`](https://huggingface.co/inclusionAI/Agent-Venus-125BA6B) 非 OSI `qwen-community-1.0`），面向工具调用、编程、浏览器与桌面操控。
 - [Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) - 🆕 🇨🇳 **2026-12-08（开放权重）**。南北阁实验室 Apache-2.0 轻量级智能体 Looped Transformer（非嵌入参数 3B / safetensors 总参数约 4.17B），支持 Non-Thinking 模式；Transformers 需 `trust_remote_code=True`，模型卡榜单成绩为厂商自报。
 - [InfiX-V1-base](https://huggingface.co/InfiX-ai/InfiX-V1-base) - MIT 开放权重 209B 标称 / 210.6B safetensors 总参、14B 激活 MoE，13.36T token 预训练、256K–1M 上下文（[arXiv 2611.41324](https://arxiv.org/abs/2611.41324)；2026-12-01 基座检查点后于 2026-12-10 补充 MIT 对话版 MXFP4 检查点 [`InfiX-V1-preview`](https://huggingface.co/InfiX-ai/InfiX-V1-preview)）。
-- [Tencent Hy4.1 Flash](https://huggingface.co/tencent/Hy4.1-flash) - 🆕 🇨🇳 **2026-12-22 至 12-24（开放权重）**。多模态 MoE：**155.5B** 骨干（+63.5B Engram、0.43B ViT、0.85B DFly2.1 草稿）/ **激活文本 11.3B + 视觉 0.43B**、1M 上下文、LatentMoE（16/512 专家）；非 OSI [Tencent Hy License v1.0](https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE)（非 Apache-2.0）。
+- [Tencent Hy4.1 Flash](https://huggingface.co/tencent/Hy4.1-flash) - 🆕 🇨🇳 **2026-12-22 至 12-24（开放权重）**。多模态 MoE：**155.5B** 骨干（+63.5B Engram、0.43B ViT、0.85B DFly2.1 草稿）/ **激活文本 11.3B + 视觉 0.43B**、1M 上下文、LatentMoE（16/512 专家）；非 OSI [Tencent Hy License v1.0](https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE)（非 Apache-2.0）。[TokenHub 在线后付费价目表](https://cloud.tencent.com/document/product/1823/130055)（广州、新加坡；模型 ID `hy4-flash`；2026-12-28 核实）：每百万 Token 输入 ¥0.50、输出 ¥2.00、缓存命中输入 ¥0.02。
 - [OpenBMB MiniCPM-o 5.5](https://github.com/OpenBMB/MiniCPM-o) - 🆕 🇨🇳 **2026-12-23（[API 指南](https://platform.modelbest.ai/console/docs/api/o5_5)；开放权重标示“即将发布”）**。清华自然语言处理实验室与面壁智能推出的 35B-A3B MoE 原生全双工全模态智能体模型，支持 `OmniAgent-Flow` 函数调用与 `LES 2.0` 端侧专家调度（Apache-2.0 仓库，27.3K+ stars）。 ![GitHub stars](https://img.shields.io/github/stars/OpenBMB/MiniCPM-o?style=flat-square)
 - [Tencent Hy4](https://huggingface.co/tencent/Hy4) - 腾讯混元多模态旗舰 MoE（2026-11 权重）：770B 总参 / 49B 激活，1M 上下文，BF16 约 1.55 TB；自定义 Tencent Hy License。
 - [Tencent Hy4 flash](https://huggingface.co/tencent/Hy4-flash) - 高性价比多模态 MoE（2026-11 权重）：224B 总参（含 64B Engram）/ 12B 激活，1M 上下文；非 OSI Tencent Hy License v1.0（MaaS >5,000 万美元营收或 >1 亿月活需另行授权）；Fireworks 无服务器 $0.07/$0.281/百万。
@@ -4699,4 +4701,4 @@ MIT © [Zijian Ni](https://github.com/Zijian-Ni)
 
 ---
 
-*最后更新：2026年12月10日。Made with ❤️ by [Zijian Ni](https://github.com/Zijian-Ni)。中文版本与英文版保持同步，发现不一致以英文为准。*
+*最后更新：2026年12月28日。Made with ❤️ by [Zijian Ni](https://github.com/Zijian-Ni)。中文版本与英文版保持同步，发现不一致以英文为准。*

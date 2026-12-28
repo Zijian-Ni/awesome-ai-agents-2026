@@ -3,6 +3,19 @@
 **Awesome AI Agents 2026** に関する主な変更はすべてここに記録しています。
 形式: `YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2026-12-28（情報源確認）— Tencent Hy4.1 Flash 料金と AI Gateway (en/zh/ja)
+
+保留していた Tencent の 2 件について一次情報を確認し、3 言語を同期更新。ゲートウェイを 2 箇所（ホステッドゲートウェイ・中国 AI エコシステム）に追加し、既存の Hy4.1 Flash 2 項目を更新しました。Decision Desk・スケジュール・スクリプト・ワークフローは変更しません。
+
+**+追加**
+
+- **Tencent Cloud AI Gateway** — 2026-12-28 に [公式製品ページ](https://cloud.tencent.com/product/cngw)、[公式概要](https://cloud.tencent.com/document/product/1826/134801)、[AI Registry / A2A クォータ](https://cloud.tencent.com/document/product/1826/140905)、[インスタンス料金](https://cloud.tencent.com/document/product/1826/140910)、[TokenHub 連携](https://cloud.tencent.com/document/product/1826/137592) を確認。商用マネージドゲートウェイ。正確なグローバル展開日と宣伝上の削減率は未検証。
+
+**~変更**
+
+- **Tencent Hy4.1 Flash** — [TokenHub 公式オンライン料金](https://cloud.tencent.com/document/product/1823/130055) は 2026-12-24 更新、2026-12-28 確認：`hy4-flash`、広州・シンガポール、100 万トークンあたり入力 0.50 元／出力 2.00 元／キャッシュヒット入力 0.02 元。ホスト料金と非 OSI の重みライセンスは別扱い。
+- **保留事項** — 上記 2 件の一次情報不足を解消。Baidu 小搭 その他の保留事項は追加の一次情報が得られるまで保留。
+
 ### 2026-12-27（朝）— 朝のリフレッシュ：Vercel AI Gateway Auto Routing＆Kimi K3.2 Flash 経路、OpenRouter `:tee`＆カナリア／透明性、SB Intuitions `Sarashina3.2v embedding`／`Sarashina3.2 TTS`／`JamC-QA-V2`、ElevenLabs Voice Design v4／Lipsync／Dubbing v2.5、Snowflake CoWork、SAP–Pigment 買収交渉、`Alma`、`Blood Browser v0.1.7`、`openSkydive v0.3.3`、`Pascal Editor`、`AWS Labs AI-DLC`、`AWS SDPM v0.22.0`、USENIX Security '26 履歴書プロンプトインジェクション研究、Manifold `GitSpawn`、InfoQ 2026 アーキテクチャトレンド、`AI Engineering from Scratch`、PR #190（`IPtorch`）＆PR #191（`Soloknuckle`）、Alibaba `open-code-review v1.15.3`、Kimi Code `2.11.1`/`1.8.1`＆ローリングピン更新 (en/zh/ja)
 
 カタログは各言語で 1,913 件から 1,929 件へ拡大し（基盤モデル、マルチモーダル AI、エージェントフレームワーク、エージェント IDE、ツール＆API 連携、エージェントセキュリティ、プロンプトプログラミング、コーディングエージェント、ベンチマーク＆リーダーボード、Computer Use、ブラウザ＆Web エージェント、エンタープライズ基盤、金融・法務エージェント、学習リソースの計 +16 件）、あわせて既存 16 項目の更新および安定版／プレリリース指標反映、**2026 年 AI タイムライン** 1 行更新・1 行新設（`2026-12-22（夜）`・`2026-12-27（朝）`）、3 言語変更履歴を同期更新しました。Stage 2 で起動失敗した Scout C の中国語エコシステムおよび GitHub PR/Issue 調査を直接補完し、唯一オープン中のコミュニティ PR **#190**（`@NimoRotem` による **IPtorch**、Nebula Innovations, LLC 運営のトークン従量制機械特許調査アシスタント、無料・キー不要の Streamable HTTP MCP エンドポイント `https://iptorch.com/mcp/open` の実稼働を確認）を、初期ベンダー投稿・複数リスト並行応募の注記を含む `⚠️ 未検証` 付きで EN/ZH-CN/JA 厳密同期収録し、**オープン Issue 0 件**を確認のうえ、中国主要ラボ 20 組織の GitHub・12 の中国 Hugging Face 組織・量子位／36kr RSS・V2EX・Gitee AI・ModelScope・DeepSeek／Kimi／Z.ai／Ant Ling／ByteDance Seed／MiniMax／Qwen 文書および Tencent Cloud／Baidu Cloud 一次ページを点検して 2026-12-27 の新規安定版 2 件（**Alibaba `open-code-review v1.15.3`**、**Moonshot `Kimi Code` CLI `2.11.1`／Desktop `1.8.1`**）を捕捉しました（二次報道のみの **Baidu 小搭**・**Tencent Cloud AI Gateway**・**Tencent Hy4.1 Flash 公式 TokenHub 料金**は保留維持）。また **`awslabs/aidlc-workflows`** 安定版 `v2.12.0` と **`context-dot-dev/blood-browser`** `v0.1.7`（README 記載 26 MB）を直接確認し、特定用途マーケティングスキル集 `sergebulaev/linkedin-skills` と政策提言サイト `osaidefense.org` は見送りました。Decision Desk の比較表・シナリオガイド・スタックレシピ・アンチピックは日次 desk-audit パイプラインに委ね未編集のまま維持しました。
