@@ -2222,6 +2222,7 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 - [CyberAgent Kiwami-Hodai (`極ホーダイ`)](https://www.cyberagent.co.jp/news/detail/id=34083) - 🆕 🇯🇵 **December 18, 2026 (GA; proprietary Japanese SaaS)**. Monthly subscription service coordinating specialized AI agents (research, planning, creative production, `極予測AI` scoring, review, and submission) for daily static banner ad creatives across Meta, Google Demand Gen, and LINE Yahoo Ads.
 
 ---
+- [WareRushAI](https://warerushai.com/) - European multichannel e-commerce and `<200ms` WMS platform featuring an 18-language AI Photo Studio, automated dynamic repricer, 30+ webshop and 165 Mirakl marketplace connectors, 60+ EU couriers, and an official OAuth 2.1 Remote MCP server (`com.warerushai/warerushai`) with 0% GMV commission.
 
 ## 🛠️ DevOps, SRE & SecOps Agents
 
