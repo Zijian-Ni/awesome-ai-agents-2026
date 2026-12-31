@@ -3,6 +3,17 @@
 **Awesome AI Agents 2026** に関する主な変更はすべてここに記録しています。
 形式: `YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2026-12-31 (Desk audit) — Antigravity の既定を Helium に、OpenCode v2.7.0、Dify Apache-2.0、muse-inference rc8、Guardrails のアーカイブ
+
+**~変更**
+
+- **シナリオガイド** — Gemini 4 Hydrogen を Antigravity マネージドエージェントの既定と呼んでいた文は、`agent_config` を省くと `gemini-helium` を選び、Hydrogen は使える上書きだと書く。Helium の価格は $1.50 / $7.50 のまま、Hydrogen から Helium へのアップグレード経路も残り、Gemini 3.8 Flash の導入期間は 2026-12-31 までと書いたままである（[Antigravity](https://aistudio.google.com/docs/antigravity-agent)、[モデル選択](https://aistudio.google.com/docs/choosing-a-model)、[Helium](https://aistudio.google.com/docs/models/gemini-helium)）。v2.6.7 を現行安定版と呼んでいた OpenCode の箇条は、ネイティブ Rust の Rune デスクトップ／Web 系列の [v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0)（2026-12-29）を指す。このリリースは単体の webfetch ツールを廃して Code Mode の fetch に置き換え、引き続き webfetch 権限で制御し、組み込み plan エージェントが既定で拒否する `opencode_api` 権限を加える。歴史的な v2.6.x の文は残す。カスタマーサポートの Dify の注意点は、リポジトリのライセンスが Apache-2.0 であり、素の MIT でも、マルチテナントやフロントエンドのブランド表示に追加条件を足した変更版でもないと書く（[LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)）。ライセンスが MIT ではないとだけ書く近傍の文は残す。Muse Glimmer 1.5 のプレリリースピンは v0.1.0rc7（2026-12-19）から [v0.1.0rc8](https://github.com/meta-models/muse-inference/releases/tag/v0.1.0rc8)（2026-12-30）へ移し、安定版の GA タグはまだないと書いたままにする。英語の質問文は変えていない。
+- **比較表** — ワークフロー自動化とエンタープライズ AI エージェント基盤の Dify ライセンスセルは Apache-2.0。Guardrails AI の状態セルは `⚠️ 2026-12-30 にアーカイブ`。Apache-2.0 のライセンスセルは残す（[リポジトリ](https://github.com/guardrails-ai/guardrails)）。
+
+**-削除**
+
+- **アンチピック** — Dify の改変 Apache 2.0 が書面の許可なくマルチテナント環境を禁じ、コンソールのロゴ削除も禁じる、という理由の行を削除した。LICENSE ファイルは標準の Apache License 2.0 で、それらの追加条件はない（[LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)）。
+
 ### 2026-12-28（情報源確認）— Tencent Hy4.1 Flash 料金と AI Gateway (en/zh/ja)
 
 保留していた Tencent の 2 件について一次情報を確認し、3 言語を同期更新。ゲートウェイを 2 箇所（ホステッドゲートウェイ・中国 AI エコシステム）に追加し、既存の Hy4.1 Flash 2 項目を更新しました。Decision Desk・スケジュール・スクリプト・ワークフローは変更しません。

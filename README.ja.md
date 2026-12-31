@@ -102,7 +102,7 @@
 | [📝 比較 — サイドバイサイド表](#-比較--サイドバイサイド表) | 横並び比較表 | — |
 | [🗺️ シナリオガイド — 何に何を使うべきか](#️-シナリオガイド--何に何を使うべきか) | シナリオとツールの対応 | 117 |
 | [📋 スタックレシピ — ツール構成例](#-スタックレシピ--ツール構成例) | 厳選されたマルチツール構成 | 23 |
-| [⚠️ アンチピック — 使ってはいけないケース](#️-アンチピック--使ってはいけないケース) | 使うべきでないものとその理由 | 42 |
+| [⚠️ アンチピック — 使ってはいけないケース](#️-アンチピック--使ってはいけないケース) | 使うべきでないものとその理由 | 41 |
 
 ---
 
@@ -3025,7 +3025,7 @@ LiveKit Agents、Pipecat、Vapi、Retell などの音声エージェント基盤
 | [Zapier](https://zapier.com/) | トリガー-アクション Zap | ✅ Agents | ❌ | 7,000+ | 商用 |
 | [Make](https://www.make.com/) | ビジュアルシナリオ | ✅ AI エージェント | ❌ | 2,000+ | 商用 |
 | [Activepieces](https://github.com/activepieces/activepieces) | オープンソース自動化 | ✅ | ✅ | 500+ | MIT コア |
-| [Dify](https://github.com/langgenius/dify) | LLM アプリ + エージェントワークフロー | ✅ | ✅ | ✅ | Dify Open Source License |
+| [Dify](https://github.com/langgenius/dify) | LLM アプリ + エージェントワークフロー | ✅ | ✅ | ✅ | Apache-2.0 |
 | [Coze Studio](https://github.com/coze-dev/coze-studio) | ビジュアルエージェントビルダー | ✅ | ✅ | ✅ | Apache-2.0 |
 | [Windmill](https://github.com/windmill-labs/windmill) | スクリプト駆動ワークフロー | ✅ | ✅ | ✅ | AGPL-3.0 |
 | [Node-RED](https://github.com/node-red/node-red) | フロー型プログラミング | ⚠️ | ✅ | ✅ | Apache-2.0 |
@@ -3131,7 +3131,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | [ServiceNow AI Agents](https://www.servicenow.com/products/ai-agents.html) | ServiceNow ワークフロー上のエージェント | ✅ AI Agent Studio | ✅ AI Control Tower | SaaS | 商用 |
 | [Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore/) | マネージドなエージェント実行基盤とゲートウェイ | ✅ | ✅ IAM、ガードレール | AWS | 商用 |
 | [Alibaba Cloud AgentCore](https://www.alibabacloud.com/en/product/agentcore) | 企業エージェントの構築と実行 | ✅ | ✅ | Alibaba Cloud | 商用 |
-| [Dify](https://github.com/langgenius/dify) | ビジュアル LLM アプリとエージェント基盤 | ✅ | ⚠️ | 自前 / クラウド | Dify Open Source License |
+| [Dify](https://github.com/langgenius/dify) | ビジュアル LLM アプリとエージェント基盤 | ✅ | ⚠️ | 自前 / クラウド | Apache-2.0 |
 | [Kore.ai Artemis](https://www.kore.ai/) | 企業エージェント基盤 | ✅ ABL | ✅ | SaaS / オンプレ | 商用 |
 
 製品名やフレームワークのライセンスはコンプライアンスを意味しません。選択したサービス、地域、契約、統制、データフローを確認してください。
@@ -3168,7 +3168,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | --- | --- | --- | --- | --- | --- |
 | [Snyk Agent Scan](https://github.com/snyk/agent-scan) | エージェント、MCP サーバー、スキルの検出とスキャン | 検出 / スキャン | CLI | Apache-2.0 | ✅ 現行 |
 | [LLM Guard](https://github.com/protectai/llm-guard) | 入力/出力のサニタイズ | プロンプトファイアウォール | 自前 | MIT | ⚠️ archived 2026-07-09 |
-| [Guardrails AI](https://github.com/guardrails-ai/guardrails) | バリデータと構造化安全検査 | 出力検証 | ライブラリ / サーバー | Apache-2.0 | ✅ |
+| [Guardrails AI](https://github.com/guardrails-ai/guardrails) | バリデータと構造化安全検査 | 出力検証 | ライブラリ / サーバー | Apache-2.0 | ⚠️ 2026-12-30 にアーカイブ |
 | [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | プログラマブルな対話ガードレール | 対話ポリシー | 自前 | Apache-2.0 | ✅ |
 | [Lakera Guard](https://www.lakera.ai/) | プロンプトインジェクション検出 | プロンプトファイアウォール | SaaS | 商用 | ✅ |
 | [Prompt Armor](https://promptarmor.com/) | プロンプトインジェクション検出 | プロンプトファイアウォール | SaaS | 商用 | ✅ |
@@ -3316,7 +3316,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 
 **カスタマーサポートエージェントを作りたい**
 → 視覚的なサポートフローは **Dify**、チケット状態を独自に持つなら **LangGraph**、記録の正が Salesforce なら **Salesforce Agentforce**（2026-12 確認）。
-- **Dify** — 向いている：サポート担当がフレームワークのリリースなしでフローを直したいとき。注意点：リポジトリは変更版 Apache-2.0 で、マルチテナントとフロントエンドのブランド表示に追加条件があり、素の MIT ではない。組み込む前に読む（[リポジトリ](https://github.com/langgenius/dify)）。
+- **Dify** — 向いている：サポート担当がフレームワークのリリースなしでフローを直したいとき。注意点：リポジトリのライセンスは Apache-2.0 であり、素の MIT ではなく、マルチテナントやフロントエンドのブランド表示に追加条件を足した変更版ライセンスでもない。組み込む前に LICENSE を読む（[リポジトリ](https://github.com/langgenius/dify)）。
 - **LangGraph** — 向いている：有人引き継ぎ、返金、ツール失敗を明示的な状態グラフにしたいとき。注意点：1.3.0 で Python 3.10 は終了。新規は 3.11 以上（[リリース](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0)）。
 - **Salesforce Agentforce** — 向いている：ケース、ナレッジ、アクションがすでに Salesforce にあるとき。注意点：利用権とデータ範囲は契約条件であり、エージェントという名前の性質ではない（[製品](https://www.salesforce.com/agentforce/)）。
 - **ServiceNow AI Agents** — 向いている：キューが ServiceNow 上の IT または従業員サービスであるとき。注意点：Agent Studio、Agent Fabric、AI Control Tower は同じ基盤の別部品（[製品](https://www.servicenow.com/products/ai-agents.html)）。
@@ -3789,7 +3789,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **モデルを外へ呼ばずにコーディングの助けが欲しい**
 → **Aider**、**OpenCode**、**goose** をローカルサーバーに向ける。この構成をプライベートと呼ぶ前にテレメトリを切る（2026-12 確認）。
 - **Aider** — 向いている：ローカルモデルを向いた、ターミナルの git ワークフローが欲しいとき。注意点：既定のモデル設定は、ホスト型 API のままになりやすい（[リポジトリ](https://github.com/Aider-AI/aider)）。
-- **OpenCode** — 向いている：アーカイブされた古いリポジトリではなく、現行の OpenCode が欲しいとき。注意点：v2.6.7（2026-12-22）はネイティブ Rust の Rune デスクトップ／Web 系列の現行安定版である。バイナリが `anomalyco/opencode` 由来か確認する（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.6.7)）。
+- **OpenCode** — 向いている：アーカイブされた古いリポジトリではなく、現行の OpenCode が欲しいとき。注意点：v2.7.0（2026-12-29）はネイティブ Rust の Rune デスクトップ／Web 系列の現行安定版である。このリリースは単体の webfetch ツールを廃し、Code Mode の fetch に置き換える。fetch は引き続き webfetch 権限で制御され、新たに opencode_api 権限が加わり、組み込みの plan エージェントは既定でそれを拒否する。バイナリが `anomalyco/opencode` 由来か確認する（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.7.0)）。
 - **goose** — 向いている：Apache-2.0 の AAIF エージェントをローカル端点に向けたいとき。注意点：v1.64.0 は 2026-12-17 のリリースである。拡張はネットワークツールを足し得る（[リリース](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)）。
 - **Ollama** — 向いている：コーディングエージェントが localhost のモデルを呼ぶとき。注意点：エージェントがウェブツールも持つなら、localhost はプライベートではない（[リポジトリ](https://github.com/ollama/ollama)）。
 
@@ -3881,7 +3881,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Claude Fable 5.2** — 向いている：一般提供の Fable モデル `claude-fable-5-2` が欲しいとき。注意点：Mythos 5.2 は同じ能力だが、Anthropic の検証プログラム経由に限られる。思考はオンのままで、強制ツール選択は HTTP 400 を返す（[モデル](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)）。
 - **Claude Opus 5.6** — 向いている：1M の文脈を持つ、現行の Opus 級の既定が欲しいとき。注意点：Opus 5.6 は Opus 5.5 と同じ価格で利用できる（[モデル](https://www.anthropic.com/claude/opus)）。
 - **GPT-6.2 Sol** — 向いている：Astra より低い価格で、OpenAI の現行の均衡モデルを複雑な仕事に使いたいとき。注意点：GPT-6.1 Sol はまだ販売されており、この既定ではない。予算を決める前に現行のトークン価格を読む（[ガイド](https://developers.openai.com/api/docs/guides/latest-model)）。
-- **Gemini 4 Carbon** — 向いている：課題が Gemini API 上の長い推論か深い検証であるとき。注意点：Neon と Carbon は有料枠のモデルである。Gemini Helium（`gemini-helium`）が現行の日常枠で、Hydrogen と同じ $1.50/$7.50 であり、アップグレード経路は Hydrogen から Helium である。Hydrogen は引き続き使え、Antigravity の既定にも含まれる。Gemini 3.8 Flash は導入期間中、より安い安定端点のままで、その期間は 2026-12-31 まで続く（[ガイド](https://aistudio.google.com/docs/choosing-a-model)）。
+- **Gemini 4 Carbon** — 向いている：課題が Gemini API 上の長い推論か深い検証であるとき。注意点：Neon と Carbon は有料枠のモデルである。Gemini Helium（`gemini-helium`）が現行の日常枠で、Hydrogen と同じ $1.50/$7.50 であり、アップグレード経路は Hydrogen から Helium である。Hydrogen は引き続き使える。agent_config を省くと、Antigravity のマネージドエージェントは gemini-helium を既定にする。Gemini 3.8 Flash は導入期間中、より安い安定端点のままで、その期間は 2026-12-31 まで続く（[ガイド](https://aistudio.google.com/docs/choosing-a-model)）。
 
 **低コストで大量処理したい**
 → 出力長とキャッシュヒット率で **GPT-6 Luna**、**Gemini 3.8 Flash**、**DeepSeek V4.1-Flash** を測る。DeepSeek のピークは UTC 01:00–04:00 と 06:00–10:00 で、月曜から金曜、中国の祝日を除く。週末とそれらの祝日は終日オフピークである（2026-12 確認）。
@@ -3909,7 +3909,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 → 量子化して測った後のワークステーション候補は **Qwen3.8-27B**、**Gemma 4 31B**、**Muse Glimmer 1.5 (30B)**。**DeepSeek V4.1-Flash** のような大きな混合モデルは、はるかに多い合計メモリを要する（2026-12 確認）。
 - **Qwen3.8-27B** — 向いている：手持ちが 24 GB 前後のワークステーション GPU 一枚であるとき。注意点：そのサイズはカタログ上の目安であり、自分の文脈長の測定ではない（[重み](https://huggingface.co/Qwen/Qwen3.8-27B)）。
 - **Gemma 4 31B** — 向いている：より大きい Apache-2.0 の Gemma 指示モデルが欲しいとき。注意点：31B は、16 GB カード向けの 12B ではない（[重み](https://huggingface.co/google/gemma-4-31B-it)）。
-- **Muse Glimmer 1.5 (30B)** — 向いている：1M+ コンテキストと QAD INT4/NVFP4 量子化を備えた Meta の Apache-2.0 約 29.6B ローカルエージェント／コーディングモデルが欲しいとき。注意点：コンシューマ GPU 一枚はベンダーの想定クラスで、音声は非対応、`muse-inference` はプレリリース限定（`v0.1.0rc7`、2026-12-19）で、安定版の GA タグはまだない。自分の機材は測る（[重み](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)）。
+- **Muse Glimmer 1.5 (30B)** — 向いている：1M+ コンテキストと QAD INT4/NVFP4 量子化を備えた Meta の Apache-2.0 約 29.6B ローカルエージェント／コーディングモデルが欲しいとき。注意点：コンシューマ GPU 一枚はベンダーの想定クラスで、音声は非対応、`muse-inference` はプレリリース限定（`v0.1.0rc8`、2026-12-30）で、安定版の GA タグはまだない。自分の機材は測る（[重み](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)）。
 - **DeepSeek V4.1-Flash** — 向いている：クラスタがノート PC ではなく、数千億規模のバックボーンを載せられるとき。注意点：重みは数百 GB 級である。活性化パラメータはダウンロードを小さくしない（[重み](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)）。
 
 **コーディング用モデルを選びたい**
@@ -4164,9 +4164,9 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Langfuse** — 向いている：Claude のトレースを、自分で動かすストレージへ出せるべきとき。注意点：Anthropic 自身のコンソールは、このデータベースではない（[リポジトリ](https://github.com/langfuse/langfuse)）。
 
 **Google Geminiエコシステムで構築したい**
-→ **Google Agent Development Kit** を使い、日常のエージェント作業は **Gemini Helium**（`gemini-helium`）、より難しい推論は **Gemini 4 Neon** か **Gemini 4 Carbon**。Neon と Carbon の有料枠を確認する。Hydrogen は引き続き使え、Antigravity のマネージドエージェント既定にも含まれる（2026-12 確認）。
+→ **Google Agent Development Kit** を使い、日常のエージェント作業は **Gemini Helium**（`gemini-helium`）、より難しい推論は **Gemini 4 Neon** か **Gemini 4 Carbon**。Neon と Carbon の有料枠を確認する。Hydrogen は引き続き使える。Antigravity のマネージドエージェントは gemini-helium を既定にする（2026-12 確認）。
 - **Google Agent Development Kit** — 向いている：エージェントのコードを Python の ADK にするとき。注意点：2.x と 1.x の保守ラインは異なる（[リポジトリ](https://github.com/google/adk-python)）。
-- **Gemini Helium** — 向いている：既定を、速い日常のコーディングとエージェントのモデル `gemini-helium` にするとき。入力は 100 万トークンあたり $1.50、出力は $7.50。注意点：Gemini 4 Hydrogen は同じ価格でまだ使え、Antigravity のマネージドエージェント既定のままである。モデル選択ガイドのアップグレード経路は Hydrogen から Helium である。Gemini 3.8 Flash はまだ安定端点で、導入価格は 2026-12-31 まで続く（[ガイド](https://aistudio.google.com/docs/choosing-a-model)）。
+- **Gemini Helium** — 向いている：既定を、速い日常のコーディングとエージェントのモデル `gemini-helium` にするとき。入力は 100 万トークンあたり $1.50、出力は $7.50。注意点：Gemini 4 Hydrogen は同じ価格でまだ使える。agent_config を省くと Antigravity のマネージドエージェントは gemini-helium を既定にし、Hydrogen は上書きであり既定ではない。モデル選択ガイドのアップグレード経路は Hydrogen から Helium である。Gemini 3.8 Flash はまだ安定端点で、導入価格は 2026-12-31 まで続く（[ガイド](https://aistudio.google.com/docs/choosing-a-model)）。
 - **Gemini 4 Neon** — 向いている：より難しい呼び出しに、Gemini 3.1 Pro Preview からの現行の上位モデルが必要なとき。注意点：Carbon は最も難しい問題の代替で、どちらも有料枠のモデルである（[ガイド](https://aistudio.google.com/docs/choosing-a-model)）。
 - **Gemini Notebook** — 向いている：固定したファイル群の調査ノートをノートに置きたいとき。注意点：ノートは本番エージェントのランタイムではない（[製品](https://notebooklm.google.com/)）。
 
@@ -4271,7 +4271,6 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | 存在を前提にした `gemini-3.5-pro` エンドポイント | 新しい Google 構築 | **Gemini 3.1 Pro** または **Gemini 4 Carbon** | 公開 Gemini モデル目録に `gemini-3.5-pro` エンドポイントはない。発表済みモデルは Google が出荷するまでエンドポイントではないため、接続前にモデル ID を確認する（[モデル目録](https://ai.google.dev/gemini-api/docs/models)） |
 | 新規のテキスト to SQL サービスに Vanna | 本番分析 | **Wren AI** または **asksql** | Vanna は 2026-03-29 にアーカイブされた。2026-12-18 時点の未解決 issue は 226 件。コミュニティの後継は asksql（[asksql](https://pypi.org/project/asksql/)） |
 | n8n コミュニティ版 | 有料のホスト型自動化サービス | **Temporal** | n8n の Sustainable Use License は、使用と改変を自身の内部業務、または非商用・個人利用に限り、ソフトウェアの配布や他者への提供は無償かつ非商用目的の場合だけ許す（[LICENSE](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)） |
-| Dify ソースをマルチテナント SaaS に利用 | ホワイトラベルのエージェント基盤 | Dify の商用ライセンスまたは緩いライセンスのランタイム | Dify の改変 Apache 2.0 ライセンスは書面の許可なくマルチテナント環境を運用することを禁じ、コンソールのロゴ削除も禁じる（[LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)） |
 | Terraform（BUSL） | 競合するマネージド IaC 製品の構築 | **OpenTofu**（MPL-2.0） | IBM の Business Source License は Terraform 1.6.0 以降について、IBM の有償版と競合する形で第三者へホスト型または組み込みで提供することを除く（[LICENSE](https://github.com/hashicorp/terraform/blob/main/LICENSE)） |
 | 既定で Redis 7.4+ / Redis 8 を使う | キャッシュやエージェントメモリを再販サービスに組み込む | **Valkey** または **PostgreSQL** | Redis 8 は RSALv2・SSPLv1・AGPLv3 の三重ライセンスで、AGPLv3 はネットワーク copyleft 義務を追加し、8 以前の条件はマネージド提供を制限する（[ライセンス](https://redis.io/legal/licenses/)） |
 | Ollama を認証プロキシなしで `0.0.0.0` にバインド | 共有またはインターネット到達可能な推論エンドポイント | ループバックのみにバインドし、認証付きリバースプロキシを前置 | Ollama は既定で `127.0.0.1:11434` にバインドする。`OLLAMA_HOST` を `0.0.0.0` に変えると API がループバック外に公開される（[FAQ](https://docs.ollama.com/faq)） |

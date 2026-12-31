@@ -3,6 +3,17 @@
 All notable changes to **Awesome AI Agents 2026** are recorded here.
 Format: `YYYY-MM-DD  +Added  -Removed  ~Changed`.
 
+### 2026-12-31 (Desk audit) — Antigravity Helium default, OpenCode v2.7.0, Dify Apache-2.0, muse-inference rc8, and Guardrails archive
+
+**~Changed**
+
+- **Scenario Guide** — Sentences that called Gemini 4 Hydrogen the Antigravity managed-agent default now say that omitting `agent_config` selects `gemini-helium`, and that Hydrogen remains an available override. The Helium price stays $1.50 / $7.50, the Hydrogen-to-Helium upgrade path stays, and the Gemini 3.8 Flash introductory window still runs through 2026-12-31 ([Antigravity](https://aistudio.google.com/docs/antigravity-agent), [choosing a model](https://aistudio.google.com/docs/choosing-a-model), [Helium](https://aistudio.google.com/docs/models/gemini-helium)). The OpenCode bullet that called v2.6.7 the current stable release now names [v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0) (2026-12-29) on the native Rust Rune desktop/web line. That release removes the standalone webfetch tool in favor of Code Mode fetch, still gated by the webfetch permission, and adds an `opencode_api` permission that the built-in plan agent denies by default. Historical v2.6.x sentences stay. The customer-service Dify watch-out now says the repository licence is Apache-2.0, not a plain MIT grant and not a modified licence with extra multi-tenant or frontend-branding conditions ([LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)). Nearby sentences that only say the licence is not MIT stay. The Muse Glimmer 1.5 pin moves from prerelease v0.1.0rc7 (2026-12-19) to [v0.1.0rc8](https://github.com/meta-models/muse-inference/releases/tag/v0.1.0rc8) (2026-12-30) and still says there is no stable GA tag. English question text is unchanged.
+- **Compare** — The Dify licence cells in Workflow Automation and Enterprise AI Agent Platforms are Apache-2.0. The Guardrails AI status cell is `⚠️ archived 2026-12-30`. The Apache-2.0 licence cell stays ([repository](https://github.com/guardrails-ai/guardrails)).
+
+**-Removed**
+
+- **Anti-Picks** — Removed the row whose reason was that Dify's modified Apache 2.0 licence forbids a multi-tenant environment without written authorization and forbids removing the console logo. The LICENSE file is the stock Apache License 2.0 and does not add those conditions ([LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)).
+
 ### 2026-12-28 (Source verification) — Tencent Hy4.1 Flash pricing & AI Gateway (en/zh/ja)
 
 Focused source verification: two previously deferred Tencent leads resolved for catalogue inclusion. All three language editions updated together; two catalogue appearances of the new gateway (hosted gateways and Chinese ecosystem), and both existing Hy4.1 Flash entries updated. No changes to the Decision Desk, schedules, scripts, or workflows.

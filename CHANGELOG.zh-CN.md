@@ -3,6 +3,17 @@
 **Awesome AI Agents 2026** 的所有重要变更都记录于此。
 格式：`YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2026-12-31 (Desk audit) — Antigravity 默认改为 Helium、OpenCode v2.7.0、Dify Apache-2.0、muse-inference rc8 与 Guardrails 归档
+
+**~变更**
+
+- **场景指南** — 把 Gemini 4 Hydrogen 称为 Antigravity 托管智能体默认的句子，改为省略 `agent_config` 时选择 `gemini-helium`，Hydrogen 仍是可用的覆盖项。Helium 价格保持 $1.50 / $7.50，Hydrogen 到 Helium 的升级路径保留，Gemini 3.8 Flash 的介绍期仍写到 2026-12-31（[Antigravity](https://aistudio.google.com/docs/antigravity-agent)、[选型](https://aistudio.google.com/docs/choosing-a-model)、[Helium](https://aistudio.google.com/docs/models/gemini-helium)）。把 v2.6.7 称为当前稳定版的 OpenCode 条目改为原生 Rust Rune 桌面/网页线上的 [v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0)（2026-12-29）。该版本移除独立 webfetch 工具，改为仍由 webfetch 权限控制的 Code Mode fetch，并新增内置 plan 智能体默认拒绝的 `opencode_api` 权限。历史 v2.6.x 句子保留。客服场景的 Dify 注意项改为仓库许可是 Apache-2.0，不是普通 MIT，也不是附带多租户或前端品牌附加条件的修改版许可（[LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)）。只说许可不是 MIT 的邻近句子保留。Muse Glimmer 1.5 的预发布指针从 v0.1.0rc7（2026-12-19）改为 [v0.1.0rc8](https://github.com/meta-models/muse-inference/releases/tag/v0.1.0rc8)（2026-12-30），并仍写尚无稳定 GA 标签。英文问题原文未改。
+- **对比表** — 工作流自动化与企业级 AI Agent 平台中的 Dify 许可证单元格改为 Apache-2.0。Guardrails AI 的状态单元格为 `⚠️ 已于 2026-12-30 归档`。Apache-2.0 许可证单元格保留（[仓库](https://github.com/guardrails-ai/guardrails)）。
+
+**-移除**
+
+- **反推荐** — 删除以「Dify 修改版 Apache 2.0 未经书面授权禁止多租户、并禁止移除控制台 Logo」为理由的那一行。LICENSE 文件是标准 Apache License 2.0，没有这些附加条件（[LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)）。
+
 ### 2026-12-28（来源核实）— 腾讯 Hy4.1 Flash 价格与 AI 网关 (en/zh/ja)
 
 定向核实此前暂缓的两项腾讯资料，三语同步更新：新增网关的两处目录条目（托管网关、中国 AI 生态），更新 Hy4.1 Flash 的两处既有条目。决策台、调度、脚本与工作流不变。

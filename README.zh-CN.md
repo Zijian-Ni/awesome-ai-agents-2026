@@ -102,7 +102,7 @@
 | [📝 横向对比表](#-横向对比表) | 横向对比表 | — |
 | [🗺️ 场景指南 — 我应该用什么…](#️-场景指南--我应该用什么) | 场景到工具的精选映射 | 117 |
 | [📋 技术栈食谱 — 精选工具组合](#-技术栈食谱--精选工具组合) | 精选的多工具组合 | 23 |
-| [⚠️ 反推荐 — 不应该用在哪里…](#️-反推荐--不应该用在哪里) | 不该用什么，以及为什么 | 42 |
+| [⚠️ 反推荐 — 不应该用在哪里…](#️-反推荐--不应该用在哪里) | 不该用什么，以及为什么 | 41 |
 
 ---
 
@@ -3023,7 +3023,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [Zapier](https://zapier.com/) | 触发-动作 Zap | ✅ Agents | ❌ | 7,000+ | 商业 |
 | [Make](https://www.make.com/) | 可视化场景 | ✅ AI Agent | ❌ | 2,000+ | 商业 |
 | [Activepieces](https://github.com/activepieces/activepieces) | 开源自动化 | ✅ | ✅ | 500+ | MIT 核心 |
-| [Dify](https://github.com/langgenius/dify) | LLM 应用 + Agent 工作流 | ✅ | ✅ | ✅ | Dify Open Source License |
+| [Dify](https://github.com/langgenius/dify) | LLM 应用 + Agent 工作流 | ✅ | ✅ | ✅ | Apache-2.0 |
 | [Coze Studio](https://github.com/coze-dev/coze-studio) | 可视化 Agent 构建器 | ✅ | ✅ | ✅ | Apache-2.0 |
 | [Windmill](https://github.com/windmill-labs/windmill) | 脚本驱动工作流 | ✅ | ✅ | ✅ | AGPL-3.0 |
 | [Node-RED](https://github.com/node-red/node-red) | 流式编程 | ⚠️ | ✅ | ✅ | Apache-2.0 |
@@ -3129,7 +3129,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [ServiceNow AI Agents](https://www.servicenow.com/products/ai-agents.html) | ServiceNow 工作流上的 Agent | ✅ AI Agent Studio | ✅ AI Control Tower | SaaS | 商业 |
 | [Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore/) | 托管 Agent 运行时与网关 | ✅ | ✅ IAM、护栏 | AWS | 商业 |
 | [Alibaba Cloud AgentCore](https://www.alibabacloud.com/en/product/agentcore) | 企业 Agent 构建与执行 | ✅ | ✅ | 阿里云 | 商业 |
-| [Dify](https://github.com/langgenius/dify) | 可视化 LLM 应用与 Agent 平台 | ✅ | ⚠️ | 自托管 / 云 | Dify Open Source License |
+| [Dify](https://github.com/langgenius/dify) | 可视化 LLM 应用与 Agent 平台 | ✅ | ⚠️ | 自托管 / 云 | Apache-2.0 |
 | [Kore.ai Artemis](https://www.kore.ai/) | 企业 Agent 平台 | ✅ ABL | ✅ | SaaS / 本地 | 商业 |
 
 产品名称与框架许可证并不构成合规结论：请核对所选服务、区域、合同、控制措施与数据流。
@@ -3166,7 +3166,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | --- | --- | --- | --- | --- | --- |
 | [Snyk Agent Scan](https://github.com/snyk/agent-scan) | 发现并扫描 Agent、MCP 服务器、技能 | 发现 / 扫描 | CLI | Apache-2.0 | ✅ 当前 |
 | [LLM Guard](https://github.com/protectai/llm-guard) | 输入/输出净化 | 提示词防火墙 | 自托管 | MIT | ⚠️ archived 2026-07-09 |
-| [Guardrails AI](https://github.com/guardrails-ai/guardrails) | 校验器与结构化安全检查 | 输出校验 | 库 / 服务 | Apache-2.0 | ✅ |
+| [Guardrails AI](https://github.com/guardrails-ai/guardrails) | 校验器与结构化安全检查 | 输出校验 | 库 / 服务 | Apache-2.0 | ⚠️ 已于 2026-12-30 归档 |
 | [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | 可编程对话护栏 | 对话策略 | 自托管 | Apache-2.0 | ✅ |
 | [Lakera Guard](https://www.lakera.ai/) | 提示词注入检测 | 提示词防火墙 | SaaS | 商业 | ✅ |
 | [Prompt Armor](https://promptarmor.com/) | 提示词注入检测 | 提示词防火墙 | SaaS | 商业 | ✅ |
@@ -3314,7 +3314,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 
 **我想构建客服支持智能体**
 → 可视化客服流程用 **Dify**，工单状态要自定义时用 **LangGraph**，业务系统是 Salesforce 时用 **Salesforce Agentforce**（核对于 2026-12）。
-- **Dify** — 适合：客服负责人应能改流程，而不必发一版框架。注意：仓库使用带附加条件的修改版 Apache-2.0，包含多租户与前端品牌限制，不是普通 MIT；嵌入前先读许可（[仓库](https://github.com/langgenius/dify)）。
+- **Dify** — 适合：客服负责人应能改流程，而不必发一版框架。注意：仓库许可是 Apache-2.0，不是普通 MIT，也不是附带多租户或前端品牌附加条件的修改版许可；嵌入前先读 LICENSE（[仓库](https://github.com/langgenius/dify)）。
 - **LangGraph** — 适合：升级人工、退款和工具错误需要显式状态图。注意：1.3.0 停止支持 Python 3.10，新工作需要 3.11+（[发布](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0)）。
 - **Salesforce Agentforce** — 适合：案例、知识和动作已经在 Salesforce 里。注意：权益和数据范围是合同条款，不是“智能体”这个名字自带的（[产品](https://www.salesforce.com/agentforce/)）。
 - **ServiceNow AI Agents** — 适合：队列是 ServiceNow 上的 IT 或员工服务。注意：Agent Studio、Agent Fabric 和 AI Control Tower 是同一平台上的不同部分（[产品](https://www.servicenow.com/products/ai-agents.html)）。
@@ -3787,7 +3787,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想要编程帮助且不向外调用模型**
 → 让 **Aider**、**OpenCode** 或 **goose** 连接本地服务；在你把这套环境称为私有之前，先关掉遥测（核对于 2026-12）。
 - **Aider** — 适合：你想要一个指向本地模型的终端 git 工作流。注意：默认的模型设置很容易仍指向托管 API（[仓库](https://github.com/Aider-AI/aider)）。
-- **OpenCode** — 适合：你想要当前的 OpenCode 项目，而不是更早那个已归档的仓库。注意：v2.6.7（2026-12-22）是原生 Rust Rune 桌面/网页线的当前稳定版；请确认二进制来自 `anomalyco/opencode`（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.6.7)）。
+- **OpenCode** — 适合：你想要当前的 OpenCode 项目，而不是更早那个已归档的仓库。注意：v2.7.0（2026-12-29）是原生 Rust Rune 桌面/网页线的当前稳定版。该版本移除独立的 webfetch 工具，改为 Code Mode 里的 fetch，仍由 webfetch 权限控制，并新增 opencode_api 权限，内置 plan 智能体默认拒绝该权限；请确认二进制来自 `anomalyco/opencode`（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.7.0)）。
 - **goose** — 适合：你想要 Apache-2.0 的 AAIF 智能体，并指向本地端点。注意：v1.64.0 是 2026-12-17 的发布；扩展仍可能加上网络工具（[发布](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)）。
 - **Ollama** — 适合：编程智能体应调用本机上的模型。注意：如果智能体还有网页工具，localhost 并不等于私有（[仓库](https://github.com/ollama/ollama)）。
 
@@ -3879,7 +3879,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **Claude Fable 5.2** — 适合：你想要普遍可用的 Fable 模型 `claude-fable-5-2`。注意：Mythos 5.2 具有相同能力，但只能通过 Anthropic 的核验计划使用；思考保持开启，强制工具选择会返回 HTTP 400（[模型](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)）。
 - **Claude Opus 5.6** — 适合：你想要当前的 Opus 级默认模型，上下文为 1M。注意：Opus 5.6 与 Opus 5.5 同价（[模型](https://www.anthropic.com/claude/opus)）。
 - **GPT-6.2 Sol** — 适合：你想要 OpenAI 当前的均衡模型，用比 Astra 更低的价格做复杂工作。注意：GPT-6.1 Sol 仍在售，并不是这个默认；做预算之前先读当前 token 价格（[指南](https://developers.openai.com/api/docs/guides/latest-model)）。
-- **Gemini 4 Carbon** — 适合：任务是 Gemini API 上的长程推理或深度核验。注意：Neon 和 Carbon 都是付费档。Gemini Helium（`gemini-helium`）是当前的日常档，价格与 Hydrogen 相同，为 $1.50/$7.50，升级路径是从 Hydrogen 到 Helium。Hydrogen 仍然可用，包括作为 Antigravity 的默认。Gemini 3.8 Flash 在介绍期内仍是更便宜的稳定端点，介绍期持续到 2026-12-31（[指南](https://aistudio.google.com/docs/choosing-a-model)）。
+- **Gemini 4 Carbon** — 适合：任务是 Gemini API 上的长程推理或深度核验。注意：Neon 和 Carbon 都是付费档。Gemini Helium（`gemini-helium`）是当前的日常档，价格与 Hydrogen 相同，为 $1.50/$7.50，升级路径是从 Hydrogen 到 Helium。Hydrogen 仍然可用。省略 agent_config 时，Antigravity 托管智能体默认使用 gemini-helium。Gemini 3.8 Flash 在介绍期内仍是更便宜的稳定端点，介绍期持续到 2026-12-31（[指南](https://aistudio.google.com/docs/choosing-a-model)）。
 
 **我需要低成本高吞吐推理**
 → 按你的输出长度和缓存命中率测量 **GPT-6 Luna**、**Gemini 3.8 Flash** 和 **DeepSeek V4.1-Flash**。DeepSeek 的高峰时段是 UTC 01:00–04:00 和 06:00–10:00，限于周一至周五，不含中国法定节假日。周末和这些节假日全天为低谷（核对于 2026-12）。
@@ -3907,7 +3907,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 → 量化并实测之后，**Qwen3.8-27B**、**Gemma 4 31B** 和 **Muse Glimmer 1.5 (30B)** 是工作站候选。**DeepSeek V4.1-Flash** 这类大混合模型需要多得多的总内存（核对于 2026-12）。
 - **Qwen3.8-27B** — 适合：你的机器是一块约 24 GB 的工作站 GPU。注意：这个尺寸是目录里的量级标记，不是你的上下文长度的实测（[权重](https://huggingface.co/Qwen/Qwen3.8-27B)）。
 - **Gemma 4 31B** — 适合：你想要更大的 Apache-2.0 Gemma 指令模型。注意：31B 不是面向 16 GB 显卡的那个 12B（[权重](https://huggingface.co/google/gemma-4-31B-it)）。
-- **Muse Glimmer 1.5 (30B)** — 适合：你想要 Meta 的 Apache-2.0 ~29.6B 本地智能体与编程模型，带 1M+ 上下文与 QAD INT4/NVFP4 量化。注意：单块消费级 GPU 是厂商的目标量级、不支持音频，且 `muse-inference` 仅为预发布（`v0.1.0rc7`，2026-12-19），仍无稳定 GA 标签；仍要测量你的机器（[权重](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)）。
+- **Muse Glimmer 1.5 (30B)** — 适合：你想要 Meta 的 Apache-2.0 ~29.6B 本地智能体与编程模型，带 1M+ 上下文与 QAD INT4/NVFP4 量化。注意：单块消费级 GPU 是厂商的目标量级、不支持音频，且 `muse-inference` 仅为预发布（`v0.1.0rc8`，2026-12-30），仍无稳定 GA 标签；仍要测量你的机器（[权重](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)）。
 - **DeepSeek V4.1-Flash** — 适合：集群能放下数千亿参数的骨干，而不是一台笔记本。注意：权重量级是数百 GB；激活参数不会把下载变小（[权重](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)）。
 
 **我需要编程模型**
@@ -4162,9 +4162,9 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **Langfuse** — 适合：Claude 的追踪应能导出到你运行的存储。注意：Anthropic 自己的控制台不是这个数据库（[仓库](https://github.com/langfuse/langfuse)）。
 
 **我想在Google Gemini生态构建**
-→ 使用 **Google Agent Development Kit**，日常智能体工作用 **Gemini Helium**（`gemini-helium`），更难的推理用 **Gemini 4 Neon** 或 **Gemini 4 Carbon**，并核对 Neon 和 Carbon 的付费档。Hydrogen 仍然可用，包括作为 Antigravity 托管智能体的默认（核对于 2026-12）。
+→ 使用 **Google Agent Development Kit**，日常智能体工作用 **Gemini Helium**（`gemini-helium`），更难的推理用 **Gemini 4 Neon** 或 **Gemini 4 Carbon**，并核对 Neon 和 Carbon 的付费档。Hydrogen 仍然可用。Antigravity 托管智能体默认使用 gemini-helium（核对于 2026-12）。
 - **Google Agent Development Kit** — 适合：智能体代码应使用 Python 版 ADK。注意：2.x 和 1.x 维护线不同（[仓库](https://github.com/google/adk-python)）。
-- **Gemini Helium** — 适合：默认应是快速的日常编程和智能体模型 `gemini-helium`，输入每百万 token $1.50、输出 $7.50。注意：Gemini 4 Hydrogen 仍以相同价格可用，并且仍是 Antigravity 托管智能体的默认。选型指南的升级路径是从 Hydrogen 到 Helium。Gemini 3.8 Flash 仍是稳定端点，介绍价持续到 2026-12-31（[指南](https://aistudio.google.com/docs/choosing-a-model)）。
+- **Gemini Helium** — 适合：默认应是快速的日常编程和智能体模型 `gemini-helium`，输入每百万 token $1.50、输出 $7.50。注意：Gemini 4 Hydrogen 仍以相同价格可用。省略 agent_config 时，Antigravity 托管智能体默认使用 gemini-helium；Hydrogen 是可覆盖项，不是默认。选型指南的升级路径是从 Hydrogen 到 Helium。Gemini 3.8 Flash 仍是稳定端点，介绍价持续到 2026-12-31（[指南](https://aistudio.google.com/docs/choosing-a-model)）。
 - **Gemini 4 Neon** — 适合：更难的调用需要从 Gemini 3.1 Pro Preview 升级后的当前模型。注意：Carbon 是最难问题的替代，两者都是付费档（[指南](https://aistudio.google.com/docs/choosing-a-model)）。
 - **Gemini Notebook** — 适合：针对固定文件集的研究笔记应放在笔记本里。注意：笔记本不是生产智能体运行时（[产品](https://notebooklm.google.com/)）。
 
@@ -4269,7 +4269,6 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | 假定存在的 `gemini-3.5-pro` 端点 | 新的 Google 构建 | **Gemini 3.1 Pro** 或 **Gemini 4 Carbon** | 公开 Gemini 模型目录中没有 `gemini-3.5-pro` 端点；已宣布的模型在 Google 正式发布前并不等于可用端点，接入前先核实型号 ID（[模型目录](https://ai.google.dev/gemini-api/docs/models)） |
 | 为新文本转 SQL 服务使用 Vanna | 生产分析 | **Wren AI** 或 **asksql** | Vanna 于 2026-03-29 归档。2026-12-18 的未解决 issue 为 226，社区续作为 asksql（[asksql](https://pypi.org/project/asksql/)） |
 | n8n 社区版 | 付费托管的自动化服务 | **Temporal** | n8n 的 Sustainable Use License 把使用和修改限制为你自己的内部商业用途，或非商业及个人用途，并且只有在免费且用于非商业目的时，才允许分发该软件或提供给他人（[LICENSE](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)） |
-| 将 Dify 源码用于多租户 SaaS | 白标 Agent 平台 | Dify 商业许可证或宽松许可的运行时 | Dify 修改版 Apache 2.0 许可证禁止未经书面授权运营多租户环境，也禁止移除控制台 Logo（[LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)） |
 | Terraform（BUSL） | 构建竞争的托管 IaC 产品 | **OpenTofu**（MPL-2.0） | IBM 的 Business Source License 适用于 Terraform 1.6.0 及以后版本，禁止以托管或嵌入方式向第三方提供，用以与 IBM 的付费版本竞争（[LICENSE](https://github.com/hashicorp/terraform/blob/main/LICENSE)） |
 | 默认使用 Redis 7.4+ / Redis 8 | 将缓存或 Agent 记忆嵌入转售服务 | **Valkey** 或 **PostgreSQL** | Redis 8 采用 RSALv2、SSPLv1 与 AGPLv3 三许可；AGPLv3 增加网络 copyleft 义务，8 之前条款限制托管服务（[许可证](https://redis.io/legal/licenses/)） |
 | 将 Ollama 绑定到 `0.0.0.0` 且无认证代理 | 共享或可公网访问的推理端点 | 仅绑定回环地址并前置认证反向代理 | Ollama 默认绑定 `127.0.0.1:11434`；把 `OLLAMA_HOST` 改为 `0.0.0.0` 会把 API 发布到回环之外（[FAQ](https://docs.ollama.com/faq)） |

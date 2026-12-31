@@ -102,7 +102,7 @@ Entries may carry one or more status tags so readers can judge maturity at a gla
 | [📝 Compare](#-compare--side-by-side-tables) | Side-by-side comparison tables | — |
 | [🗺️ Scenario Guide](#️-scenario-guide--what-should-i-use-for) | Curated scenario-to-tool mappings | 117 |
 | [📋 Stack Recipes](#-stack-recipes--curated-tool-combinations) | Curated multi-tool combinations | 23 |
-| [⚠️ Anti-Picks](#️-anti-picks--what-not-to-use-for) | What NOT to use and why | 42 |
+| [⚠️ Anti-Picks](#️-anti-picks--what-not-to-use-for) | What NOT to use and why | 41 |
 
 ---
 
@@ -3025,7 +3025,7 @@ Fine-tuning a frontier model is usually not the cheapest way to add knowledge; t
 | [Zapier](https://zapier.com/) | Trigger-action Zaps | ✅ Agents | ❌ | 7,000+ | Commercial |
 | [Make](https://www.make.com/) | Visual scenarios | ✅ AI agents | ❌ | 2,000+ | Commercial |
 | [Activepieces](https://github.com/activepieces/activepieces) | Open-source automation | ✅ | ✅ | 500+ | MIT core |
-| [Dify](https://github.com/langgenius/dify) | LLM app + agent workflows | ✅ | ✅ | ✅ | Dify Open Source License |
+| [Dify](https://github.com/langgenius/dify) | LLM app + agent workflows | ✅ | ✅ | ✅ | Apache-2.0 |
 | [Coze Studio](https://github.com/coze-dev/coze-studio) | Visual agent builder | ✅ | ✅ | ✅ | Apache-2.0 |
 | [Windmill](https://github.com/windmill-labs/windmill) | Script-backed workflows | ✅ | ✅ | ✅ | AGPL-3.0 |
 | [Node-RED](https://github.com/node-red/node-red) | Flow-based programming | ⚠️ | ✅ | ✅ | Apache-2.0 |
@@ -3131,7 +3131,7 @@ Official ownership does not imply an independent security audit; review permissi
 | [ServiceNow AI Agents](https://www.servicenow.com/products/ai-agents.html) | Agents on ServiceNow workflows | ✅ AI Agent Studio | ✅ AI Control Tower | SaaS | Commercial |
 | [Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore/) | Managed agent runtime and gateway | ✅ | ✅ IAM, guardrails | AWS | Commercial |
 | [Alibaba Cloud AgentCore](https://www.alibabacloud.com/en/product/agentcore) | Enterprise agent building and execution | ✅ | ✅ | Alibaba Cloud | Commercial |
-| [Dify](https://github.com/langgenius/dify) | Visual LLM app and agent platform | ✅ | ⚠️ | Self-host / cloud | Dify Open Source License |
+| [Dify](https://github.com/langgenius/dify) | Visual LLM app and agent platform | ✅ | ⚠️ | Self-host / cloud | Apache-2.0 |
 | [Kore.ai Artemis](https://www.kore.ai/) | Enterprise agent platform | ✅ ABL | ✅ | SaaS / on-prem | Commercial |
 
 Product names and framework licences do not establish compliance: verify the chosen service, region, contract, controls and data flows.
@@ -3168,7 +3168,7 @@ Choose dimensions, modality and chunk length using your retrieval evaluation. [Q
 | --- | --- | --- | --- | --- | --- |
 | [Snyk Agent Scan](https://github.com/snyk/agent-scan) | Discover and scan agents, MCP servers, skills | Discovery / scanning | CLI | Apache-2.0 | ✅ current |
 | [LLM Guard](https://github.com/protectai/llm-guard) | Input/output sanitization | Prompt firewall | Self-host | MIT | ⚠️ archived 2026-07-09 |
-| [Guardrails AI](https://github.com/guardrails-ai/guardrails) | Validators and structured safety checks | Output validation | Library / server | Apache-2.0 | ✅ |
+| [Guardrails AI](https://github.com/guardrails-ai/guardrails) | Validators and structured safety checks | Output validation | Library / server | Apache-2.0 | ⚠️ archived 2026-12-30 |
 | [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | Programmable dialogue guardrails | Conversation policy | Self-host | Apache-2.0 | ✅ |
 | [Lakera Guard](https://www.lakera.ai/) | Prompt-injection detection | Prompt firewall | SaaS | Commercial | ✅ |
 | [Prompt Armor](https://promptarmor.com/) | Prompt-injection detection | Prompt firewall | SaaS | Commercial | ✅ |
@@ -3316,7 +3316,7 @@ These are implementation starting points, not benchmark rankings or fixed-price 
 
 **I want a customer service / support agent**
 → Use **Dify** for a visual support flow, **LangGraph** when the ticket state is custom, and **Salesforce Agentforce** when the system of record is Salesforce (checked 2026-12).
-- **Dify** — Pick if: support leads should edit the flow without a framework release. Watch out: the repository uses a modified Apache-2.0 licence with extra multi-tenant and frontend-branding conditions, not a plain MIT grant; read it before you embed Dify ([repo](https://github.com/langgenius/dify)).
+- **Dify** — Pick if: support leads should edit the flow without a framework release. Watch out: the repository licence is Apache-2.0, not a plain MIT grant and not a modified licence with extra multi-tenant or frontend-branding conditions; read LICENSE before you embed Dify ([repo](https://github.com/langgenius/dify)).
 - **LangGraph** — Pick if: escalation, refunds and tool errors need an explicit state graph. Watch out: Python 3.10 support ended in 1.3.0; new work needs 3.11+ ([release](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0)).
 - **Salesforce Agentforce** — Pick if: cases, knowledge and actions already live in Salesforce. Watch out: entitlements and data scopes are contract terms, not a property of the agent label ([product](https://www.salesforce.com/agentforce/)).
 - **ServiceNow AI Agents** — Pick if: the queue is IT or employee service on ServiceNow. Watch out: Agent Studio, Agent Fabric and AI Control Tower are separate pieces of the same platform ([product](https://www.servicenow.com/products/ai-agents.html)).
@@ -3789,7 +3789,7 @@ Local means you can point at the process and the disk. A desktop app with a remo
 **I want coding help with no outbound model call**
 → Run **Aider**, **OpenCode** or **goose** against a local server, and disable telemetry before you call the setup private (checked 2026-12).
 - **Aider** — Pick if: you want a terminal git workflow pointed at a local model. Watch out: the default model setting is easy to leave on a hosted API ([repo](https://github.com/Aider-AI/aider)).
-- **OpenCode** — Pick if: you want the current OpenCode project, not the archived older repository. Watch out: v2.6.7 (2026-12-22) is the current stable release on the native Rust Rune desktop/web line; confirm the binary is `anomalyco/opencode` ([release](https://github.com/anomalyco/opencode/releases/tag/v2.6.7)).
+- **OpenCode** — Pick if: you want the current OpenCode project, not the archived older repository. Watch out: v2.7.0 (2026-12-29) is the current stable release on the native Rust Rune desktop/web line. That release removes the standalone webfetch tool in favor of Code Mode fetch, still gated by the webfetch permission, and adds an opencode_api permission that the built-in plan agent denies by default; confirm the binary is `anomalyco/opencode` ([release](https://github.com/anomalyco/opencode/releases/tag/v2.7.0)).
 - **goose** — Pick if: you want the Apache-2.0 AAIF agent on a local endpoint. Watch out: v1.64.0 is the 2026-12-17 release; extensions can still add network tools ([release](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)).
 - **Ollama** — Pick if: the coding agent should call a model on localhost. Watch out: localhost is not private if the agent also has a web tool ([repo](https://github.com/ollama/ollama)).
 
@@ -3881,7 +3881,7 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 - **Claude Fable 5.2** — Pick if: you want the generally available Fable model, `claude-fable-5-2`. Watch out: Mythos 5.2 has the same capabilities through Anthropic verification programs only, thinking stays on, and forced tool choice returns HTTP 400 ([model](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2)).
 - **Claude Opus 5.6** — Pick if: you want the current Opus-class default with a 1M context. Watch out: Opus 5.6 is available at the same price as Opus 5.5 ([model](https://www.anthropic.com/claude/opus)).
 - **GPT-6.2 Sol** — Pick if: you want OpenAI's current balanced model for complex work at a lower price than Astra. Watch out: GPT-6.1 Sol is still sold and is not this default; read the current token price before you budget ([guide](https://developers.openai.com/api/docs/guides/latest-model)).
-- **Gemini 4 Carbon** — Pick if: the job is long-horizon reasoning or deep verification on the Gemini API. Watch out: Neon and Carbon are paid-tier models. Gemini Helium (`gemini-helium`) is the current everyday tier at the same $1.50/$7.50 as Hydrogen, and the upgrade path is Hydrogen to Helium. Hydrogen remains available, including as the Antigravity default. Gemini 3.8 Flash remains a cheaper stable endpoint through its introductory window, which runs through 2026-12-31 ([guide](https://aistudio.google.com/docs/choosing-a-model)).
+- **Gemini 4 Carbon** — Pick if: the job is long-horizon reasoning or deep verification on the Gemini API. Watch out: Neon and Carbon are paid-tier models. Gemini Helium (`gemini-helium`) is the current everyday tier at the same $1.50/$7.50 as Hydrogen, and the upgrade path is Hydrogen to Helium. Hydrogen remains available. The Antigravity managed agent defaults to gemini-helium when agent_config is omitted. Gemini 3.8 Flash remains a cheaper stable endpoint through its introductory window, which runs through 2026-12-31 ([guide](https://aistudio.google.com/docs/choosing-a-model)).
 
 **I need inexpensive high-volume inference**
 → Measure **GPT-6 Luna**, **Gemini 3.8 Flash** and **DeepSeek V4.1-Flash** on your output length and cache-hit rate. DeepSeek's peak hours are 01:00–04:00 and 06:00–10:00 UTC, Monday through Friday, excluding Chinese public holidays. Weekends and those holidays are off-peak (checked 2026-12).
@@ -3909,7 +3909,7 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 → **Qwen3.8-27B**, **Gemma 4 31B** and **Muse Glimmer 1.5 (30B)** are workstation candidates after you quantize and measure. Large mixtures such as **DeepSeek V4.1-Flash** need much more aggregate memory (checked 2026-12).
 - **Qwen3.8-27B** — Pick if: one workstation GPU around 24 GB is the machine you have. Watch out: that sizing is the catalogue's class marker, not a measurement of your context length ([weights](https://huggingface.co/Qwen/Qwen3.8-27B)).
 - **Gemma 4 31B** — Pick if: you want the larger Apache-2.0 Gemma instruction model. Watch out: 31B is not the 12B that targets 16 GB cards ([weights](https://huggingface.co/google/gemma-4-31B-it)).
-- **Muse Glimmer 1.5 (30B)** — Pick if: you want Meta's Apache-2.0 ~29.6B local agent/coding model with 1M+ context and QAD INT4/NVFP4 quantization. Watch out: a single consumer GPU is the vendor's target class, audio is unsupported, and `muse-inference` is prerelease-only (`v0.1.0rc7`, 2026-12-19); there is still no stable GA tag; still measure yours ([weights](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)).
+- **Muse Glimmer 1.5 (30B)** — Pick if: you want Meta's Apache-2.0 ~29.6B local agent/coding model with 1M+ context and QAD INT4/NVFP4 quantization. Watch out: a single consumer GPU is the vendor's target class, audio is unsupported, and `muse-inference` is prerelease-only (`v0.1.0rc8`, 2026-12-30); there is still no stable GA tag; still measure yours ([weights](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)).
 - **DeepSeek V4.1-Flash** — Pick if: the cluster can hold a hundreds-of-billions backbone, not a laptop. Watch out: the weights table is hundreds of gigabytes; active parameters do not shrink the download ([weights](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)).
 
 **I need a coding model**
@@ -4164,9 +4164,9 @@ Stay inside one provider only when its admin, region and eval tools are the ones
 - **Langfuse** — Pick if: Claude traces should be exportable to storage you run. Watch out: Anthropic's own console is not this database ([repo](https://github.com/langfuse/langfuse)).
 
 **I want to build within the Google Gemini ecosystem**
-→ Use **Google Agent Development Kit** with **Gemini Helium** (`gemini-helium`) for everyday agent work, or **Gemini 4 Neon** or **Gemini 4 Carbon** for harder reasoning, and check the paid tier for Neon and Carbon. Hydrogen remains available, including as the Antigravity managed-agent default (checked 2026-12).
+→ Use **Google Agent Development Kit** with **Gemini Helium** (`gemini-helium`) for everyday agent work, or **Gemini 4 Neon** or **Gemini 4 Carbon** for harder reasoning, and check the paid tier for Neon and Carbon. Hydrogen remains available. The Antigravity managed agent defaults to gemini-helium (checked 2026-12).
 - **Google Agent Development Kit** — Pick if: the agent code should be the Python ADK. Watch out: 2.x and the 1.x maintenance line differ ([repo](https://github.com/google/adk-python)).
-- **Gemini Helium** — Pick if: the default should be the fast everyday coding and agent model, `gemini-helium`, at $1.50 input and $7.50 output per 1M tokens. Watch out: Gemini 4 Hydrogen is still available at the same price and is still the Antigravity managed-agent default. The choosing-a-model upgrade path is Hydrogen to Helium. Gemini 3.8 Flash is still a stable endpoint, and its introductory price runs through 2026-12-31 ([guide](https://aistudio.google.com/docs/choosing-a-model)).
+- **Gemini Helium** — Pick if: the default should be the fast everyday coding and agent model, `gemini-helium`, at $1.50 input and $7.50 output per 1M tokens. Watch out: Gemini 4 Hydrogen is still available at the same price. The Antigravity managed agent defaults to gemini-helium when agent_config is omitted; Hydrogen is an override, not the default. The choosing-a-model upgrade path is Hydrogen to Helium. Gemini 3.8 Flash is still a stable endpoint, and its introductory price runs through 2026-12-31 ([guide](https://aistudio.google.com/docs/choosing-a-model)).
 - **Gemini 4 Neon** — Pick if: harder calls need the current upgrade from Gemini 3.1 Pro Preview. Watch out: Carbon is the alternative for the hardest problems, and both are paid-tier models ([guide](https://aistudio.google.com/docs/choosing-a-model)).
 - **Gemini Notebook** — Pick if: research notes over a fixed set of files belong in the notebook. Watch out: a notebook is not the production agent runtime ([product](https://notebooklm.google.com/)).
 
@@ -4271,7 +4271,6 @@ Stay inside one provider only when its admin, region and eval tools are the ones
 | An assumed `gemini-3.5-pro` endpoint | New Google builds | **Gemini 3.1 Pro** or **Gemini 4 Carbon** | No `gemini-3.5-pro` endpoint appears in the public Gemini model catalogue; an announced model is not an endpoint until Google ships it, so verify the model ID before wiring it in ([models](https://ai.google.dev/gemini-api/docs/models)) |
 | Vanna for a new text-to-SQL service | Production analytics | **Wren AI** or **asksql** | Vanna was archived on 2026-03-29. Open issues on 2026-12-18 were 226, and asksql is the community continuation ([asksql](https://pypi.org/project/asksql/)) |
 | n8n Community Edition | A paid hosted automation service | **Temporal** | n8n's Sustainable Use License limits use and modification to your own internal business purposes or non-commercial or personal use, and allows you to distribute the software or provide it to others only free of charge for non-commercial purposes ([LICENSE](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)) |
-| Dify source as a multi-tenant SaaS | A white-label agent platform | A commercial Dify license or a permissively licensed runtime | Dify's modified Apache 2.0 license forbids operating a multi-tenant environment without written authorization and forbids removing the console logo ([LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)) |
 | Terraform (BUSL) | Building a competing managed IaC product | **OpenTofu** (MPL-2.0) | IBM's Business Source License for Terraform 1.6.0 or later excludes offering it to third parties on a hosted or embedded basis in competition with IBM's paid versions ([LICENSE](https://github.com/hashicorp/terraform/blob/main/LICENSE)) |
 | Redis 7.4+ / Redis 8 by default | Embedding a cache or agent memory in a resold service | **Valkey** or **PostgreSQL** | Redis 8 is tri-licensed under RSALv2, SSPLv1 and AGPLv3; AGPLv3 adds network-copyleft obligations and the pre-8 terms restrict managed offerings ([licenses](https://redis.io/legal/licenses/)) |
 | Ollama bound to `0.0.0.0` without an authenticating proxy | A shared or internet-reachable inference endpoint | Loopback binding plus an authenticating reverse proxy | Ollama binds `127.0.0.1:11434` by default; changing `OLLAMA_HOST` to `0.0.0.0` publishes the API beyond loopback ([FAQ](https://docs.ollama.com/faq)) |
