@@ -1,9 +1,9 @@
 <div align="center">
 
-# 🤖 Awesome AI Agents 2026
+# 🤖 Awesome AI Agents (2027)
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FZijian-Ni%2Fawesome-ai-agents-2026&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)](https://github.com/Zijian-Ni/awesome-ai-agents-2026)
+[![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FZijian-Ni%2Fawesome-ai-agents&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)](https://github.com/Zijian-Ni/awesome-ai-agents)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Last Updated](https://img.shields.io/badge/Last%20Updated-December%2031%2C%202026-blue.svg)](#)
@@ -12,9 +12,9 @@
 [![Audited](https://img.shields.io/badge/Spam_Audited-2026--12--31-success.svg)](#️-status-legend)
 [![Chinese](https://img.shields.io/badge/Lang-中文-red.svg)](README.zh-CN.md)
 [![Japanese](https://img.shields.io/badge/Lang-日本語-purple.svg)](README.ja.md)
-[![Website](https://img.shields.io/badge/Website-Agent_Almanac-C8432B.svg)](https://zijian-ni.github.io/awesome-ai-agents-2026/en/)
+[![Website](https://img.shields.io/badge/Website-Agent_Almanac-C8432B.svg)](https://zijian-ni.github.io/awesome-ai-agents/en/)
 
-**A curated list of AI models, agent frameworks, tools, protocols, and resources for 2026 — the year agents went mainstream and AI became infrastructure.**
+**A curated list of the best AI models, agent frameworks, tools, protocols, and resources — continuously updated for 2027.**
 
 *Covering foundation models, multimodal AI, agent protocols (MCP/A2A), coding agents, computer use, generative AI, and more.*
 

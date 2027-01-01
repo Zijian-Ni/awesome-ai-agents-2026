@@ -93,7 +93,7 @@ def main(out: Path) -> None:
             d.text((60, y + 16), line, font=sf, fill=INK2)
             y += 40
         d.text((60, 548), f"{t[lang]['site_name']} {t[lang]['site_year']}", font=font(serif, 32, lang), fill=INK)
-        d.text((1140, 552), "github.com/Zijian-Ni/awesome-ai-agents-2026", font=font(mono or sans, 20, lang), fill=INK2, anchor="ra")
+        d.text((1140, 552), "github.com/Zijian-Ni/awesome-ai-agents", font=font(mono or sans, 20, lang), fill=INK2, anchor="ra")
         if num:
             d.text((1140, 470), num, font=font(serif, 120, lang), fill=RULE, anchor="rs")
         path.parent.mkdir(parents=True, exist_ok=True)

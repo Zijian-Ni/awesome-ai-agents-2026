@@ -1,9 +1,9 @@
 <div align="center">
 
-# 🤖 Awesome AI Agents 2026 · 中文版
+# 🤖 Awesome AI Agents (2027) · 中文版
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FZijian-Ni%2Fawesome-ai-agents-2026&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)](https://github.com/Zijian-Ni/awesome-ai-agents-2026)
+[![GitHub stars](https://img.shields.io/badge/dynamic/json?label=Stars&query=%24.stargazers_count&url=https%3A%2F%2Fapi.github.com%2Frepos%2FZijian-Ni%2Fawesome-ai-agents&color=yellow&logo=github&logoColor=white&style=flat&cacheSeconds=300)](https://github.com/Zijian-Ni/awesome-ai-agents)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Last Updated](https://img.shields.io/badge/Last%20Updated-December%2031%2C%202026-blue.svg)](#)
@@ -12,9 +12,9 @@
 [![Audited](https://img.shields.io/badge/Spam_Audited-2026--12--31-success.svg)](#️-状态图例)
 [![English](https://img.shields.io/badge/Lang-English-informational.svg)](README.md)
 [![日本語](https://img.shields.io/badge/Lang-日本語-red.svg)](README.ja.md)
-[![网站](https://img.shields.io/badge/网站-AI_Agent_年鉴-C8432B.svg)](https://zijian-ni.github.io/awesome-ai-agents-2026/zh/)
+[![网站](https://img.shields.io/badge/网站-AI_Agent_年鉴-C8432B.svg)](https://zijian-ni.github.io/awesome-ai-agents/zh/)
 
-**2026 年 AI 模型、Agent 框架、工具、协议与资源精选清单 —— 这是 Agent 真正成为基础设施的一年。**
+**精选 AI 模型、Agent 框架、工具、协议与资源清单 —— 持续更新至 2027 年，覆盖从基础大模型到生产级智能体的完整生态。**
 
 *覆盖：基础大模型、多模态生成、Agent 协议（MCP / A2A）、编程 Agent、计算机使用、生成式 AI 等。*
 

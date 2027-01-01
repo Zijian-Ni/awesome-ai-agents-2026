@@ -1,7 +1,13 @@
 # 更新日志
 
-**Awesome AI Agents 2026** 的所有重要变更都记录于此。
+**Awesome AI Agents** 的所有重要变更都记录于此。
 格式：`YYYY-MM-DD  +Added  -Removed  ~Changed`。
+
+### 2027-01-01 — 仓库去尾更名为常青名（`awesome-ai-agents-2026` → `awesome-ai-agents`，en/zh/ja）
+
+**~变更**
+
+- 将仓库从 `Zijian-Ni/awesome-ai-agents-2026` 更名为常青名 `Zijian-Ni/awesome-ai-agents`（旧 GitHub 仓库链接由 GitHub 自动 301 重定向）；同步更新 GitHub Pages 路径为 `https://zijian-ni.github.io/awesome-ai-agents/`、三语 README 标题与徽章、Agent Almanac 2027 站点文案与分享卡片，以及 `CONTRIBUTING.md` 与 `MAINTENANCE_BRIEF.md`。
 
 ### 2026-12-31 (Evening) — Grok 5 Beta（`grok-5-beta`）、FastAPI `app.mcp()`、Nuxt 4.7 实验性 WebMCP、Google Jules 正式下线、Antigravity 12/29 远程更新、Codestral 25.08 退役、`oh-my-pi`/`roboomp` 安全评估、ZCode `4.2.3`/`4.2.4` 与 14 项岁末稳定版同步 (en/zh/ja)
 

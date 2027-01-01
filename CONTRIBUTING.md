@@ -1,4 +1,4 @@
-# Contributing to Awesome AI Agents 2026
+# Contributing to Awesome AI Agents
 
 Thank you for your interest in contributing! 🎉
 
@@ -120,7 +120,7 @@ into descriptions without a dated source.
 
 ## Code of Conduct
 
-Be respectful, constructive, and collaborative. We're all here to build something useful for everyone working on AI agents in 2026.
+Be respectful, constructive, and collaborative. We're all here to build something useful for everyone working on AI agents.
 
 ---
 

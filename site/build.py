@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the Agent Almanac GitHub Pages site from the repository's READMEs.
 
-    python site/build.py                       # -> _site/, base path /awesome-ai-agents-2026/
+    python site/build.py                       # -> _site/, base path /awesome-ai-agents/
     python site/build.py --base / --out _preview   # local preview at http://localhost:8000/
 
 Standard library only. When GITHUB_TOKEN is set, GitHub repository metadata
@@ -1272,7 +1272,7 @@ if(r[1]==='c'&&r[2]){{location.replace(b+r[0]+'/?q='+encodeURIComponent(r[2].rep
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", default=str(ROOT / "_site"))
-    ap.add_argument("--base", default=os.environ.get("ALMANAC_BASE", "/awesome-ai-agents-2026/"))
+    ap.add_argument("--base", default=os.environ.get("ALMANAC_BASE", "/awesome-ai-agents/"))
     ap.add_argument("--site-url", default=os.environ.get("ALMANAC_ORIGIN", "https://zijian-ni.github.io"))
     ap.add_argument("--meta", help="read GitHub metadata from this JSON file instead of the API")
     ap.add_argument("--save-meta", help="write fetched GitHub metadata to this JSON file")

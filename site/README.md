@@ -1,7 +1,7 @@
 # Agent Almanac — the GitHub Pages site
 
 `site/` turns this repository into a tri-lingual (en / 中文 / 日本語) showcase website:
-**https://zijian-ni.github.io/awesome-ai-agents-2026/**
+**https://zijian-ni.github.io/awesome-ai-agents/**
 
 Nothing on the site is written by hand. `README.md`, `README.zh-CN.md`, `README.ja.md`
 and `CHANGELOG.md` are the only content sources; edit them and the site rebuilds.

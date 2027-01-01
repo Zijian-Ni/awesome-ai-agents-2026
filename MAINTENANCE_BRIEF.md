@@ -1,7 +1,7 @@
-# awesome-ai-agents-2026 — Maintenance Guide
+# awesome-ai-agents — Maintenance Guide
 
 Maintainer: **[Zijian Ni](https://github.com/Zijian-Ni)**. Last workflow revision: **2026-12-09**.
-Repository: `Zijian-Ni/awesome-ai-agents-2026`; default branch: `main`.
+Repository: `Zijian-Ni/awesome-ai-agents`; default branch: `main`.
 
 This guide describes the full maintenance cycle. Query GitHub for current PRs,
 issues and checks; counts and PR numbers from earlier runs are historical.

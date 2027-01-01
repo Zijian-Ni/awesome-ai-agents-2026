@@ -92,7 +92,7 @@ class BuildTests(unittest.TestCase):
     def setUpClass(cls):
         cls.tmp = tempfile.TemporaryDirectory()
         cls.out = Path(cls.tmp.name) / "site"
-        cls.site = Site(cls.out, "/awesome-ai-agents-2026/", "https://example.test", {})
+        cls.site = Site(cls.out, "/awesome-ai-agents/", "https://example.test", {})
         cls.site.run()  # run() also verifies every entry is rendered exactly once
 
     @classmethod
@@ -111,7 +111,7 @@ class BuildTests(unittest.TestCase):
     def test_links_stay_under_base(self):
         html = (self.out / "zh" / "index.html").read_text(encoding="utf-8")
         for m in re.finditer(r'(?:href|src)="(/[^"]*)"', html):
-            self.assertTrue(m.group(1).startswith("/awesome-ai-agents-2026/"), m.group(1))
+            self.assertTrue(m.group(1).startswith("/awesome-ai-agents/"), m.group(1))
 
     def test_refuses_foreign_output_directory(self):
         with tempfile.TemporaryDirectory() as d:

@@ -2,7 +2,7 @@
 """Real-browser smoke test for the built site (phone and desktop viewports).
 
     python site/smoke_test.py _site                # base path read from _site/edition.json
-    python site/smoke_test.py _site --base /awesome-ai-agents-2026/
+    python site/smoke_test.py _site --base /awesome-ai-agents/
 
 Needs `pip install playwright` and `python -m playwright install chromium`.
 Exercises what static tests cannot see: stacking, sticky headers, the mobile

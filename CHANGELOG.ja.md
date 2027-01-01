@@ -1,7 +1,13 @@
 # 変更履歴
 
-**Awesome AI Agents 2026** に関する主な変更はすべてここに記録しています。
+**Awesome AI Agents** に関する主な変更はすべてここに記録しています。
 形式: `YYYY-MM-DD  +Added  -Removed  ~Changed`。
+
+### 2027-01-01 — リポジトリ名を常緑名へ変更（`awesome-ai-agents-2026` → `awesome-ai-agents`、en/zh/ja）
+
+**~変更**
+
+- リポジトリ名を `Zijian-Ni/awesome-ai-agents-2026` から常緑名の `Zijian-Ni/awesome-ai-agents` へ変更しました（旧 GitHub URL は自動的に 301 リダイレクトされます）。あわせて GitHub Pages のベースパスを `https://zijian-ni.github.io/awesome-ai-agents/` へ更新し、3 言語 README のタイトル・バッジ、Agent Almanac の 2027 向けサイト文言と OG カード、`CONTRIBUTING.md` および `MAINTENANCE_BRIEF.md` を同期しました。
 
 ### 2026-12-31 (Evening) — Grok 5 Beta（`grok-5-beta`）・FastAPI `app.mcp()`・Nuxt 4.7 実験的 WebMCP・Google Jules 終了・Antigravity 12/29 リモート更新・Codestral 25.08 退役・`oh-my-pi`/`roboomp` 安全性評価・ZCode `4.2.3`/`4.2.4`＆14 種の年末安定版ピン同期 (en/zh/ja)
 

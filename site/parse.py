@@ -18,7 +18,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-REPO = "Zijian-Ni/awesome-ai-agents-2026"
+REPO = "Zijian-Ni/awesome-ai-agents"
 REPO_URL = f"https://github.com/{REPO}"
 SOURCES = {"en": "README.md", "zh": "README.zh-CN.md", "ja": "README.ja.md"}
 
