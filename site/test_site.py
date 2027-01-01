@@ -112,6 +112,13 @@ class BuildTests(unittest.TestCase):
         html = (self.out / "zh" / "index.html").read_text(encoding="utf-8")
         for m in re.finditer(r'(?:href|src)="(/[^"]*)"', html):
             self.assertTrue(m.group(1).startswith("/awesome-ai-agents/"), m.group(1))
+        for rel in ["index.html", "404.html", "feed.xml", "llms.txt", "manifest.webmanifest", "api/v1/index.json",
+                    "sitemap.xml", "robots.txt"]:
+            txt = (self.out / rel).read_text(encoding="utf-8")
+            self.assertNotIn("/awesome-ai-agents-2026/", txt, rel)
+            self.assertNotIn("github.com/Zijian-Ni/awesome-ai-agents-2026/", txt, rel)
+            self.assertNotIn("Awesome AI Agents 2026", txt, rel)
+            self.assertNotIn("Agent Almanac 2026", txt, rel)
 
     def test_refuses_foreign_output_directory(self):
         with tempfile.TemporaryDirectory() as d:

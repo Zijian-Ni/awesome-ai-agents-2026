@@ -728,7 +728,7 @@
 
 | 投稿 | 贡献者 | 目录现在记录的内容 |
 | --- | --- | --- |
-| [#157 · OLEG x402 Audit Tools](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/157) | @foredstudio | 在主 `Model Context Protocol (MCP)` 目录内（已移出官方 `MCP Servers — Top Integrations` 表）跨 en/zh/ja 手动收录，并标注 ⚠️ 未核实；链接到返回 HTTP 200 的 GitHub 仓库（`foredstudio/oleg-x402-tools`），同时内联引用 `https://x402.fored.id/mcp` 与 `https://x402.fored.id/llms.txt`（裸根返回 HTTP 402）。澄清该仓库是以 MIT 发布的文档/清单，而托管的付费 Base USDC x402 服务（173 个自审工具、免费 `/api/sample/*` 预览）为专有服务，并删除了此前“确定性”的过度表述。注：投稿人于 2026-12-08/09 提交了 50 多个 OLEG awesome-list 投稿；依据维护者宽松的真实性/相关性政策并在透明披露的前提下收录。 |
+| [#157 · OLEG x402 Audit Tools](https://github.com/Zijian-Ni/awesome-ai-agents/pull/157) | @foredstudio | 在主 `Model Context Protocol (MCP)` 目录内（已移出官方 `MCP Servers — Top Integrations` 表）跨 en/zh/ja 手动收录，并标注 ⚠️ 未核实；链接到返回 HTTP 200 的 GitHub 仓库（`foredstudio/oleg-x402-tools`），同时内联引用 `https://x402.fored.id/mcp` 与 `https://x402.fored.id/llms.txt`（裸根返回 HTTP 402）。澄清该仓库是以 MIT 发布的文档/清单，而托管的付费 Base USDC x402 服务（173 个自审工具、免费 `/api/sample/*` 预览）为专有服务，并删除了此前“确定性”的过度表述。注：投稿人于 2026-12-08/09 提交了 50 多个 OLEG awesome-list 投稿；依据维护者宽松的真实性/相关性政策并在透明披露的前提下收录。 |
 
 **~变更**
 
@@ -752,7 +752,7 @@
 
 | 投稿 | 贡献者 | 目录现在记录的内容 |
 | --- | --- | --- |
-| [#156 · Mint MCP](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/156) | @carrabre | 在主 `Model Context Protocol (MCP)` 目录内跨 en/zh/ja 手动收录，并标注 ⚠️ 未核实（专有托管 Streamable HTTP 服务器 `gg.mint.mcp/mcp`，v0.1.0，58 个经核实工具，OAuth；生成需付费 Mint Credits；CC0 1.0 资产库无需账户即可浏览，移除了过时的静态计数）。注：投稿人于 2026-12-08 在多个 awesome 清单打开了 30 个并行的 Mint 系列 PR；依据维护者宽松的真实性/相关性政策并在透明披露的前提下收录。 |
+| [#156 · Mint MCP](https://github.com/Zijian-Ni/awesome-ai-agents/pull/156) | @carrabre | 在主 `Model Context Protocol (MCP)` 目录内跨 en/zh/ja 手动收录，并标注 ⚠️ 未核实（专有托管 Streamable HTTP 服务器 `gg.mint.mcp/mcp`，v0.1.0，58 个经核实工具，OAuth；生成需付费 Mint Credits；CC0 1.0 资产库无需账户即可浏览，移除了过时的静态计数）。注：投稿人于 2026-12-08 在多个 awesome 清单打开了 30 个并行的 Mint 系列 PR；依据维护者宽松的真实性/相关性政策并在透明披露的前提下收录。 |
 
 **~变更**
 
@@ -775,9 +775,9 @@
 
 | 投稿 | 贡献者 | 目录现在记录的内容 |
 | --- | --- | --- |
-| [#150 · Tivrin MCP Server](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/150) | @seenmttai | 七个求职与薪酬基准工具。独立采用情况仍未核实。 |
-| [#149 · IMBA Wallet Agent MCP](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/149) | @clnt2021 | 面向托管预付消费 API 的 MIT 许可封装。厂商记录了提现政策。本次审核覆盖公开的封装层。 |
-| [#148 · YPipe](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/148) | @schmichri | 本地优先的工作流平台与 MCP 客户端。免费 Community Edition 预览为专有软件。其独立的 GLiNER 提取器使用 Apache-2.0。 |
+| [#150 · Tivrin MCP Server](https://github.com/Zijian-Ni/awesome-ai-agents/pull/150) | @seenmttai | 七个求职与薪酬基准工具。独立采用情况仍未核实。 |
+| [#149 · IMBA Wallet Agent MCP](https://github.com/Zijian-Ni/awesome-ai-agents/pull/149) | @clnt2021 | 面向托管预付消费 API 的 MIT 许可封装。厂商记录了提现政策。本次审核覆盖公开的封装层。 |
+| [#148 · YPipe](https://github.com/Zijian-Ni/awesome-ai-agents/pull/148) | @schmichri | 本地优先的工作流平台与 MCP 客户端。免费 Community Edition 预览为专有软件。其独立的 GLiNER 提取器使用 Apache-2.0。 |
 
 这三项投稿均带有已翻译的 ⚠️ 未核实标签。
 
@@ -808,8 +808,8 @@
 
 | PR | 贡献者 | 处理结果与理由 |
 |---|---|---|
-| [#147](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/147) | @techa-sunny | Present of AI MCP 是一个托管页面，仅提供英文。依据并行投稿规则拒绝：同一作者仅在 2026-12-04 一天内就打开了 30 多个 awesome-list PR。 |
-| [#145](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/145) | @gnompukin-ai | Echo Well 是一个真实仓库，0 star，由维护者自行投稿，仅提供英文，且投稿时账号为新账号。它未达到 100 star、采用度或官方产物门槛。未核实通道不会为一个未达门槛的项目补充第一方推介。 |
+| [#147](https://github.com/Zijian-Ni/awesome-ai-agents/pull/147) | @techa-sunny | Present of AI MCP 是一个托管页面，仅提供英文。依据并行投稿规则拒绝：同一作者仅在 2026-12-04 一天内就打开了 30 多个 awesome-list PR。 |
+| [#145](https://github.com/Zijian-Ni/awesome-ai-agents/pull/145) | @gnompukin-ai | Echo Well 是一个真实仓库，0 star，由维护者自行投稿，仅提供英文，且投稿时账号为新账号。它未达到 100 star、采用度或官方产物门槛。未核实通道不会为一个未达门槛的项目补充第一方推介。 |
 
 ### 2026-11-30 — 新增 Agent Barn；入站 PR 审核（en/zh/ja）
 
@@ -819,8 +819,8 @@
 
 | PR | 贡献者 | 处理结果与理由 |
 |---|---|---|
-| [#144](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/144) | @gaurav-aai | Agent Barn 已对照仓库 README 核实：Apache-2.0，审核时 114 stars，当天有推送，采用 Helm/Kubernetes 部署，前端支持 Slack/Teams/Telegram/Discord，并支持 OpenClaw 与 Hermes 运行时。它独立通过 100-star 门槛，因此已在 en/zh/ja 中手动收录并署名。Spam Guard 确实报告了 14 天内 12 个 awesome-* PR；该条目凭自身价值收录，项目应避免进一步批量投稿。 |
-| [#143](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/143) | @sibi-narendran | Dooza Crew 是 dooza.ai 上的托管产品；未提供公开仓库，也没有独立采用证据，且 Spam Guard 报告 14 天内 20 个 awesome-* PR，同一标题出现在 12 个仓库。依据并行投稿规则与采用门槛拒绝。 |
+| [#144](https://github.com/Zijian-Ni/awesome-ai-agents/pull/144) | @gaurav-aai | Agent Barn 已对照仓库 README 核实：Apache-2.0，审核时 114 stars，当天有推送，采用 Helm/Kubernetes 部署，前端支持 Slack/Teams/Telegram/Discord，并支持 OpenClaw 与 Hermes 运行时。它独立通过 100-star 门槛，因此已在 en/zh/ja 中手动收录并署名。Spam Guard 确实报告了 14 天内 12 个 awesome-* PR；该条目凭自身价值收录，项目应避免进一步批量投稿。 |
+| [#143](https://github.com/Zijian-Ni/awesome-ai-agents/pull/143) | @sibi-narendran | Dooza Crew 是 dooza.ai 上的托管产品；未提供公开仓库，也没有独立采用证据，且 Spam Guard 报告 14 天内 20 个 awesome-* PR，同一标题出现在 12 个仓库。依据并行投稿规则与采用门槛拒绝。 |
 
 **+新增：**
 - **Agent Barn**（企业级 Agent 平台）— Apache-2.0 自托管控制平面，具备按 Agent 的成本归因、审计日志，以及 Kubernetes 上的 OpenClaw/Hermes 运行时。
@@ -839,8 +839,8 @@
 
 | PR | 贡献者 | 处理结果与理由 |
 |---|---|---|
-| [#141](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/141) | @justDance-everybody | EchoOS 经核实是真实的 MIT 项目（v2.0.1，发布于 2026-11-24），且三语编辑正确。依据五份及以上清单的并行投稿规则拒绝：同一项目在一天内被提交至七个 awesome-* 清单，而 CONTRIBUTING 规定未核实说明不能豁免该规则。审核时 0 star，因此未独立达到 100-star / 采用门槛。 |
-| [#142](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/142) | @GeminiGeorge22 | 仓库经核实真实且为 MIT 许可。依据同一规则拒绝：Spam Guard 报告 14 天内 100 个 PR，其中 62 个提交至 awesome-* 清单，同一标题被提交至 22 个仓库。该条目还仅提供英文，而本仓库要求 en/zh/ja 同步。 |
+| [#141](https://github.com/Zijian-Ni/awesome-ai-agents/pull/141) | @justDance-everybody | EchoOS 经核实是真实的 MIT 项目（v2.0.1，发布于 2026-11-24），且三语编辑正确。依据五份及以上清单的并行投稿规则拒绝：同一项目在一天内被提交至七个 awesome-* 清单，而 CONTRIBUTING 规定未核实说明不能豁免该规则。审核时 0 star，因此未独立达到 100-star / 采用门槛。 |
+| [#142](https://github.com/Zijian-Ni/awesome-ai-agents/pull/142) | @GeminiGeorge22 | 仓库经核实真实且为 MIT 许可。依据同一规则拒绝：Spam Guard 报告 14 天内 100 个 PR，其中 62 个提交至 awesome-* 清单，同一标题被提交至 22 个仓库。该条目还仅提供英文，而本仓库要求 en/zh/ja 同步。 |
 
 ### 2026-11-22 — 11 月更新（en/zh/ja）
 
@@ -923,14 +923,14 @@
 维护者要求解决所有开放的 PR 与 issue。其中一项达到质量门槛，其余未达到。
 
 **+新增：**
-- **LumiBot**（`Lumiwealth/lumibot`），位于 Agent Frameworks，en/zh/ja。GPL-3.0，2026-11-01 时 2,194 stars，稳定版 [v4.6.39](https://github.com/Lumiwealth/lumibot/releases/tag/v4.6.39)。致谢：@grzesir，见 [#128](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/128)。PR 文本称其为通用 Agent 框架；目录句子的描述与仓库一致：一个由 Agent 下单交易的交易框架。
+- **LumiBot**（`Lumiwealth/lumibot`），位于 Agent Frameworks，en/zh/ja。GPL-3.0，2026-11-01 时 2,194 stars，稳定版 [v4.6.39](https://github.com/Lumiwealth/lumibot/releases/tag/v4.6.39)。致谢：@grzesir，见 [#128](https://github.com/Zijian-Ni/awesome-ai-agents/pull/128)。PR 文本称其为通用 Agent 框架；目录句子的描述与仓库一致：一个由 Agent 下单交易的交易框架。
 
 **未收录即关闭：**
-- [#125](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/125) Healify：只有一个营销网站，没有仓库或许可证。
-- [#123](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/123) DAiL：只有一个 Render URL；diff 中没有具许可的仓库。
-- [#104](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/104) Mnemoverse：真实的 MIT 服务器，27 stars，自行标注为未核实，低于 100-star 门槛且没有独立采用。
-- [#127](https://github.com/Zijian-Ni/awesome-ai-agents-2026/issues/127) TecAdRise Bot：存在 MIT 仓库，0 stars，无采用证据。
-- [#86](https://github.com/Zijian-Ni/awesome-ai-agents-2026/issues/86) CorpusIQ：已列为未核实；文档仓库有 29 stars，README 为宣传性质。
+- [#125](https://github.com/Zijian-Ni/awesome-ai-agents/pull/125) Healify：只有一个营销网站，没有仓库或许可证。
+- [#123](https://github.com/Zijian-Ni/awesome-ai-agents/pull/123) DAiL：只有一个 Render URL；diff 中没有具许可的仓库。
+- [#104](https://github.com/Zijian-Ni/awesome-ai-agents/pull/104) Mnemoverse：真实的 MIT 服务器，27 stars，自行标注为未核实，低于 100-star 门槛且没有独立采用。
+- [#127](https://github.com/Zijian-Ni/awesome-ai-agents/issues/127) TecAdRise Bot：存在 MIT 仓库，0 stars，无采用证据。
+- [#86](https://github.com/Zijian-Ni/awesome-ai-agents/issues/86) CorpusIQ：已列为未核实；文档仓库有 29 stars，README 为宣传性质。
 
 ### 2026-11-01 — 来自厂商更新日志的有日期产品更新
 
@@ -984,16 +984,16 @@
 
 | PR | 贡献者 | 处理结果与理由 |
 |---|---|---|
-| [#107](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/107) | @om-tajne | PkgDiet 已在 en/zh/ja 中收录于 Agent Security，标注 `⚠️ Unverified`（MIT，单一维护者，审核时 5 stars；Spam Guard 显示另有一份清单）。 |
-| [#110](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/110) | @av | Viktor 已在 en/zh/ja 中收录于 Enterprise；涉及四份清单（低于五份清单门槛，依据投稿人对被替换 PR 的说明）；采用数据标注为厂商发布。 |
-| [#115](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/115) | github-actions | 为 `anthropics/courses` 添加的归档标记，配以本地化的 zh/ja 措辞后收录。 |
-| [#104](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/104) | @OlyaTi | 保持开放：Spam Guard 无法运行（GitHub 搜索 422），且投稿人披露了并行投稿但未列明；已要求其在决定前提供清单。 |
-| [#101](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/101), [#102](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/102), [#112](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/112), [#114](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/114), [#116](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/116), [#118](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/118), [#120](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/120), [#121](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/121), [#122](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/122) | 多位 | 依据五份及以上清单的并行投稿规则拒绝（Spam Guard：14 天内 8–100 个 awesome-list PR）。适用处已确认真实项目；在其他清单的合并不能豁免该规则。 |
-| [#117](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/117) | @jipsa-ai | Hivemeld 依据质量门槛拒绝：无仓库、无独立采用证据，且无公开公司信息。 |
-| [#105](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/105), [#108](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/108) | @apakkhalin-sudo | 拒绝：个人博客文章被附加在清单结构之外（重复 PR）。 |
+| [#107](https://github.com/Zijian-Ni/awesome-ai-agents/pull/107) | @om-tajne | PkgDiet 已在 en/zh/ja 中收录于 Agent Security，标注 `⚠️ Unverified`（MIT，单一维护者，审核时 5 stars；Spam Guard 显示另有一份清单）。 |
+| [#110](https://github.com/Zijian-Ni/awesome-ai-agents/pull/110) | @av | Viktor 已在 en/zh/ja 中收录于 Enterprise；涉及四份清单（低于五份清单门槛，依据投稿人对被替换 PR 的说明）；采用数据标注为厂商发布。 |
+| [#115](https://github.com/Zijian-Ni/awesome-ai-agents/pull/115) | github-actions | 为 `anthropics/courses` 添加的归档标记，配以本地化的 zh/ja 措辞后收录。 |
+| [#104](https://github.com/Zijian-Ni/awesome-ai-agents/pull/104) | @OlyaTi | 保持开放：Spam Guard 无法运行（GitHub 搜索 422），且投稿人披露了并行投稿但未列明；已要求其在决定前提供清单。 |
+| [#101](https://github.com/Zijian-Ni/awesome-ai-agents/pull/101), [#102](https://github.com/Zijian-Ni/awesome-ai-agents/pull/102), [#112](https://github.com/Zijian-Ni/awesome-ai-agents/pull/112), [#114](https://github.com/Zijian-Ni/awesome-ai-agents/pull/114), [#116](https://github.com/Zijian-Ni/awesome-ai-agents/pull/116), [#118](https://github.com/Zijian-Ni/awesome-ai-agents/pull/118), [#120](https://github.com/Zijian-Ni/awesome-ai-agents/pull/120), [#121](https://github.com/Zijian-Ni/awesome-ai-agents/pull/121), [#122](https://github.com/Zijian-Ni/awesome-ai-agents/pull/122) | 多位 | 依据五份及以上清单的并行投稿规则拒绝（Spam Guard：14 天内 8–100 个 awesome-list PR）。适用处已确认真实项目；在其他清单的合并不能豁免该规则。 |
+| [#117](https://github.com/Zijian-Ni/awesome-ai-agents/pull/117) | @jipsa-ai | Hivemeld 依据质量门槛拒绝：无仓库、无独立采用证据，且无公开公司信息。 |
+| [#105](https://github.com/Zijian-Ni/awesome-ai-agents/pull/105), [#108](https://github.com/Zijian-Ni/awesome-ai-agents/pull/108) | @apakkhalin-sudo | 拒绝：个人博客文章被附加在清单结构之外（重复 PR）。 |
 
-Issue [#103](https://github.com/Zijian-Ni/awesome-ai-agents-2026/issues/103)（CareClinic MCP）
-与 [#113](https://github.com/Zijian-Ni/awesome-ai-agents-2026/issues/113)（CosVoice）已
+Issue [#103](https://github.com/Zijian-Ni/awesome-ai-agents/issues/103)（CareClinic MCP）
+与 [#113](https://github.com/Zijian-Ni/awesome-ai-agents/issues/113)（CosVoice）已
 依据质量门槛关闭：厂商自荐，且无独立采用证据。
 
 **验证：** 同步、Markdown、新鲜度、计数与 12 个回归测试均通过；`git diff
@@ -1013,8 +1013,8 @@ Issue [#103](https://github.com/Zijian-Ni/awesome-ai-agents-2026/issues/103)（C
 
 | PR | 贡献者 | 处理结果与理由 |
 |---|---|---|
-| [#98](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/98) | @escott- | ContextStream 是真实的托管 MCP + MIT [`contextstream/mcp-server`](https://github.com/contextstream/mcp-server)（审核时 43 stars；网站 HTTP 200；MCP 端点 GET 返回 HTTP 405）。Spam Guard CI 失败是因为 GitHub Search 无法查询 `author:escott-`（带连字符的登录名），而非批量投稿。已在 en/zh/ja 中手动收录于 Agent Memory，标注 `⚠️ Unverified`（stars 低于 100，未确立独立生产采用）。删除了 PR 正文中的营销口号。以手动收录并署名关闭。 |
-| [#99](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/99) | @johnxie | https://www.taskade.com/create 上的 Taskade Genesis 是真实产品（HTTP 200）。依据五份及以上清单的并行投稿规则拒绝：Spam Guard 报告 14 天内 26 个 awesome-* PR / 51 个 PR，同一标题出现在 50 个仓库。在其他清单的合并不能豁免该规则。 |
+| [#98](https://github.com/Zijian-Ni/awesome-ai-agents/pull/98) | @escott- | ContextStream 是真实的托管 MCP + MIT [`contextstream/mcp-server`](https://github.com/contextstream/mcp-server)（审核时 43 stars；网站 HTTP 200；MCP 端点 GET 返回 HTTP 405）。Spam Guard CI 失败是因为 GitHub Search 无法查询 `author:escott-`（带连字符的登录名），而非批量投稿。已在 en/zh/ja 中手动收录于 Agent Memory，标注 `⚠️ Unverified`（stars 低于 100，未确立独立生产采用）。删除了 PR 正文中的营销口号。以手动收录并署名关闭。 |
+| [#99](https://github.com/Zijian-Ni/awesome-ai-agents/pull/99) | @johnxie | https://www.taskade.com/create 上的 Taskade Genesis 是真实产品（HTTP 200）。依据五份及以上清单的并行投稿规则拒绝：Spam Guard 报告 14 天内 26 个 awesome-* PR / 51 个 PR，同一标题出现在 50 个仓库。在其他清单的合并不能豁免该规则。 |
 
 **+新增：**
 - **ContextStream**（Agent Memory）— 面向 Cursor / Claude Code / Codex 的托管 MCP 共享项目上下文；MIT 服务器；未核实。
@@ -1056,12 +1056,12 @@ CONTRIBUTING 精选维护，并以官方目录支持更广泛的模型发现，�
 
 | PR | 贡献者 | 处理结果与理由 |
 |---|---|---|
-| [#91](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/91) | @Avraham-K | Cog Depot 已在 en/zh/ja 中手动收录，状态为未核实；需区分 MIT 客户端与经纪费托管同市场交易保证。 |
-| [#92](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/92) | @mahirhir | Tracefold 依据五份及以上清单的并行投稿规则拒绝；已确认真实实现，但未确立独立采用。 |
-| [#93](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/93) | github-actions | 较早的英文日期徽章补丁已被取代；Flowise 归档结论已跨语言收录。 |
-| [#95](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/95) | @KongFangXun | sofagent 依据并行投稿规则拒绝；提交时的 diff 审计不能确立通用的注入防护。 |
-| [#96](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/96) | @GitSerge-crypto | AOTrust 已在 en/zh/ja 中手动收录，状态为未核实；签名哈希/时间戳回执不能确立内容正确性或服务保证。 |
-| [#97](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/97) | @InsightFactoryAPP | YYLO 的真实 CLI 与细致翻译已确认；依据并行投稿规则拒绝。在其他清单的合并不能豁免该规则。 |
+| [#91](https://github.com/Zijian-Ni/awesome-ai-agents/pull/91) | @Avraham-K | Cog Depot 已在 en/zh/ja 中手动收录，状态为未核实；需区分 MIT 客户端与经纪费托管同市场交易保证。 |
+| [#92](https://github.com/Zijian-Ni/awesome-ai-agents/pull/92) | @mahirhir | Tracefold 依据五份及以上清单的并行投稿规则拒绝；已确认真实实现，但未确立独立采用。 |
+| [#93](https://github.com/Zijian-Ni/awesome-ai-agents/pull/93) | github-actions | 较早的英文日期徽章补丁已被取代；Flowise 归档结论已跨语言收录。 |
+| [#95](https://github.com/Zijian-Ni/awesome-ai-agents/pull/95) | @KongFangXun | sofagent 依据并行投稿规则拒绝；提交时的 diff 审计不能确立通用的注入防护。 |
+| [#96](https://github.com/Zijian-Ni/awesome-ai-agents/pull/96) | @GitSerge-crypto | AOTrust 已在 en/zh/ja 中手动收录，状态为未核实；签名哈希/时间戳回执不能确立内容正确性或服务保证。 |
+| [#97](https://github.com/Zijian-Ni/awesome-ai-agents/pull/97) | @InsightFactoryAPP | YYLO 的真实 CLI 与细致翻译已确认；依据并行投稿规则拒绝。在其他清单的合并不能豁免该规则。 |
 
 **维护与验证：**
 

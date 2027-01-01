@@ -728,7 +728,7 @@ The catalogue grew from 1,061 to 1,098 entries in each language (+37 entries acr
 
 | Submission | Contributor | What the catalogue now documents |
 | --- | --- | --- |
-| [#157 · OLEG x402 Audit Tools](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/157) | @foredstudio | Incorporated manually across en/zh/ja inside the main `Model Context Protocol (MCP)` directory (moved out of the official `MCP Servers — Top Integrations` table) with the ⚠️ Unverified tag, linking the HTTP-200 GitHub repository (`foredstudio/oleg-x402-tools`) while referencing `https://x402.fored.id/mcp` and `https://x402.fored.id/llms.txt` inline (bare root returns HTTP 402). Clarified that the repo is MIT docs/manifests while the hosted paid Base USDC x402 service (173 self-audited tools, free `/api/sample/*` previews) is proprietary, and dropped the overstated "deterministic" phrasing. Note: the submitter opened 50+ OLEG awesome-list submissions on 2026-12-08/09; incorporated under the owner's lenient realness/relevance policy with transparent disclosure. |
+| [#157 · OLEG x402 Audit Tools](https://github.com/Zijian-Ni/awesome-ai-agents/pull/157) | @foredstudio | Incorporated manually across en/zh/ja inside the main `Model Context Protocol (MCP)` directory (moved out of the official `MCP Servers — Top Integrations` table) with the ⚠️ Unverified tag, linking the HTTP-200 GitHub repository (`foredstudio/oleg-x402-tools`) while referencing `https://x402.fored.id/mcp` and `https://x402.fored.id/llms.txt` inline (bare root returns HTTP 402). Clarified that the repo is MIT docs/manifests while the hosted paid Base USDC x402 service (173 self-audited tools, free `/api/sample/*` previews) is proprietary, and dropped the overstated "deterministic" phrasing. Note: the submitter opened 50+ OLEG awesome-list submissions on 2026-12-08/09; incorporated under the owner's lenient realness/relevance policy with transparent disclosure. |
 
 **~Changed**
 
@@ -752,7 +752,7 @@ The catalogue grew from 1,018 to 1,061 entries in each language (+43 entries acr
 
 | Submission | Contributor | What the catalogue now documents |
 | --- | --- | --- |
-| [#156 · Mint MCP](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/156) | @carrabre | Incorporated manually across en/zh/ja inside the main `Model Context Protocol (MCP)` catalogue with ⚠️ Unverified badge (proprietary hosted Streamable HTTP server `gg.mint.mcp/mcp`, v0.1.0, 58 verified tools, OAuth; paid Mint Credits for generation; CC0 1.0 asset library browsable without an account, dropping the stale static count). Note: the submitter opened 30 parallel Mint-family PRs across awesome lists on 2026-12-08; accepted under the owner's lenient realness/relevance policy with transparent disclosure. |
+| [#156 · Mint MCP](https://github.com/Zijian-Ni/awesome-ai-agents/pull/156) | @carrabre | Incorporated manually across en/zh/ja inside the main `Model Context Protocol (MCP)` catalogue with ⚠️ Unverified badge (proprietary hosted Streamable HTTP server `gg.mint.mcp/mcp`, v0.1.0, 58 verified tools, OAuth; paid Mint Credits for generation; CC0 1.0 asset library browsable without an account, dropping the stale static count). Note: the submitter opened 30 parallel Mint-family PRs across awesome lists on 2026-12-08; accepted under the owner's lenient realness/relevance policy with transparent disclosure. |
 
 **~Changed**
 
@@ -775,9 +775,9 @@ The catalogue grew from 982 to 1,018 entries in each language. The total include
 
 | Submission | Contributor | What the catalogue now documents |
 | --- | --- | --- |
-| [#150 · Tivrin MCP Server](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/150) | @seenmttai | Seven job-search and pay-benchmark tools. Independent adoption remains unverified. |
-| [#149 · IMBA Wallet Agent MCP](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/149) | @clnt2021 | MIT-licensed wrappers for a hosted prepaid-spend API. The vendor documents the withdrawal policy. The review covered the public wrapper. |
-| [#148 · YPipe](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/148) | @schmichri | Local-first workflow platform and MCP client. The free Community Edition preview is proprietary. Its separate GLiNER extractor uses Apache-2.0. |
+| [#150 · Tivrin MCP Server](https://github.com/Zijian-Ni/awesome-ai-agents/pull/150) | @seenmttai | Seven job-search and pay-benchmark tools. Independent adoption remains unverified. |
+| [#149 · IMBA Wallet Agent MCP](https://github.com/Zijian-Ni/awesome-ai-agents/pull/149) | @clnt2021 | MIT-licensed wrappers for a hosted prepaid-spend API. The vendor documents the withdrawal policy. The review covered the public wrapper. |
+| [#148 · YPipe](https://github.com/Zijian-Ni/awesome-ai-agents/pull/148) | @schmichri | Local-first workflow platform and MCP client. The free Community Edition preview is proprietary. Its separate GLiNER extractor uses Apache-2.0. |
 
 All three contributions carry the translated ⚠️ Unverified label.
 
@@ -808,8 +808,8 @@ Maintained by **Zijian Ni**. Model additions are limited to items whose primary 
 
 | PR | Contributor | Disposition and reason |
 |---|---|---|
-| [#147](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/147) | @techa-sunny | Present of AI MCP is a hosted page, English-only. Declined under the parallel-submission rule: the same author opened more than 30 awesome-list PRs on 2026-12-04 alone. |
-| [#145](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/145) | @gnompukin-ai | Echo Well is a real repository with 0 stars, self-submitted by its maintainer, English-only, and the account was new at submission. It does not meet the 100-star, adoption or official-artefact gate. The Unverified route does not add a first-party pitch that fails that gate. |
+| [#147](https://github.com/Zijian-Ni/awesome-ai-agents/pull/147) | @techa-sunny | Present of AI MCP is a hosted page, English-only. Declined under the parallel-submission rule: the same author opened more than 30 awesome-list PRs on 2026-12-04 alone. |
+| [#145](https://github.com/Zijian-Ni/awesome-ai-agents/pull/145) | @gnompukin-ai | Echo Well is a real repository with 0 stars, self-submitted by its maintainer, English-only, and the account was new at submission. It does not meet the 100-star, adoption or official-artefact gate. The Unverified route does not add a first-party pitch that fails that gate. |
 
 ### 2026-11-30 — Agent Barn added; inbound PR review (en/zh/ja)
 
@@ -819,8 +819,8 @@ One catalogue entry added under Enterprise Agent Platforms, with the advertised 
 
 | PR | Contributor | Disposition and reason |
 |---|---|---|
-| [#144](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/144) | @gaurav-aai | Agent Barn verified against the repository README: Apache-2.0, 114 stars at review, pushed the same day, Helm/Kubernetes deployment, Slack/Teams/Telegram/Discord front ends, and OpenClaw plus Hermes runtimes. It passes the 100-star gate independently, so it was incorporated manually across en/zh/ja with credit. Spam Guard did report 12 awesome-* PRs in 14 days; the entry is included on its own merit, and the project should avoid further bulk submissions. |
-| [#143](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/143) | @sibi-narendran | Dooza Crew is a hosted product at dooza.ai; no public repository and no independent adoption evidence was supplied, and Spam Guard reported 20 awesome-* PRs in 14 days with the same title on 12 repositories. Declined under the parallel-submission rule and the adoption gate. |
+| [#144](https://github.com/Zijian-Ni/awesome-ai-agents/pull/144) | @gaurav-aai | Agent Barn verified against the repository README: Apache-2.0, 114 stars at review, pushed the same day, Helm/Kubernetes deployment, Slack/Teams/Telegram/Discord front ends, and OpenClaw plus Hermes runtimes. It passes the 100-star gate independently, so it was incorporated manually across en/zh/ja with credit. Spam Guard did report 12 awesome-* PRs in 14 days; the entry is included on its own merit, and the project should avoid further bulk submissions. |
+| [#143](https://github.com/Zijian-Ni/awesome-ai-agents/pull/143) | @sibi-narendran | Dooza Crew is a hosted product at dooza.ai; no public repository and no independent adoption evidence was supplied, and Spam Guard reported 20 awesome-* PRs in 14 days with the same title on 12 repositories. Declined under the parallel-submission rule and the adoption gate. |
 
 **+Added:**
 - **Agent Barn** (Enterprise Agent Platforms) — Apache-2.0 self-hosted control plane with per-agent cost attribution, audit logs and OpenClaw/Hermes runtimes on Kubernetes.
@@ -839,8 +839,8 @@ Timeline rows added for 2026-11-23 through 2026-11-26, each traced to a vendor c
 
 | PR | Contributor | Disposition and reason |
 |---|---|---|
-| [#141](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/141) | @justDance-everybody | EchoOS verified as a real MIT project (v2.0.1, published 2026-11-24), and the tri-lingual edit was correct. Declined under the five-or-more-list parallel-submission rule: the same project was opened against seven awesome-* lists within one day, and CONTRIBUTING states that an Unverified caveat does not waive that rule. 0 stars at review, so the 100-star / adoption gate was not met independently. |
-| [#142](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/142) | @GeminiGeorge22 | Repository verified as real and MIT-licensed. Declined under the same rule: Spam Guard reported 100 PRs in 14 days, 62 to awesome-* lists, with the same title submitted to 22 repositories. The entry was also English-only, while this repository requires en/zh/ja sync. |
+| [#141](https://github.com/Zijian-Ni/awesome-ai-agents/pull/141) | @justDance-everybody | EchoOS verified as a real MIT project (v2.0.1, published 2026-11-24), and the tri-lingual edit was correct. Declined under the five-or-more-list parallel-submission rule: the same project was opened against seven awesome-* lists within one day, and CONTRIBUTING states that an Unverified caveat does not waive that rule. 0 stars at review, so the 100-star / adoption gate was not met independently. |
+| [#142](https://github.com/Zijian-Ni/awesome-ai-agents/pull/142) | @GeminiGeorge22 | Repository verified as real and MIT-licensed. Declined under the same rule: Spam Guard reported 100 PRs in 14 days, 62 to awesome-* lists, with the same title submitted to 22 repositories. The entry was also English-only, while this repository requires en/zh/ja sync. |
 
 ### 2026-11-22 — November refresh (en/zh/ja)
 
@@ -923,14 +923,14 @@ The first November commit left a few dated facts unwritten. This follow-up only 
 The owner asked for every open PR and issue to be resolved. One met the quality gate; the rest did not.
 
 **+Added:**
-- **LumiBot** (`Lumiwealth/lumibot`) in Agent Frameworks, en/zh/ja. GPL-3.0, 2,194 stars on 2026-11-01, stable [v4.6.39](https://github.com/Lumiwealth/lumibot/releases/tag/v4.6.39). Credit: @grzesir in [#128](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/128). The PR text called it a general agent framework; the catalogue sentence matches the repository: a trading framework whose agents place trades.
+- **LumiBot** (`Lumiwealth/lumibot`) in Agent Frameworks, en/zh/ja. GPL-3.0, 2,194 stars on 2026-11-01, stable [v4.6.39](https://github.com/Lumiwealth/lumibot/releases/tag/v4.6.39). Credit: @grzesir in [#128](https://github.com/Zijian-Ni/awesome-ai-agents/pull/128). The PR text called it a general agent framework; the catalogue sentence matches the repository: a trading framework whose agents place trades.
 
 **Closed without incorporation:**
-- [#125](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/125) Healify: only a marketing site, no repository or licence.
-- [#123](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/123) DAiL: only a Render URL; no licensed repository in the diff.
-- [#104](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/104) Mnemoverse: real MIT server, 27 stars, self-marked Unverified, below the 100-star bar and without independent adoption.
-- [#127](https://github.com/Zijian-Ni/awesome-ai-agents-2026/issues/127) TecAdRise Bot: MIT repository exists, 0 stars, no adoption evidence.
-- [#86](https://github.com/Zijian-Ni/awesome-ai-agents-2026/issues/86) CorpusIQ: already listed as unverified; the docs repository has 29 stars and the README is promotional.
+- [#125](https://github.com/Zijian-Ni/awesome-ai-agents/pull/125) Healify: only a marketing site, no repository or licence.
+- [#123](https://github.com/Zijian-Ni/awesome-ai-agents/pull/123) DAiL: only a Render URL; no licensed repository in the diff.
+- [#104](https://github.com/Zijian-Ni/awesome-ai-agents/pull/104) Mnemoverse: real MIT server, 27 stars, self-marked Unverified, below the 100-star bar and without independent adoption.
+- [#127](https://github.com/Zijian-Ni/awesome-ai-agents/issues/127) TecAdRise Bot: MIT repository exists, 0 stars, no adoption evidence.
+- [#86](https://github.com/Zijian-Ni/awesome-ai-agents/issues/86) CorpusIQ: already listed as unverified; the docs repository has 29 stars and the README is promotional.
 
 ### 2026-11-01 — dated product updates from vendor changelogs
 
@@ -991,16 +991,16 @@ September 8 pass, plus review of every open PR. The three catalogues now contain
 
 | PR | Contributor | Disposition and reason |
 |---|---|---|
-| [#107](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/107) | @om-tajne | PkgDiet incorporated in en/zh/ja under Agent Security with `⚠️ Unverified` (MIT, single maintainer, 5 stars at review; Spam Guard showed one other list). |
-| [#110](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/110) | @av | Viktor incorporated in en/zh/ja under Enterprise; four lists (below the five-list threshold, per submitter's explanation of replaced PRs); adoption figures marked vendor-published. |
-| [#115](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/115) | github-actions | Archival flag for `anthropics/courses` incorporated with localized zh/ja wording. |
-| [#104](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/104) | @OlyaTi | Kept open: Spam Guard could not run (GitHub search 422) and the submitter discloses parallel submissions without naming them; asked for the list before deciding. |
-| [#101](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/101), [#102](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/102), [#112](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/112), [#114](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/114), [#116](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/116), [#118](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/118), [#120](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/120), [#121](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/121), [#122](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/122) | various | Declined under the five-or-more-list parallel-submission rule (Spam Guard: 8–100 awesome-list PRs in 14 days). Real projects acknowledged where applicable; other-list merges do not waive the rule. |
-| [#117](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/117) | @jipsa-ai | Hivemeld declined under the quality gate: no repository, no independent adoption evidence and no public company information. |
-| [#105](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/105), [#108](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/108) | @apakkhalin-sudo | Declined: personal blog post appended outside the list structure (duplicate PRs). |
+| [#107](https://github.com/Zijian-Ni/awesome-ai-agents/pull/107) | @om-tajne | PkgDiet incorporated in en/zh/ja under Agent Security with `⚠️ Unverified` (MIT, single maintainer, 5 stars at review; Spam Guard showed one other list). |
+| [#110](https://github.com/Zijian-Ni/awesome-ai-agents/pull/110) | @av | Viktor incorporated in en/zh/ja under Enterprise; four lists (below the five-list threshold, per submitter's explanation of replaced PRs); adoption figures marked vendor-published. |
+| [#115](https://github.com/Zijian-Ni/awesome-ai-agents/pull/115) | github-actions | Archival flag for `anthropics/courses` incorporated with localized zh/ja wording. |
+| [#104](https://github.com/Zijian-Ni/awesome-ai-agents/pull/104) | @OlyaTi | Kept open: Spam Guard could not run (GitHub search 422) and the submitter discloses parallel submissions without naming them; asked for the list before deciding. |
+| [#101](https://github.com/Zijian-Ni/awesome-ai-agents/pull/101), [#102](https://github.com/Zijian-Ni/awesome-ai-agents/pull/102), [#112](https://github.com/Zijian-Ni/awesome-ai-agents/pull/112), [#114](https://github.com/Zijian-Ni/awesome-ai-agents/pull/114), [#116](https://github.com/Zijian-Ni/awesome-ai-agents/pull/116), [#118](https://github.com/Zijian-Ni/awesome-ai-agents/pull/118), [#120](https://github.com/Zijian-Ni/awesome-ai-agents/pull/120), [#121](https://github.com/Zijian-Ni/awesome-ai-agents/pull/121), [#122](https://github.com/Zijian-Ni/awesome-ai-agents/pull/122) | various | Declined under the five-or-more-list parallel-submission rule (Spam Guard: 8–100 awesome-list PRs in 14 days). Real projects acknowledged where applicable; other-list merges do not waive the rule. |
+| [#117](https://github.com/Zijian-Ni/awesome-ai-agents/pull/117) | @jipsa-ai | Hivemeld declined under the quality gate: no repository, no independent adoption evidence and no public company information. |
+| [#105](https://github.com/Zijian-Ni/awesome-ai-agents/pull/105), [#108](https://github.com/Zijian-Ni/awesome-ai-agents/pull/108) | @apakkhalin-sudo | Declined: personal blog post appended outside the list structure (duplicate PRs). |
 
-Issues [#103](https://github.com/Zijian-Ni/awesome-ai-agents-2026/issues/103) (CareClinic MCP)
-and [#113](https://github.com/Zijian-Ni/awesome-ai-agents-2026/issues/113) (CosVoice) were
+Issues [#103](https://github.com/Zijian-Ni/awesome-ai-agents/issues/103) (CareClinic MCP)
+and [#113](https://github.com/Zijian-Ni/awesome-ai-agents/issues/113) (CosVoice) were
 closed under the quality gate: vendor self-suggestions with no independent adoption evidence.
 
 **Verification:** sync, Markdown, freshness, counts and 12 regression tests pass; `git diff
@@ -1020,8 +1020,8 @@ Reviewed the two open inbound PRs against CONTRIBUTING (quality gate + five-or-m
 
 | PR | Contributor | Disposition and reason |
 |---|---|---|
-| [#98](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/98) | @escott- | ContextStream is a real hosted MCP + MIT [`contextstream/mcp-server`](https://github.com/contextstream/mcp-server) (43 stars at review; site HTTP 200; MCP endpoint HTTP 405 on GET). Spam Guard CI failed because GitHub Search cannot query `author:escott-` (hyphenated login), not because of a blast campaign. Manually incorporated in en/zh/ja under Agent Memory with `⚠️ Unverified` (stars below 100, independent production adoption not established). Dropped the marketing slogan from the PR body. Closed as manually incorporated, with credit. |
-| [#99](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/99) | @johnxie | Taskade Genesis at https://www.taskade.com/create is a real product (HTTP 200). Declined under the five-or-more-list parallel-submission rule: Spam Guard reported 26 awesome-* PRs / 51 PRs in 14 days and an identical title across 50 repos. Other-list merges do not waive the rule. |
+| [#98](https://github.com/Zijian-Ni/awesome-ai-agents/pull/98) | @escott- | ContextStream is a real hosted MCP + MIT [`contextstream/mcp-server`](https://github.com/contextstream/mcp-server) (43 stars at review; site HTTP 200; MCP endpoint HTTP 405 on GET). Spam Guard CI failed because GitHub Search cannot query `author:escott-` (hyphenated login), not because of a blast campaign. Manually incorporated in en/zh/ja under Agent Memory with `⚠️ Unverified` (stars below 100, independent production adoption not established). Dropped the marketing slogan from the PR body. Closed as manually incorporated, with credit. |
+| [#99](https://github.com/Zijian-Ni/awesome-ai-agents/pull/99) | @johnxie | Taskade Genesis at https://www.taskade.com/create is a real product (HTTP 200). Declined under the five-or-more-list parallel-submission rule: Spam Guard reported 26 awesome-* PRs / 51 PRs in 14 days and an identical title across 50 repos. Other-list merges do not waive the rule. |
 
 **+Added:**
 - **ContextStream** (Agent Memory) — hosted MCP shared project context for Cursor / Claude Code / Codex; MIT server; Unverified.
@@ -1083,12 +1083,12 @@ an unverifiable claim to include every checkpoint or quantization on the interne
 
 | PR | Contributor | Disposition and reason |
 |---|---|---|
-| [#91](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/91) | @Avraham-K | Cog Depot manually incorporated in en/zh/ja with Unverified status; distinguish MIT client and broker-fee escrow from marketplace trade guarantees. |
-| [#92](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/92) | @mahirhir | Tracefold declined under the five-plus-list parallel-submission rule; real implementation acknowledged, independent adoption not established. |
-| [#93](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/93) | github-actions | Older English date-badge patch superseded; Flowise archival finding incorporated across languages. |
-| [#95](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/95) | @KongFangXun | sofagent declined under the parallel-submission rule; commit-time diff auditing does not establish general injection prevention. |
-| [#96](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/96) | @GitSerge-crypto | AOTrust manually incorporated in en/zh/ja with Unverified status; signed hash/timestamp receipts do not establish content correctness or service guarantees. |
-| [#97](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/97) | @InsightFactoryAPP | YYLO's real CLI and careful translation acknowledged; declined under the parallel-submission rule. Other-list merges do not waive it. |
+| [#91](https://github.com/Zijian-Ni/awesome-ai-agents/pull/91) | @Avraham-K | Cog Depot manually incorporated in en/zh/ja with Unverified status; distinguish MIT client and broker-fee escrow from marketplace trade guarantees. |
+| [#92](https://github.com/Zijian-Ni/awesome-ai-agents/pull/92) | @mahirhir | Tracefold declined under the five-plus-list parallel-submission rule; real implementation acknowledged, independent adoption not established. |
+| [#93](https://github.com/Zijian-Ni/awesome-ai-agents/pull/93) | github-actions | Older English date-badge patch superseded; Flowise archival finding incorporated across languages. |
+| [#95](https://github.com/Zijian-Ni/awesome-ai-agents/pull/95) | @KongFangXun | sofagent declined under the parallel-submission rule; commit-time diff auditing does not establish general injection prevention. |
+| [#96](https://github.com/Zijian-Ni/awesome-ai-agents/pull/96) | @GitSerge-crypto | AOTrust manually incorporated in en/zh/ja with Unverified status; signed hash/timestamp receipts do not establish content correctness or service guarantees. |
+| [#97](https://github.com/Zijian-Ni/awesome-ai-agents/pull/97) | @InsightFactoryAPP | YYLO's real CLI and careful translation acknowledged; declined under the parallel-submission rule. Other-list merges do not waive it. |
 
 **Maintenance and verification:**
 

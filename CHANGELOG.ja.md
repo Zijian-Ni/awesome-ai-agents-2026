@@ -728,7 +728,7 @@
 
 | 提出 | 貢献者 | カタログに追加された内容 |
 | --- | --- | --- |
-| [#157 · OLEG x402 Audit Tools](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/157) | @foredstudio | en/zh/ja 全体で、メインの `Model Context Protocol (MCP)` ディレクトリ内に手動で取り込み（公式の `MCP Servers — Top Integrations` テーブルから移動）、⚠️ Unverified タグを付与。HTTP 200 を返す GitHub リポジトリ（`foredstudio/oleg-x402-tools`）にリンクし、`https://x402.fored.id/mcp` と `https://x402.fored.id/llms.txt` をインラインで参照（ルートを素で開くと HTTP 402 を返す）。リポジトリは MIT のドキュメント/マニフェストだが、ホスト型の有料 Base USDC x402 サービス（自己監査済み 173 ツール、無料の `/api/sample/*` プレビュー）はプロプライエタリであると明確化し、過大な「deterministic」という表現を削除した。注: 投稿者は 2026-12-08/09 に OLEG 関連の awesome リスト提出を 50 件以上開いており、オーナーの緩やかな実在性・関連性ポリシーの下、透明性を開示したうえで取り込んだ。 |
+| [#157 · OLEG x402 Audit Tools](https://github.com/Zijian-Ni/awesome-ai-agents/pull/157) | @foredstudio | en/zh/ja 全体で、メインの `Model Context Protocol (MCP)` ディレクトリ内に手動で取り込み（公式の `MCP Servers — Top Integrations` テーブルから移動）、⚠️ Unverified タグを付与。HTTP 200 を返す GitHub リポジトリ（`foredstudio/oleg-x402-tools`）にリンクし、`https://x402.fored.id/mcp` と `https://x402.fored.id/llms.txt` をインラインで参照（ルートを素で開くと HTTP 402 を返す）。リポジトリは MIT のドキュメント/マニフェストだが、ホスト型の有料 Base USDC x402 サービス（自己監査済み 173 ツール、無料の `/api/sample/*` プレビュー）はプロプライエタリであると明確化し、過大な「deterministic」という表現を削除した。注: 投稿者は 2026-12-08/09 に OLEG 関連の awesome リスト提出を 50 件以上開いており、オーナーの緩やかな実在性・関連性ポリシーの下、透明性を開示したうえで取り込んだ。 |
 
 **~変更**
 
@@ -752,7 +752,7 @@
 
 | 提出 | 貢献者 | カタログに追加された内容 |
 | --- | --- | --- |
-| [#156 · Mint MCP](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/156) | @carrabre | en/zh/ja 全体で、メインの `Model Context Protocol (MCP)` カタログ内に ⚠️ Unverified バッジ付きで手動取り込み（プロプライエタリのホスト型 Streamable HTTP サーバー `gg.mint.mcp/mcp`、v0.1.0、検証済み 58 ツール、OAuth、生成には有料の Mint Credits、アカウントなしで閲覧できる CC0 1.0 アセットライブラリ。古い固定件数は削除）。注: 投稿者は 2026-12-08 に awesome リスト全体で Mint ファミリーの PR を 30 件並行して開いており、オーナーの緩やかな実在性・関連性ポリシーの下、透明性を開示したうえで受理した。 |
+| [#156 · Mint MCP](https://github.com/Zijian-Ni/awesome-ai-agents/pull/156) | @carrabre | en/zh/ja 全体で、メインの `Model Context Protocol (MCP)` カタログ内に ⚠️ Unverified バッジ付きで手動取り込み（プロプライエタリのホスト型 Streamable HTTP サーバー `gg.mint.mcp/mcp`、v0.1.0、検証済み 58 ツール、OAuth、生成には有料の Mint Credits、アカウントなしで閲覧できる CC0 1.0 アセットライブラリ。古い固定件数は削除）。注: 投稿者は 2026-12-08 に awesome リスト全体で Mint ファミリーの PR を 30 件並行して開いており、オーナーの緩やかな実在性・関連性ポリシーの下、透明性を開示したうえで受理した。 |
 
 **~変更**
 
@@ -775,9 +775,9 @@
 
 | 提出 | 貢献者 | カタログに追加された内容 |
 | --- | --- | --- |
-| [#150 · Tivrin MCP Server](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/150) | @seenmttai | 求職と報酬ベンチマーク用の 7 ツール。独立した採用実績は未検証のままです。 |
-| [#149 · IMBA Wallet Agent MCP](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/149) | @clnt2021 | ホスト型プリペイド支出 API 向けの MIT ライセンスラッパー。ベンダーは出金ポリシーを文書化しています。レビュー対象は公開ラッパーでした。 |
-| [#148 · YPipe](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/148) | @schmichri | ローカルファーストのワークフロープラットフォーム兼 MCP クライアント。無料の Community Edition プレビューはプロプライエタリです。別個の GLiNER 抽出器は Apache-2.0 を使用しています。 |
+| [#150 · Tivrin MCP Server](https://github.com/Zijian-Ni/awesome-ai-agents/pull/150) | @seenmttai | 求職と報酬ベンチマーク用の 7 ツール。独立した採用実績は未検証のままです。 |
+| [#149 · IMBA Wallet Agent MCP](https://github.com/Zijian-Ni/awesome-ai-agents/pull/149) | @clnt2021 | ホスト型プリペイド支出 API 向けの MIT ライセンスラッパー。ベンダーは出金ポリシーを文書化しています。レビュー対象は公開ラッパーでした。 |
+| [#148 · YPipe](https://github.com/Zijian-Ni/awesome-ai-agents/pull/148) | @schmichri | ローカルファーストのワークフロープラットフォーム兼 MCP クライアント。無料の Community Edition プレビューはプロプライエタリです。別個の GLiNER 抽出器は Apache-2.0 を使用しています。 |
 
 3 件の貢献はいずれも翻訳済みの ⚠️ Unverified ラベルを付けています。
 
@@ -808,8 +808,8 @@
 
 | PR | 貢献者 | 判断と理由 |
 |---|---|---|
-| [#147](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/147) | @techa-sunny | Present of AI MCP はホスト型ページで英語のみ。並行提出ルールにより却下: 同一投稿者が 2026-12-04 だけで 30 件超の awesome リスト PR を開いていた。 |
-| [#145](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/145) | @gnompukin-ai | Echo Well は star 0 の実在リポジトリで、メンテナ自身による提出、英語のみ、提出時点でアカウントは新規。100 star、採用実績、公式成果物のいずれの基準も満たさない。Unverified 経路でも、この基準を満たさない自称の売り込みは追加しない。 |
+| [#147](https://github.com/Zijian-Ni/awesome-ai-agents/pull/147) | @techa-sunny | Present of AI MCP はホスト型ページで英語のみ。並行提出ルールにより却下: 同一投稿者が 2026-12-04 だけで 30 件超の awesome リスト PR を開いていた。 |
+| [#145](https://github.com/Zijian-Ni/awesome-ai-agents/pull/145) | @gnompukin-ai | Echo Well は star 0 の実在リポジトリで、メンテナ自身による提出、英語のみ、提出時点でアカウントは新規。100 star、採用実績、公式成果物のいずれの基準も満たさない。Unverified 経路でも、この基準を満たさない自称の売り込みは追加しない。 |
 
 ### 2026-11-30 — Agent Barn を追加、受信 PR レビュー (en/zh/ja)
 
@@ -819,8 +819,8 @@
 
 | PR | 貢献者 | 判断と理由 |
 |---|---|---|
-| [#144](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/144) | @gaurav-aai | Agent Barn をリポジトリ README で検証: Apache-2.0、レビュー時 114 stars、同日に push、Helm/Kubernetes デプロイ、Slack/Teams/Telegram/Discord のフロントエンド、OpenClaw と Hermes のランタイム。100 star 基準を単独で満たすため、クレジット付きで en/zh/ja に手動で取り込んだ。Spam Guard は 14 日間で 12 件の awesome-* PR を報告したが、項目自体の価値で掲載しており、プロジェクトは今後の大量提出を避けるべき。 |
-| [#143](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/143) | @sibi-narendran | Dooza Crew は dooza.ai のホスト型製品で、公開リポジトリも独立した採用実績も提示されていない。Spam Guard は 14 日間で 20 件の awesome-* PR、同じタイトルを 12 のリポジトリに提出したと報告。並行提出ルールと採用実績基準により却下。 |
+| [#144](https://github.com/Zijian-Ni/awesome-ai-agents/pull/144) | @gaurav-aai | Agent Barn をリポジトリ README で検証: Apache-2.0、レビュー時 114 stars、同日に push、Helm/Kubernetes デプロイ、Slack/Teams/Telegram/Discord のフロントエンド、OpenClaw と Hermes のランタイム。100 star 基準を単独で満たすため、クレジット付きで en/zh/ja に手動で取り込んだ。Spam Guard は 14 日間で 12 件の awesome-* PR を報告したが、項目自体の価値で掲載しており、プロジェクトは今後の大量提出を避けるべき。 |
+| [#143](https://github.com/Zijian-Ni/awesome-ai-agents/pull/143) | @sibi-narendran | Dooza Crew は dooza.ai のホスト型製品で、公開リポジトリも独立した採用実績も提示されていない。Spam Guard は 14 日間で 20 件の awesome-* PR、同じタイトルを 12 のリポジトリに提出したと報告。並行提出ルールと採用実績基準により却下。 |
 
 **+追加:**
 - **Agent Barn**（エンタープライズエージェントプラットフォーム）— Apache-2.0 のセルフホスト型コントロールプレーン。エージェントごとのコスト配賦、監査ログ、Kubernetes 上の OpenClaw/Hermes ランタイムを備える。
@@ -839,8 +839,8 @@
 
 | PR | 貢献者 | 判断と理由 |
 |---|---|---|
-| [#141](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/141) | @justDance-everybody | EchoOS は実在する MIT プロジェクト（v2.0.1、2026-11-24 公開）で、3 言語の編集も正しかった。5 リスト以上の並行提出ルールにより却下: 同一プロジェクトが 1 日以内に 7 つの awesome-* リストへ提出され、CONTRIBUTING は Unverified の注意書きがこのルールを免除しないと明記している。レビュー時 0 stars のため、100 star / 採用実績基準も単独では満たさない。 |
-| [#142](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/142) | @GeminiGeorge22 | リポジトリは実在し MIT ライセンスであることを確認。同じルールにより却下: Spam Guard は 14 日間で 100 件の PR、うち 62 件が awesome-* リスト向けで、同じタイトルを 22 のリポジトリに提出したと報告。項目も英語のみで、このリポジトリは en/zh/ja の同期を要求している。 |
+| [#141](https://github.com/Zijian-Ni/awesome-ai-agents/pull/141) | @justDance-everybody | EchoOS は実在する MIT プロジェクト（v2.0.1、2026-11-24 公開）で、3 言語の編集も正しかった。5 リスト以上の並行提出ルールにより却下: 同一プロジェクトが 1 日以内に 7 つの awesome-* リストへ提出され、CONTRIBUTING は Unverified の注意書きがこのルールを免除しないと明記している。レビュー時 0 stars のため、100 star / 採用実績基準も単独では満たさない。 |
+| [#142](https://github.com/Zijian-Ni/awesome-ai-agents/pull/142) | @GeminiGeorge22 | リポジトリは実在し MIT ライセンスであることを確認。同じルールにより却下: Spam Guard は 14 日間で 100 件の PR、うち 62 件が awesome-* リスト向けで、同じタイトルを 22 のリポジトリに提出したと報告。項目も英語のみで、このリポジトリは en/zh/ja の同期を要求している。 |
 
 ### 2026-11-22 — 11 月のリフレッシュ (en/zh/ja)
 
@@ -923,14 +923,14 @@
 オーナーから、オープン中の PR と issue をすべて解決するよう指示がありました。品質基準を満たしたのは 1 件で、残りは満たしませんでした。
 
 **+追加:**
-- **LumiBot**（`Lumiwealth/lumibot`）を エージェントフレームワークに、en/zh/ja で追加。GPL-3.0、2026-11-01 時点で 2,194 stars、安定版 [v4.6.39](https://github.com/Lumiwealth/lumibot/releases/tag/v4.6.39)。クレジット: [#128](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/128) の @grzesir。PR の文章は汎用エージェントフレームワークとしていたが、カタログの記述はリポジトリに合わせ、エージェントが取引を行うトレーディングフレームワークとしている。
+- **LumiBot**（`Lumiwealth/lumibot`）を エージェントフレームワークに、en/zh/ja で追加。GPL-3.0、2026-11-01 時点で 2,194 stars、安定版 [v4.6.39](https://github.com/Lumiwealth/lumibot/releases/tag/v4.6.39)。クレジット: [#128](https://github.com/Zijian-Ni/awesome-ai-agents/pull/128) の @grzesir。PR の文章は汎用エージェントフレームワークとしていたが、カタログの記述はリポジトリに合わせ、エージェントが取引を行うトレーディングフレームワークとしている。
 
 **取り込まずにクローズ:**
-- [#125](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/125) Healify: マーケティングサイトのみで、リポジトリもライセンスもない。
-- [#123](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/123) DAiL: Render の URL のみで、差分にライセンス付きリポジトリがない。
-- [#104](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/104) Mnemoverse: 実在する MIT サーバーで 27 stars、自ら Unverified と表示。100 star 基準を下回り、独立した採用実績もない。
-- [#127](https://github.com/Zijian-Ni/awesome-ai-agents-2026/issues/127) TecAdRise Bot: MIT リポジトリは存在するが 0 stars で、採用実績の根拠がない。
-- [#86](https://github.com/Zijian-Ni/awesome-ai-agents-2026/issues/86) CorpusIQ: すでに未検証として掲載済み。ドキュメントリポジトリは 29 stars で、README は宣伝色が強い。
+- [#125](https://github.com/Zijian-Ni/awesome-ai-agents/pull/125) Healify: マーケティングサイトのみで、リポジトリもライセンスもない。
+- [#123](https://github.com/Zijian-Ni/awesome-ai-agents/pull/123) DAiL: Render の URL のみで、差分にライセンス付きリポジトリがない。
+- [#104](https://github.com/Zijian-Ni/awesome-ai-agents/pull/104) Mnemoverse: 実在する MIT サーバーで 27 stars、自ら Unverified と表示。100 star 基準を下回り、独立した採用実績もない。
+- [#127](https://github.com/Zijian-Ni/awesome-ai-agents/issues/127) TecAdRise Bot: MIT リポジトリは存在するが 0 stars で、採用実績の根拠がない。
+- [#86](https://github.com/Zijian-Ni/awesome-ai-agents/issues/86) CorpusIQ: すでに未検証として掲載済み。ドキュメントリポジトリは 29 stars で、README は宣伝色が強い。
 
 ### 2026-11-01 — ベンダー変更履歴による日付付き製品更新
 
@@ -991,16 +991,16 @@
 
 | PR | 貢献者 | 判断と理由 |
 |---|---|---|
-| [#107](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/107) | @om-tajne | PkgDiet を en/zh/ja のエージェントセキュリティに `⚠️ Unverified` 付きで取り込み（MIT、単独メンテナ、レビュー時 5 stars、Spam Guard は他に 1 リストのみと報告）。 |
-| [#110](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/110) | @av | Viktor を en/zh/ja の Enterprise に取り込み。4 リスト（投稿者による PR 差し替えの説明により、5 リストの閾値未満）。採用数値はベンダー公表と明記。 |
-| [#115](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/115) | github-actions | `anthropics/courses` のアーカイブフラグを zh/ja のローカライズ文言付きで取り込み。 |
-| [#104](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/104) | @OlyaTi | オープンのまま: Spam Guard が実行できず（GitHub search 422）、投稿者は並行提出を明かしているが対象を挙げていない。判断前にリストの提示を求めた。 |
-| [#101](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/101), [#102](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/102), [#112](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/112), [#114](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/114), [#116](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/116), [#118](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/118), [#120](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/120), [#121](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/121), [#122](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/122) | various | 5 リスト以上の並行提出ルールにより却下（Spam Guard: 14 日間で 8〜100 件の awesome リスト PR）。該当する実在プロジェクトは確認したが、他リストでのマージはルールを免除しない。 |
-| [#117](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/117) | @jipsa-ai | Hivemeld は品質基準により却下: リポジトリ、独立した採用実績、公開企業情報のいずれもない。 |
-| [#105](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/105), [#108](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/108) | @apakkhalin-sudo | 却下: リスト構造の外に追記された個人ブログ記事（重複 PR）。 |
+| [#107](https://github.com/Zijian-Ni/awesome-ai-agents/pull/107) | @om-tajne | PkgDiet を en/zh/ja のエージェントセキュリティに `⚠️ Unverified` 付きで取り込み（MIT、単独メンテナ、レビュー時 5 stars、Spam Guard は他に 1 リストのみと報告）。 |
+| [#110](https://github.com/Zijian-Ni/awesome-ai-agents/pull/110) | @av | Viktor を en/zh/ja の Enterprise に取り込み。4 リスト（投稿者による PR 差し替えの説明により、5 リストの閾値未満）。採用数値はベンダー公表と明記。 |
+| [#115](https://github.com/Zijian-Ni/awesome-ai-agents/pull/115) | github-actions | `anthropics/courses` のアーカイブフラグを zh/ja のローカライズ文言付きで取り込み。 |
+| [#104](https://github.com/Zijian-Ni/awesome-ai-agents/pull/104) | @OlyaTi | オープンのまま: Spam Guard が実行できず（GitHub search 422）、投稿者は並行提出を明かしているが対象を挙げていない。判断前にリストの提示を求めた。 |
+| [#101](https://github.com/Zijian-Ni/awesome-ai-agents/pull/101), [#102](https://github.com/Zijian-Ni/awesome-ai-agents/pull/102), [#112](https://github.com/Zijian-Ni/awesome-ai-agents/pull/112), [#114](https://github.com/Zijian-Ni/awesome-ai-agents/pull/114), [#116](https://github.com/Zijian-Ni/awesome-ai-agents/pull/116), [#118](https://github.com/Zijian-Ni/awesome-ai-agents/pull/118), [#120](https://github.com/Zijian-Ni/awesome-ai-agents/pull/120), [#121](https://github.com/Zijian-Ni/awesome-ai-agents/pull/121), [#122](https://github.com/Zijian-Ni/awesome-ai-agents/pull/122) | various | 5 リスト以上の並行提出ルールにより却下（Spam Guard: 14 日間で 8〜100 件の awesome リスト PR）。該当する実在プロジェクトは確認したが、他リストでのマージはルールを免除しない。 |
+| [#117](https://github.com/Zijian-Ni/awesome-ai-agents/pull/117) | @jipsa-ai | Hivemeld は品質基準により却下: リポジトリ、独立した採用実績、公開企業情報のいずれもない。 |
+| [#105](https://github.com/Zijian-Ni/awesome-ai-agents/pull/105), [#108](https://github.com/Zijian-Ni/awesome-ai-agents/pull/108) | @apakkhalin-sudo | 却下: リスト構造の外に追記された個人ブログ記事（重複 PR）。 |
 
-課題 [#103](https://github.com/Zijian-Ni/awesome-ai-agents-2026/issues/103)（CareClinic MCP）
-と [#113](https://github.com/Zijian-Ni/awesome-ai-agents-2026/issues/113)（CosVoice）は
+課題 [#103](https://github.com/Zijian-Ni/awesome-ai-agents/issues/103)（CareClinic MCP）
+と [#113](https://github.com/Zijian-Ni/awesome-ai-agents/issues/113)（CosVoice）は
 品質基準によりクローズしました。独立した採用実績のないベンダー自身の提案でした。
 
 **検証:** 同期、Markdown、鮮度、件数、12 件の回帰テストが通過し、`git diff
@@ -1020,8 +1020,8 @@ CONTRIBUTING（品質基準 + 5 リスト以上の並行提出ルール）に照
 
 | PR | 貢献者 | 判断と理由 |
 |---|---|---|
-| [#98](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/98) | @escott- | ContextStream は実在するホスト型 MCP + MIT の [`contextstream/mcp-server`](https://github.com/contextstream/mcp-server)（レビュー時 43 stars、サイトは HTTP 200、MCP エンドポイントは GET で HTTP 405）。Spam Guard CI は GitHub Search が `author:escott-`（ハイフン付きログイン）を問い合わせられず失敗したもので、大量投稿キャンペーンによるものではない。en/zh/ja のエージェントメモリに `⚠️ Unverified` 付きで手動取り込み（stars が 100 未満で、独立した本番採用は未確認）。PR 本文のマーケティングスローガンは削除。手動取り込みとしてクレジット付きでクローズ。 |
-| [#99](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/99) | @johnxie | https://www.taskade.com/create の Taskade Genesis は実在する製品（HTTP 200）。5 リスト以上の並行提出ルールにより却下: Spam Guard は 14 日間で 26 件の awesome-* PR / 51 件の PR、50 リポジトリに同一タイトルを報告。他リストでのマージはルールを免除しない。 |
+| [#98](https://github.com/Zijian-Ni/awesome-ai-agents/pull/98) | @escott- | ContextStream は実在するホスト型 MCP + MIT の [`contextstream/mcp-server`](https://github.com/contextstream/mcp-server)（レビュー時 43 stars、サイトは HTTP 200、MCP エンドポイントは GET で HTTP 405）。Spam Guard CI は GitHub Search が `author:escott-`（ハイフン付きログイン）を問い合わせられず失敗したもので、大量投稿キャンペーンによるものではない。en/zh/ja のエージェントメモリに `⚠️ Unverified` 付きで手動取り込み（stars が 100 未満で、独立した本番採用は未確認）。PR 本文のマーケティングスローガンは削除。手動取り込みとしてクレジット付きでクローズ。 |
+| [#99](https://github.com/Zijian-Ni/awesome-ai-agents/pull/99) | @johnxie | https://www.taskade.com/create の Taskade Genesis は実在する製品（HTTP 200）。5 リスト以上の並行提出ルールにより却下: Spam Guard は 14 日間で 26 件の awesome-* PR / 51 件の PR、50 リポジトリに同一タイトルを報告。他リストでのマージはルールを免除しない。 |
 
 **+追加:**
 - **ContextStream**（エージェントメモリ）— Cursor / Claude Code / Codex 向けのホスト型 MCP 共有プロジェクトコンテキスト。MIT サーバー。Unverified。
@@ -1083,12 +1083,12 @@ CONTRIBUTING（品質基準 + 5 リスト以上の並行提出ルール）に照
 
 | PR | 貢献者 | 判断と理由 |
 |---|---|---|
-| [#91](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/91) | @Avraham-K | Cog Depot を en/zh/ja に Unverified ステータスで手動取り込み。MIT クライアントと仲介手数料エスクローを、マーケットプレイスの取引保証と区別。 |
-| [#92](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/92) | @mahirhir | Tracefold は 5 リスト以上の並行提出ルールにより却下。実装の実在は確認したが、独立した採用実績は未確認。 |
-| [#93](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/93) | github-actions | 古い英語の日付バッジパッチは置換済み。Flowise のアーカイブ所見を全言語に取り込み。 |
-| [#95](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/95) | @KongFangXun | sofagent は並行提出ルールにより却下。コミット時の差分監査では一般的なインジェクション防止を立証できない。 |
-| [#96](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/96) | @GitSerge-crypto | AOTrust を en/zh/ja に Unverified ステータスで手動取り込み。署名済みハッシュ/タイムスタンプの領収書は内容の正しさやサービス保証を立証しない。 |
-| [#97](https://github.com/Zijian-Ni/awesome-ai-agents-2026/pull/97) | @InsightFactoryAPP | YYLO の実在する CLI と丁寧な翻訳は確認したが、並行提出ルールにより却下。他リストでのマージはルールを免除しない。 |
+| [#91](https://github.com/Zijian-Ni/awesome-ai-agents/pull/91) | @Avraham-K | Cog Depot を en/zh/ja に Unverified ステータスで手動取り込み。MIT クライアントと仲介手数料エスクローを、マーケットプレイスの取引保証と区別。 |
+| [#92](https://github.com/Zijian-Ni/awesome-ai-agents/pull/92) | @mahirhir | Tracefold は 5 リスト以上の並行提出ルールにより却下。実装の実在は確認したが、独立した採用実績は未確認。 |
+| [#93](https://github.com/Zijian-Ni/awesome-ai-agents/pull/93) | github-actions | 古い英語の日付バッジパッチは置換済み。Flowise のアーカイブ所見を全言語に取り込み。 |
+| [#95](https://github.com/Zijian-Ni/awesome-ai-agents/pull/95) | @KongFangXun | sofagent は並行提出ルールにより却下。コミット時の差分監査では一般的なインジェクション防止を立証できない。 |
+| [#96](https://github.com/Zijian-Ni/awesome-ai-agents/pull/96) | @GitSerge-crypto | AOTrust を en/zh/ja に Unverified ステータスで手動取り込み。署名済みハッシュ/タイムスタンプの領収書は内容の正しさやサービス保証を立証しない。 |
+| [#97](https://github.com/Zijian-Ni/awesome-ai-agents/pull/97) | @InsightFactoryAPP | YYLO の実在する CLI と丁寧な翻訳は確認したが、並行提出ルールにより却下。他リストでのマージはルールを免除しない。 |
 
 **メンテナンスと検証:**
 

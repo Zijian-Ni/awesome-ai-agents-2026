@@ -1121,7 +1121,8 @@ class Site:
             items.append(f"<entry><title>{xml_escape(r.date + ' — ' + plain(r.title))}</title>"
                          f'<link href="{link}"/><id>{link}</id><updated>{r.date}T00:00:00Z</updated>'
                          f'<content type="html">{xml_escape(content)}</content></entry>')
-        self._atom("feed.xml", "Agent Almanac 2026 — Revisions", self.abs(self.url("en", "changelog/")), now, items)
+        self._atom("feed.xml", f"{self.t['en']['site_name']} {self.t['en']['site_year']} — {self.t['en']['changelog_title']}",
+                   self.abs(self.url("en", "changelog/")), now, items)
         for lang in LANGS:
             t = self.t[lang]
             fresh = sorted((x for x in self.cat.entries[lang] if x.date and len(x.date) == 10),
@@ -1140,15 +1141,16 @@ class Site:
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text('<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">'
                      f"<title>{xml_escape(title)}</title><link href=\"{link}\"/><id>{link}</id>"
-                     f"<updated>{updated}</updated><author><name>Awesome AI Agents 2026</name></author>"
+                     f"<updated>{updated}</updated><author><name>Awesome AI Agents</name></author>"
                      + "".join(items) + "</feed>\n", encoding="utf-8")
 
     def root_files(self) -> None:
         b = self.base
         langs_js = json.dumps(LANGS)
+        en_brand = f"{self.t['en']['site_name']} {self.t['en']['site_year']}"
         root = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Agent Almanac 2026 · AI Agent 年鉴 · AIエージェント年鑑</title>
+<title>{e(en_brand)} · {e(self.t['zh']['site_name'])} · {e(self.t['ja']['site_name'])}</title>
 <meta name="description" content="{e(self.t['en']['site_desc'])}">
 <link rel="canonical" href="{self.abs(self.url('en'))}">
 {''.join(f'<link rel="alternate" hreflang="{HTML_LANG[l]}" href="{self.abs(self.url(l))}">' for l in LANGS)}
@@ -1165,7 +1167,7 @@ location.replace('{b}'+p+'/'+location.search+location.hash)}})()</script>
         nf_t = {l: self.t[l] for l in LANGS}
         notfound = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>404 · Agent Almanac 2026</title><meta name="robots" content="noindex">
+<title>404 · {e(en_brand)}</title><meta name="robots" content="noindex">
 <link rel="icon" href="{b}icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{b}assets/app.css?v={self.sha7}">
 <script>try{{var m=localStorage.getItem('almanac-theme');if(m)document.documentElement.dataset.theme=m}}catch(_){{}}</script>
@@ -1193,14 +1195,14 @@ if(r[1]==='c'&&r[2]){{location.replace(b+r[0]+'/?q='+encodeURIComponent(r[2].rep
                                              encoding="utf-8")
         self.write_json("edition.json", {"commit": self.sha, "revised": self.revised, "built": self.built})
         self.write_json("api/v1/index.json", {
-            "name": "Agent Almanac 2026", "source": REPO_URL, "edition": {"revised": self.revised, "built": self.built,
-                                                                          "commit": self.sha},
+            "name": en_brand, "source": REPO_URL, "edition": {"revised": self.revised, "built": self.built,
+                                                              "commit": self.sha},
             "languages": {l: {"catalog": self.abs(f"{b}api/v1/catalog.{l}.json"), "site": self.abs(self.url(l)),
                               "feed": self.abs(f"{b}{l}/feed.xml")} for l in LANGS},
             "counts": {"listings": self.n_listings(), "chapters": len(self.ch_ids),
                        "scenarios": len(self.scen["en"]), "events": len(self.events["en"])},
         })
-        llms = [f"# Agent Almanac 2026 (Awesome AI Agents 2026)", "",
+        llms = [f"# {en_brand} (Awesome AI Agents)", "",
                 f"> {self.t['en']['site_desc']}", "",
                 f"Edition: content revised {self.revised}, built {self.built}, commit {self.sha7}.", "",
                 "## Machine-readable data", ""]
@@ -1216,7 +1218,7 @@ if(r[1]==='c'&&r[2]){{location.replace(b+r[0]+'/?q='+encodeURIComponent(r[2].rep
                  f"- [2026 Chronicle]({self.abs(self.url('en', 'timeline/'))})",
                  f"- [Revisions]({self.abs(self.url('en', 'changelog/'))})", ""]
         (self.out / "llms.txt").write_text("\n".join(llms), encoding="utf-8")
-        manifest = {"name": "Agent Almanac 2026", "short_name": "Almanac", "start_url": f"{b}",
+        manifest = {"name": en_brand, "short_name": "Almanac", "start_url": f"{b}",
                     "scope": b, "display": "standalone", "background_color": "#F6F3EC", "theme_color": "#C8432B",
                     "icons": [{"src": f"{b}icon.svg", "sizes": "any", "type": "image/svg+xml"},
                               {"src": f"{b}icon-512.png", "sizes": "512x512", "type": "image/png"}]}

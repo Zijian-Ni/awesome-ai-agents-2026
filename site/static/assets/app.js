@@ -1,4 +1,4 @@
-/* Agent Almanac 2026 — progressive enhancement. Every page is readable without this file. */
+/* Agent Almanac — progressive enhancement. Every page is readable without this file. */
 (function () {
   "use strict";
   var body = document.body;
