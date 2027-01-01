@@ -3199,7 +3199,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | [Salesforce Agentforce 360](https://www.salesforce.com/agentforce/) | CRM ワークフローのエージェント | ✅ Agent Builder | ✅ Trust Layer | SaaS | 商用 |
 | [SAP Joule](https://www.sap.com/products/artificial-intelligence/ai-assistant.html) | 役割とプロセスを理解するアシスタント | ✅ Joule Studio | ✅ | SAP BTP / クラウド | 商用 |
 | [Google Gemini Enterprise](https://cloud.google.com/gemini-enterprise) | 業務データ上の企業エージェント | ✅ Agent Builder | ✅ IAM、DLP | Google Cloud | 商用 |
-| [IBM watsonx Orchestrate](https://www.ibm.com/products/watsonx/orchestrate) | マルチエージェント編成と統制 | ✅ ローコード | ✅ | SaaS / オンプレ | 商用 |
+| [IBM watsonx Orchestrate](https://www.ibm.com/products/watsonx-orchestrate) | マルチエージェント編成と統制 | ✅ ローコード | ✅ | SaaS / オンプレ | 商用 |
 | [ServiceNow AI Agents](https://www.servicenow.com/products/ai-agents.html) | ServiceNow ワークフロー上のエージェント | ✅ AI Agent Studio | ✅ AI Control Tower | SaaS | 商用 |
 | [Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore/) | マネージドなエージェント実行基盤とゲートウェイ | ✅ | ✅ IAM、ガードレール | AWS | 商用 |
 | [Alibaba Cloud AgentCore](https://www.alibabacloud.com/en/product/agentcore) | 企業エージェントの構築と実行 | ✅ | ✅ | Alibaba Cloud | 商用 |
@@ -3322,7 +3322,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | **エージェントフレームワーク** | LangGraph、CrewAI、Mastra、OpenAI Agents SDK | 独自エージェントを作るエンジニア | 中 | 高 | 中 |
 | **エージェント IDE / コーディングエージェント** | Claude Code、Cursor、Cline、Devin | ペアプログラミングする開発者 | 低 | 非常に高い | 低〜中 |
 | **ローコードビルダー** | Voiceflow、Botpress、Microsoft Copilot Studio | 事業・プロダクトチーム | 非常に高い | 低 | 低 |
-| **AI ネイティブアプリ基盤** | Vertex AI Agent Builder、Azure AI Foundry | マネージド基盤を持つ企業 | 高 | 中 | 中 |
+| **AI ネイティブアプリ基盤** | Gemini platform、Microsoft Foundry | マネージド基盤を持つ企業 | 高 | 中 | 中 |
 | **パーソナルエージェントランタイム** | OpenClaw、Letta、Hermes Agent | 常駐アシスタントを求める個人 | 中 | 中 | 中 |
 
 ---

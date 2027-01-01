@@ -3,6 +3,15 @@
 **Awesome AI Agents** に関する主な変更はすべてここに記録しています。
 形式: `YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2027-01-01 (Desk audit) — Foundry example tools and watsonx Orchestrate link
+
+未公開の 2026-12-20 remainder-0 の差分を閉じる。英語、中国語、日本語の README で比較表のセルを 2 つずつ変えた。
+
+**~変更**
+
+- **比較表 — メタ比較。** AI ネイティブアプリ基盤の行の代表ツールは Gemini platform、Microsoft Foundry になった。2027-01-01 に再確認：[https://cloud.google.com/products/agent-builder](https://cloud.google.com/products/agent-builder) は [https://cloud.google.com/gemini/platform](https://cloud.google.com/gemini/platform) へリダイレクトし、タイトルは “Gemini platform and APIs for enterprise builders”。[https://learn.microsoft.com/en-us/azure/foundry/agents/overview](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) のタイトルは “What is Microsoft Foundry Agent Service?” で、更新日は 2026-12-18。
+- **比較表 — エンタープライズ AI エージェントプラットフォーム。** IBM watsonx Orchestrate の製品リンクは [https://www.ibm.com/products/watsonx-orchestrate](https://www.ibm.com/products/watsonx-orchestrate)。2027-01-01 に再確認：[https://www.ibm.com/products/watsonx/orchestrate](https://www.ibm.com/products/watsonx/orchestrate) は引き続き汎用の IBM 製品カタログを開き、ハイフン URL が watsonx Orchestrate の製品ページである。
+
 ### 2027-01-01 (AM) — River-1-Base, SkyCUA-27B, VoiceAIEval (#195) & Gemini Flash (en/zh/ja)
 
 各言語版の収録数は 1,967 件から **1,997 件**に増えた。38 カテゴリと年間注目リスト全体で 30 件を追加し、複数の章に登場する項目を含めて既存の 19 件を更新した。

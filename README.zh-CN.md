@@ -3197,7 +3197,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [Salesforce Agentforce 360](https://www.salesforce.com/agentforce/) | CRM 工作流 Agent | ✅ Agent Builder | ✅ Trust Layer | SaaS | 商业 |
 | [SAP Joule](https://www.sap.com/products/artificial-intelligence/ai-assistant.html) | 角色与流程感知助手 | ✅ Joule Studio | ✅ | SAP BTP / 云 | 商业 |
 | [Google Gemini Enterprise](https://cloud.google.com/gemini-enterprise) | 面向业务数据的企业 Agent | ✅ Agent Builder | ✅ IAM、DLP | Google Cloud | 商业 |
-| [IBM watsonx Orchestrate](https://www.ibm.com/products/watsonx/orchestrate) | 多 Agent 编排与治理 | ✅ 低代码 | ✅ | SaaS / 本地 | 商业 |
+| [IBM watsonx Orchestrate](https://www.ibm.com/products/watsonx-orchestrate) | 多 Agent 编排与治理 | ✅ 低代码 | ✅ | SaaS / 本地 | 商业 |
 | [ServiceNow AI Agents](https://www.servicenow.com/products/ai-agents.html) | ServiceNow 工作流上的 Agent | ✅ AI Agent Studio | ✅ AI Control Tower | SaaS | 商业 |
 | [Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore/) | 托管 Agent 运行时与网关 | ✅ | ✅ IAM、护栏 | AWS | 商业 |
 | [Alibaba Cloud AgentCore](https://www.alibabacloud.com/en/product/agentcore) | 企业 Agent 构建与执行 | ✅ | ✅ | 阿里云 | 商业 |
@@ -3320,7 +3320,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | **Agent 框架** | LangGraph、CrewAI、Mastra、OpenAI Agents SDK | 构建自定义 Agent 的工程师 | 中 | 高 | 中 |
 | **Agent IDE / 编程 Agent** | Claude Code、Cursor、Cline、Devin | 结对编程的开发者 | 低 | 很高 | 低–中 |
 | **低代码构建器** | Voiceflow、Botpress、Microsoft Copilot Studio | 业务与产品团队 | 很高 | 低 | 低 |
-| **AI 原生应用平台** | Vertex AI Agent Builder、Azure AI Foundry | 拥有托管基础设施的企业 | 高 | 中 | 中 |
+| **AI 原生应用平台** | Gemini platform、Microsoft Foundry | 拥有托管基础设施的企业 | 高 | 中 | 中 |
 | **个人 Agent 运行时** | OpenClaw、Letta、Hermes Agent | 想要持久助手的个人 | 中 | 中 | 中 |
 
 ---

@@ -3199,7 +3199,7 @@ Official ownership does not imply an independent security audit; review permissi
 | [Salesforce Agentforce 360](https://www.salesforce.com/agentforce/) | Agents for CRM workflows | ✅ Agent Builder | ✅ Trust Layer | SaaS | Commercial |
 | [SAP Joule](https://www.sap.com/products/artificial-intelligence/ai-assistant.html) | Role- and process-aware assistants | ✅ Joule Studio | ✅ | SAP BTP / cloud | Commercial |
 | [Google Gemini Enterprise](https://cloud.google.com/gemini-enterprise) | Enterprise agents over business data | ✅ Agent Builder | ✅ IAM, DLP | Google Cloud | Commercial |
-| [IBM watsonx Orchestrate](https://www.ibm.com/products/watsonx/orchestrate) | Multi-agent orchestration and governance | ✅ low-code | ✅ | SaaS / on-prem | Commercial |
+| [IBM watsonx Orchestrate](https://www.ibm.com/products/watsonx-orchestrate) | Multi-agent orchestration and governance | ✅ low-code | ✅ | SaaS / on-prem | Commercial |
 | [ServiceNow AI Agents](https://www.servicenow.com/products/ai-agents.html) | Agents on ServiceNow workflows | ✅ AI Agent Studio | ✅ AI Control Tower | SaaS | Commercial |
 | [Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore/) | Managed agent runtime and gateway | ✅ | ✅ IAM, guardrails | AWS | Commercial |
 | [Alibaba Cloud AgentCore](https://www.alibabacloud.com/en/product/agentcore) | Enterprise agent building and execution | ✅ | ✅ | Alibaba Cloud | Commercial |
@@ -3322,7 +3322,7 @@ Grants of desktop control should be scoped per task; a screenshot-and-click loop
 | **Agent framework** | LangGraph, CrewAI, Mastra, OpenAI Agents SDK | Engineers building custom agents | Medium | High | Medium |
 | **Agent IDE / coding agent** | Claude Code, Cursor, Cline, Devin | Developers pair-programming | Low | Very high | Low–medium |
 | **Low-code builder** | Voiceflow, Botpress, Microsoft Copilot Studio | Business and product teams | Very high | Low | Low |
-| **AI-native app platform** | Vertex AI Agent Builder, Azure AI Foundry | Enterprises with managed infrastructure | High | Medium | Medium |
+| **AI-native app platform** | Gemini platform, Microsoft Foundry | Enterprises with managed infrastructure | High | Medium | Medium |
 | **Personal agent runtime** | OpenClaw, Letta, Hermes Agent | Individuals wanting a persistent assistant | Medium | Medium | Medium |
 
 ---

@@ -3,6 +3,15 @@
 All notable changes to **Awesome AI Agents** are recorded here.
 Format: `YYYY-MM-DD  +Added  -Removed  ~Changed`.
 
+### 2027-01-01 (Desk audit) — Foundry example tools and watsonx Orchestrate link
+
+This closes the unpublished 2026-12-20 remainder-0 gap. Two compare-table cells changed in the English, Chinese, and Japanese READMEs.
+
+**~Changed**
+
+- **Compare — Meta-Comparison.** The AI-native app platform example-tools cell now reads Gemini platform, Microsoft Foundry. Checked 2027-01-01: [https://cloud.google.com/products/agent-builder](https://cloud.google.com/products/agent-builder) redirects to [https://cloud.google.com/gemini/platform](https://cloud.google.com/gemini/platform), titled “Gemini platform and APIs for enterprise builders.” [https://learn.microsoft.com/en-us/azure/foundry/agents/overview](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) is titled “What is Microsoft Foundry Agent Service?” and was updated 2026-12-18.
+- **Compare — Enterprise AI Agent Platforms.** The IBM watsonx Orchestrate product link is now [https://www.ibm.com/products/watsonx-orchestrate](https://www.ibm.com/products/watsonx-orchestrate). Checked 2027-01-01: [https://www.ibm.com/products/watsonx/orchestrate](https://www.ibm.com/products/watsonx/orchestrate) still opens the generic IBM product catalog, and the hyphen URL is the watsonx Orchestrate page.
+
 ### 2027-01-01 (AM) — River-1-Base, SkyCUA-27B, VoiceAIEval (#195) & Gemini Flash (en/zh/ja)
 
 The three editions grew from 1,967 to **1,997 entries** across 38 categories and the annual shortlist. We added 30 entries and updated 19 existing listings, including repeated appearances.

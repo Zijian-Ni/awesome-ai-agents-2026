@@ -3,6 +3,15 @@
 **Awesome AI Agents** 的所有重要变更都记录于此。
 格式：`YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2027-01-01 (Desk audit) — Foundry example tools and watsonx Orchestrate link
+
+本条目关闭尚未发布的 2026-12-20 remainder-0 缺口。英文、中文、日文 README 各改了两处对比表单元格。
+
+**~变更**
+
+- **对比表 — 元对比。** AI 原生应用平台一行的示例工具现为 Gemini platform、Microsoft Foundry。2027-01-01 复核：[https://cloud.google.com/products/agent-builder](https://cloud.google.com/products/agent-builder) 重定向至 [https://cloud.google.com/gemini/platform](https://cloud.google.com/gemini/platform)，页面标题为 “Gemini platform and APIs for enterprise builders”。[https://learn.microsoft.com/en-us/azure/foundry/agents/overview](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) 标题为 “What is Microsoft Foundry Agent Service?”，更新于 2026-12-18。
+- **对比表 — 企业级 Agent 平台。** IBM watsonx Orchestrate 的产品链接现为 [https://www.ibm.com/products/watsonx-orchestrate](https://www.ibm.com/products/watsonx-orchestrate)。2027-01-01 复核：[https://www.ibm.com/products/watsonx/orchestrate](https://www.ibm.com/products/watsonx/orchestrate) 仍打开通用 IBM 产品目录，连字符 URL 才是 watsonx Orchestrate 产品页。
+
 ### 2027-01-01 (AM) — River-1-Base, SkyCUA-27B, VoiceAIEval (#195) & Gemini Flash (en/zh/ja)
 
 三语目录各从 1,967 条增至 **1,997 条**，涵盖 38 个分类和年度精选。本轮新增 30 条，更新 19 条既有记录，包含跨章节重复出现的项目。
