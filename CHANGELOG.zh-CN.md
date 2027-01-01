@@ -3,6 +3,22 @@
 **Awesome AI Agents** 的所有重要变更都记录于此。
 格式：`YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2027-01-01 (AM) — River-1-Base, SkyCUA-27B, VoiceAIEval (#195) & Gemini Flash (en/zh/ja)
+
+三语目录各从 1,967 条增至 **1,997 条**，涵盖 38 个分类和年度精选。本轮新增 30 条，更新 19 条既有记录，包含跨章节重复出现的项目。
+
+**+新增**
+
+- 感谢 @Heavenbuildslab 提交 [#195](https://github.com/Zijian-Ni/awesome-ai-agents/pull/195)。**VoiceAIEval** 依据公开费率和每月 10,000 分钟的假设用量估算语音代理成本。[JSON 数据集](https://github.com/Heavenbuildslab/voice-ai-pricing-benchmark)采用 MIT 许可。条目标注 ⚠️ Unverified，说明推广佣金关系和缺少独立账单验证的情况。
+- **模型与多媒体。** [River-1-Base](https://river.ai/river-1-base) 是采用自定义许可的预训练基础模型。另收录 LLaDA3.0-Air-Preview、Sage-NCP-Preview-9B-Agent、Qwen3.7-Text-Embedding、Realtime-Venus-Omni-1.5、DreamLite2、Joi C1-Avatar、GWM-Elysium-v1 和 GroovaMusic，分别说明代码、适配器与权重许可。
+- **代理与工具。** 电脑操作、机器人和评测新增 SkyCUA-27B、WoRV-0、XR Harness 和 StreamClock。开发工具新增 Gitee MCP Server、OpenDesign MCP、picgrep、Kettu、GAI、Airhelm、Fundlix Pass、a13n、MoonEP-PPU、Uni-merge、Qianwen Device CLI 和 Tencent Cloud Lighthouse for DeepSeek Harness。
+- **安全。** 新增 SingGuard-RSI-4B、新加坡 SPF / CSA 联合通告、Anthropic 关于 Sift 的说明，以及 Linux ARM64 上的 [Codex Desktop 用户报告](https://github.com/openai/codex/issues/71902)。该报告尚未独立核实。
+
+**~变更**
+
+- **计费与服务。** Gemini 3.8 Flash 和 3.6 Flash 的[标准付费价格](https://aistudio.google.com/docs/pricing)现为每百万输入／输出 token $1.50/$7.50。Google 将 3.7 Flash 请求转至 3.8。同步更新对比表和 3 个场景选项，补充 `raven-1` 一月 25% 折扣、PLaMo 3.0 Prime 计划于 2027-01-31 停服及 Mem 用户需在 2027-01-15 前导出笔记的提醒。
+- **版本。** 更新 OpenClaw `v2026.12.26` 与网关专用 `v2026.11.36`、MCP Registry `v1.8.66`、OpenHands `v1.60.1`、Qwen Code `v0.36.0` 与 `sdk-typescript-v0.1.67`、Mistral Vibe `v3.2.10` 及 Ling-3.3-flash MXFP4。CubeSandbox `v1.0.0-rc2` 和 llama.cpp `b13880` 仍为预发布。补充 Optimus Gen 3 演示、日本「源内」采购公告和 2026-12 时间线。
+
 ### 2027-01-01 — 仓库去尾更名为常青名（`awesome-ai-agents-2026` → `awesome-ai-agents`，en/zh/ja）
 
 **~变更**

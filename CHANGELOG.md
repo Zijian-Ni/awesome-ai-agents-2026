@@ -3,6 +3,22 @@
 All notable changes to **Awesome AI Agents** are recorded here.
 Format: `YYYY-MM-DD  +Added  -Removed  ~Changed`.
 
+### 2027-01-01 (AM) — River-1-Base, SkyCUA-27B, VoiceAIEval (#195) & Gemini Flash (en/zh/ja)
+
+The three editions grew from 1,967 to **1,997 entries** across 38 categories and the annual shortlist. We added 30 entries and updated 19 existing listings, including repeated appearances.
+
+**+Added**
+
+- Thanks to @Heavenbuildslab for [#195](https://github.com/Zijian-Ni/awesome-ai-agents/pull/195). **VoiceAIEval** estimates voice agent costs from published rates and a 10,000-minute monthly workload. Its [JSON dataset](https://github.com/Heavenbuildslab/voice-ai-pricing-benchmark) is MIT-licensed. The listing flags affiliate links and the lack of independent invoice validation with ⚠️ Unverified.
+- **Models and media.** [River-1-Base](https://river.ai/river-1-base) is a pretrained base checkpoint with a custom license. The release also covers LLaDA3.0-Air-Preview, Sage-NCP-Preview-9B-Agent, Qwen3.7-Text-Embedding, Realtime-Venus-Omni-1.5, DreamLite2, Joi C1-Avatar, GWM-Elysium-v1 and GroovaMusic. The catalogue distinguishes code, adapter and weight licenses.
+- **Agents and tools.** Added SkyCUA-27B, WoRV-0, XR Harness and StreamClock for computer use, robotics and evaluation. New development tools include Gitee MCP Server, OpenDesign MCP, picgrep, Kettu, GAI, Airhelm, Fundlix Pass, a13n, MoonEP-PPU, Uni-merge, Qianwen Device CLI and Tencent Cloud Lighthouse for DeepSeek Harness.
+- **Security.** Added SingGuard-RSI-4B, the Singapore SPF / CSA advisory, Anthropic’s notice about Sift and a Linux ARM64 [user report about Codex Desktop](https://github.com/openai/codex/issues/71902). The report remains unverified.
+
+**~Changed**
+
+- **Pricing and availability.** The [standard paid tier](https://aistudio.google.com/docs/pricing) for Gemini 3.8 Flash and 3.6 Flash now costs $1.50/$7.50 per million input/output tokens. Google routes 3.7 Flash requests to 3.8. We updated the comparison and 3 scenario options. LangChain discounts `raven-1` request and input charges by 25% in January. PLaMo 3.0 Prime is scheduled to retire on 2027-01-31. Export Mem notes before 2027-01-15.
+- **Releases.** OpenClaw `v2026.12.26` and gateway-only `v2026.11.36`, MCP Registry `v1.8.66`, OpenHands `v1.60.1`, Qwen Code `v0.36.0` and `sdk-typescript-v0.1.67`, Mistral Vibe `v3.2.10` and Ling-3.3-flash MXFP4. CubeSandbox `v1.0.0-rc2` and llama.cpp `b13880` remain prereleases. Added the Optimus Gen 3 demonstration, Japan’s Gennai procurement notice and the 2026-12 timeline updates.
+
 ### 2027-01-01 — Evergreen Repository Rename (`awesome-ai-agents-2026` → `awesome-ai-agents`, en/zh/ja)
 
 **~Changed**
