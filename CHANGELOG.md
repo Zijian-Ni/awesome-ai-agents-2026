@@ -3,6 +3,22 @@
 All notable changes to **Awesome AI Agents** are recorded here.
 Format: `YYYY-MM-DD  +Added  -Removed  ~Changed`.
 
+### 2027-01-01 (Desk audit) — Scenario pins, licences and compare cells
+
+Checked 2027-01-01 against the live sources. Eleven watch-outs and compare cells changed in the English, Chinese, and Japanese READMEs.
+
+**~Changed**
+
+- **Scenario Guide — open-source self-hosted coding agent.** The OpenCode watch-out now names stable v2.7.0 (2026-12-29): [https://github.com/anomalyco/opencode/releases/tag/v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0). The anomalyco versus archived opencode-ai distinction stays, and the historical v2.6.x sentence stays.
+- **Scenario Guide — personal AI assistant (self-hosted).** The OpenClaw watch-out keeps the v2026.12.6 move of the shared gateway database from schema 41 to 42 ([https://docs.openclaw.ai/releases/2026.12.6](https://docs.openclaw.ai/releases/2026.12.6)) and names the current stable release v2026.12.26 (published 2027-01-01), with a backup before upgrade ([https://github.com/openclaw/openclaw/releases/tag/v2026.12.26](https://github.com/openclaw/openclaw/releases/tag/v2026.12.26)).
+- **Scenario Guide — workflow when a form is submitted.** The Dify watch-out now says the repository licence is Apache-2.0 ([https://github.com/langgenius/dify/blob/main/LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)) and the stable release is 1.21.1 (2026-12-25). A rolling upgrade still resumes workers first and applies the database migrations ([https://github.com/langgenius/dify/releases/tag/1.21.1](https://github.com/langgenius/dify/releases/tag/1.21.1)).
+- **Scenario Guide — serve a local model to several apps.** The SGLang watch-out keeps v1.0.1 (published_at 2026-12-22) and the 403 on diffusion server control routes until `--admin-api-key` or `SGLANG_ADMIN_API_KEY` is set, and drops the claim that an upgrade from v0.5.19 removes flags deprecated in 0.5 ([https://github.com/sgl-project/sglang/releases/tag/v1.0.1](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)).
+- **Scenario Guide — Khoj.** Six self-host watch-outs (meeting notes, second brain, paper, drill, research notebook, flashcards) now say the repository licence is AGPL-3.0 ([https://github.com/khoj-ai/khoj/blob/master/LICENSE](https://github.com/khoj-ai/khoj/blob/master/LICENSE)).
+- **Compare — Image Generation Models.** The FLUX 3.1 Image licence cell is Provider terms. Pro, Dev and Klein are FLUX.2 variant names ([https://docs.bfl.ml/flux_3_1/flux31_image_overview](https://docs.bfl.ml/flux_3_1/flux31_image_overview), [https://docs.bfl.ml/quick_start/pricing](https://docs.bfl.ml/quick_start/pricing)). The Qwen-Image-3.0-Pro status notes that Qwen-Image-3.5 (2026-12-30) is the newer unified model and does not mark 3.0-Pro retired ([https://docs.qwencloud.com/changelog/models](https://docs.qwencloud.com/changelog/models)).
+- **Compare — Enterprise AI Agent Platforms.** The Microsoft Foundry Agent Service link is [https://learn.microsoft.com/en-us/azure/foundry/agents/overview](https://learn.microsoft.com/en-us/azure/foundry/agents/overview).
+- **Compare — Foundation Models.** Gemini 4 Carbon modalities include docs ([https://aistudio.google.com/docs/models/gemini-4-carbon](https://aistudio.google.com/docs/models/gemini-4-carbon)). Gemini 3.8 Flash modalities include PDF ([https://aistudio.google.com/docs/models/gemini-3.8-flash](https://aistudio.google.com/docs/models/gemini-3.8-flash)).
+- **Compare — Computer Use & Desktop Agents.** The Microsoft Sico licence cell is MIT. The model card lists MIT and a 4 December 2026 release date ([https://huggingface.co/microsoft/Sico-GUI-9B/raw/main/README.md](https://huggingface.co/microsoft/Sico-GUI-9B/raw/main/README.md)). The boundary stays Released 2026-12-04.
+
 ### 2027-01-01 (Desk audit) — Foundry example tools and watsonx Orchestrate link
 
 This closes the unpublished 2026-12-20 remainder-0 gap. Two compare-table cells changed in the English, Chinese, and Japanese READMEs.

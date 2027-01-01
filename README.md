@@ -2831,11 +2831,11 @@ Benchmark results require a named model, harness, dataset version and evaluation
 | [Claude Opus 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $4.00 | $20.00 | Text, image | ❌ | Thinking always on; Fast mode available |
 | [Claude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $2.00 | $10.00 | Text, image | ❌ | Cache reads $0.10/M |
 | [Claude Haiku 5.5](https://platform.claude.com/docs/en/models/overview) | Anthropic | 1M | 128K | $0.10 | $0.50 | Text, image | ❌ | Prompts ≤100K; $0.50/$2.50 above |
-| [Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) | Google | 1M | 64K sync / 1M long decode | $4.00 | $20.00 | Text, image, audio, video | ❌ | Cached input $0.20; not on free tier; 1.25× cache writes start 2027-01-12 |
+| [Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) | Google | 1M | 64K sync / 1M long decode | $4.00 | $20.00 | Text, image, audio, video, docs | ❌ | Cached input $0.20; not on free tier; 1.25× cache writes start 2027-01-12 |
 | [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $3.00 | $15.00 | Text, image, audio, video | ❌ | Cached input $0.15; long decode up to 1M |
 | [Gemini Helium](https://aistudio.google.com/docs/models/gemini-helium) | Google | 1M | 65,536 default / up to 1,048,576 | $1.50 | $7.50 | Text, image, audio, video, docs | ❌ | Succeeds Hydrogen; implicit cache $0.075 (no explicit cache); no Live API |
 | [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $1.50 | $7.50 | Text, image, audio, video | ❌ | Flat rate across the context window |
-| [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K | $1.50 | $7.50 | Text, image, audio, video | ❌ | Standard rates from 2027-01-01 |
+| [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K | $1.50 | $7.50 | Text, image, audio, video, PDF | ❌ | Standard rates from 2027-01-01 |
 | [DeepSeek V4-Pro](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $1.32 / $0.66 | $3.96 / $1.98 | Text | ✅ | Peak / off-peak; cache miss |
 | [DeepSeek V4.1-Flash](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $0.30 / $0.15 | $1.20 / $0.60 | Text, image | ✅ | Peak / off-peak; `deepseek-flash` (1214) |
 | [GLM-5.4](https://docs.z.ai/guides/overview/pricing) | Z.ai | 1M | 128K | $1.40 | $4.40 | Text, image, video, file | ✅ | Cached input $0.26; ungated 754B weights under custom GLM-5.4 License |
@@ -2963,11 +2963,11 @@ Voice-agent frameworks such as LiveKit Agents, Pipecat, Vapi and Retell wrap the
 | [Nano Banana Pro](https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-image) | Hosted | Image generation / editing | — | Provider terms | ✅ current |
 | [gpt-image-2.6-sunburst / gpt-image-2.6-flare](https://developers.openai.com/api/docs/guides/image-generation) | Hosted | Generation and editing | — | Provider terms | ✅ current; `gpt-image-2` deprecated |
 | [Seedream 5.5](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5) | Hosted | Layouts and design | — | Provider terms | ✅ current (5.0 Pro previous) |
-| [FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1) | API | Generation and reference editing | $0.015–$0.030 / MP | Pro / Dev / Klein differ | ✅ current |
+| [FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1) | API | Generation and reference editing | $0.015–$0.030 / MP | Provider terms | ✅ current |
 | [Midjourney V8.1](https://updates.midjourney.com/alpha-changelog-9-2-26/) | Web | Generation and editing | Subscription | Provider terms | ⚠️ V8.2 Edit is alpha |
 | [Ideogram 4.6](https://ideogram.ai/models/4.6-dev/) | Hosted / quantized weights | Typography and layout | — | 4.6 Non-Commercial (<$1M); code Apache-2.0 | ✅ current (4.6 Dev) |
 | [Stable Diffusion 3.5](https://huggingface.co/stabilityai/stable-diffusion-3.5-large) | Open weights | Self-hosted generation | Hardware | Stability AI Community | ⚠️ older |
-| [Qwen-Image-3.0-Pro](https://docs.qwencloud.com/changelog/models) | Hosted | Dense layouts, small text | — | Provider terms | ✅ current |
+| [Qwen-Image-3.0-Pro](https://docs.qwencloud.com/changelog/models) | Hosted | Dense layouts, small text | — | Provider terms | ✅ current; Qwen-Image-3.5 (2026-12-30) is the newer unified model |
 | [Unlimited SVG](https://github.com/baidu/Unlimited-SVG) | Open weights | Image-to-editable-SVG | Hardware | MIT | ✅ current |
 
 ---
@@ -3195,7 +3195,7 @@ Official ownership does not imply an independent security audit; review permissi
 
 | Platform | Purpose | Agent builder | Governance | Deployment | License / terms |
 | --- | --- | --- | --- | --- | --- |
-| [Microsoft Foundry Agent Service](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview) | Build, deploy, govern agents | ✅ portal + SDK | ✅ Entra, content safety | Azure | Commercial |
+| [Microsoft Foundry Agent Service](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) | Build, deploy, govern agents | ✅ portal + SDK | ✅ Entra, content safety | Azure | Commercial |
 | [Salesforce Agentforce 360](https://www.salesforce.com/agentforce/) | Agents for CRM workflows | ✅ Agent Builder | ✅ Trust Layer | SaaS | Commercial |
 | [SAP Joule](https://www.sap.com/products/artificial-intelligence/ai-assistant.html) | Role- and process-aware assistants | ✅ Joule Studio | ✅ | SAP BTP / cloud | Commercial |
 | [Google Gemini Enterprise](https://cloud.google.com/gemini-enterprise) | Enterprise agents over business data | ✅ Agent Builder | ✅ IAM, DLP | Google Cloud | Commercial |
@@ -3267,7 +3267,7 @@ Detection is a defense layer, not an isolation boundary or a guarantee that mali
 | [Open Interpreter](https://github.com/openinterpreter/open-interpreter) | Coding agent for low-cost models; computer use is a QA skill | Shell + code | Local | Apache-2.0 | Native OS sandbox on macOS, Linux, and Windows |
 | [UFO](https://github.com/microsoft/UFO) | Windows app automation | Windows UI Automation | Local | MIT | Windows only |
 | [Screenpipe](https://github.com/screenpipe/screenpipe) | Screen recording and context | Screen capture | Local | Commercial license (see repo LICENSE.md) | Recording layer only |
-| [Microsoft Sico](https://www.microsoft.com/) | GUI grounding model | Model | Local / API | Check model card | Released 2026-12-04 |
+| [Microsoft Sico](https://www.microsoft.com/) | GUI grounding model | Model | Local / API | MIT | Released 2026-12-04 |
 
 Grants of desktop control should be scoped per task; a screenshot-and-click loop can read anything the user can see.
 
@@ -3367,7 +3367,7 @@ These are implementation starting points, not benchmark rankings or fixed-price 
 **I want an open-source self-hosted coding agent**
 → Use **OpenHands** for a software-agent platform, **OpenCode** or **goose** for a terminal agent, **Cline** in the editor, or **Aider** for git-centric pair programming; check each licence and where the model call goes (checked 2026-12).
 - **OpenHands** — Pick if: you want a platform you can run yourself, including team workflows. Watch out: self-hosting the UI does not keep data local if the configured model is a hosted API ([repo](https://github.com/OpenHands/OpenHands)).
-- **OpenCode** — Pick if: you want an open terminal coding agent with MCP and a desktop app. Watch out: this is anomalyco/opencode, not the archived opencode-ai/opencode project ([release](https://github.com/anomalyco/opencode/releases/tag/v2.6.7)).
+- **OpenCode** — Pick if: you want an open terminal coding agent with MCP and a desktop app. Watch out: this is anomalyco/opencode, not the archived opencode-ai/opencode project. The stable release is v2.7.0 (2026-12-29) ([release](https://github.com/anomalyco/opencode/releases/tag/v2.7.0)).
 - **goose** — Pick if: you want an Apache-2.0 desktop and CLI agent now hosted by the Agentic AI Foundation. Watch out: extensions and model providers can still send data off the machine ([release](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)).
 - **Cline** — Pick if: the agent should live in the editor and ask before it acts. Watch out: acquired by Replit on 2026-12-16 (stays Apache-2.0, but hosted Cline sign-ups closed and hosted credits/ClinePass end 2027-01-15), and approval prompts only help if people read the diff ([repo](https://github.com/cline/cline)).
 - **Aider** — Pick if: you want terminal pair programming that commits through Git. Watch out: it is Apache-2.0 software, but the model you attach may not be ([repo](https://github.com/Aider-AI/aider)).
@@ -3435,7 +3435,7 @@ These are implementation starting points, not benchmark rankings or fixed-price 
 **I want a personal AI assistant (self-hosted)**
 → Default to **Hermes Agent** when you want memory, skills and messaging on hardware you control, and use **Open WebUI** or **Jan** when the job is mostly local chat (checked 2026-12).
 - **Hermes Agent** — Pick if: you want a self-hosted agent that keeps memory, builds skills and reaches messaging channels. Watch out: the MIT agent still calls whatever model endpoint you configure, so local install does not by itself mean offline ([facts](https://nousresearch.com/hermes.md)).
-- **OpenClaw** — Pick if: you want channels, skills, memory and scheduled tasks in a personal-agent runtime. Watch out: v2026.12.6 migrates the gateway database schema, so back up before upgrading ([release](https://github.com/openclaw/openclaw/releases/tag/v2026.12.6)).
+- **OpenClaw** — Pick if: you want channels, skills, memory and scheduled tasks in a personal-agent runtime. Watch out: v2026.12.6 moves the shared gateway database from schema 41 to 42, and the current stable release is v2026.12.26 (published 2027-01-01), so back up before upgrading ([release](https://github.com/openclaw/openclaw/releases/tag/v2026.12.26)).
 - **Khoj** — Pick if: the assistant should search notes, documents and images you already have. Watch out: it is a knowledge assistant, not a messaging runtime ([repo](https://github.com/khoj-ai/khoj)).
 - **Open WebUI** — Pick if: several people need a browser chat in front of Ollama or an OpenAI-compatible API. Watch out: removing Open WebUI branding is restricted once you pass 50 end users in any rolling 30 days, unless you have written permission or an enterprise licence ([licence](https://github.com/open-webui/open-webui/blob/main/LICENSE)).
 - **LibreChat** — Pick if: you want one MIT-licensed multi-user UI across many providers, agents and MCP. Watch out: you run the database and config, and every attached model key is your data-flow decision ([repo](https://github.com/LibreChat-AI/LibreChat)).
@@ -3560,7 +3560,7 @@ Everyday assistants. A managed account is a different product from a process you
 - **Gemini Notebook** — Pick if: you can upload the transcript and want questions plus an audio overview of that source set. Watch out: it answers from the sources you gave it, not from the meeting it did not hear ([product](https://notebooklm.google.com/)).
 - **Microsoft 365 Copilot Autopilot** — Pick if: the meeting, mail and files are already in Microsoft 365 and Autopilot, previously called Scout, is enabled for that tenant. Watch out: the 25 September 2026 announcement still described Autopilot as expanding to private preview, so the June 2026 Scout post does not prove the preview is on ([announcement](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)).
 - **Qwen3-ASR** — Pick if: you want speech recognition you can run from Apache-2.0 weights, including Chinese dialects. Watch out: recognition is not the action-item list; a second model still has to extract owners ([weights](https://huggingface.co/Qwen/Qwen3-ASR-1.7B)).
-- **Khoj** — Pick if: notes should land in a knowledge base you host. Watch out: it will not join a call unless you connect a recorder ([repo](https://github.com/khoj-ai/khoj)).
+- **Khoj** — Pick if: notes should land in a knowledge base you host. Watch out: it will not join a call unless you connect a recorder. The repository licence is AGPL-3.0 ([repo](https://github.com/khoj-ai/khoj)).
 
 **I want help drafting and editing writing**
 → Use **Claude** or **ChatGPT** for managed editing, and a local app when the draft cannot leave the machine (checked 2026-12).
@@ -3578,7 +3578,7 @@ Everyday assistants. A managed account is a different product from a process you
 
 **I want a second brain for my notes**
 → Index the notes you actually keep with **Khoj** or a RAG stack, and do not expect a chat transcript to become a knowledge base by itself (checked 2026-12).
-- **Khoj** — Pick if: search across notes, docs and images is the whole job. Watch out: unindexed folders stay invisible ([repo](https://github.com/khoj-ai/khoj)).
+- **Khoj** — Pick if: search across notes, docs and images is the whole job. Watch out: unindexed folders stay invisible. The repository licence is AGPL-3.0 ([repo](https://github.com/khoj-ai/khoj)).
 - **AnythingLLM** — Pick if: you want a desktop or small-team app whose point is chatting with documents. Watch out: you choose the model and the embedding, and those choices decide quality ([repo](https://github.com/Mintplex-Labs/anything-llm)).
 - **LlamaIndex** — Pick if: the second brain is an application you will keep extending. Watch out: you must run the index job when notes change ([repo](https://github.com/run-llama/llama_index)).
 - **Open WebUI** — Pick if: the notes chat should be a shared site in front of a local model. Watch out: the branding clause applies as deployments grow ([licence](https://github.com/open-webui/open-webui/blob/main/LICENSE)).
@@ -3735,7 +3735,7 @@ Put the approval, the budget and the log outside the model. A successful demo is
 **I want a workflow when a form is submitted**
 → Draw the path in **n8n** or **Dify**, and put a person on any step that sends, pays or deletes (checked 2026-12).
 - **n8n** — Pick if: the flow is ordinary SaaS steps plus one model call. Watch out: the licence is fair-code, and a retry can double-send ([licence](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)).
-- **Dify** — Pick if: operators should edit the agent flow without a deploy. Watch out: do not describe the licence as plain MIT; read the repository terms, and v1.17.0 is the August 2026 line rather than a promise about today ([repo](https://github.com/langgenius/dify)).
+- **Dify** — Pick if: operators should edit the agent flow without a deploy. Watch out: the repository licence is Apache-2.0, not plain MIT. The current stable release is 1.21.1 (2026-12-25). On a rolling upgrade, resume workers first and apply the database migrations ([release](https://github.com/langgenius/dify/releases/tag/1.21.1)).
 - **Coze Studio** — Pick if: the team wants a visual agent builder they can run from the Apache-2.0 repository. Watch out: Coze.cn (rebranded TRAE 轻量版 / `lite.trae.cn` on 2026-12-11) is a separate mainland product from this repository ([repo](https://github.com/coze-dev/coze-studio)).
 - **Mastra** — Pick if: the workflow is TypeScript and should live in the same repo as the product. Watch out: core is Apache-2.0; enterprise directories have separate terms ([repo](https://github.com/mastra-ai/mastra)).
 
@@ -3758,7 +3758,7 @@ Put the approval, the budget and the log outside the model. A successful demo is
 - **Ollama** — Pick if: applications only need an OpenAI-compatible local endpoint. Watch out: a model you pull is still subject to that model's licence ([repo](https://github.com/ollama/ollama)).
 - **llama.cpp** — Pick if: the server should run a GGUF on the hardware you already have. Watch out: quantization changes quality; measure it ([repo](https://github.com/ggml-org/llama.cpp)).
 - **vLLM** — Pick if: several internal apps need throughput on a GPU server. Watch out: v0.36.0 (2026-12-25) ships its default release image on Python 3.14 / CUDA 13.2 and publishes the ROCm 10.1 image separately, so verify GPU driver compatibility before upgrading ([release](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)).
-- **SGLang** — Pick if: you want a serving stack with structured generation and the models it already integrates. Watch out: the Latest release is v1.0.1 (22 Dec on the release page; the page does not print a year; GitHub API published_at 2026-12-22T05:08:06Z). Upgrading from the 0.5 line, including v0.5.19, removes flags deprecated in 0.5 and admin routes need an admin API key ([release](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)).
+- **SGLang** — Pick if: you want a serving stack with structured generation and the models it already integrates. Watch out: the Latest release is v1.0.1 (GitHub API published_at 2026-12-22T05:08:06Z). Diffusion server control routes return 403 until you set `--admin-api-key` or `SGLANG_ADMIN_API_KEY` ([release](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)).
 
 **I want a gateway that routes models and caps spend**
 → Enforce the budget before the model call: **Bifrost** if you self-host the gateway, **Amazon Bedrock Gateway** if the account is AWS (checked 2026-12).
@@ -3910,12 +3910,12 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 → Put the PDF in **Gemini Notebook** or index it with **LlamaIndex** so every note points at a page (checked 2026-12).
 - **Gemini Notebook** — Pick if: you want a managed notebook over a few PDFs with quotes. Watch out: it is not the publisher's copy and not a citation manager for a lab ([product](https://notebooklm.google.com/)).
 - **LlamaIndex** — Pick if: the reading notes are an app you will keep, with page citations. Watch out: reindex when you replace the PDF ([repo](https://github.com/run-llama/llama_index)).
-- **Khoj** — Pick if: the paper joins a personal library you already search. Watch out: unindexed folders stay invisible ([repo](https://github.com/khoj-ai/khoj)).
+- **Khoj** — Pick if: the paper joins a personal library you already search. Watch out: unindexed folders stay invisible. The repository licence is AGPL-3.0 ([repo](https://github.com/khoj-ai/khoj)).
 - **Perplexity** — Pick if: you need a first pass on related public work and will then open the PDFs. Watch out: do not cite the chat; cite the paper ([product](https://www.perplexity.ai/)).
 
 **I want to drill a subject from my own notes**
 → Ground the drill in **LlamaIndex** or **Khoj**, and keep a teacher or answer key outside the model (checked 2026-12).
-- **Khoj** — Pick if: the notes are the only allowed source. Watch out: a search miss looks like a short lesson ([repo](https://github.com/khoj-ai/khoj)).
+- **Khoj** — Pick if: the notes are the only allowed source. Watch out: a search miss looks like a short lesson. The repository licence is AGPL-3.0 ([repo](https://github.com/khoj-ai/khoj)).
 - **LlamaIndex** — Pick if: you will build quizzes that must quote the note. Watch out: the wrong edition of a note will be quoted with confidence ([repo](https://github.com/run-llama/llama_index)).
 - **LangGraph** — Pick if: the lesson, the quiz and the stop condition are states. Watch out: a confident explanation can still be above the student's level ([repo](https://github.com/langchain-ai/langgraph)).
 - **Claude** — Pick if: you want a managed project to hold the course files. Watch out: plan limits do not grade the answer ([product](https://claude.ai/)).
@@ -3923,7 +3923,7 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 **I want a research notebook that keeps links**
 → Use **Gemini Notebook** for a bounded source set, or **Khoj** if the notebook is your own disk (checked 2026-12).
 - **Gemini Notebook** — Pick if: the sources are a set of files you upload and want quoted. Watch out: a deleted source in the notebook is not a deleted file in your archive ([product](https://notebooklm.google.com/)).
-- **Khoj** — Pick if: links and files should stay in a store you back up. Watch out: the index is only as current as the last sync ([repo](https://github.com/khoj-ai/khoj)).
+- **Khoj** — Pick if: links and files should stay in a store you back up. Watch out: the index is only as current as the last sync. The repository licence is AGPL-3.0 ([repo](https://github.com/khoj-ai/khoj)).
 - **LlamaIndex** — Pick if: the notebook is an application with your own schema for sources. Watch out: you have to store the URL yourself; the library will not invent a durable link ([repo](https://github.com/run-llama/llama_index)).
 - **Perplexity** — Pick if: you are collecting a first list of public sources. Watch out: save the underlying link, not only the chat turn ([product](https://www.perplexity.ai/)).
 
@@ -3936,7 +3936,7 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 
 **I want flashcards from notes I wrote**
 → Generate the cards from **Khoj** or **LlamaIndex** hits, and reject any card that does not quote your note (checked 2026-12).
-- **Khoj** — Pick if: the notes are already in the library you search. Watch out: a card from an unindexed folder is a card from the model's memory, not from you ([repo](https://github.com/khoj-ai/khoj)).
+- **Khoj** — Pick if: the notes are already in the library you search. Watch out: a card from an unindexed folder is a card from the model's memory, not from you. The repository licence is AGPL-3.0 ([repo](https://github.com/khoj-ai/khoj)).
 - **LlamaIndex** — Pick if: each card must store the source node id. Watch out: you have to write that check; retrieval will not do it ([repo](https://github.com/run-llama/llama_index)).
 - **Claude** — Pick if: you want a first draft of cards from a file you upload. Watch out: delete cards that add facts the file does not contain ([product](https://claude.ai/)).
 - **ChatGPT** — Pick if: the notes are already in a chat workspace you use for study. Watch out: the plan's file tools are not a spaced-repetition system ([product](https://chatgpt.com/)).

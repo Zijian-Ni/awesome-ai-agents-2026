@@ -2829,11 +2829,11 @@
 | [Claude Opus 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $4.00 | $20.00 | 文本、图像 | ❌ | 思考常开；Fast 模式可用 |
 | [Claude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $2.00 | $10.00 | 文本、图像 | ❌ | 缓存读取 $0.10/M |
 | [Claude Haiku 5.5](https://platform.claude.com/docs/en/models/overview) | Anthropic | 1M | 128K | $0.10 | $0.50 | 文本、图像 | ❌ | 提示词 ≤100K；超出为 $0.50/$2.50 |
-| [Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) | Google | 1M | 64K sync / 1M long decode | $4.00 | $20.00 | 文本、图像、音频、视频 | ❌ | 缓存输入 $0.20；不在免费档；2027-01-12 起缓存写入按 1.25× 计费 |
+| [Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) | Google | 1M | 64K sync / 1M long decode | $4.00 | $20.00 | 文本、图像、音频、视频、文档 | ❌ | 缓存输入 $0.20；不在免费档；2027-01-12 起缓存写入按 1.25× 计费 |
 | [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $3.00 | $15.00 | 文本、图像、音频、视频 | ❌ | 缓存输入 $0.15；最长解码 1M |
 | [Gemini Helium](https://aistudio.google.com/docs/models/gemini-helium) | Google | 1M | 65,536 默认 / 最多 1,048,576 | $1.50 | $7.50 | 文本、图像、音频、视频、文档 | ❌ | 接棒 Hydrogen；隐式缓存 $0.075（无显式缓存）；不支持 Live API |
 | [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $1.50 | $7.50 | 文本、图像、音频、视频 | ❌ | 全上下文统一费率 |
-| [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K | $1.50 | $7.50 | 文本、图像、音频、视频 | ❌ | 2027-01-01 起的标准价 |
+| [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K | $1.50 | $7.50 | 文本、图像、音频、视频、PDF | ❌ | 2027-01-01 起的标准价 |
 | [DeepSeek V4-Pro](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $1.32 / $0.66 | $3.96 / $1.98 | 文本 | ✅ | 高峰 / 低谷；缓存未命中 |
 | [DeepSeek V4.1-Flash](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $0.30 / $0.15 | $1.20 / $0.60 | 文本、图像 | ✅ | 高峰 / 低谷；`deepseek-flash`（1214） |
 | [GLM-5.4](https://docs.z.ai/guides/overview/pricing) | Z.ai | 1M | 128K | $1.40 | $4.40 | 文本、图像、视频、文件 | ✅ | 缓存输入 $0.26；754B 非门控权重采用自定义 GLM-5.4 License |
@@ -2961,11 +2961,11 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [Nano Banana Pro](https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-image) | 托管 | 图像生成 / 编辑 | — | 供应商条款 | ✅ 当前 |
 | [gpt-image-2.6-sunburst / gpt-image-2.6-flare](https://developers.openai.com/api/docs/guides/image-generation) | 托管 | 生成与编辑 | — | 供应商条款 | ✅ 当前；`gpt-image-2` 已弃用 |
 | [Seedream 5.5](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5) | 托管 | 版式与设计 | — | 供应商条款 | ✅ 当前（5.0 Pro 为上一版） |
-| [FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1) | API | 生成与参考编辑 | $0.015–$0.030 / MP | Pro / Dev / Klein 不同 | ✅ 当前 |
+| [FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1) | API | 生成与参考编辑 | $0.015–$0.030 / MP | 供应商条款 | ✅ 当前 |
 | [Midjourney V8.1](https://updates.midjourney.com/alpha-changelog-9-2-26/) | Web | 生成与编辑 | 订阅制 | 供应商条款 | ⚠️ V8.2 Edit 为 alpha |
 | [Ideogram 4.6](https://ideogram.ai/models/4.6-dev/) | 托管 / 量化权重 | 排版与布局 | — | 4.6 Non-Commercial（<$1M）；代码 Apache-2.0 | ✅ 当前（4.6 Dev） |
 | [Stable Diffusion 3.5](https://huggingface.co/stabilityai/stable-diffusion-3.5-large) | 开放权重 | 自托管生成 | 硬件成本 | Stability AI Community | ⚠️ 较旧 |
-| [Qwen-Image-3.0-Pro](https://docs.qwencloud.com/changelog/models) | 托管 | 密集版式、小字号 | — | 供应商条款 | ✅ 当前 |
+| [Qwen-Image-3.0-Pro](https://docs.qwencloud.com/changelog/models) | 托管 | 密集版式、小字号 | — | 供应商条款 | ✅ 当前；Qwen-Image-3.5（2026-12-30）是更新的统一模型 |
 | [Unlimited SVG](https://github.com/baidu/Unlimited-SVG) | 开放权重 | 图转可编辑 SVG | 硬件成本 | MIT | ✅ 当前 |
 
 ---
@@ -3193,7 +3193,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 
 | 平台 | 用途 | Agent 构建器 | 治理 | 部署 | 许可证 / 条款 |
 | --- | --- | --- | --- | --- | --- |
-| [Microsoft Foundry Agent Service](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview) | 构建、部署、治理 Agent | ✅ 门户 + SDK | ✅ Entra、内容安全 | Azure | 商业 |
+| [Microsoft Foundry Agent Service](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) | 构建、部署、治理 Agent | ✅ 门户 + SDK | ✅ Entra、内容安全 | Azure | 商业 |
 | [Salesforce Agentforce 360](https://www.salesforce.com/agentforce/) | CRM 工作流 Agent | ✅ Agent Builder | ✅ Trust Layer | SaaS | 商业 |
 | [SAP Joule](https://www.sap.com/products/artificial-intelligence/ai-assistant.html) | 角色与流程感知助手 | ✅ Joule Studio | ✅ | SAP BTP / 云 | 商业 |
 | [Google Gemini Enterprise](https://cloud.google.com/gemini-enterprise) | 面向业务数据的企业 Agent | ✅ Agent Builder | ✅ IAM、DLP | Google Cloud | 商业 |
@@ -3265,7 +3265,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [Open Interpreter](https://github.com/openinterpreter/open-interpreter) | 面向低成本模型的编程智能体；计算机使用是 QA 技能 | Shell + 代码 | 本地 | Apache-2.0 | macOS、Linux、Windows 上的原生 OS 沙箱 |
 | [UFO](https://github.com/microsoft/UFO) | Windows 应用自动化 | Windows UI Automation | 本地 | MIT | 仅 Windows |
 | [Screenpipe](https://github.com/screenpipe/screenpipe) | 屏幕录制与上下文 | 屏幕捕获 | 本地 | 商业许可（见仓库 LICENSE.md） | 仅录制层 |
-| [Microsoft Sico](https://www.microsoft.com/) | GUI 定位模型 | 模型 | 本地 / API | 以模型卡为准 | 2026-12-04 已发布 |
+| [Microsoft Sico](https://www.microsoft.com/) | GUI 定位模型 | 模型 | 本地 / API | MIT | 2026-12-04 已发布 |
 
 桌面控制应按任务限定范围；截图-点击循环能读到用户可见的一切内容。
 
@@ -3365,7 +3365,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想自行托管开源编程智能体**
 → 软件智能体平台用 **OpenHands**，终端智能体用 **OpenCode** 或 **goose**，编辑器里用 **Cline**，以 Git 为中心的结对编程用 **Aider**；逐个核对许可以及模型请求发往何处（核对于 2026-12）。
 - **OpenHands** — 适合：要一个可以自己运行的平台，包括团队工作流。注意：如果配置的模型是托管 API，自托管界面并不等于数据留在本地（[仓库](https://github.com/OpenHands/OpenHands)）。
-- **OpenCode** — 适合：要一个带 MCP 和桌面应用的开源终端编程智能体。注意：这是 anomalyco/opencode，不是已归档的 opencode-ai/opencode（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.6.7)）。
+- **OpenCode** — 适合：要一个带 MCP 和桌面应用的开源终端编程智能体。注意：这是 anomalyco/opencode，不是已归档的 opencode-ai/opencode。稳定版是 v2.7.0（2026-12-29）（[发布](https://github.com/anomalyco/opencode/releases/tag/v2.7.0)）。
 - **goose** — 适合：要一个现由 Agentic AI Foundation 托管的 Apache-2.0 桌面和 CLI 智能体。注意：扩展和模型提供商仍可能把数据送出本机（[发布](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)）。
 - **Cline** — 适合：智能体应待在编辑器里，并在行动前征得同意。注意：已于 2026-12-16 被 Replit 收购（维持 Apache-2.0 开源，但托管账号停招且积分/ClinePass 至 2027-01-15 截止），且批准提示仅在人工认真审查差异时有效（[仓库](https://github.com/cline/cline)）。
 - **Aider** — 适合：要在终端里结对编程，并通过 Git 提交。注意：软件是 Apache-2.0，你接入的模型未必是（[仓库](https://github.com/Aider-AI/aider)）。
@@ -3433,7 +3433,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想自行托管个人 AI 助手**
 → 需要在自有硬件上使用记忆、技能和消息渠道时，默认选 **Hermes Agent**；主要是本地聊天时用 **Open WebUI** 或 **Jan**（核对于 2026-12）。
 - **Hermes Agent** — 适合：要一个可自托管、能保持记忆、积累技能并接入消息渠道的智能体。注意：这个 MIT 智能体仍会调用你配置的模型端点，本地安装本身不等于离线（[说明](https://nousresearch.com/hermes.md)）。
-- **OpenClaw** — 适合：要在个人智能体运行时里使用渠道、技能、记忆和定时任务。注意：v2026.12.6 会迁移网关数据库结构，升级前先备份（[发布](https://github.com/openclaw/openclaw/releases/tag/v2026.12.6)）。
+- **OpenClaw** — 适合：要在个人智能体运行时里使用渠道、技能、记忆和定时任务。注意：v2026.12.6 会把共享网关数据库从 schema 41 迁到 42，当前稳定版是 v2026.12.26（发布于 2027-01-01），升级前先备份（[发布](https://github.com/openclaw/openclaw/releases/tag/v2026.12.26)）。
 - **Khoj** — 适合：助手应搜索你已有的笔记、文档和图片。注意：它是知识助手，不是消息运行时（[仓库](https://github.com/khoj-ai/khoj)）。
 - **Open WebUI** — 适合：多个人需要通过浏览器使用 Ollama 或兼容 OpenAI 的 API。注意：任意滚动 30 天内终端用户超过 50 人后，除非有书面许可或企业许可，否则不能去掉 Open WebUI 品牌（[许可](https://github.com/open-webui/open-webui/blob/main/LICENSE)）。
 - **LibreChat** — 适合：要一个 MIT 许可的多用户界面，接通多家提供商、智能体和 MCP。注意：数据库和配置由你运行，每把接入的模型密钥都是你的数据流决定（[仓库](https://github.com/LibreChat-AI/LibreChat)）。
@@ -3558,7 +3558,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **Gemini Notebook** — 适合：你可以上传逐字稿，并想针对这组来源提问和生成音频概览。注意：它只根据你给的来源回答，不会补上它没听到的会议（[产品](https://notebooklm.google.com/)）。
 - **Microsoft 365 Copilot Autopilot** — 适合：会议、邮件和文件已经在 Microsoft 365 里，并且该租户已启用 Autopilot（原名 Scout）。注意：2026 年 9 月 25 日的公告仍把 Autopilot 描述为正在扩大到私人预览，因此 2026 年 6 月的 Scout 博文并不能证明预览已经开启（[公告](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)）。
 - **Qwen3-ASR** — 适合：希望用 Apache-2.0 权重做语音识别，并覆盖中文方言。注意：识别不是待办清单；抽出负责人仍要第二个模型（[权重](https://huggingface.co/Qwen/Qwen3-ASR-1.7B)）。
-- **Khoj** — 适合：笔记应进入你托管的知识库。注意：除非接上录音，它不会加入通话（[仓库](https://github.com/khoj-ai/khoj)）。
+- **Khoj** — 适合：笔记应进入你托管的知识库。注意：除非接上录音，它不会加入通话。仓库许可是 AGPL-3.0（[仓库](https://github.com/khoj-ai/khoj)）。
 
 **我想要起草和修改文字的帮助**
 → 托管修改用 **Claude** 或 **ChatGPT**；草稿不能离开本机时用本地应用（核对于 2026-12）。
@@ -3576,7 +3576,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 
 **我想要笔记的第二大脑**
 → 用 **Khoj** 或一套 RAG 为你真正保存的笔记建索引；不要指望聊天记录自己变成知识库（核对于 2026-12）。
-- **Khoj** — 适合：工作就是搜索笔记、文档和图片。注意：没建索引的文件夹仍然不可见（[仓库](https://github.com/khoj-ai/khoj)）。
+- **Khoj** — 适合：工作就是搜索笔记、文档和图片。注意：没建索引的文件夹仍然不可见。仓库许可是 AGPL-3.0（[仓库](https://github.com/khoj-ai/khoj)）。
 - **AnythingLLM** — 适合：要一个以文档对话为目的的桌面或小团队应用。注意：模型和嵌入由你选择，质量也由此决定（[仓库](https://github.com/Mintplex-Labs/anything-llm)）。
 - **LlamaIndex** — 适合：第二大脑是一个你会持续扩展的应用。注意：笔记变化时必须重新跑索引（[仓库](https://github.com/run-llama/llama_index)）。
 - **Open WebUI** — 适合：笔记对话应是本地模型前面的共享网站。注意：部署变大后，品牌条款会适用（[许可](https://github.com/open-webui/open-webui/blob/main/LICENSE)）。
@@ -3733,7 +3733,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想在表单提交时跑一个工作流**
 → 用 **n8n** 或 **Dify** 画出路径；任何发送、付款或删除的步骤都要有人（核对于 2026-12）。
 - **n8n** — 适合：流程是普通的 SaaS 步骤加上一次模型调用。注意：许可是 fair-code，重试可能重复发送（[许可](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)）。
-- **Dify** — 适合：操作人员应能不发版就修改智能体流程。注意：不要把它的许可说成纯粹的 MIT；去读仓库条款。v1.17.0 是 2026 年 8 月的版本线，不是对今天的承诺（[仓库](https://github.com/langgenius/dify)）。
+- **Dify** — 适合：操作人员应能不发版就修改智能体流程。注意：仓库许可是 Apache-2.0，不是普通 MIT。当前稳定版是 1.21.1（2026-12-25）。滚动升级时先升级 resume workers，并应用数据库迁移（[发布](https://github.com/langgenius/dify/releases/tag/1.21.1)）。
 - **Coze Studio** — 适合：团队想要一个可以从 Apache-2.0 仓库自己运行的可视化智能体构建器。注意：Coze.cn（已于 2026-12-11 更名为 TRAE 轻量版 / `lite.trae.cn`）是与这个仓库分开的中国大陆产品（[仓库](https://github.com/coze-dev/coze-studio)）。
 - **Mastra** — 适合：工作流是 TypeScript，并且应和产品放在同一个仓库。注意：核心是 Apache-2.0；企业目录有另外的条款（[仓库](https://github.com/mastra-ai/mastra)）。
 
@@ -3756,7 +3756,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 - **Ollama** — 适合：应用只需要一个兼容 OpenAI 的本地端点。注意：你拉取的模型仍受该模型自己的许可约束（[仓库](https://github.com/ollama/ollama)）。
 - **llama.cpp** — 适合：服务器应在你已有的硬件上跑 GGUF。注意：量化会改变质量；要实测（[仓库](https://github.com/ggml-org/llama.cpp)）。
 - **vLLM** — 适合：多个内部应用需要 GPU 服务器上的吞吐。注意：v0.36.0（2026-12-25）的默认发行镜像基于 Python 3.14 / CUDA 13.2，ROCm 10.1 镜像另行发布，升级前请核对 GPU 驱动兼容性（[发布](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)）。
-- **SGLang** — 适合：你想要一个带结构化生成、并且已经集成了你要用的模型的服务栈。注意：Latest 发布是 v1.0.1（发布页写 22 Dec，页面没有印年份；GitHub API published_at 2026-12-22T05:08:06Z）。从 0.5 系列（含 v0.5.19）升级会移除在 0.5 中弃用的标志，管理路由需要 admin API key（[发布](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)）。
+- **SGLang** — 适合：你想要一个带结构化生成、并且已经集成了你要用的模型的服务栈。注意：Latest 发布是 v1.0.1（GitHub API published_at 2026-12-22T05:08:06Z）。扩散服务器的控制路由在设置 `--admin-api-key` 或 `SGLANG_ADMIN_API_KEY` 之前会返回 403（[发布](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)）。
 
 **我想要能路由模型并封顶花费的网关**
 → 在模型调用之前执行预算：自托管网关用 **Bifrost**，账户在 AWS 用 **Amazon Bedrock Gateway**（核对于 2026-12）。
@@ -3908,12 +3908,12 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 → 把 PDF 放进 **Gemini Notebook**，或用 **LlamaIndex** 建索引，让每条笔记都指向一页（核对于 2026-12）。
 - **Gemini Notebook** — 适合：你想要一个针对少量 PDF、带引文的托管笔记本。注意：它不是出版方的副本，也不是实验室的文献管理器（[产品](https://notebooklm.google.com/)）。
 - **LlamaIndex** — 适合：阅读笔记是一个你会持续使用的应用，并带页码引用。注意：更换 PDF 后要重新建索引（[仓库](https://github.com/run-llama/llama_index)）。
-- **Khoj** — 适合：这篇论文会加入你已经在搜索的个人文库。注意：没建索引的文件夹仍然不可见（[仓库](https://github.com/khoj-ai/khoj)）。
+- **Khoj** — 适合：这篇论文会加入你已经在搜索的个人文库。注意：没建索引的文件夹仍然不可见。仓库许可是 AGPL-3.0（[仓库](https://github.com/khoj-ai/khoj)）。
 - **Perplexity** — 适合：你需要对相关公开工作做第一遍浏览，然后再打开 PDF。注意：不要引用聊天记录；去引用论文（[产品](https://www.perplexity.ai/)）。
 
 **我想用自己的笔记来练习一个科目**
 → 练习以 **LlamaIndex** 或 **Khoj** 为依据，并把教师或答案放在模型外面（核对于 2026-12）。
-- **Khoj** — 适合：笔记是唯一允许的来源。注意：一次搜索落空看起来会像一节很短的课（[仓库](https://github.com/khoj-ai/khoj)）。
+- **Khoj** — 适合：笔记是唯一允许的来源。注意：一次搜索落空看起来会像一节很短的课。仓库许可是 AGPL-3.0（[仓库](https://github.com/khoj-ai/khoj)）。
 - **LlamaIndex** — 适合：你会做必须引用笔记的测验。注意：错误版本的笔记也会被自信地引用（[仓库](https://github.com/run-llama/llama_index)）。
 - **LangGraph** — 适合：课程、测验和停止条件都是状态。注意：自信的解释仍可能超出学生的程度（[仓库](https://github.com/langchain-ai/langgraph)）。
 - **Claude** — 适合：你想用托管项目来存放课程文件。注意：套餐限额不会给答案评分（[产品](https://claude.ai/)）。
@@ -3921,7 +3921,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想要一个会保留链接的研究笔记本**
 → 有限的来源集用 **Gemini Notebook**；笔记本就是你自己的磁盘时用 **Khoj**（核对于 2026-12）。
 - **Gemini Notebook** — 适合：来源是你上传并希望被引用的一组文件。注意：在笔记本里删掉一个来源，不等于在你的档案里删掉了那个文件（[产品](https://notebooklm.google.com/)）。
-- **Khoj** — 适合：链接和文件应留在你会备份的存储里。注意：索引的新旧只取决于上一次同步（[仓库](https://github.com/khoj-ai/khoj)）。
+- **Khoj** — 适合：链接和文件应留在你会备份的存储里。注意：索引的新旧只取决于上一次同步。仓库许可是 AGPL-3.0（[仓库](https://github.com/khoj-ai/khoj)）。
 - **LlamaIndex** — 适合：笔记本是一个应用，来源有你自己的模式。注意：URL 要你自己存；这个库不会变出一个持久链接（[仓库](https://github.com/run-llama/llama_index)）。
 - **Perplexity** — 适合：你正在收集一份公开来源的初稿清单。注意：保存底下的链接，而不只是那一轮聊天（[产品](https://www.perplexity.ai/)）。
 
@@ -3934,7 +3934,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 
 **我想把自己写的笔记做成抽认卡**
 → 从 **Khoj** 或 **LlamaIndex** 的命中结果生成卡片，并拒绝任何不引用你笔记的卡片（核对于 2026-12）。
-- **Khoj** — 适合：笔记已经在你搜索的文库里。注意：来自未索引文件夹的卡片，是来自模型记忆的卡片，不是来自你（[仓库](https://github.com/khoj-ai/khoj)）。
+- **Khoj** — 适合：笔记已经在你搜索的文库里。注意：来自未索引文件夹的卡片，是来自模型记忆的卡片，不是来自你。仓库许可是 AGPL-3.0（[仓库](https://github.com/khoj-ai/khoj)）。
 - **LlamaIndex** — 适合：每张卡片都必须存来源节点的 id。注意：这个检查要你自己写；检索不会替你做（[仓库](https://github.com/run-llama/llama_index)）。
 - **Claude** — 适合：你想从上传的文件得到卡片的第一稿。注意：删掉那些添加了文件里没有的事实的卡片（[产品](https://claude.ai/)）。
 - **ChatGPT** — 适合：笔记已经在你用来学习的聊天工作区里。注意：套餐里的文件工具不是间隔重复系统（[产品](https://chatgpt.com/)）。

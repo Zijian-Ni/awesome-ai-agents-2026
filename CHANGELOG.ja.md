@@ -3,6 +3,22 @@
 **Awesome AI Agents** に関する主な変更はすべてここに記録しています。
 形式: `YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2027-01-01 (Desk audit) — シナリオの版、ライセンス、比較セル
+
+2027-01-01 に現行の出典を再確認した。英語、中国語、日本語の README で、注意点と比較セルを十一件変えた。
+
+**~変更**
+
+- **シナリオガイド — オープンソースのセルフホスト型コーディングエージェント。** OpenCode の注意点は安定版 v2.7.0（2026-12-29）を名指しする：[https://github.com/anomalyco/opencode/releases/tag/v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0)。anomalyco とアーカイブ済み opencode-ai の区別は残し、歴史的な v2.6.x の文も残す。
+- **シナリオガイド — 個人 AI アシスタント（セルフホスト）。** OpenClaw の注意点は、v2026.12.6 が共有ゲートウェイデータベースを schema 41 から 42 へ移すことを残し（[https://docs.openclaw.ai/releases/2026.12.6](https://docs.openclaw.ai/releases/2026.12.6)）、現行の安定版 v2026.12.26（2027-01-01 公開）を名指しして、アップグレード前のバックアップを書く（[https://github.com/openclaw/openclaw/releases/tag/v2026.12.26](https://github.com/openclaw/openclaw/releases/tag/v2026.12.26)）。
+- **シナリオガイド — フォーム送信時のワークフロー。** Dify の注意点は、リポジトリのライセンスが Apache-2.0 であり（[https://github.com/langgenius/dify/blob/main/LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)）、安定版が 1.21.1（2026-12-25）だと書く。ローリングアップグレードでは引き続き resume workers を先に更新し、データベースマイグレーションを適用する（[https://github.com/langgenius/dify/releases/tag/1.21.1](https://github.com/langgenius/dify/releases/tag/1.21.1)）。
+- **シナリオガイド — ローカルモデルを複数アプリへ提供。** SGLang の注意点は v1.0.1（published_at 2026-12-22）と、`--admin-api-key` または `SGLANG_ADMIN_API_KEY` を設定するまで拡散サーバーの制御ルートが 403 を返すことを残し、v0.5.19 からのアップグレードが 0.5 で非推奨のフラグを削除するという主張を外す（[https://github.com/sgl-project/sglang/releases/tag/v1.0.1](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)）。
+- **シナリオガイド — Khoj。** セルフホストを勧める六つの注意点（会議メモ、セカンドブレイン、論文、ドリル、研究ノート、フラッシュカード）に、リポジトリのライセンスが AGPL-3.0 であることを加えた（[https://github.com/khoj-ai/khoj/blob/master/LICENSE](https://github.com/khoj-ai/khoj/blob/master/LICENSE)）。
+- **比較表 — 画像生成モデル。** FLUX 3.1 Image のライセンス欄はプロバイダ条件である。Pro、Dev、Klein は FLUX.2 のバリアント名である（[https://docs.bfl.ml/flux_3_1/flux31_image_overview](https://docs.bfl.ml/flux_3_1/flux31_image_overview)、[https://docs.bfl.ml/quick_start/pricing](https://docs.bfl.ml/quick_start/pricing)）。Qwen-Image-3.0-Pro の状態は、Qwen-Image-3.5（2026-12-30）がより新しい統合モデルであることを記し、3.0-Pro を退役とは書かない（[https://docs.qwencloud.com/changelog/models](https://docs.qwencloud.com/changelog/models)）。
+- **比較表 — エンタープライズ AI エージェントプラットフォーム。** Microsoft Foundry Agent Service のリンクは [https://learn.microsoft.com/en-us/azure/foundry/agents/overview](https://learn.microsoft.com/en-us/azure/foundry/agents/overview)。
+- **比較表 — 基盤モデル。** Gemini 4 Carbon のモダリティに文書を加えた（[https://aistudio.google.com/docs/models/gemini-4-carbon](https://aistudio.google.com/docs/models/gemini-4-carbon)）。Gemini 3.8 Flash のモダリティに PDF を加えた（[https://aistudio.google.com/docs/models/gemini-3.8-flash](https://aistudio.google.com/docs/models/gemini-3.8-flash)）。
+- **比較表 — コンピュータ使用とデスクトップエージェント。** Microsoft Sico のライセンス欄は MIT である。モデルカードは MIT と 2026 年 12 月 4 日の公開日を記す（[https://huggingface.co/microsoft/Sico-GUI-9B/raw/main/README.md](https://huggingface.co/microsoft/Sico-GUI-9B/raw/main/README.md)）。境界は Released 2026-12-04 のままである。
+
 ### 2027-01-01 (Desk audit) — Foundry example tools and watsonx Orchestrate link
 
 未公開の 2026-12-20 remainder-0 の差分を閉じる。英語、中国語、日本語の README で比較表のセルを 2 つずつ変えた。

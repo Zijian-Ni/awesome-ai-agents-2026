@@ -2831,11 +2831,11 @@
 | [Claude Opus 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $4.00 | $20.00 | テキスト、画像 | ❌ | 思考は常時有効；Fast モードは利用可能 |
 | [Claude Sonnet 5.5](https://platform.claude.com/docs/en/about-claude/pricing) | Anthropic | 1M | 128K | $2.00 | $10.00 | テキスト、画像 | ❌ | キャッシュ読み取り $0.10/M |
 | [Claude Haiku 5.5](https://platform.claude.com/docs/en/models/overview) | Anthropic | 1M | 128K | $0.10 | $0.50 | テキスト、画像 | ❌ | プロンプト ≤100K；超過時 $0.50/$2.50 |
-| [Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) | Google | 1M | 64K sync / 1M long decode | $4.00 | $20.00 | テキスト、画像、音声、動画 | ❌ | キャッシュ入力 $0.20；無料枠対象外；2027-01-12 よりキャッシュ書込 1.25× |
+| [Gemini 4 Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) | Google | 1M | 64K sync / 1M long decode | $4.00 | $20.00 | テキスト、画像、音声、動画、文書 | ❌ | キャッシュ入力 $0.20；無料枠対象外；2027-01-12 よりキャッシュ書込 1.25× |
 | [Gemini 4 Neon](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $3.00 | $15.00 | テキスト、画像、音声、動画 | ❌ | キャッシュ入力 $0.15；最大 1M デコード |
 | [Gemini Helium](https://aistudio.google.com/docs/models/gemini-helium) | Google | 1M | 65,536 既定 / 最大 1,048,576 | $1.50 | $7.50 | テキスト、画像、音声、動画、文書 | ❌ | Hydrogen 後継；暗黙キャッシュ $0.075（明示キャッシュ非対応）；Live API 非対応 |
 | [Gemini 4 Hydrogen](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K sync / 1M long decode | $1.50 | $7.50 | テキスト、画像、音声、動画 | ❌ | コンテキスト全体で均一料金 |
-| [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K | $1.50 | $7.50 | テキスト、画像、音声、動画 | ❌ | 2027-01-01 以降の標準料金 |
+| [Gemini 3.8 Flash](https://ai.google.dev/gemini-api/docs/pricing) | Google | 1M | 64K | $1.50 | $7.50 | テキスト、画像、音声、動画、PDF | ❌ | 2027-01-01 以降の標準料金 |
 | [DeepSeek V4-Pro](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $1.32 / $0.66 | $3.96 / $1.98 | テキスト | ✅ | ピーク / オフピーク；キャッシュミス |
 | [DeepSeek V4.1-Flash](https://api-docs.deepseek.com/quick_start/pricing/) | DeepSeek | 1M | 384K | $0.30 / $0.15 | $1.20 / $0.60 | テキスト、画像 | ✅ | ピーク / オフピーク；`deepseek-flash`（1214） |
 | [GLM-5.4](https://docs.z.ai/guides/overview/pricing) | Z.ai | 1M | 128K | $1.40 | $4.40 | テキスト、画像、動画、ファイル | ✅ | キャッシュ入力 $0.26；754B 非ゲート重みは独自 GLM-5.4 License |
@@ -2963,11 +2963,11 @@ LiveKit Agents、Pipecat、Vapi、Retell などの音声エージェント基盤
 | [Nano Banana Pro](https://ai.google.dev/gemini-api/docs/models/gemini-3-pro-image) | ホスト | 画像生成 / 編集 | — | プロバイダ条件 | ✅ 現行 |
 | [gpt-image-2.6-sunburst / gpt-image-2.6-flare](https://developers.openai.com/api/docs/guides/image-generation) | ホスト | 生成と編集 | — | プロバイダ条件 | ✅ 現行；`gpt-image-2` は非推奨 |
 | [Seedream 5.5](https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5) | ホスト | レイアウトとデザイン | — | プロバイダ条件 | ✅ 現行（5.0 Pro は前版） |
-| [FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1) | API | 生成と参照編集 | $0.015–$0.030 / MP | Pro / Dev / Klein で異なる | ✅ 現行 |
+| [FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1) | API | 生成と参照編集 | $0.015–$0.030 / MP | プロバイダ条件 | ✅ 現行 |
 | [Midjourney V8.1](https://updates.midjourney.com/alpha-changelog-9-2-26/) | Web | 生成と編集 | サブスク | プロバイダ条件 | ⚠️ V8.2 Edit は alpha |
 | [Ideogram 4.6](https://ideogram.ai/models/4.6-dev/) | ホスト / 量子化ウェイト | タイポグラフィとレイアウト | — | 4.6 Non-Commercial（<$1M）；コード Apache-2.0 | ✅ 現行（4.6 Dev） |
 | [Stable Diffusion 3.5](https://huggingface.co/stabilityai/stable-diffusion-3.5-large) | オープンウェイト | セルフホスト生成 | ハードウェア | Stability AI Community | ⚠️ やや旧 |
-| [Qwen-Image-3.0-Pro](https://docs.qwencloud.com/changelog/models) | ホスト | 高密度レイアウト、小さい文字 | — | プロバイダ条件 | ✅ 現行 |
+| [Qwen-Image-3.0-Pro](https://docs.qwencloud.com/changelog/models) | ホスト | 高密度レイアウト、小さい文字 | — | プロバイダ条件 | ✅ 現行；Qwen-Image-3.5（2026-12-30）はより新しい統合モデル |
 | [Unlimited SVG](https://github.com/baidu/Unlimited-SVG) | オープンウェイト | 画像から編集可能 SVG へ | ハードウェア | MIT | ✅ 現行 |
 
 ---
@@ -3195,7 +3195,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 
 | プラットフォーム | 用途 | エージェントビルダー | ガバナンス | デプロイ | ライセンス / 条件 |
 | --- | --- | --- | --- | --- | --- |
-| [Microsoft Foundry Agent Service](https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview) | エージェントの構築・配備・統制 | ✅ ポータル + SDK | ✅ Entra、コンテンツ安全 | Azure | 商用 |
+| [Microsoft Foundry Agent Service](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) | エージェントの構築・配備・統制 | ✅ ポータル + SDK | ✅ Entra、コンテンツ安全 | Azure | 商用 |
 | [Salesforce Agentforce 360](https://www.salesforce.com/agentforce/) | CRM ワークフローのエージェント | ✅ Agent Builder | ✅ Trust Layer | SaaS | 商用 |
 | [SAP Joule](https://www.sap.com/products/artificial-intelligence/ai-assistant.html) | 役割とプロセスを理解するアシスタント | ✅ Joule Studio | ✅ | SAP BTP / クラウド | 商用 |
 | [Google Gemini Enterprise](https://cloud.google.com/gemini-enterprise) | 業務データ上の企業エージェント | ✅ Agent Builder | ✅ IAM、DLP | Google Cloud | 商用 |
@@ -3267,7 +3267,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | [Open Interpreter](https://github.com/openinterpreter/open-interpreter) | 低コストモデル向けのコーディングエージェント。コンピュータ操作は QA スキル | シェル + コード | ローカル | Apache-2.0 | macOS、Linux、Windows のネイティブ OS サンドボックス |
 | [UFO](https://github.com/microsoft/UFO) | Windows アプリ自動化 | Windows UI Automation | ローカル | MIT | Windows のみ |
 | [Screenpipe](https://github.com/screenpipe/screenpipe) | 画面録画とコンテキスト | 画面キャプチャ | ローカル | 商用ライセンス（リポジトリの LICENSE.md を参照） | 録画レイヤーのみ |
-| [Microsoft Sico](https://www.microsoft.com/) | GUI グラウンディングモデル | モデル | ローカル / API | モデルカード参照 | 2026-12-04 公開 |
+| [Microsoft Sico](https://www.microsoft.com/) | GUI グラウンディングモデル | モデル | ローカル / API | MIT | 2026-12-04 公開 |
 
 デスクトップ制御はタスク単位で範囲を限定してください。スクリーンショットとクリックのループは、ユーザーが見えるものをすべて読み取れます。
 
@@ -3367,7 +3367,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **OSS コーディングエージェントをセルフホストしたい**
 → ソフトウェアエージェント基盤は **OpenHands**、端末エージェントは **OpenCode** か **goose**、エディタは **Cline**、Git 中心のペア作業は **Aider**。各ライセンスとモデル要求の送信先を確認する（2026-12 確認）。
 - **OpenHands** — 向いている：チームの作業も含め、自分で動かせる基盤が欲しいとき。注意点：設定したモデルがホスト型 API なら、UI をセルフホストしてもデータはローカルに留まらない（[リポジトリ](https://github.com/OpenHands/OpenHands)）。
-- **OpenCode** — 向いている：MCP とデスクトップアプリ付きのオープンな端末コーディングエージェントが欲しいとき。注意点：anomalyco/opencode であり、アーカイブ済みの opencode-ai/opencode ではない（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.6.7)）。
+- **OpenCode** — 向いている：MCP とデスクトップアプリ付きのオープンな端末コーディングエージェントが欲しいとき。注意点：anomalyco/opencode であり、アーカイブ済みの opencode-ai/opencode ではない。安定版は v2.7.0（2026-12-29）である（[リリース](https://github.com/anomalyco/opencode/releases/tag/v2.7.0)）。
 - **goose** — 向いている：Agentic AI Foundation がホストする Apache-2.0 のデスクトップ兼 CLI エージェントが欲しいとき。注意点：拡張とモデル提供元は依然としてデータを端末外へ送れる（[リリース](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)）。
 - **Cline** — 向いている：エージェントをエディタ内に置き、実行前に確認させたいとき。注意点：2026-12-16 に Replit が買収（Apache-2.0 は継続するがホスト版新規登録終了・クレジット／ClinePass は 2027-01-15 まで）、かつ差分とコマンドを人が実際に読まなければ承認プロンプトは機能しない（[リポジトリ](https://github.com/cline/cline)）。
 - **Aider** — 向いている：端末でのペア作業を Git コミットと一緒に進めたいとき。注意点：ソフトは Apache-2.0 でも、接続するモデルは別ライセンスになり得る（[リポジトリ](https://github.com/Aider-AI/aider)）。
@@ -3435,7 +3435,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **個人 AI アシスタントをセルフホストしたい**
 → 自分の機材でメモリ、スキル、メッセージングが欲しいときは **Hermes Agent** を既定にし、主目的がローカルチャットなら **Open WebUI** か **Jan**（2026-12 確認）。
 - **Hermes Agent** — 向いている：メモリを保ち、スキルを作り、メッセージチャネルへ届くセルフホストのエージェントが欲しいとき。注意点：MIT のエージェントでも、設定したモデル端点は呼ぶ。ローカル導入だけではオフラインにならない（[説明](https://nousresearch.com/hermes.md)）。
-- **OpenClaw** — 向いている：個人エージェント実行環境でチャネル、スキル、メモリ、定期タスクが欲しいとき。注意点：v2026.12.6 はゲートウェイのデータベース構造を移行する。アップグレード前にバックアップ（[リリース](https://github.com/openclaw/openclaw/releases/tag/v2026.12.6)）。
+- **OpenClaw** — 向いている：個人エージェント実行環境でチャネル、スキル、メモリ、定期タスクが欲しいとき。注意点：v2026.12.6 は共有ゲートウェイデータベースを schema 41 から 42 へ移す。現行の安定版は v2026.12.26（2027-01-01 公開）なので、アップグレード前にバックアップする（[リリース](https://github.com/openclaw/openclaw/releases/tag/v2026.12.26)）。
 - **Khoj** — 向いている：すでに持っているノート、文書、画像を検索する助手が欲しいとき。注意点：ナレッジ助手であり、メッセージングの実行環境ではない（[リポジトリ](https://github.com/khoj-ai/khoj)）。
 - **Open WebUI** — 向いている：複数人がブラウザから Ollama または OpenAI 互換 API を使いたいとき。注意点：任意の 30 日間でエンドユーザーが 50 人を超えると、書面の許可かエンタープライズライセンスがない限り Open WebUI のブランドを外せない（[ライセンス](https://github.com/open-webui/open-webui/blob/main/LICENSE)）。
 - **LibreChat** — 向いている：複数提供者、エージェント、MCP を一つの MIT ライセンスの多ユーザー UI にまとめたいとき。注意点：データベースと設定は自分で運用し、接続したモデルキーはすべてデータフローの判断になる（[リポジトリ](https://github.com/LibreChat-AI/LibreChat)）。
@@ -3560,7 +3560,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Gemini Notebook** — 向いている：文字起こしをアップロードし、その資料への質問と音声概要が欲しいとき。注意点：渡した資料から答える。聞いていない会議は補わない（[製品](https://notebooklm.google.com/)）。
 - **Microsoft 365 Copilot Autopilot** — 向いている：会議、メール、ファイルがすでに Microsoft 365 にあり、そのテナントで Autopilot（旧称 Scout）が有効なとき。注意点：2026 年 9 月 25 日の発表は、Autopilot をプライベートプレビューへ拡大中とまだ書いていた。2026 年 6 月の Scout 記事は、プレビューが有効である証明にはならない（[発表](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/)）。
 - **Qwen3-ASR** — 向いている：Apache-2.0 の重みで音声認識をし、中国語の方言も含めたいとき。注意点：認識はアクション一覧ではない。担当の抽出は別モデルが必要（[重み](https://huggingface.co/Qwen/Qwen3-ASR-1.7B)）。
-- **Khoj** — 向いている：メモを自分でホストするナレッジベースへ入れたいとき。注意点：録音をつなげない限り、通話には参加しない（[リポジトリ](https://github.com/khoj-ai/khoj)）。
+- **Khoj** — 向いている：メモを自分でホストするナレッジベースへ入れたいとき。注意点：録音をつなげない限り、通話には参加しない。リポジトリのライセンスは AGPL-3.0 である（[リポジトリ](https://github.com/khoj-ai/khoj)）。
 
 **文章の下書きと推敲を助けてほしい**
 → マネージドな推敲は **Claude** か **ChatGPT**、原稿を端末の外へ出せないときはローカルアプリ（2026-12 確認）。
@@ -3578,7 +3578,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 
 **ノートの第二の脳が欲しい**
 → 実際に残しているノートを **Khoj** か RAG の構成で索引する。チャット記録が勝手にナレッジベースになると思わない（2026-12 確認）。
-- **Khoj** — 向いている：ノート、文書、画像の検索が仕事の全体であるとき。注意点：索引していないフォルダは見えないまま（[リポジトリ](https://github.com/khoj-ai/khoj)）。
+- **Khoj** — 向いている：ノート、文書、画像の検索が仕事の全体であるとき。注意点：索引していないフォルダは見えないまま。リポジトリのライセンスは AGPL-3.0 である（[リポジトリ](https://github.com/khoj-ai/khoj)）。
 - **AnythingLLM** — 向いている：文書との対話が目的の、デスクトップまたは小チーム向けアプリが欲しいとき。注意点：モデルと埋め込みは自分で選び、その選択が品質を決める（[リポジトリ](https://github.com/Mintplex-Labs/anything-llm)）。
 - **LlamaIndex** — 向いている：第二の脳を、これからも拡張するアプリケーションにするとき。注意点：ノートが変わったら索引ジョブを回す必要がある（[リポジトリ](https://github.com/run-llama/llama_index)）。
 - **Open WebUI** — 向いている：ノートとの対話を、ローカルモデルの前の共有サイトにしたいとき。注意点：展開が大きくなるとブランド条項が適用される（[ライセンス](https://github.com/open-webui/open-webui/blob/main/LICENSE)）。
@@ -3735,7 +3735,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **フォーム送信でワークフローを動かしたい**
 → 経路は **n8n** か **Dify** で描き、送信、支払い、削除の段階には人を置く（2026-12 確認）。
 - **n8n** — 向いている：フローが普通の SaaS 手順と一回のモデル呼び出しであるとき。注意点：ライセンスは fair-code で、再試行は二重送信になり得る（[ライセンス](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)）。
-- **Dify** — 向いている：運用者がデプロイなしでエージェントフローを直したいとき。注意点：ライセンスを単なる MIT と呼ばない。リポジトリの条件を読む。v1.17.0 は 2026 年 8 月の系統であり、今日の約束ではない（[リポジトリ](https://github.com/langgenius/dify)）。
+- **Dify** — 向いている：運用者がデプロイなしでエージェントフローを直したいとき。注意点：リポジトリのライセンスは Apache-2.0 であり、単なる MIT ではない。現行の安定版は 1.21.1（2026-12-25）である。ローリングアップグレードでは resume workers を先に更新し、データベースマイグレーションを適用する（[リリース](https://github.com/langgenius/dify/releases/tag/1.21.1)）。
 - **Coze Studio** — 向いている：チームが、Apache-2.0 のリポジトリから自分で動かせるビジュアルなエージェントビルダーを欲しいとき。注意点：Coze.cn（2026-12-11 に TRAE 轻量版 / `lite.trae.cn` へ改称）は、このリポジトリとは別の中国本土向け製品である（[リポジトリ](https://github.com/coze-dev/coze-studio)）。
 - **Mastra** — 向いている：ワークフローが TypeScript で、製品と同じリポジトリに置きたいとき。注意点：コアは Apache-2.0 で、エンタープライズのディレクトリは別条件である（[リポジトリ](https://github.com/mastra-ai/mastra)）。
 
@@ -3758,7 +3758,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 - **Ollama** — 向いている：アプリが OpenAI 互換のローカル端点だけを必要とするとき。注意点：取得したモデルは、そのモデル自身のライセンスに従う（[リポジトリ](https://github.com/ollama/ollama)）。
 - **llama.cpp** — 向いている：サーバーが、今ある機材で GGUF を動かすとき。注意点：量子化は品質を変える。測る（[リポジトリ](https://github.com/ggml-org/llama.cpp)）。
 - **vLLM** — 向いている：複数の内部アプリが GPU サーバー上のスループットを必要とするとき。注意点：v0.36.0（2026-12-25）の既定リリースイメージは Python 3.14 / CUDA 13.2 で、ROCm 10.1 イメージは別に公開される。アップグレード前に GPU ドライバー互換性を確認する必要がある（[リリース](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)）。
-- **SGLang** — 向いている：構造化生成と、すでに統合されたモデルを持つサービングが欲しいとき。注意点：Latest リリースは v1.0.1 である（リリースページは 22 Dec と書き、年は印字されていない；GitHub API published_at 2026-12-22T05:08:06Z）。0.5 系（v0.5.19 を含む）からのアップグレードは、0.5 で非推奨になったフラグを削除し、管理ルートには admin API キーが必要である（[リリース](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)）。
+- **SGLang** — 向いている：構造化生成と、すでに統合されたモデルを持つサービングが欲しいとき。注意点：Latest リリースは v1.0.1 である（GitHub API published_at 2026-12-22T05:08:06Z）。拡散サーバーの制御ルートは、`--admin-api-key` または `SGLANG_ADMIN_API_KEY` を設定するまで 403 を返す（[リリース](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)）。
 
 **モデルを振り分け、支出に上限を付けるゲートウェイが欲しい**
 → モデル呼び出しの前に予算を適用する。ゲートウェイを自分で置くなら **Bifrost**、アカウントが AWS なら **Amazon Bedrock Gateway**（2026-12 確認）。
@@ -3910,12 +3910,12 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 → PDF を **Gemini Notebook** に置くか、**LlamaIndex** で索引し、各ノートがページを指すようにする（2026-12 確認）。
 - **Gemini Notebook** — 向いている：少数の PDF に対する、引用付きのマネージドなノートが欲しいとき。注意点：これは出版社の複製ではなく、研究室の文献管理でもない（[製品](https://notebooklm.google.com/)）。
 - **LlamaIndex** — 向いている：読書ノートを、ページ引用付きで残し続けるアプリにするとき。注意点：PDF を差し替えたら再索引する（[リポジトリ](https://github.com/run-llama/llama_index)）。
-- **Khoj** — 向いている：論文を、すでに検索している個人ライブラリへ加えるとき。注意点：索引していないフォルダは見えないまま（[リポジトリ](https://github.com/khoj-ai/khoj)）。
+- **Khoj** — 向いている：論文を、すでに検索している個人ライブラリへ加えるとき。注意点：索引していないフォルダは見えないまま。リポジトリのライセンスは AGPL-3.0 である（[リポジトリ](https://github.com/khoj-ai/khoj)）。
 - **Perplexity** — 向いている：関連する公開研究を最初に眺め、その後で PDF を開くとき。注意点：チャットを引用しない。論文を引用する（[製品](https://www.perplexity.ai/)）。
 
 **自分のノートから科目を練習したい**
 → 練習の根拠は **LlamaIndex** か **Khoj** にし、教師または解答はモデルの外に置く（2026-12 確認）。
-- **Khoj** — 向いている：ノートだけを許された情報源にするとき。注意点：検索の取りこぼしは、短い授業のように見える（[リポジトリ](https://github.com/khoj-ai/khoj)）。
+- **Khoj** — 向いている：ノートだけを許された情報源にするとき。注意点：検索の取りこぼしは、短い授業のように見える。リポジトリのライセンスは AGPL-3.0 である（[リポジトリ](https://github.com/khoj-ai/khoj)）。
 - **LlamaIndex** — 向いている：ノートを引用しなければならない小テストを作るとき。注意点：違う版のノートも自信を持って引用される（[リポジトリ](https://github.com/run-llama/llama_index)）。
 - **LangGraph** — 向いている：授業、小テスト、停止条件を状態にしたいとき。注意点：自信のある説明でも、学習者の水準を超えることがある（[リポジトリ](https://github.com/langchain-ai/langgraph)）。
 - **Claude** — 向いている：コースのファイルをマネージドなプロジェクトに置きたいとき。注意点：プランの上限は回答を採点しない（[製品](https://claude.ai/)）。
@@ -3923,7 +3923,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **リンクを残す調査ノートが欲しい**
 → 限られた資料なら **Gemini Notebook**、ノートが自分のディスクそのものなら **Khoj**（2026-12 確認）。
 - **Gemini Notebook** — 向いている：情報源が、アップロードして引用させたいファイル群であるとき。注意点：ノートで資料を消しても、自分の保管庫のファイルが消えるわけではない（[製品](https://notebooklm.google.com/)）。
-- **Khoj** — 向いている：リンクとファイルを、自分でバックアップするストアに残したいとき。注意点：索引の新しさは、最後の同期までである（[リポジトリ](https://github.com/khoj-ai/khoj)）。
+- **Khoj** — 向いている：リンクとファイルを、自分でバックアップするストアに残したいとき。注意点：索引の新しさは、最後の同期までである。リポジトリのライセンスは AGPL-3.0 である（[リポジトリ](https://github.com/khoj-ai/khoj)）。
 - **LlamaIndex** — 向いている：ノートが、出典のスキーマを自分で持つアプリケーションであるとき。注意点：URL は自分で保存する。ライブラリは永続リンクを作り出さない（[リポジトリ](https://github.com/run-llama/llama_index)）。
 - **Perplexity** — 向いている：公開資料の最初のリストを集めているとき。注意点：チャットのターンだけでなく、元のリンクを保存する（[製品](https://www.perplexity.ai/)）。
 
@@ -3936,7 +3936,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 
 **自分で書いたノートから暗記カードを作りたい**
 → カードは **Khoj** か **LlamaIndex** のヒットから作り、自分のノートを引用しないカードは捨てる（2026-12 確認）。
-- **Khoj** — 向いている：ノートが、すでに検索しているライブラリにあるとき。注意点：索引していないフォルダからのカードは、自分のノートではなくモデルの記憶からのカードである（[リポジトリ](https://github.com/khoj-ai/khoj)）。
+- **Khoj** — 向いている：ノートが、すでに検索しているライブラリにあるとき。注意点：索引していないフォルダからのカードは、自分のノートではなくモデルの記憶からのカードである。リポジトリのライセンスは AGPL-3.0 である（[リポジトリ](https://github.com/khoj-ai/khoj)）。
 - **LlamaIndex** — 向いている：各カードがソースノードの id を保存する必要があるとき。注意点：その検査は自分で書く。検索は代わりにやってくれない（[リポジトリ](https://github.com/run-llama/llama_index)）。
 - **Claude** — 向いている：アップロードしたファイルからカードの初稿が欲しいとき。注意点：ファイルにない事実を足したカードは捨てる（[製品](https://claude.ai/)）。
 - **ChatGPT** — 向いている：ノートが、学習に使っているチャットのワークスペースにすでにあるとき。注意点：プランのファイル機能は間隔反復のシステムではない（[製品](https://chatgpt.com/)）。

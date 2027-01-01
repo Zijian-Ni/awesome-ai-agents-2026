@@ -3,6 +3,22 @@
 **Awesome AI Agents** 的所有重要变更都记录于此。
 格式：`YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2027-01-01 (Desk audit) — 场景版本、许可与对比单元格
+
+2027-01-01 对照现行来源复核。英文、中文、日文 README 改了十一处注意项和对比单元格。
+
+**~变更**
+
+- **场景指南 — 开源自托管编程智能体。** OpenCode 的注意项现写明稳定版 v2.7.0（2026-12-29）：[https://github.com/anomalyco/opencode/releases/tag/v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0)。anomalyco 与已归档 opencode-ai 的区分保留，历史 v2.6.x 句子保留。
+- **场景指南 — 个人 AI 助手（自托管）。** OpenClaw 的注意项保留 v2026.12.6 将共享网关数据库从 schema 41 迁到 42（[https://docs.openclaw.ai/releases/2026.12.6](https://docs.openclaw.ai/releases/2026.12.6)），并写明当前稳定版 v2026.12.26（发布于 2027-01-01），升级前先备份（[https://github.com/openclaw/openclaw/releases/tag/v2026.12.26](https://github.com/openclaw/openclaw/releases/tag/v2026.12.26)）。
+- **场景指南 — 表单提交后的工作流。** Dify 的注意项现写仓库许可是 Apache-2.0（[https://github.com/langgenius/dify/blob/main/LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)），稳定版是 1.21.1（2026-12-25）。滚动升级仍先升级 resume workers，并应用数据库迁移（[https://github.com/langgenius/dify/releases/tag/1.21.1](https://github.com/langgenius/dify/releases/tag/1.21.1)）。
+- **场景指南 — 把本地模型提供给多个应用。** SGLang 的注意项保留 v1.0.1（published_at 2026-12-22），以及在设置 `--admin-api-key` 或 `SGLANG_ADMIN_API_KEY` 之前扩散服务器控制路由返回 403，并删除从 v0.5.19 升级会移除 0.5 中弃用标志的说法（[https://github.com/sgl-project/sglang/releases/tag/v1.0.1](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)）。
+- **场景指南 — Khoj。** 六处自托管注意项（会议纪要、第二大脑、论文、练习、研究笔记本、抽认卡）现写明仓库许可是 AGPL-3.0（[https://github.com/khoj-ai/khoj/blob/master/LICENSE](https://github.com/khoj-ai/khoj/blob/master/LICENSE)）。
+- **对比表 — 图像生成模型。** FLUX 3.1 Image 的许可单元格改为供应商条款。Pro、Dev、Klein 是 FLUX.2 的变体名（[https://docs.bfl.ml/flux_3_1/flux31_image_overview](https://docs.bfl.ml/flux_3_1/flux31_image_overview)、[https://docs.bfl.ml/quick_start/pricing](https://docs.bfl.ml/quick_start/pricing)）。Qwen-Image-3.0-Pro 的状态注明 Qwen-Image-3.5（2026-12-30）是更新的统一模型，不把 3.0-Pro 标为退役（[https://docs.qwencloud.com/changelog/models](https://docs.qwencloud.com/changelog/models)）。
+- **对比表 — 企业级 AI Agent 平台。** Microsoft Foundry Agent Service 的链接为 [https://learn.microsoft.com/en-us/azure/foundry/agents/overview](https://learn.microsoft.com/en-us/azure/foundry/agents/overview)。
+- **对比表 — 基础模型。** Gemini 4 Carbon 的模态加入文档（[https://aistudio.google.com/docs/models/gemini-4-carbon](https://aistudio.google.com/docs/models/gemini-4-carbon)）。Gemini 3.8 Flash 的模态加入 PDF（[https://aistudio.google.com/docs/models/gemini-3.8-flash](https://aistudio.google.com/docs/models/gemini-3.8-flash)）。
+- **对比表 — 计算机使用与桌面智能体。** Microsoft Sico 的许可单元格为 MIT。模型卡写明 MIT，发布日期为 2026 年 12 月 4 日（[https://huggingface.co/microsoft/Sico-GUI-9B/raw/main/README.md](https://huggingface.co/microsoft/Sico-GUI-9B/raw/main/README.md)）。边界仍是 Released 2026-12-04。
+
 ### 2027-01-01 (Desk audit) — Foundry example tools and watsonx Orchestrate link
 
 本条目关闭尚未发布的 2026-12-20 remainder-0 缺口。英文、中文、日文 README 各改了两处对比表单元格。
