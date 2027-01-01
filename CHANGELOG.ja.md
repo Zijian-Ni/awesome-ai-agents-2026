@@ -3,6 +3,21 @@
 **Awesome AI Agents** に関する主な変更はすべてここに記録しています。
 形式: `YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2027-01-01 (PM) — Agnes 3.1・Marlin・Macaron v1.1・ATIF v2.0・NY RAISE / CO SB26-189・Codex テレメトリ確認＆夜同期ピン (en/zh/ja)
+
+各言語版の収録数は 1,997 件から **2,020 件**へ増えました（38 カテゴリと年間注目リスト全体で +23 件追加、基盤モデルに 3 ベンダー小節を新設、重複掲載を含む既存 16 箇所を EN/ZH-CN/JA で同期更新、タイムライン 5 行を更新・追加）。ライブ再確認でオープン PR 0 件・オープン Issue 0 件を確認済みです。
+
+**+追加**
+
+- **基盤モデル＆4D 生成。** 基盤モデルに 3 ベンダー小節を新設：**Agnes 3.1 Pro**（`Agnes-AI/Agnes-3.1-Pro`、非 OSI の Qwen Community License 1.0）＆**Agnes 3.1 Flash**（`Agnes-AI/Agnes-3.1-Flash`、Apache-2.0、`AgnesAI-Labs/agnes-harness` と明確に区別し二次報道のみの未確認料金を除外）、**Marlin-4B＆Marlin-9B**（`SimeronAI/Marlin-4B`・`simeronAI/marlin`・`arXiv:2612.39723`、Apache-2.0 Qwen3.5 基盤と整合する Apache-2.0、`Marlin-4B-Dory` は OpenMDW-1.1）、QwenCloud 国際提供のサードパーティ **MindLab Macaron v1.1 Venti Ultra＆Venti Max**（`docs.qwencloud.com/models/macaron-v1-1-venti-ultra-by-mindlab`）。動画生成に **Meta ActionMeshV2**（`facebookresearch/ActionMeshV2`、`arXiv:2612.29558`、FAIR Noncommercial Research License v1）を追加。
+- **規格・フレームワーク・コーディング・CUA・ロボティクス・ベンチマーク・文書解析。** **ATIF v2.0**（`harbor-framework/atif`、Apache-2.0 `python-v2.0.0`）、**MCP ファイルアップロード拡張**（`modelcontextprotocol/experimental-ext-file-uploads`、実験的 Apache-2.0）、**NVIDIA NeMo Relay**（`NVIDIA/NeMo-Relay`、Apache-2.0 `1.0.1`）、**Google Agents CLI**（`google/agents-cli`、Apache-2.0 `v1.19.0`＋未昇格 `v2.0.0a2`）、**MatterBench**（`MatterBench/MatterBench`、Apache-2.0、arXiv 審査中）、**Innata-0**（BAAI、`arXiv:2611.30254`、RoboCasa365 閉ループ評価未完了注記＆`Innata-0-Hand` 併記）、**NavInOne-8B**（SenseNova、`⚠️ 未検証`、SR 11.40）、**Alibaba `page-agent`**（MIT）、**BUA Dive**（`AliSharjeell/BUADive`、`⚠️ 未検証`、MIT `v6.0.1`）、**`blood-phone`**（`lusor-ai/blood-phone`、MIT `v0.4.0`、AGPL `lusor-ai/lusor` と区別）、**`DSH-Grind`**（`SenmuuuuW/dsh-Grind`、`⚠️ 未検証`、MIT `v0.5.4`）、**Multi-Agent CAD**（`Pan-Chera/Multi-Agent-CAD`、MIT `v1.0.0`、最終 push 2026-11-04）、**Infinity-Parser3-Preview**（`infly/Infinity-Parser3-Preview`、Apache-2.0 プレビュー）を追加。
+- **セキュリティ＆政策。** **Anthropic — Claude 年齢確認（CA・CO・NY）**（`support.claude.com/en/articles/15171100-age-assurance-on-claude`、2027-01-01 開始）、**ニューヨーク州 RAISE 法（NY DFS DIGIT）＆コロラド州 SB26-189**（`dfs.ny.gov/digit/Frontier-Developers`、`leg.colorado.gov/bills/sb26-189`、2027-01-01 施行）、**CIS MCP Server Benchmark**（`cisecurity.org/benchmark/ai-benchmarks`、GA `v1.0.1`）、**Trapman**（`colombo-77/Trapman`、`⚠️ 未検証`、Apache-2.0 `v1.0.5`）、**`agentaudit`**（`abdelrahmanwesamgad/agentaudit`、ソースアベイラブル MIT + Commons Clause v1.0、`v0.1.33`）を追加。
+
+**~変更**
+
+- **セキュリティ確認＆一次情報補完。** **Codex Desktop — Git diff テレメトリ**（`openai/codex#71902`）を未検証からベンダー確認済みへ更新し、Mooth の macOS 再現と OpenAI `@thsottiaux` の 2026-12-31 無効化・サーバー側破棄確認を追記（Issue 未解決、過去分削除完了・VS Code 拡張影響は未確認）。一次確認済みの補完更新として **Grok 4.7**（[米国リージョンエンドポイント](https://docs.grok.com/developers/advanced-api-usage/regions) `us.api.grok.com/v1`、+10% 料金で `grok-4.7`/`grok-4.6` 提供）、**Firecrawl**（12/28 [Alexandria People Search](https://www.firecrawl.dev/changelog/people-search)）、**Unsloth**（`v0.1.945-beta`、**Unsloth Creative Studio**）、**Microsoft Agent Framework**（`python-1.26.0` の旧実験的メモリ API 2026-12-31 以降削除非推奨化）を反映。Claude Code の 2027-01-05 実験的 Advisor 既定オフ告知は 3 言語とも記載済みであることを確認。
+- **安定版ピン＆未昇格プレリリース。** **Official MCP Registry** `v1.8.66` → **`v1.8.69`**、**Hermes Agent** `v1.1.2` → **`v1.1.3`**、**OpenClaw** `v2026.12.26` → **`v2026.12.27`**（フレームワーク・個人エージェント・シナリオガイド注意点ピン）、**MiniMax OpenAgentCore** `v0.28.0` → **`v0.29.1`**（ホスティング＆中国エコシステム）、**Harbor** → **`v0.32.0`**（ATIF v2.0 併記）、**n8n** 2.x `n8n@2.50.23` → **`n8n@2.50.24`**（3.x 安定版 `n8n@3.7.9` 維持）へ更新。未昇格プレリリース指標は **n8n** `n8n@3.8.5` → **`n8n@3.8.6`**、**OpenCode** `cli-rs-v0.1.0-preview.11` → **`cli-rs-v0.1.0-preview.12`**（安定版 `v2.7.0` 維持）、**`llama.cpp`** `b13880` → **`b13893`**（安定版 `v1.3.0` 維持）、**DeepSeek Harness** `dsh-v0.4.1-alpha.1` → **`dsh-v0.4.1-alpha.2`** へ更新。作成 1 日の非商用 `VoiceDive`（PolyForm Noncommercial 1.0.0）および一次未確認の二次リードは保留維持。
+
 ### 2027-01-01 (Desk audit) — シナリオの版、ライセンス、比較セル
 
 2027-01-01 に現行の出典を再確認した。英語、中国語、日本語の README で、注意点と比較セルを十一件変えた。

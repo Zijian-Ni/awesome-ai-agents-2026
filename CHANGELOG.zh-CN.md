@@ -3,6 +3,21 @@
 **Awesome AI Agents** 的所有重要变更都记录于此。
 格式：`YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2027-01-01 (PM) — Agnes 3.1、Marlin、Macaron v1.1、ATIF v2.0、纽约 RAISE / 科州 SB26-189、Codex 遥测确认与晚间版本同步 (en/zh/ja)
+
+三语目录各从 1,997 条增至 **2,020 条**，涵盖 38 个分类与年度精选（本轮 +23 条新增、基础大模型下新增 3 个厂商小节、跨 EN/ZH-CN/JA 同步更新 16 处既有条目含重复位置，并更新/新增 5 行时间线）。实时复核 GitHub 确认当前为 0 个开放 PR、0 个开放 Issue。
+
+**+新增**
+
+- **基础模型与 4D 生成。** 基础大模型新增 3 个厂商小节：**Agnes 3.1 Pro**（`Agnes-AI/Agnes-3.1-Pro`，非 OSI Qwen Community License 1.0）与 **Agnes 3.1 Flash**（`Agnes-AI/Agnes-3.1-Flash`，Apache-2.0），明确区分 `AgnesAI-Labs/agnes-harness` 且不采信仅见媒体的未核实定价；**Marlin-4B 与 Marlin-9B**（`SimeronAI/Marlin-4B`、`simeronAI/marlin`、`arXiv:2612.39723`，Apache-2.0 匹配 Apache-2.0 Qwen3.5 基座，`Marlin-4B-Dory` 适用 OpenMDW-1.1）；以及 QwenCloud 国际站托管的第三方模型 **MindLab Macaron v1.1 Venti Ultra 与 Venti Max**（`docs.qwencloud.com/models/macaron-v1-1-venti-ultra-by-mindlab`）。视频生成小节新增 **Meta ActionMeshV2**（`facebookresearch/ActionMeshV2`、`arXiv:2612.29558`，FAIR Noncommercial Research License v1）。
+- **协议标准、框架、编程、CUA、机器人、基准与文档解析。** 新增 **ATIF v2.0**（`harbor-framework/atif`，Apache-2.0 `python-v2.0.0`）、**MCP 文件上传扩展**（`modelcontextprotocol/experimental-ext-file-uploads`，实验性 Apache-2.0）、**NVIDIA NeMo Relay**（`NVIDIA/NeMo-Relay`，Apache-2.0 `1.0.1`）、**Google Agents CLI**（`google/agents-cli`，Apache-2.0 `v1.19.0` 及未升格 `v2.0.0a2`）、**MatterBench**（`MatterBench/MatterBench`，Apache-2.0，arXiv 审稿中）、**Innata-0**（智源 BAAI，`arXiv:2611.30254`，保留 RoboCasa365 未完成闭环复现提示并归并 `Innata-0-Hand`）、**NavInOne-8B**（商汤 SenseNova，`⚠️ 未经验证`，SR 11.40）、**阿里 `page-agent`**（MIT）、**BUA Dive**（`AliSharjeell/BUADive`，`⚠️ 未经验证`，MIT `v6.0.1`）、**`blood-phone`**（`lusor-ai/blood-phone`，MIT `v0.4.0`，与 AGPL `lusor-ai/lusor` 区分）、**`DSH-Grind`**（`SenmuuuuW/dsh-Grind`，`⚠️ 未经验证`，MIT `v0.5.4`）、**Multi-Agent CAD**（`Pan-Chera/Multi-Agent-CAD`，MIT `v1.0.0`，最近推送 2026-11-04）与 **Infinity-Parser3-Preview**（`infly/Infinity-Parser3-Preview`，Apache-2.0 预览）。
+- **安全与法规政策。** 新增 **Anthropic — Claude 年龄核验（加州、科州、纽约州）**（`support.claude.com/en/articles/15171100-age-assurance-on-claude`，2027-01-01 生效）、**纽约州 RAISE 法案（NY DFS DIGIT）与科罗拉多州 SB26-189**（`dfs.ny.gov/digit/Frontier-Developers`、`leg.colorado.gov/bills/sb26-189`，2027-01-01 生效）、**CIS MCP Server Benchmark**（`cisecurity.org/benchmark/ai-benchmarks`，GA `v1.0.1`）、**Trapman**（`colombo-77/Trapman`，`⚠️ 未经验证`，Apache-2.0 `v1.0.5`）与 **`agentaudit`**（`abdelrahmanwesamgad/agentaudit`，源码可用 MIT + Commons Clause v1.0，`v0.1.33`）。
+
+**~变更**
+
+- **安全确认与一手补漏。** 将 **Codex Desktop — Git diff 遥测事件**（`openai/codex#71902`）从未验证更新为厂商已确认，补充 Mooth macOS 复现与 OpenAI `@thsottiaux` 2026-12-31 禁用及服务端丢弃确认（Issue 仍开放；历史删除完成度与 VS Code 扩展未证实）。补充四项一手核实更新：**Grok 4.7**（[美国区域端点](https://docs.grok.com/developers/advanced-api-usage/regions) `us.api.grok.com/v1`，+10% 溢价支持 `grok-4.7`/`grok-4.6`）、**Firecrawl**（12/28 [Alexandria People Search](https://www.firecrawl.dev/changelog/people-search)）、**Unsloth**（`v0.1.945-beta`，**Unsloth Creative Studio**）及 **Microsoft Agent Framework**（`python-1.26.0` 宣布旧实验性记忆 API 于 2026-12-31 后弃用移除）。复核确认三语版 Claude Code 已包含 2027-01-05 实验性 Advisor 默认关闭说明。
+- **稳定版与未升格预发布指针。** 推进 **Official MCP Registry** `v1.8.66` → **`v1.8.69`**、**Hermes Agent** `v1.1.2` → **`v1.1.3`**、**OpenClaw** `v2026.12.26` → **`v2026.12.27`**（框架、个人智能体及场景指南版本注记）、**MiniMax OpenAgentCore** `v0.28.0` → **`v0.29.1`**（托管运行时与中国 AI 生态）、**Harbor** → **`v0.32.0`**（附 ATIF v2.0）及 **n8n** 2.x `n8n@2.50.23` → **`n8n@2.50.24`**（3.x 稳定版维持 `n8n@3.7.9`）。更新未升格预发布指针：**n8n** `n8n@3.8.5` → **`n8n@3.8.6`**、**OpenCode** `cli-rs-v0.1.0-preview.11` → **`cli-rs-v0.1.0-preview.12`**（稳定版维持 `v2.7.0`）、**`llama.cpp`** `b13880` → **`b13893`**（稳定版维持 `v1.3.0`）及 **DeepSeek Harness** `dsh-v0.4.1-alpha.1` → **`dsh-v0.4.1-alpha.2`**。将创建仅 1 天的非商用项目 `VoiceDive`（PolyForm Noncommercial 1.0.0）与缺一手证实的二手线索暂缓待核。
+
 ### 2027-01-01 (Desk audit) — 场景版本、许可与对比单元格
 
 2027-01-01 对照现行来源复核。英文、中文、日文 README 改了十一处注意项和对比单元格。
