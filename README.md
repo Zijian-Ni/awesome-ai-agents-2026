@@ -2858,7 +2858,7 @@ Benchmark results require a named model, harness, dataset version and evaluation
 | [OpenLLMetry](https://github.com/traceloop/openllmetry) | OTel instrumentation | Library | Apache-2.0 | ✅ | ❌ | ❌ |
 | [Weights & Biases Weave](https://wandb.ai/site/weave/) | Tracing and evaluation | SaaS / self-host | Commercial | ⚠️ | ✅ | ⚠️ |
 | [AgentOps](https://www.agentops.ai/) | Agent session analytics | SaaS / self-host | Commercial | ⚠️ | ✅ | ❌ |
-| [CloudWatch Omni](https://aws.amazon.com/cloudwatch/) | OTLP AI tracing and multi-agent observability | AWS managed | Commercial | ✅ | ⚠️ | ❌ |
+| [CloudWatch Omni](https://aws.amazon.com/cloudwatch/) | OTLP AI tracing and multi-agent observability | AWS managed | Commercial | ✅ | ⚠️ | ⚠️ |
 
 ---
 
@@ -3308,8 +3308,8 @@ Choose dimensions, modality and chunk length using your retrieval evaluation. [Q
 | [Lakera Guard](https://www.lakera.ai/) | Prompt-injection detection | Prompt firewall | SaaS | Commercial | ✅ |
 | [Prompt Armor](https://promptarmor.com/) | Prompt-injection detection | Prompt firewall | SaaS | Commercial | ✅ |
 | [Microsoft Prompt Shields](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection) | Jailbreak and indirect attack detection | Content safety | Azure | Commercial | ✅ |
-| [AWS Greenlight](https://aws.amazon.com/) | Automated-reasoning policy enforcement | Policy engine | AWS preview | Commercial | 🧪 preview |
-| [AWS Continuum](https://aws.amazon.com/) | Supply-chain, MCP, threat governance | Platform | AWS managed | Commercial | 🧪 preview |
+| [AWS Greenlight](https://aws.amazon.com/greenlight/) | Automated-reasoning policy enforcement | Policy engine | AWS preview | Commercial | 🧪 preview |
+| [AWS Continuum](https://aws.amazon.com/continuum/) | Supply-chain, MCP, threat governance | Platform | AWS managed | Commercial | 🧪 preview |
 | [Garak](https://github.com/NVIDIA/garak) | LLM vulnerability scanning | Red teaming | CLI | Apache-2.0 | ✅ |
 | [PyRIT](https://github.com/microsoft/PyRIT) | Risk identification toolkit | Red teaming | Library | MIT | ✅ |
 | [AgentDojo](https://github.com/ethz-spylab/agentdojo) | Prompt-injection benchmark for agents | Evaluation | Library | MIT | ✅ |
@@ -3364,8 +3364,8 @@ Grants of desktop control should be scoped per task; a screenshot-and-click loop
 | [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Alibaba | Multimodal | — | ✅ | Apache-2.0 | ✅ |
 | [DeepSeek V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) | DeepSeek | Text reasoning / coding | 1M | ✅ | MIT | ✅ |
 | [DeepSeek V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | DeepSeek | Text, image / coding | 1M | ✅ | MIT | ✅ |
-| [Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) | Moonshot AI | Multimodal | — | ✅ | Kimi K3 License | ✅ |
-| [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) | Moonshot AI | Multimodal / coding | — | ✅ | Kimi K3.1 Pro License | ✅ |
+| [Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) | Moonshot AI | Multimodal | 1M | ✅ | Kimi K3 License | ✅ |
+| [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) | Moonshot AI | Multimodal / coding | 1M | ✅ | Kimi K3.1 Pro License | ✅ |
 | [GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) | Z.ai | Multimodal / coding | 1M | ✅ | GLM-5.4 License | ✅ |
 | [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) | Z.ai | Multimodal | 1M | ✅ | MIT | ✅ |
 | [MiniMax M4](https://www.minimax.io/blog/m4) | MiniMax | Multimodal / coding | — | ⚠️ planned | Provider terms | ✅ |
@@ -3798,7 +3798,7 @@ Put the approval, the budget and the log outside the model. A successful demo is
 **I want a workflow when a form is submitted**
 → Draw the path in **n8n** or **Dify**, and put a person on any step that sends, pays or deletes (checked 2026-12).
 - **n8n** — Pick if: the flow is ordinary SaaS steps plus one model call. Watch out: the licence is fair-code, and a retry can double-send ([licence](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)).
-- **Dify** — Pick if: operators should edit the agent flow without a deploy. Watch out: the repository licence is Apache-2.0, not plain MIT. The current stable release is 1.21.1 (2026-12-25). On a rolling upgrade, resume workers first and apply the database migrations ([release](https://github.com/langgenius/dify/releases/tag/1.21.1)).
+- **Dify** — Pick if: operators should edit the agent flow without a deploy. Watch out: the repository licence is Apache-2.0, not plain MIT. The current stable release is 1.21.1 (2026-12-25). On a rolling upgrade, resume workers first and roll them back last. Graphon 0.10.0 writes v4 pause checkpoints that workers on 1.21.0 cannot read, so drain old consumers before an upgraded component saves a pause ([release](https://github.com/langgenius/dify/releases/tag/1.21.1)).
 - **Coze Studio** — Pick if: the team wants a visual agent builder they can run from the Apache-2.0 repository. Watch out: Coze.cn (rebranded TRAE 轻量版 / `lite.trae.cn` on 2026-12-11) is a separate mainland product from this repository ([repo](https://github.com/coze-dev/coze-studio)).
 - **Mastra** — Pick if: the workflow is TypeScript and should live in the same repo as the product. Watch out: core is Apache-2.0; enterprise directories have separate terms ([repo](https://github.com/mastra-ai/mastra)).
 
@@ -4028,7 +4028,7 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 **I need Chinese-language agents**
 → Shortlist **Qwen4-Max**, **Kimi K3.1 Pro**, **DeepSeek V4**, **GLM-5.3-Flash** and **ERNIE 5.1**, then test your terminology and tool schema (checked 2026-12).
 - **Qwen4-Max** — Pick if: you want Alibaba's current best-performance Qwen model, `qwen4-max`. Watch out: Qwen3.8 weights remain available and are not this flagship. Hosted access, downloadable weights and the licence are three different facts. Use Qwen4-35B-A3B when the requirement is Apache-2.0 weights ([docs](https://www.alibabacloud.com/help/en/model-studio/text-generation-model/)).
-- **Kimi K3.1 Pro** — Pick if: you need the current long-context Moonshot open-weight checkpoint. Watch out: the Kimi K3 card sets `new_version` to `moonshotai/Kimi-K3.1-Pro`. K3 weights remain on the hub. The licence is custom (`kimi-k3` / other), not MIT or Apache-2.0 ([K3 card](https://huggingface.co/moonshotai/Kimi-K3), [K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)).
+- **Kimi K3.1 Pro** — Pick if: you need the current long-context Moonshot open-weight checkpoint. Watch out: the Kimi K3 card sets `new_version` to `moonshotai/Kimi-K3.1-Pro`. K3 weights remain on the hub. The K3.1 Pro card licence name is `kimi-k3.1-pro` (`other`), not MIT or Apache-2.0. The K3 card remains `kimi-k3` ([K3 card](https://huggingface.co/moonshotai/Kimi-K3), [K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)).
 - **DeepSeek V4** — Pick if: the agent should call the current DeepSeek API and you will test Chinese tool traces yourself. Watch out: Pro and Flash checkpoints differ; confirm the id on the pricing page ([pricing](https://api-docs.deepseek.com/quick_start/pricing/)).
 - **GLM-5.3-Flash** — Pick if: you want MIT-licensed multimodal weights rather than the custom-licensed GLM-5.3. Watch out: Flash and the non-Flash checkpoint do not share a licence ([weights](https://huggingface.co/zai-org/GLM-5.3-Flash)).
 - **ERNIE 5.1** — Pick if: the deployment must use Baidu's hosted ERNIE endpoint. Watch out: hosted ERNIE 5.1 is not the Apache-2.0 ERNIE 5.5 Flash Preview weights ([post](https://ernie.baidu.com/blog/posts/ernie-5.1-0508-release/)).
@@ -4066,9 +4066,9 @@ Keep the source next to the note. A fluent explanation can still be the wrong ed
 → Compare **GPT-6.3 Astra**, **Claude Fable 5.2**, **Claude Sonnet 5.6**, **Gemini 3.8 Flash** and **Kimi K3.1 Pro**. **GPT-6 Astra** remains a 1.05M model at a higher standard price. The window is not the same as the room left for your prompt (checked 2026-12).
 - **GPT-6.3 Astra** — Pick if: you want the current flagship with a 1,050,000-token context. Watch out: standard price is $8 input and $40 output per 1M tokens; above 272K input the standard rates are $16 input and $60 output; video is the Responses `video_read` tool, not a native input; Pro and Ultrafast are not supported ([model](https://developers.openai.com/api/docs/models/gpt-6.3-astra), [guide](https://developers.openai.com/api/docs/guides/latest-model)).
 - **Gemini 3.8 Flash** — Pick if: you need about a million input tokens and multimodal files. Watch out: output is capped far below the input window ([model](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)).
-- **Claude Sonnet 5.5** — Pick if: the long job is coding or a document and Sonnet-class cost is the budget. Watch out: a 1M window still includes the tools, the thinking and the output ([model](https://www.anthropic.com/claude-sonnet-5-5)).
+- **Claude Sonnet 5.6** — Pick if: the long job is coding or a document and Sonnet-class cost is the budget. Watch out: Sonnet 5.6 has a 1M context and the same $2/$10 per million input/output tokens as Sonnet 5.5. A 1M window still includes the tools, the thinking and the output ([model](https://www.anthropic.com/claude/sonnet)).
 - **Claude Fable 5.2** — Pick if: the long document also needs the current Fable-class model, claude-fable-5-2. Watch out: Fable 5.1 is still sold with a 1M window and is not this model; confirm the context on the Fable 5.2 page rather than copying Sonnet's number ([model](https://platform.claude.com/docs/en/models/fable-5-2/overview)).
-- **Kimi K3.1 Pro** — Pick if: you need the current long-context Moonshot open-weight checkpoint. Watch out: the Kimi K3 card sets `new_version` to `moonshotai/Kimi-K3.1-Pro`. K3 weights remain on the hub. The licence is custom (`kimi-k3` / other), not MIT or Apache-2.0 ([K3 card](https://huggingface.co/moonshotai/Kimi-K3), [K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)).
+- **Kimi K3.1 Pro** — Pick if: you need the current long-context Moonshot open-weight checkpoint. Watch out: the Kimi K3 card sets `new_version` to `moonshotai/Kimi-K3.1-Pro`. K3 weights remain on the hub. The K3.1 Pro card licence name is `kimi-k3.1-pro` (`other`), not MIT or Apache-2.0. The K3 card remains `kimi-k3` ([K3 card](https://huggingface.co/moonshotai/Kimi-K3), [K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)).
 - **GPT-6 Astra** — Pick if: the long task is one Astra is allowed to see. Watch out: access and any long-prompt surcharge are on the model page, not in a slogan ([model](https://developers.openai.com/api/docs/models/gpt-6-astra)).
 
 **I need real-time voice**
@@ -4346,18 +4346,18 @@ Stay inside one provider only when its admin, region and eval tools are the ones
 |---|------------|-------|----------|
 | 1 | **Lean Coding Agent** | Claude Code + E2B + Langfuse | Focused coding loops with an isolated sandbox and trace review |
 | 2 | **Local-Model SWE Agent** | OpenHands + Ollama + Qwen4-35B-A3B + Qdrant | Repository work when code and prompts must stay on local hardware |
-| 3 | **Enterprise RAG** | LlamaIndex + Qdrant + Qwen3-Embedding-8B + Langfuse + Claude Sonnet 5.5 | Internal-document retrieval with retrieval and answer evaluation |
-| 4 | **Voice Assistant Pipeline** | LiveKit Agents + Deepgram Flux + Claude Sonnet 5.5 + ElevenLabs Eleven v4 | Custom STT → LLM → TTS agents where you control each hop |
-| 5 | **Browser Automation** | Browser Use + Stagehand + Claude Sonnet 5.5 + Langfuse | Browser tasks with explicit retries, validation and tracing |
+| 3 | **Enterprise RAG** | LlamaIndex + Qdrant + Qwen3-Embedding-8B + Langfuse + Claude Sonnet 5.6 | Internal-document retrieval with retrieval and answer evaluation |
+| 4 | **Voice Assistant Pipeline** | LiveKit Agents + Deepgram Flux + Claude Sonnet 5.6 + ElevenLabs Eleven v4 | Custom STT → LLM → TTS agents where you control each hop |
+| 5 | **Browser Automation** | Browser Use + Stagehand + Claude Sonnet 5.6 + Langfuse | Browser tasks with explicit retries, validation and tracing |
 | 6 | **Local-Only Privacy Stack** | Ollama + Qwen4-35B-A3B + Open WebUI + Qdrant + n8n | Offline-capable assistants after disabling remote connectors and telemetry |
 | 7 | **TypeScript Agent** | Mastra + Vercel AI SDK + Gemini Helium + Qdrant + Langfuse | TypeScript-first agents on Gemini Helium, the current everyday tier at Hydrogen's $1.50/$7.50 price |
 | 8 | **Chinese Market Stack** | Qwen4-Max API + RAGFlow + Milvus 3.0 + Langfuse | China-region endpoints on a domestic model and retrieval stack |
 | 9 | **Self-Hosted Personal Assistant** | Hermes Agent + vLLM + Qwen4-35B-A3B + Mem0 | A private always-on assistant with persistent memory and local inference |
 | 10 | **Document-Heavy RAG** | Docling + MinerU + LlamaIndex + Qdrant + Claude Haiku 5.5 | Scanned PDFs, tables and mixed layouts that break naive chunking |
-| 11 | **Text-to-SQL Analytics** | Wren AI + PostgreSQL + Claude Sonnet 5.5 + Langfuse | Governed natural-language analytics over a relational warehouse |
+| 11 | **Text-to-SQL Analytics** | Wren AI + PostgreSQL + Claude Sonnet 5.6 + Langfuse | Governed natural-language analytics over a relational warehouse |
 | 12 | **Customer-Support Agent** | Chatwoot + Dify + Qdrant + Claude Haiku 5.5 | Support triage and replies with a human handoff path |
-| 13 | **SRE / Incident Agent** | HolmesGPT + Prometheus + Kubernetes + Claude Sonnet 5.5 | Incident triage that reads production telemetry and proposes remediation |
-| 14 | **Research Agent with Web Search** | Exa + Tavily + Firecrawl + LangGraph + Claude Sonnet 5.5 | Multi-source research with search, crawling and citation trails |
+| 13 | **SRE / Incident Agent** | HolmesGPT + Prometheus + Kubernetes + Claude Sonnet 5.6 | Incident triage that reads production telemetry and proposes remediation |
+| 14 | **Research Agent with Web Search** | Exa + Tavily + Firecrawl + LangGraph + Claude Sonnet 5.6 | Multi-source research with search, crawling and citation trails |
 | 15 | **Fine-Tuning / RL Pipeline** | Unsloth + TRL + verl + Weights & Biases | Domain adaptation and preference/RL training with tracked experiments |
 | 16 | **LLM Gateway with Cost Control** | LiteLLM + Langfuse + PostgreSQL | Multi-provider routing with per-key budgets and spend attribution |
 | 17 | **Workflow Automation** | n8n + Dify + Qdrant + Claude Haiku 5.5 | Business workflows that mix deterministic steps with small-model calls |

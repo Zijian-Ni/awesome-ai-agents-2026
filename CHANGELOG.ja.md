@@ -3,6 +3,20 @@
 **Awesome AI Agents** に関する主な変更はすべてここに記録しています。
 形式: `YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2027-01-02 (Desk audit) — Sonnet 5.6 のピン、Kimi のコンテキスト、Dify のアップグレード、AWS のリンク
+
+2027-01-02 に現行の出典を再確認した。英語、中国語、日本語の README で、シナリオの注意点、六つのレシピのスタック、比較セルを変えた。
+
+**~変更**
+
+- **シナリオガイド — 少なくとも 500K token のコンテキスト。** Sonnet の選択肢は Claude Sonnet 5.6 で、1M コンテキスト、100万入力/出力トークンあたり Sonnet 5.5 と同じ $2/$10 である（[モデル](https://www.anthropic.com/claude/sonnet)）。
+- **シナリオガイド — フォーム送信時のワークフロー。** Dify の注意点は Apache-2.0 と安定版 1.21.1（2026-12-25）を残す。ローリングアップグレードでは resume workers を先に更新し、ロールバックは最後にする。Graphon 0.10.0 は v4 の一時停止チェックポイントを書き、1.21.0 の workers はそれを読めない。アップグレード済みコンポーネントが一時停止を保存する前に、古いコンシューマをドレインする（[リリース](https://github.com/langgenius/dify/releases/tag/1.21.1)）。
+- **シナリオガイド — Kimi K3.1 Pro。** 二つの注意点は、K3.1 Pro カードのライセンス名が `kimi-k3.1-pro`（`other`）だと書く。K3 カードは引き続き `kimi-k3` である。`new_version` は `moonshotai/Kimi-K3.1-Pro` のままである（[K3.1 Pro カード](https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/README.md)、[K3 カード](https://huggingface.co/moonshotai/Kimi-K3/raw/main/README.md)）。
+- **スタックレシピ。** エンタープライズ RAG、音声アシスタントパイプライン、ブラウザ自動化、Text-to-SQL、SRE / インシデント Agent、Web 検索付きリサーチ Agent の Stack セルは Claude Sonnet 5.6 を名指しする（[モデル](https://www.anthropic.com/claude/sonnet)）。
+- **比較表 — 中国語 AI モデル。** Kimi K3 と Kimi K3.1 Pro のコンテキスト欄は 1M である（[モデル一覧](https://platform.kimi.ai/docs/models)、[パラメータ参照](https://platform.kimi.ai/docs/api/models-overview)）。
+- **比較表 — エージェントセキュリティツール。** AWS Greenlight のリンクは [https://aws.amazon.com/greenlight/](https://aws.amazon.com/greenlight/) である。状態はプレビューのままである（[ユーザーガイド](https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html)）。AWS Continuum のリンクは [https://aws.amazon.com/continuum/](https://aws.amazon.com/continuum/) である。状態は preview のままである。
+- **比較表 — 評価とオブザーバビリティ。** CloudWatch Omni のプロンプト管理欄は部分対応である。プロンプト管理は Omni Web UI では不可、IDE 拡張では可である（[ドキュメント](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/omni-monitor-ai-agents.html)）。評価は部分対応のままである。
+
 ### 2027-01-02 (PM) — ProjectDiscovery 事後報告・Plaud 事案・Arcee Neo・MOBIUS-1・GR00T 2 RoboDojo・TRELLIS.3・Xiaomi-Robotics-1/2・Meta-Infer・MCP Servers `v2.11.0`・Agnes 3.1 API 料金＆夜同期ピン (en/zh/ja)
 
 各言語版の収録数は 2,020 件から **2,045 件**へ増えました（38 カテゴリと年間注目リスト全体で +25 件追加、基盤モデルに 2 ベンダー小節を新設、重複掲載を含む既存 18 項目／22 箇所を EN/ZH-CN/JA で同期更新、`2027-01-02` タイムライン 1 行を追加）。ライブ再確認でオープン PR 0 件・オープン Issue 0 件を確認済みです。

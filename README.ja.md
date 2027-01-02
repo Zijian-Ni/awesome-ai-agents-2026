@@ -2858,7 +2858,7 @@
 | [OpenLLMetry](https://github.com/traceloop/openllmetry) | OTel 計装 | ライブラリ | Apache-2.0 | ✅ | ❌ | ❌ |
 | [Weights & Biases Weave](https://wandb.ai/site/weave/) | トレースと評価 | SaaS / 自前 | 商用 | ⚠️ | ✅ | ⚠️ |
 | [AgentOps](https://www.agentops.ai/) | エージェントセッション分析 | SaaS / 自前 | 商用 | ⚠️ | ✅ | ❌ |
-| [CloudWatch Omni](https://aws.amazon.com/cloudwatch/) | OTLP AI トレースとマルチエージェント可観測性 | AWS マネージド | 商用 | ✅ | ⚠️ | ❌ |
+| [CloudWatch Omni](https://aws.amazon.com/cloudwatch/) | OTLP AI トレースとマルチエージェント可観測性 | AWS マネージド | 商用 | ✅ | ⚠️ | ⚠️ |
 
 ---
 
@@ -3308,8 +3308,8 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | [Lakera Guard](https://www.lakera.ai/) | プロンプトインジェクション検出 | プロンプトファイアウォール | SaaS | 商用 | ✅ |
 | [Prompt Armor](https://promptarmor.com/) | プロンプトインジェクション検出 | プロンプトファイアウォール | SaaS | 商用 | ✅ |
 | [Microsoft Prompt Shields](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection) | ジェイルブレイクと間接攻撃の検出 | コンテンツ安全 | Azure | 商用 | ✅ |
-| [AWS Greenlight](https://aws.amazon.com/) | 自動推論によるポリシー執行 | ポリシーエンジン | AWS プレビュー | 商用 | 🧪 プレビュー |
-| [AWS Continuum](https://aws.amazon.com/) | サプライチェーン、MCP、脅威の統制 | プラットフォーム | AWS マネージド | 商用 | 🧪 preview |
+| [AWS Greenlight](https://aws.amazon.com/greenlight/) | 自動推論によるポリシー執行 | ポリシーエンジン | AWS プレビュー | 商用 | 🧪 プレビュー |
+| [AWS Continuum](https://aws.amazon.com/continuum/) | サプライチェーン、MCP、脅威の統制 | プラットフォーム | AWS マネージド | 商用 | 🧪 preview |
 | [Garak](https://github.com/NVIDIA/garak) | LLM 脆弱性スキャン | レッドチーミング | CLI | Apache-2.0 | ✅ |
 | [PyRIT](https://github.com/microsoft/PyRIT) | リスク特定ツールキット | レッドチーミング | ライブラリ | MIT | ✅ |
 | [AgentDojo](https://github.com/ethz-spylab/agentdojo) | エージェント向けプロンプトインジェクション基準 | 評価 | ライブラリ | MIT | ✅ |
@@ -3364,8 +3364,8 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 | [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Alibaba | マルチモーダル | — | ✅ | Apache-2.0 | ✅ |
 | [DeepSeek V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) | DeepSeek | テキスト推論 / コーディング | 1M | ✅ | MIT | ✅ |
 | [DeepSeek V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | DeepSeek | テキスト、画像 / コーディング | 1M | ✅ | MIT | ✅ |
-| [Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) | Moonshot AI | マルチモーダル | — | ✅ | Kimi K3 License | ✅ |
-| [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) | Moonshot AI | マルチモーダル / コーディング | — | ✅ | Kimi K3.1 Pro License | ✅ |
+| [Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) | Moonshot AI | マルチモーダル | 1M | ✅ | Kimi K3 License | ✅ |
+| [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) | Moonshot AI | マルチモーダル / コーディング | 1M | ✅ | Kimi K3.1 Pro License | ✅ |
 | [GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) | Z.ai | マルチモーダル / コーディング | 1M | ✅ | GLM-5.4 License | ✅ |
 | [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) | Z.ai | マルチモーダル | 1M | ✅ | MIT | ✅ |
 | [MiniMax M4](https://www.minimax.io/blog/m4) | MiniMax | マルチモーダル / コーディング | — | ⚠️ 公開予定 | プロバイダ条件 | ✅ |
@@ -3798,7 +3798,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **フォーム送信でワークフローを動かしたい**
 → 経路は **n8n** か **Dify** で描き、送信、支払い、削除の段階には人を置く（2026-12 確認）。
 - **n8n** — 向いている：フローが普通の SaaS 手順と一回のモデル呼び出しであるとき。注意点：ライセンスは fair-code で、再試行は二重送信になり得る（[ライセンス](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)）。
-- **Dify** — 向いている：運用者がデプロイなしでエージェントフローを直したいとき。注意点：リポジトリのライセンスは Apache-2.0 であり、単なる MIT ではない。現行の安定版は 1.21.1（2026-12-25）である。ローリングアップグレードでは resume workers を先に更新し、データベースマイグレーションを適用する（[リリース](https://github.com/langgenius/dify/releases/tag/1.21.1)）。
+- **Dify** — 向いている：運用者がデプロイなしでエージェントフローを直したいとき。注意点：リポジトリのライセンスは Apache-2.0 であり、単なる MIT ではない。現行の安定版は 1.21.1（2026-12-25）である。ローリングアップグレードでは resume workers を先に更新し、ロールバックは最後にする。Graphon 0.10.0 は v4 の一時停止チェックポイントを書き、1.21.0 の workers はそれを読めない。アップグレード済みコンポーネントが一時停止を保存する前に、古いコンシューマをドレインする（[リリース](https://github.com/langgenius/dify/releases/tag/1.21.1)）。
 - **Coze Studio** — 向いている：チームが、Apache-2.0 のリポジトリから自分で動かせるビジュアルなエージェントビルダーを欲しいとき。注意点：Coze.cn（2026-12-11 に TRAE 轻量版 / `lite.trae.cn` へ改称）は、このリポジトリとは別の中国本土向け製品である（[リポジトリ](https://github.com/coze-dev/coze-studio)）。
 - **Mastra** — 向いている：ワークフローが TypeScript で、製品と同じリポジトリに置きたいとき。注意点：コアは Apache-2.0 で、エンタープライズのディレクトリは別条件である（[リポジトリ](https://github.com/mastra-ai/mastra)）。
 
@@ -4028,7 +4028,7 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 **中国語対応の Agent を作りたい**
 → **Qwen4-Max**、**Kimi K3.1 Pro**、**DeepSeek V4**、**GLM-5.3-Flash**、**ERNIE 5.1** を候補にし、用語とツールのスキーマを試す（2026-12 確認）。
 - **Qwen4-Max** — 向いている：Alibaba の現行で性能が最も高い Qwen モデル `qwen4-max` が欲しいとき。注意点：Qwen3.8 の重みはまだ入手できるが、この旗艦ではない。ホスト型アクセス、ダウンロードできる重み、ライセンスは三つの別の事実である。要件が Apache-2.0 の重みなら Qwen4-35B-A3B を使う（[ドキュメント](https://www.alibabacloud.com/help/en/model-studio/text-generation-model/)）。
-- **Kimi K3.1 Pro** — 向いている：Moonshot の現行の長い文脈のオープンウェイトのチェックポイントが必要なとき。注意点：Kimi K3 のモデルカードは `new_version` を `moonshotai/Kimi-K3.1-Pro` にしている。K3 の重みは Hub に残っている。ライセンスはカスタム（`kimi-k3` / other）であり、MIT でも Apache-2.0 でもない（[K3 カード](https://huggingface.co/moonshotai/Kimi-K3)、[K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)）。
+- **Kimi K3.1 Pro** — 向いている：Moonshot の現行の長い文脈のオープンウェイトのチェックポイントが必要なとき。注意点：Kimi K3 のモデルカードは `new_version` を `moonshotai/Kimi-K3.1-Pro` にしている。K3 の重みは Hub に残っている。K3.1 Pro カードのライセンス名は `kimi-k3.1-pro`（`other`）であり、MIT でも Apache-2.0 でもない。K3 カードは引き続き `kimi-k3`（[K3 カード](https://huggingface.co/moonshotai/Kimi-K3)、[K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)）。
 - **DeepSeek V4** — 向いている：エージェントが現行の DeepSeek API を呼び、中国語のツールトレースは自分で試すとき。注意点：Pro と Flash のチェックポイントは異なる。価格ページで id を確認する（[価格](https://api-docs.deepseek.com/quick_start/pricing/)）。
 - **GLM-5.3-Flash** — 向いている：カスタムライセンスの GLM-5.3 ではなく、MIT のマルチモーダル重みが欲しいとき。注意点：Flash と Flash 以外のチェックポイントはライセンスを共有しない（[重み](https://huggingface.co/zai-org/GLM-5.3-Flash)）。
 - **ERNIE 5.1** — 向いている：配備が Baidu のホスト型 ERNIE 端点を使わなければならないとき。注意点：ホスト型の ERNIE 5.1 は、Apache-2.0 の ERNIE 5.5 Flash Preview の重みではない（[記事](https://ernie.baidu.com/blog/posts/ernie-5.1-0508-release/)）。
@@ -4066,9 +4066,9 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 → **GPT-6.3 Astra**、**Claude Fable 5.2**、**Claude Sonnet 5.6**、**Gemini 3.8 Flash**、**Kimi K3.1 Pro** を比べる。**GPT-6 Astra** は標準価格がより高い 1.05M のモデルのままである。ウィンドウは、プロンプトに残った余地と同じではない（2026-12 確認）。
 - **GPT-6.3 Astra** — 向いている：現在の旗艦で、1,050,000 トークンの文脈が欲しいとき。注意点：標準価格は 100 万トークンあたり入力 $8、出力 $40。入力が 272K を超えると標準料金は入力 $16、出力 $60。動画は Responses の `video_read` ツールであり、ネイティブ入力ではない。Pro と Ultrafast は非対応（[モデル](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[ガイド](https://developers.openai.com/api/docs/guides/latest-model)）。
 - **Gemini 3.8 Flash** — 向いている：約 100 万の入力トークンとマルチモーダルなファイルが必要なとき。注意点：出力の上限は入力ウィンドウよりずっと小さい（[モデル](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)）。
-- **Claude Sonnet 5.5** — 向いている：長い仕事がコーディングか文書で、予算が Sonnet 級のコストであるとき。注意点：1M のウィンドウにも、ツール、思考、出力が含まれる（[モデル](https://www.anthropic.com/claude-sonnet-5-5)）。
+- **Claude Sonnet 5.6** — 向いている：長い仕事がコーディングか文書で、予算が Sonnet 級のコストであるとき。注意点：Sonnet 5.6 は 1M コンテキストで、100万入力/出力トークンあたり Sonnet 5.5 と同じ $2/$10。1M のウィンドウにも、ツール、思考、出力が含まれる（[モデル](https://www.anthropic.com/claude/sonnet)）。
 - **Claude Fable 5.2** — 向いている：長い文書に、現行の Fable 級モデル claude-fable-5-2 も必要なとき。注意点：Fable 5.1 は 1M のウィンドウのまま販売されており、このモデルではない。文脈は Fable 5.2 のページで確認し、Sonnet の数字を写さない（[モデル](https://platform.claude.com/docs/en/models/fable-5-2/overview)）。
-- **Kimi K3.1 Pro** — 向いている：Moonshot の現行の長い文脈のオープンウェイトのチェックポイントが必要なとき。注意点：Kimi K3 のモデルカードは `new_version` を `moonshotai/Kimi-K3.1-Pro` にしている。K3 の重みは Hub に残っている。ライセンスはカスタム（`kimi-k3` / other）であり、MIT でも Apache-2.0 でもない（[K3 カード](https://huggingface.co/moonshotai/Kimi-K3)、[K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)）。
+- **Kimi K3.1 Pro** — 向いている：Moonshot の現行の長い文脈のオープンウェイトのチェックポイントが必要なとき。注意点：Kimi K3 のモデルカードは `new_version` を `moonshotai/Kimi-K3.1-Pro` にしている。K3 の重みは Hub に残っている。K3.1 Pro カードのライセンス名は `kimi-k3.1-pro`（`other`）であり、MIT でも Apache-2.0 でもない。K3 カードは引き続き `kimi-k3`（[K3 カード](https://huggingface.co/moonshotai/Kimi-K3)、[K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)）。
 - **GPT-6 Astra** — 向いている：その長いタスクが、Astra に見せてよい種類のものであるとき。注意点：アクセスと長いプロンプトの追加料金はモデルページにあり、標語の中にはない（[モデル](https://developers.openai.com/api/docs/models/gpt-6-astra)）。
 
 **リアルタイム音声が必要**
@@ -4346,18 +4346,18 @@ Text-to-SQL の品質はモデルよりも、スキーマ文書、統制され�
 |---|------------|-------|----------|
 | 1 | **軽量コーディング Agent** | Claude Code + E2B + Langfuse | 隔離サンドボックスとトレース確認を備えた集中コーディング |
 | 2 | **ローカルモデル SWE エージェント** | OpenHands + Ollama + Qwen4-35B-A3B + Qdrant | コードとプロンプトをローカルハードウェアに留めるリポジトリ作業 |
-| 3 | **エンタープライズ RAG** | LlamaIndex + Qdrant + Qwen3-Embedding-8B + Langfuse + Claude Sonnet 5.5 | 検索と回答を別々に評価する社内文書検索 |
-| 4 | **音声アシスタントパイプライン** | LiveKit Agents + Deepgram Flux + Claude Sonnet 5.5 + ElevenLabs Eleven v4 | STT → LLM → TTS を各段で制御する独自音声エージェント |
-| 5 | **ブラウザ自動化** | Browser Use + Stagehand + Claude Sonnet 5.5 + Langfuse | 明示的な再試行・検証・トレースを伴うブラウザ操作 |
+| 3 | **エンタープライズ RAG** | LlamaIndex + Qdrant + Qwen3-Embedding-8B + Langfuse + Claude Sonnet 5.6 | 検索と回答を別々に評価する社内文書検索 |
+| 4 | **音声アシスタントパイプライン** | LiveKit Agents + Deepgram Flux + Claude Sonnet 5.6 + ElevenLabs Eleven v4 | STT → LLM → TTS を各段で制御する独自音声エージェント |
+| 5 | **ブラウザ自動化** | Browser Use + Stagehand + Claude Sonnet 5.6 + Langfuse | 明示的な再試行・検証・トレースを伴うブラウザ操作 |
 | 6 | **ローカルプライバシースタック** | Ollama + Qwen4-35B-A3B + Open WebUI + Qdrant + n8n | 外部接続とテレメトリを無効化したオフライン対応アシスタント |
 | 7 | **TypeScript エージェント** | Mastra + Vercel AI SDK + Gemini Helium + Qdrant + Langfuse | Gemini Helium 上の TypeScript 優先エージェント。現行の日常枠で、価格は Hydrogen と同じ $1.50/$7.50 |
 | 8 | **中国市場スタック** | Qwen4-Max API + RAGFlow + Milvus 3.0 + Langfuse | 中国リージョンの接続先で国内モデルと検索基盤を構成 |
 | 9 | **セルフホスト個人アシスタント** | Hermes Agent + vLLM + Qwen4-35B-A3B + Mem0 | 永続メモリとローカル推論を備えた私有の常時稼働アシスタント |
 | 10 | **文書重視 RAG** | Docling + MinerU + LlamaIndex + Qdrant + Claude Haiku 5.5 | スキャン PDF・表・複雑なレイアウトなど単純な分割が破綻する文書 |
-| 11 | **Text-to-SQL 分析** | Wren AI + PostgreSQL + Claude Sonnet 5.5 + Langfuse | リレーショナル DWH に対する統制された自然言語分析 |
+| 11 | **Text-to-SQL 分析** | Wren AI + PostgreSQL + Claude Sonnet 5.6 + Langfuse | リレーショナル DWH に対する統制された自然言語分析 |
 | 12 | **カスタマーサポート Agent** | Chatwoot + Dify + Qdrant + Claude Haiku 5.5 | 人への引き継ぎ経路を持つ問い合わせトリアージと返信 |
-| 13 | **SRE / インシデント Agent** | HolmesGPT + Prometheus + Kubernetes + Claude Sonnet 5.5 | 本番テレメトリを読み修復案を提示するインシデント対応 |
-| 14 | **Web 検索付きリサーチ Agent** | Exa + Tavily + Firecrawl + LangGraph + Claude Sonnet 5.5 | 検索・クロール・引用履歴を組み合わせたマルチソース調査 |
+| 13 | **SRE / インシデント Agent** | HolmesGPT + Prometheus + Kubernetes + Claude Sonnet 5.6 | 本番テレメトリを読み修復案を提示するインシデント対応 |
+| 14 | **Web 検索付きリサーチ Agent** | Exa + Tavily + Firecrawl + LangGraph + Claude Sonnet 5.6 | 検索・クロール・引用履歴を組み合わせたマルチソース調査 |
 | 15 | **ファインチューニング / RL パイプライン** | Unsloth + TRL + verl + Weights & Biases | 実験追跡を伴うドメイン適応と選好/RL 学習 |
 | 16 | **コスト管理付き LLM ゲートウェイ** | LiteLLM + Langfuse + PostgreSQL | キー別予算と支出配分を備えたマルチプロバイダー経路 |
 | 17 | **ワークフロー自動化** | n8n + Dify + Qdrant + Claude Haiku 5.5 | 決定的な処理と小型モデル呼び出しを混在させる業務フロー |

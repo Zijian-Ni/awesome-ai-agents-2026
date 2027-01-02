@@ -3,6 +3,20 @@
 **Awesome AI Agents** 的所有重要变更都记录于此。
 格式：`YYYY-MM-DD  +Added  -Removed  ~Changed`。
 
+### 2027-01-02 (Desk audit) — Sonnet 5.6 版本、Kimi 上下文、Dify 升级与 AWS 链接
+
+2027-01-02 对照现行来源复核。英文、中文、日文 README 改了场景注意项、六条配方栈和对比单元格。
+
+**~变更**
+
+- **场景指南 — 至少 500K token 上下文。** Sonnet 选项改为 Claude Sonnet 5.6，1M 上下文，每百万输入/输出 token 与 Sonnet 5.5 同为 $2/$10（[模型](https://www.anthropic.com/claude/sonnet)）。
+- **场景指南 — 表单提交后的工作流。** Dify 注意项保留 Apache-2.0 与稳定版 1.21.1（2026-12-25）。滚动升级先升级 resume workers，并最后回滚它们。Graphon 0.10.0 会写入 v4 暂停检查点，1.21.0 上的 workers 无法读取，因此在升级后的组件保存暂停之前，先排空旧消费者（[发布](https://github.com/langgenius/dify/releases/tag/1.21.1)）。
+- **场景指南 — Kimi K3.1 Pro。** 两处注意项现写明 K3.1 Pro 模型卡的许可名是 `kimi-k3.1-pro`（`other`）。K3 模型卡仍是 `kimi-k3`。`new_version` 仍是 `moonshotai/Kimi-K3.1-Pro`（[K3.1 Pro 模型卡](https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/README.md)、[K3 模型卡](https://huggingface.co/moonshotai/Kimi-K3/raw/main/README.md)）。
+- **技术栈配方。** 企业级 RAG、语音助手流水线、浏览器自动化、Text-to-SQL、SRE / 事故 Agent、联网研究 Agent 的 Stack 单元格现为 Claude Sonnet 5.6（[模型](https://www.anthropic.com/claude/sonnet)）。
+- **对比表 — 中文大模型。** Kimi K3 与 Kimi K3.1 Pro 的上下文字段为 1M（[模型列表](https://platform.kimi.ai/docs/models)、[参数参考](https://platform.kimi.ai/docs/api/models-overview)）。
+- **对比表 — Agent 安全工具。** AWS Greenlight 链接为 [https://aws.amazon.com/greenlight/](https://aws.amazon.com/greenlight/)。状态仍是预览（[用户指南](https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html)）。AWS Continuum 链接为 [https://aws.amazon.com/continuum/](https://aws.amazon.com/continuum/)。状态仍是 preview。
+- **对比表 — 评估与可观测性。** CloudWatch Omni 的提示词管理单元格改为部分支持。Omni Web UI 中提示词管理为否，IDE 扩展中为是（[文档](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/omni-monitor-ai-agents.html)）。评测仍是部分支持。
+
 ### 2027-01-02 (PM) — ProjectDiscovery 复盘、Plaud 事件、Arcee Neo、MOBIUS-1、GR00T 2 RoboDojo、TRELLIS.3、Xiaomi-Robotics-1/2、Meta-Infer、MCP Servers `v2.11.0`、Agnes 3.1 API 定价与晚间版本同步 (en/zh/ja)
 
 三语目录各从 2,020 条增至 **2,045 条**，涵盖 38 个分类与年度精选（本轮 +25 条新增、基础大模型下新增 2 个厂商小节、跨 EN/ZH-CN/JA 同步更新 18 项既有条目 / 共 22 处目录位置，并新增 1 行 `2027-01-02` 时间线）。实时复核 GitHub 确认当前为 0 个开放 PR、0 个开放 Issue。

@@ -3,6 +3,20 @@
 All notable changes to **Awesome AI Agents** are recorded here.
 Format: `YYYY-MM-DD  +Added  -Removed  ~Changed`.
 
+### 2027-01-02 (Desk audit) — Sonnet 5.6 pins, Kimi context, Dify upgrade, and AWS links
+
+Checked 2027-01-02 against the live sources. Scenario watch-outs, six recipe stacks, and compare cells changed in the English, Chinese, and Japanese READMEs.
+
+**~Changed**
+
+- **Scenario Guide — at least 500K tokens of context.** The Sonnet option is Claude Sonnet 5.6, with a 1M context and the same $2/$10 per million input/output tokens as Sonnet 5.5 ([model](https://www.anthropic.com/claude/sonnet)).
+- **Scenario Guide — workflow when a form is submitted.** The Dify watch-out keeps Apache-2.0 and stable 1.21.1 (2026-12-25). A rolling upgrade resumes workers first and rolls them back last. Graphon 0.10.0 writes v4 pause checkpoints that workers on 1.21.0 cannot read, so drain old consumers before an upgraded component saves a pause ([release](https://github.com/langgenius/dify/releases/tag/1.21.1)).
+- **Scenario Guide — Kimi K3.1 Pro.** Both bullets now say the K3.1 Pro card licence name is `kimi-k3.1-pro` (`other`). The K3 card remains `kimi-k3`. `new_version` stays `moonshotai/Kimi-K3.1-Pro` ([K3.1 Pro card](https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/README.md), [K3 card](https://huggingface.co/moonshotai/Kimi-K3/raw/main/README.md)).
+- **Stack Recipes.** Enterprise RAG, Voice Assistant Pipeline, Browser Automation, Text-to-SQL, SRE / Incident Agent, and Research Agent now name Claude Sonnet 5.6 in the Stack cell ([model](https://www.anthropic.com/claude/sonnet)).
+- **Compare — Chinese AI Models.** The Kimi K3 and Kimi K3.1 Pro Context cells are 1M ([model list](https://platform.kimi.ai/docs/models), [parameter reference](https://platform.kimi.ai/docs/api/models-overview)).
+- **Compare — Agent Security Tools.** The AWS Greenlight link is [https://aws.amazon.com/greenlight/](https://aws.amazon.com/greenlight/). The status stays preview ([user guide](https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html)). The AWS Continuum link is [https://aws.amazon.com/continuum/](https://aws.amazon.com/continuum/). The status stays preview.
+- **Compare — Eval & Observability.** The CloudWatch Omni Prompt management cell is partial. Prompt management is No in the Omni web UI and Yes in the IDE extension ([docs](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/omni-monitor-ai-agents.html)). Evaluation stays partial.
+
 ### 2027-01-02 (PM) — ProjectDiscovery Post-Mortem, Plaud Incident, Arcee Neo, MOBIUS-1, GR00T 2 RoboDojo, TRELLIS.3, Xiaomi-Robotics-1/2, Meta-Infer, MCP Servers `v2.11.0`, Agnes 3.1 API Pricing & Evening Pins (en/zh/ja)
 
 The three editions grew from 2,020 to **2,045 entries** across 38 categories and the annual shortlist (+25 additions, 2 new Foundation Models vendor subsections, 18 unique existing entries / 22 catalogue appearances updated across EN/ZH-CN/JA, and 1 new `2027-01-02` AI Timeline row). Live GitHub re-checks confirmed 0 open PRs and 0 open Issues.

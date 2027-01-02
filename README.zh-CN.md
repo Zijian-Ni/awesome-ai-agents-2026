@@ -2856,7 +2856,7 @@
 | [OpenLLMetry](https://github.com/traceloop/openllmetry) | OTel 埋点 | 库 | Apache-2.0 | ✅ | ❌ | ❌ |
 | [Weights & Biases Weave](https://wandb.ai/site/weave/) | 追踪与评测 | SaaS / 自托管 | 商业 | ⚠️ | ✅ | ⚠️ |
 | [AgentOps](https://www.agentops.ai/) | Agent 会话分析 | SaaS / 自托管 | 商业 | ⚠️ | ✅ | ❌ |
-| [CloudWatch Omni](https://aws.amazon.com/cloudwatch/) | OTLP AI 追踪与多 Agent 观测 | AWS 托管 | 商业 | ✅ | ⚠️ | ❌ |
+| [CloudWatch Omni](https://aws.amazon.com/cloudwatch/) | OTLP AI 追踪与多 Agent 观测 | AWS 托管 | 商业 | ✅ | ⚠️ | ⚠️ |
 
 ---
 
@@ -3306,8 +3306,8 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [Lakera Guard](https://www.lakera.ai/) | 提示词注入检测 | 提示词防火墙 | SaaS | 商业 | ✅ |
 | [Prompt Armor](https://promptarmor.com/) | 提示词注入检测 | 提示词防火墙 | SaaS | 商业 | ✅ |
 | [Microsoft Prompt Shields](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection) | 越狱与间接攻击检测 | 内容安全 | Azure | 商业 | ✅ |
-| [AWS Greenlight](https://aws.amazon.com/) | 自动推理策略执行 | 策略引擎 | AWS 预览 | 商业 | 🧪 预览 |
-| [AWS Continuum](https://aws.amazon.com/) | 供应链、MCP、威胁治理 | 平台 | AWS 托管 | 商业 | 🧪 preview |
+| [AWS Greenlight](https://aws.amazon.com/greenlight/) | 自动推理策略执行 | 策略引擎 | AWS 预览 | 商业 | 🧪 预览 |
+| [AWS Continuum](https://aws.amazon.com/continuum/) | 供应链、MCP、威胁治理 | 平台 | AWS 托管 | 商业 | 🧪 preview |
 | [Garak](https://github.com/NVIDIA/garak) | LLM 漏洞扫描 | 红队测试 | CLI | Apache-2.0 | ✅ |
 | [PyRIT](https://github.com/microsoft/PyRIT) | 风险识别工具集 | 红队测试 | 库 | MIT | ✅ |
 | [AgentDojo](https://github.com/ethz-spylab/agentdojo) | Agent 提示词注入基准 | 评测 | 库 | MIT | ✅ |
@@ -3362,8 +3362,8 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 | [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | 阿里巴巴 | 多模态 | — | ✅ | Apache-2.0 | ✅ |
 | [DeepSeek V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) | DeepSeek | 文本推理 / 编程 | 1M | ✅ | MIT | ✅ |
 | [DeepSeek V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | DeepSeek | 文本、图像 / 编程 | 1M | ✅ | MIT | ✅ |
-| [Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) | Moonshot AI | 多模态 | — | ✅ | Kimi K3 License | ✅ |
-| [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) | Moonshot AI | 多模态 / 编程 | — | ✅ | Kimi K3.1 Pro License | ✅ |
+| [Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) | Moonshot AI | 多模态 | 1M | ✅ | Kimi K3 License | ✅ |
+| [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) | Moonshot AI | 多模态 / 编程 | 1M | ✅ | Kimi K3.1 Pro License | ✅ |
 | [GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) | Z.ai | 多模态 / 编程 | 1M | ✅ | GLM-5.4 License | ✅ |
 | [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) | Z.ai | 多模态 | 1M | ✅ | MIT | ✅ |
 | [MiniMax M4](https://www.minimax.io/blog/m4) | MiniMax | 多模态 / 编程 | — | ⚠️ 计划开源 | 供应商条款 | ✅ |
@@ -3796,7 +3796,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我想在表单提交时跑一个工作流**
 → 用 **n8n** 或 **Dify** 画出路径；任何发送、付款或删除的步骤都要有人（核对于 2026-12）。
 - **n8n** — 适合：流程是普通的 SaaS 步骤加上一次模型调用。注意：许可是 fair-code，重试可能重复发送（[许可](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)）。
-- **Dify** — 适合：操作人员应能不发版就修改智能体流程。注意：仓库许可是 Apache-2.0，不是普通 MIT。当前稳定版是 1.21.1（2026-12-25）。滚动升级时先升级 resume workers，并应用数据库迁移（[发布](https://github.com/langgenius/dify/releases/tag/1.21.1)）。
+- **Dify** — 适合：操作人员应能不发版就修改智能体流程。注意：仓库许可是 Apache-2.0，不是普通 MIT。当前稳定版是 1.21.1（2026-12-25）。滚动升级时先升级 resume workers，并最后回滚它们。Graphon 0.10.0 会写入 v4 暂停检查点，1.21.0 上的 workers 无法读取，因此在升级后的组件保存暂停之前，先排空旧消费者（[发布](https://github.com/langgenius/dify/releases/tag/1.21.1)）。
 - **Coze Studio** — 适合：团队想要一个可以从 Apache-2.0 仓库自己运行的可视化智能体构建器。注意：Coze.cn（已于 2026-12-11 更名为 TRAE 轻量版 / `lite.trae.cn`）是与这个仓库分开的中国大陆产品（[仓库](https://github.com/coze-dev/coze-studio)）。
 - **Mastra** — 适合：工作流是 TypeScript，并且应和产品放在同一个仓库。注意：核心是 Apache-2.0；企业目录有另外的条款（[仓库](https://github.com/mastra-ai/mastra)）。
 
@@ -4026,7 +4026,7 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 **我需要中文 Agent**
 → 先把 **Qwen4-Max**、**Kimi K3.1 Pro**、**DeepSeek V4**、**GLM-5.3-Flash** 和 **ERNIE 5.1** 列入候选，再测试你的术语和工具模式（核对于 2026-12）。
 - **Qwen4-Max** — 适合：你想要阿里巴巴当前性能最好的 Qwen 模型 `qwen4-max`。注意：Qwen3.8 权重仍可用，但不是这个旗舰。托管访问、可下载权重和许可是三件不同的事。要求是 Apache-2.0 权重时用 Qwen4-35B-A3B（[文档](https://www.alibabacloud.com/help/en/model-studio/text-generation-model/)）。
-- **Kimi K3.1 Pro** — 适合：你需要月之暗面当前的长上下文开放权重检查点。注意：Kimi K3 模型卡把 `new_version` 设为 `moonshotai/Kimi-K3.1-Pro`。K3 权重仍在 Hub 上。许可是自定义的（`kimi-k3` / other），不是 MIT 或 Apache-2.0（[K3 模型卡](https://huggingface.co/moonshotai/Kimi-K3)、[K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)）。
+- **Kimi K3.1 Pro** — 适合：你需要月之暗面当前的长上下文开放权重检查点。注意：Kimi K3 模型卡把 `new_version` 设为 `moonshotai/Kimi-K3.1-Pro`。K3 权重仍在 Hub 上。K3.1 Pro 模型卡的许可名是 `kimi-k3.1-pro`（`other`），不是 MIT 或 Apache-2.0。K3 模型卡仍是 `kimi-k3`（[K3 模型卡](https://huggingface.co/moonshotai/Kimi-K3)、[K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)）。
 - **DeepSeek V4** — 适合：智能体应调用当前的 DeepSeek API，并且你会自己测试中文工具追踪。注意：Pro 和 Flash 检查点不同；在价格页上确认 id（[价格](https://api-docs.deepseek.com/quick_start/pricing/)）。
 - **GLM-5.3-Flash** — 适合：你想要 MIT 许可的多模态权重，而不是自定义许可的 GLM-5.3。注意：Flash 和非 Flash 检查点并不共享同一种许可（[权重](https://huggingface.co/zai-org/GLM-5.3-Flash)）。
 - **ERNIE 5.1** — 适合：部署必须使用百度托管的 ERNIE 端点。注意：托管的 ERNIE 5.1 不是 Apache-2.0 的 ERNIE 5.5 Flash Preview 权重（[文章](https://ernie.baidu.com/blog/posts/ernie-5.1-0508-release/)）。
@@ -4064,9 +4064,9 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 → 比较 **GPT-6.3 Astra**、**Claude Fable 5.2**、**Claude Sonnet 5.6**、**Gemini 3.8 Flash** 和 **Kimi K3.1 Pro**。**GPT-6 Astra** 仍是上下文 1.05M 的模型，标准价格更高。窗口不等于提示词还剩下的空间（核对于 2026-12）。
 - **GPT-6.3 Astra** — 适合：你想要当前旗舰，上下文为 1,050,000 token。注意：标准价格是每百万 token 输入 $8、输出 $40；输入超过 272K 时标准费率为输入 $16、输出 $60；视频是 Responses 的 `video_read` 工具，不是原生输入；不支持 Pro 和 Ultrafast（[模型](https://developers.openai.com/api/docs/models/gpt-6.3-astra)、[指南](https://developers.openai.com/api/docs/guides/latest-model)）。
 - **Gemini 3.8 Flash** — 适合：你需要大约一百万输入 token，以及多模态文件。注意：输出上限远低于输入窗口（[模型](https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash)）。
-- **Claude Sonnet 5.5** — 适合：长任务是编程或文档，预算是 Sonnet 这一档的成本。注意：1M 窗口仍然包括工具、思考和输出（[模型](https://www.anthropic.com/claude-sonnet-5-5)）。
+- **Claude Sonnet 5.6** — 适合：长任务是编程或文档，预算是 Sonnet 这一档的成本。注意：Sonnet 5.6 有 1M 上下文，每百万输入/输出 token 与 Sonnet 5.5 同为 $2/$10。1M 窗口仍然包括工具、思考和输出（[模型](https://www.anthropic.com/claude/sonnet)）。
 - **Claude Fable 5.2** — 适合：长文档同时也需要当前的 Fable 级模型 claude-fable-5-2。注意：Fable 5.1 仍在销售，上下文仍是 1M，它不是这个模型；在 Fable 5.2 页面上确认上下文，不要照抄 Sonnet 的数字（[模型](https://platform.claude.com/docs/en/models/fable-5-2/overview)）。
-- **Kimi K3.1 Pro** — 适合：你需要月之暗面当前的长上下文开放权重检查点。注意：Kimi K3 模型卡把 `new_version` 设为 `moonshotai/Kimi-K3.1-Pro`。K3 权重仍在 Hub 上。许可是自定义的（`kimi-k3` / other），不是 MIT 或 Apache-2.0（[K3 模型卡](https://huggingface.co/moonshotai/Kimi-K3)、[K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)）。
+- **Kimi K3.1 Pro** — 适合：你需要月之暗面当前的长上下文开放权重检查点。注意：Kimi K3 模型卡把 `new_version` 设为 `moonshotai/Kimi-K3.1-Pro`。K3 权重仍在 Hub 上。K3.1 Pro 模型卡的许可名是 `kimi-k3.1-pro`（`other`），不是 MIT 或 Apache-2.0。K3 模型卡仍是 `kimi-k3`（[K3 模型卡](https://huggingface.co/moonshotai/Kimi-K3)、[K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)）。
 - **GPT-6 Astra** — 适合：这个长任务是 Astra 被允许看到的那一类。注意：访问权限和长提示附加费在模型页上，不在口号里（[模型](https://developers.openai.com/api/docs/models/gpt-6-astra)）。
 
 **我需要实时语音**
@@ -4344,18 +4344,18 @@ LiveKit Agents、Pipecat、Vapi、Retell 等语音 Agent 框架封装上述模�
 |---|------------|-------|----------|
 | 1 | **轻量编程 Agent** | Claude Code + E2B + Langfuse | 带隔离沙箱与追踪复核的专注编程循环 |
 | 2 | **本地模型 SWE Agent** | OpenHands + Ollama + Qwen4-35B-A3B + Qdrant | 代码与提示词必须留在本地硬件时的仓库任务 |
-| 3 | **企业级 RAG** | LlamaIndex + Qdrant + Qwen3-Embedding-8B + Langfuse + Claude Sonnet 5.5 | 内部文档检索，并分别评估检索与回答 |
-| 4 | **语音助手流水线** | LiveKit Agents + Deepgram Flux + Claude Sonnet 5.5 + ElevenLabs Eleven v4 | 自定义 STT → LLM → TTS 助手，每一跳都可控 |
-| 5 | **浏览器自动化** | Browser Use + Stagehand + Claude Sonnet 5.5 + Langfuse | 带显式重试、校验与追踪的浏览器任务 |
+| 3 | **企业级 RAG** | LlamaIndex + Qdrant + Qwen3-Embedding-8B + Langfuse + Claude Sonnet 5.6 | 内部文档检索，并分别评估检索与回答 |
+| 4 | **语音助手流水线** | LiveKit Agents + Deepgram Flux + Claude Sonnet 5.6 + ElevenLabs Eleven v4 | 自定义 STT → LLM → TTS 助手，每一跳都可控 |
+| 5 | **浏览器自动化** | Browser Use + Stagehand + Claude Sonnet 5.6 + Langfuse | 带显式重试、校验与追踪的浏览器任务 |
 | 6 | **本地隐私栈** | Ollama + Qwen4-35B-A3B + Open WebUI + Qdrant + n8n | 关闭远程连接器与遥测后的离线可用助手 |
 | 7 | **TypeScript Agent** | Mastra + Vercel AI SDK + Gemini Helium + Qdrant + Langfuse | 采用 Gemini Helium 的 TypeScript 优先 Agent，当前日常档，价格与 Hydrogen 同为 $1.50/$7.50 |
 | 8 | **国内市场栈** | Qwen4-Max API + RAGFlow + Milvus 3.0 + Langfuse | 中国区端点上的国产模型与检索栈 |
 | 9 | **自托管个人助手** | Hermes Agent + vLLM + Qwen4-35B-A3B + Mem0 | 具备持久记忆与本地推理的私有常驻助手 |
 | 10 | **文档密集型 RAG** | Docling + MinerU + LlamaIndex + Qdrant + Claude Haiku 5.5 | 扫描 PDF、表格与复杂版面等朴素切分易失效的场景 |
-| 11 | **Text-to-SQL 分析** | Wren AI + PostgreSQL + Claude Sonnet 5.5 + Langfuse | 在关系型数仓上进行受治理的自然语言分析 |
+| 11 | **Text-to-SQL 分析** | Wren AI + PostgreSQL + Claude Sonnet 5.6 + Langfuse | 在关系型数仓上进行受治理的自然语言分析 |
 | 12 | **客服 Agent** | Chatwoot + Dify + Qdrant + Claude Haiku 5.5 | 带人工转接路径的客服分流与回复 |
-| 13 | **SRE / 事故 Agent** | HolmesGPT + Prometheus + Kubernetes + Claude Sonnet 5.5 | 读取生产遥测并给出处置建议的事故分流 |
-| 14 | **联网研究 Agent** | Exa + Tavily + Firecrawl + LangGraph + Claude Sonnet 5.5 | 结合搜索、抓取与引用链的多源研究 |
+| 13 | **SRE / 事故 Agent** | HolmesGPT + Prometheus + Kubernetes + Claude Sonnet 5.6 | 读取生产遥测并给出处置建议的事故分流 |
+| 14 | **联网研究 Agent** | Exa + Tavily + Firecrawl + LangGraph + Claude Sonnet 5.6 | 结合搜索、抓取与引用链的多源研究 |
 | 15 | **微调 / RL 流水线** | Unsloth + TRL + verl + Weights & Biases | 带实验追踪的领域适配与偏好/RL 训练 |
 | 16 | **带成本控制的 LLM 网关** | LiteLLM + Langfuse + PostgreSQL | 多供应商路由，按密钥预算并归集支出 |
 | 17 | **工作流自动化** | n8n + Dify + Qdrant + Claude Haiku 5.5 | 确定性步骤与小模型调用混合的业务流程 |
